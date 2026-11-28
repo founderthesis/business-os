@@ -1,0 +1,46 @@
+{
+ "action_key": "3f019a301a7f8129b418f49170519e55:patron-cost:2026-11-29",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, 29 Nov: always send the patron cost (decision 701); text and recipients per his edits (decision 702)",
+  "evidence_ref": "cto-session:2026-11-29:beerud-patron"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Satv,</p><p>sorry for the wait. here are the details on the patron option:</p><ul><li>the patron fee is INR 50,000 + GST, or USD 600 if Gupshup prefers dollar invoicing</li><li>it covers the production cost of the Gupshup episode</li><li>patron episodes go live in 3 to 4 weeks, instead of the usual 3 to 4 months</li></ul><p>if Gupshup would like to go ahead, just reply here and we'll share the invoicing details.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Gratitude! | Beerud @ Gupshup <> Founder Thesis",
+  "text": "hi Satv,\n\nsorry for the wait. here are the details on the patron option:\n\n- the patron fee is INR 50,000 + GST, or USD 600 if Gupshup prefers dollar invoicing\n- it covers the production cost of the Gupshup episode\n- patron episodes go live in 3 to 4 weeks, instead of the usual 3 to 4 months\n\nif Gupshup would like to go ahead, just reply here and we'll share the invoicing details.\n\nbest,\nZoya \u2728"
+ },
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3f019a301a7f8129b418f49170519e55",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-28T16:26:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "gupshup-patron-cost-20261129",
+ "mode": "live",
+ "not_before": "2026-11-28T22:45:00+00:00",
+ "recipient_note": "Reply to Satv's latest message only (decision 702): Cc Akshay and the team address that was on it. Beerud and Utpreksha were dropped by their side: never add them back.",
+ "rule_version": "decisions-701-702:2026-11-29",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1418",
+ "to_refs": [
+  "people:3f019a301a7f818d89c5f8afa2bd036b"
+ ],
+ "voice": "zoya"
+}
