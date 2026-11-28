@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f8129b418f49170519e55:patron-cost:2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42619a301a7f81d9a1d6f63480fadf88",
+  "at": "2026-11-28T23:39:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, 29 Nov: always send the patron cost (decision 701); text and recipients per his edits (decision 702)",
@@ -52,6 +54,11 @@
    "evidence": "MCP Emails message id, domain dropped",
    "provider_id": "673165a3-5987-4f74-91d8-4171d5044ce0",
    "result": "accepted"
+  },
+  {
+   "activity": "42619a301a7f81d9a1d6f63480fadf88",
+   "at": "2026-11-28T23:39:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "gupshup-patron-cost-20261129",
