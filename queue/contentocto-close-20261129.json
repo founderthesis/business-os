@@ -7,9 +7,21 @@
   "authority": "Akshay, 29 Nov: ok to the exact text (CTO chat)",
   "evidence_ref": "cto-session:2026-11-29:contentocto-close"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-28T22:51:54+00:00",
+   "attempt": "att-makqvddqzu",
+   "owner": "sender-20261128T2255Z",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "email",
+ "claim": {
+  "at": "2026-11-28T22:51:54+00:00",
+  "attempt": "att-makqvddqzu",
+  "owner": "sender-20261128T2255Z"
+ },
  "content": {
   "html": "<p>hi Georgije,</p><p>thanks for the Labubu cut and for following up. we're not taking on outside short-form editing right now, so we'll pass for the moment. if that changes, we'll reach out.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Labubu short from the cage-free eggs ep",
@@ -27,6 +39,12 @@
   {
    "at": "2026-11-28T17:22:07+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-28T22:51:54+00:00",
+   "attempt": "att-makqvddqzu",
+   "event": "claimed",
+   "owner": "sender-20261128T2255Z"
   }
  ],
  "id": "contentocto-close-20261129",
@@ -34,7 +52,7 @@
  "not_before": "2026-11-28T22:45:00+00:00",
  "rule_version": "decision-705:2026-11-29",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1400",
  "to_refs": [
   "people:41419a301a7f81299822cf9580c1569f"
