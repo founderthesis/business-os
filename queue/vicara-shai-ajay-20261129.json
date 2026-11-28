@@ -35,6 +35,12 @@
   {
    "at": "2026-11-28T23:42:34+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-28T23:44:08+00:00",
+   "by": "zoya-day 08:38",
+   "event": "cancelled",
+   "reason": "row Status moved after queueing; requeued as -r2 with the new expect"
   }
  ],
  "id": "vicara-shai-ajay-20261129",
@@ -43,7 +49,7 @@
  "recipient_note": "Reply to Bhoomika's 25 Nov message: To Bhoomika, Cc Sejal (on it) and Akshay. One mail answers both founders on this shared thread; each decision is Akshay's own on each row.",
  "rule_version": "rules-gate wake 29 Nov 08:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1425",
  "to_refs": [
   "people:3f019a301a7f81d8bf2ef759b70b42f4"
