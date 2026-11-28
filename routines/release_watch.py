@@ -3,8 +3,8 @@
 
 Reads the public RSS feed of each show's channel (no login, no connector) and
 prints the latest videos as JSON: show, video id, url, title, published (UTC and
-IST date), and whether the title looks like a full episode ("<topic> | <guest>,
-<company>") rather than a short. The wake chat matches them to Episodes that are
+IST date), and whether it is a full episode: not a short (the feed's link says
+/shorts/) and not a trailer. The wake chat matches them to Episodes that are
 not yet Published and sets Status Published, Actual release, YouTube and
 YouTube title. Matching is the chat's job; this script only reads.
 
@@ -34,11 +34,14 @@ def parse(xml):
         title = re.search(r"<title>(.*?)</title>", e, re.S).group(1)
         title = (title.replace("&amp;", "&").replace("&#39;", "'").replace("&quot;", '"')
                  .replace("&lt;", "<").replace("&gt;", ">"))
+        link = re.search(r'<link rel="alternate" href="(.*?)"', e)
+        is_short = bool(link and "/shorts/" in link.group(1))
         pub = dt.datetime.fromisoformat(re.search(r"<published>(.*?)</published>", e).group(1))
         out.append({"video_id": vid, "url": f"https://www.youtube.com/watch?v={vid}", "title": title,
                     "published_utc": pub.astimezone(dt.timezone.utc).isoformat(),
                     "release_date_ist": pub.astimezone(IST).date().isoformat(),
-                    "looks_like_episode": " | " in title})
+                    "is_short": is_short,
+                    "looks_like_episode": not is_short and not title.lower().startswith("trailer")})
     return out
 
 
