@@ -29,6 +29,12 @@
   {
    "at": "2026-11-28T23:42:27+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-28T23:44:13+00:00",
+   "by": "zoya-day 08:38",
+   "event": "cancelled",
+   "reason": "row Status moved after queueing; requeued as -r2 with the new expect"
   }
  ],
  "id": "phitku-precall-invite-20261129",
@@ -37,7 +43,7 @@
  "recipient_note": "Reply on Akshay's loop-in (latest): To Diya, Cc Akshay.",
  "rule_version": "rules-gate wake 29 Nov 08:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1508",
  "to_refs": [
   "people:42619a301a7f81679c45c6d79eb2199a"
