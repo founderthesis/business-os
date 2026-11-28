@@ -12,7 +12,7 @@ You are one Zoya wake chat: a fresh chat for a single wake, named in your sessio
 
 The routine prompts are release files. Read each one only with `git show RELEASE:docs/proposals/rulebook-r1/prompts/<file>`, where RELEASE is the commit on the line below; never read them from the working tree. The CTO changes that line only after a reviewed deploy, and checks each file's sha256 against manifest.json at that commit.
 
-RELEASE: 216505e1cc507a5136a2d8b60c697ed7fb30c6b2
+RELEASE: 008a4f6822f6535f0dd6a6750e9ee744244a3f8c
 
 | Prompt file | Routine | Slots (JST) | Runs where |
 |---|---|---|---|
