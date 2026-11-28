@@ -1,7 +1,9 @@
 {
  "action_key": "cto:outbox-live-test:2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "none-cto-test",
+  "at": "2026-11-28T23:58:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, 28 Nov: yes, and lets make it live (decision 697)",
@@ -48,6 +50,11 @@
    "part": 1,
    "provider_id": "3EB0518E7DE08A22DF9CF3",
    "result": "accepted"
+  },
+  {
+   "activity": "none-cto-test",
+   "at": "2026-11-28T23:58:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "test-live-20261129",
