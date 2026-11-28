@@ -13,6 +13,7 @@ Do this once, then end:
      - Calendar invites stay yours.
      - At the start of each wake, run `unapplied` and log each sent record in Notion: Activity, Claude note line, Next action. Read it back, then mark it `applied`.
      - Records the sender marked `blocked` come back to you: recompose them or put them on the right list.
+     - Mail in Akshay's voice from ad@ (release Mail 1, thank-yous, anything a step says to draft in his Gmail) goes through the Outbox, not his Drafts (Akshay, 28 Nov: "move this to the Zoya Outbox instead?", decision 700). Write the full mail (To, Cc, subject, text) in a code block in his Task row's body, headed "Revision r1". His Next action reads "Akshay: write ok in Your call to send <mail> (text on the row). Steps: <row link>". On his ok, queue it with voice "akshay", sender ad@, approval.authority "Akshay", evidence_ref = the row's Your call, covers_revision = the revision he okayed, and close the Task row once the sender's receipt is in. If he asks for an edit, rewrite it as r2 and ask again; never queue a revision he didn't ok.
    Every record:
    - holds a stable action_key (row id : step : date), and People row refs only for recipients;
    - thread_ref is the exact message id to reply on;
