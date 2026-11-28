@@ -1,7 +1,7 @@
 {
  "action_key": "41419a301a7f81febd6ac233a7c31109:parked-close:2026-11-29",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, 29 Nov: ok to the exact text (CTO chat)",
@@ -11,17 +11,15 @@
   {
    "at": "2026-11-28T22:51:54+00:00",
    "attempt": "att-makqvddqzu",
+   "evidence": "MCP Emails message id, domain dropped",
    "owner": "sender-20261128T2255Z",
-   "parts": {}
+   "parts": {},
+   "provider_id": "05b6bfff-7dcd-4de9-8580-ed8d5e0283ad",
+   "result": "accepted"
   }
  ],
  "cc_refs": [],
  "channel": "email",
- "claim": {
-  "at": "2026-11-28T22:51:54+00:00",
-  "attempt": "att-makqvddqzu",
-  "owner": "sender-20261128T2255Z"
- },
  "content": {
   "html": "<p>hi Georgije,</p><p>thanks for the Labubu cut and for following up. we're not taking on outside short-form editing right now, so we'll pass for the moment. if that changes, we'll reach out.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Labubu short from the cage-free eggs ep",
@@ -45,6 +43,13 @@
    "attempt": "att-makqvddqzu",
    "event": "claimed",
    "owner": "sender-20261128T2255Z"
+  },
+  {
+   "at": "2026-11-28T22:53:21+00:00",
+   "event": "outcome",
+   "evidence": "MCP Emails message id, domain dropped",
+   "provider_id": "05b6bfff-7dcd-4de9-8580-ed8d5e0283ad",
+   "result": "accepted"
   }
  ],
  "id": "contentocto-close-20261129",
@@ -52,7 +57,7 @@
  "not_before": "2026-11-28T22:45:00+00:00",
  "rule_version": "decision-705:2026-11-29",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1400",
  "to_refs": [
   "people:41419a301a7f81299822cf9580c1569f"
