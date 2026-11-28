@@ -1,0 +1,46 @@
+{
+ "action_key": "42519a301a7f8169a96ed29be960facc:decision:call-yourcall-2026-11-29",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, Your call: 'offer sponsored video or free article'; template 'Sponsored: founder wrote directly' (decision 636)",
+  "evidence_ref": "notion:yourcall:42519a301a7f8169a96ed29be960facc"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Pratham!</p><p>thanks for writing in. Akshay loves what you&#x27;re building at Thelo, and we&#x27;d love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but there are two ways we can feature you:</p><p>1/ a free written feature on founderthesis.com (~300k monthly search impressions).<br>2/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 280k LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested in either?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\"><p>On Fri, 27 Nov 2026, Pratham Shankar wrote:</p><blockquote>Hi Akshay,<br><br>I&#x27;m Pratham Shankar, founder and CEO of Thelo.</blockquote></div>",
+  "subject": "Re: A Founder Thesis episode on building distribution from scratch",
+  "text": "hey Pratham!\n\nthanks for writing in. Akshay loves what you're building at Thelo, and we'd love to support it.\n\nunfortunately this story does not meet our bar for a video episode right now, but there are two ways we can feature you:\n\n1/ a free written feature on founderthesis.com (~300k monthly search impressions).\n2/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 280k LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.\n\ninterested in either?\n\nbest,\nZoya \u2728\n\nOn Fri, 27 Nov 2026, Pratham Shankar wrote:\n> Hi Akshay,\n> \n> I'm Pratham Shankar, founder and CEO of Thelo."
+ },
+ "expect": [
+  {
+   "equals": "Decision pending",
+   "page": "42519a301a7f8169a96ed29be960facc",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-28T23:42:32+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "thelo-offer-20261129",
+ "mode": "live",
+ "not_before": "2026-11-29T00:45:00+00:00",
+ "recipient_note": "Reply on Akshay's loop-in (latest on the thread): To Pratham, Cc Akshay.",
+ "rule_version": "rules-gate wake 29 Nov 08:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1504",
+ "to_refs": [
+  "people:42519a301a7f814f838dc54885426dfa"
+ ],
+ "voice": "zoya"
+}
