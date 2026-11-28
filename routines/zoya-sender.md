@@ -8,7 +8,7 @@ Branch: zoya-outbox. On a dry run it is zoya-outbox-dry, where you never call a 
 
 Each run:
 1. `due`. With nothing due, end in one line.
-2. Read the inputs every check needs: Rules for Zoya, Cadences (quiet hours, caps) and the People rows named in each record. If any required read fails (Notion down, page missing), send nothing. Leave the records queued and tell the CTO session in one line. Never send on a remembered or stale policy.
+2. Read the inputs every check needs: Rules for Zoya, Cadences (quiet hours, caps) and the People rows named in each record. Rules for Zoya is larger than one tool result: when the fetch is saved to a file, read that file in full with jq or python in slices (never skip it), and pull out the approved links list and the RECIPIENTS rules before any check. If any required read fails (Notion down, page missing), send nothing. Leave the records queued and say so in your final line. Never send on a remembered or stale policy.
 3. For each due record, oldest first:
    a. `claim <id> --owner <your session id>`. If the claim is refused, skip the record: someone else owns it.
    b. Pre-send checks. Every one must pass, or the outcome is `blocked` with the reason as evidence:
@@ -28,6 +28,6 @@ Each run:
       - `unknown`: timeout or error after the call left you, or no id came back. Never resend an unknown record; the monitor and CTO reconcile it from Sent or the chat.
       - `failed_retryable`: refused before acceptance, for example a 4xx with nothing created.
       - `blocked`: a check failed.
-4. One summary line, as a reply to the launcher: sent, blocked (why), unknown, and the oldest due age.
+4. One final summary line in the run itself: sent, blocked (why), unknown, and the oldest due age. No messages to other sessions.
 
 You never retry an `unknown` record. You never reclaim a `claimed` record, whatever its age. Only `reconcile` by the CTO or the monitor moves those, after the provider is checked. No exactly-once promise: a provider that accepted the message but returned nothing can, in the worst case, need a human to look.
