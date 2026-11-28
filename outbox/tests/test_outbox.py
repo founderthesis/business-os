@@ -52,6 +52,14 @@ class T(unittest.TestCase):
         self.assertTrue(validate(rec(expect=[{"page": pg, "property": "Status"}])))
         self.assertTrue(validate(rec(expect=[{"page": "x", "property": "Status", "equals": "a"}])))
 
+    def test_caller_checkout_untouched(self):
+        open(os.path.join(self.a, "keep.txt"), "w").write("x")
+        git("add", "keep.txt", cwd=self.a); git("commit", "-qm", "k", cwd=self.a)
+        head = subprocess.run(["git", "-C", self.a, "rev-parse", "HEAD"], capture_output=True, text=True).stdout
+        self.qa.create(rec("m7")); self.qa.claim("m7", "s")
+        self.assertTrue(os.path.exists(os.path.join(self.a, "keep.txt")))
+        self.assertEqual(head, subprocess.run(["git", "-C", self.a, "rev-parse", "HEAD"], capture_output=True, text=True).stdout)
+
     def test_horizon_refused(self):
         with self.assertRaises(ValueError):
             self.qa.create(rec("m9", not_before="2098-01-01T00:00:00+00:00"))

@@ -141,7 +141,21 @@ def expect_check(rec, observed):
 
 class Queue:
     def __init__(self, repo, branch, remote="origin"):
-        self.repo, self.branch, self.remote = repo, branch, remote
+        self.branch, self.remote = branch, remote
+        # Never switch the caller's checkout (it holds the routines being followed):
+        # the queue branch lives in its own small repo under .git/outbox-wt/<branch>.
+        gd = subprocess.run(["git", "-C", repo, "rev-parse", "--absolute-git-dir"],
+                            capture_output=True, text=True, check=True).stdout.strip()
+        self.repo = os.path.join(gd, "outbox-wt", branch)
+        if not os.path.isdir(self.repo):
+            os.makedirs(os.path.dirname(self.repo), exist_ok=True)
+            url = subprocess.run(["git", "-C", repo, "remote", "get-url", remote],
+                                 capture_output=True, text=True, check=True).stdout.strip()
+            subprocess.run(["git", "init", "-q", self.repo], capture_output=True, check=True)
+            subprocess.run(["git", "-C", self.repo, "remote", "add", remote, url], capture_output=True, check=True)
+            for k, v in (("user.name", "Zoya outbox"), ("user.email", "outbox@localhost")):
+                cur = subprocess.run(["git", "-C", repo, "config", k], capture_output=True, text=True).stdout.strip()
+                subprocess.run(["git", "-C", self.repo, "config", k, cur or v], capture_output=True)
 
     def git(self, *a, check=True):
         r = subprocess.run(["git", "-C", self.repo, *a], capture_output=True, text=True)
