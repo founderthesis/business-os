@@ -7,8 +7,20 @@
   "authority": "Akshay, 28 Nov: yes, and lets make it live (decision 697)",
   "evidence_ref": "cto-session:2026-11-29"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-28T15:37:33+00:00",
+   "attempt": "att-veefssaqny",
+   "owner": "session_019pwcV1QNW7jq3RAVwTfWPW",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-11-28T15:37:33+00:00",
+  "attempt": "att-veefssaqny",
+  "owner": "session_019pwcV1QNW7jq3RAVwTfWPW"
+ },
  "content": {
   "parts": [
    {
@@ -22,6 +34,12 @@
   {
    "at": "2026-11-28T15:36:38+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-28T15:37:33+00:00",
+   "attempt": "att-veefssaqny",
+   "event": "claimed",
+   "owner": "session_019pwcV1QNW7jq3RAVwTfWPW"
   }
  ],
  "id": "test-live-20261129",
@@ -29,7 +47,7 @@
  "not_before": "2026-11-28T15:30:00+00:00",
  "rule_version": "decision-697:2026-11-29",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
