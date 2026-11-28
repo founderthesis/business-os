@@ -1,7 +1,9 @@
 {
  "action_key": "41419a301a7f81febd6ac233a7c31109:parked-close:2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42619a301a7f815782b4e357155052d2",
+  "at": "2026-11-28T23:39:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, 29 Nov: ok to the exact text (CTO chat)",
@@ -50,6 +52,11 @@
    "evidence": "MCP Emails message id, domain dropped",
    "provider_id": "05b6bfff-7dcd-4de9-8580-ed8d5e0283ad",
    "result": "accepted"
+  },
+  {
+   "activity": "42619a301a7f815782b4e357155052d2",
+   "at": "2026-11-28T23:39:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "contentocto-close-20261129",
