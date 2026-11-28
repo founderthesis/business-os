@@ -1,0 +1,37 @@
+{
+ "action_key": "cto:outbox-live-test:2026-11-29",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, 28 Nov: yes, and lets make it live (decision 697)",
+  "evidence_ref": "cto-session:2026-11-29"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 outbox is live. this is a test message sent by the Zoya sender, no action needed"
+   }
+  ]
+ },
+ "expires": "2026-11-29T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-28T15:36:38+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "test-live-20261129",
+ "mode": "live",
+ "not_before": "2026-11-28T15:30:00+00:00",
+ "rule_version": "decision-697:2026-11-29",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
