@@ -6,13 +6,19 @@ Do this once, then end:
 3. Run exactly what routines/zoya-day.md says is due at <SLOT>, and nothing else.
    - Take and release the zoya-lock as it says. Never force it.
    - Fixed answers first: check every ask against the fixed-answer rules on Rules for Zoya before anything goes to Akshay (decisions 585, 695, and the number rule).
-4. Outbox shadow (decision 697). Just before each mail or WhatsApp you send, also queue it on the dry branch:
-   `python3 -I outbox/outbox.py --repo <your checkout> --branch zoya-outbox-dry create <file>`
-   - The record holds mode "dry" and a stable action_key (row id : step : date). Recipients are People row refs only.
-   - Email content: subject, html and text. WhatsApp content: ordered parts.
-   - approval cites the rule or decision, or Akshay's words.
-   - Never put an email address, phone number or handle in it. The tool refuses them; use placeholders like {akshay_whatsapp}.
-   - If create errors, send as normal anyway, and put the error in your wake record. This shadow never changes what or when you send.
+4. Outbox (decision 697). Read docs/outbox-status.txt first.
+   - MODE: shadow. Send as before. Just before each mail or WhatsApp, also queue it on the dry branch: `python3 -I outbox/outbox.py --repo <checkout> --branch zoya-outbox-dry create <file>`, with mode "dry". If create errors, send anyway and note the error in your record.
+   - MODE: live. Never send mail or WhatsApp yourself. This overrides every send step in routines/zoya-day.md. Instead, queue each one on the live branch: `... --branch zoya-outbox create <file>`, with mode "live". The Zoya sender sends it at :50.
+     - The one exception is a recording or precall link for a call starting within 60 minutes: queue it, then `claim` it yourself, send it, and record its `outcome` through the same tool. Never a second path.
+     - Calendar invites stay yours.
+     - At the start of each wake, run `unapplied` and log each sent record in Notion: Activity, Claude note line, Next action. Read it back, then mark it `applied`.
+     - Records the sender marked `blocked` come back to you: recompose them or put them on the right list.
+   Every record:
+   - holds a stable action_key (row id : step : date), and People row refs only for recipients;
+   - thread_ref is the exact message id to reply on;
+   - email content holds subject, html and text; WhatsApp content holds ordered parts;
+   - approval cites the rule or decision, or Akshay's words (an Akshay-voice WhatsApp also needs covers_revision);
+   - never holds an email address, phone number or handle. Use placeholders like {akshay_whatsapp}.
 5. Write your wake record, with a carry list naming every unfinished item one by one, and end.
 
 The decisions you hold to are listed in the Notion Decisions database. The current ones are 663, 670, 674, 675, 676, 681, 683, 684, 686, 690, 692, 693, 694, 695 and 696. Never use reply_all. Set To and Cc yourself from Rules for Zoya's RECIPIENTS.
