@@ -1,7 +1,7 @@
 {
  "action_key": "cto:outbox-live-test:2026-11-29",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, 28 Nov: yes, and lets make it live (decision 697)",
@@ -12,15 +12,16 @@
    "at": "2026-11-28T15:37:33+00:00",
    "attempt": "att-veefssaqny",
    "owner": "session_019pwcV1QNW7jq3RAVwTfWPW",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-11-28T15:38:00+00:00",
+     "provider_id": "3EB0518E7DE08A22DF9CF3",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-11-28T15:37:33+00:00",
-  "attempt": "att-veefssaqny",
-  "owner": "session_019pwcV1QNW7jq3RAVwTfWPW"
- },
  "content": {
   "parts": [
    {
@@ -40,6 +41,13 @@
    "attempt": "att-veefssaqny",
    "event": "claimed",
    "owner": "session_019pwcV1QNW7jq3RAVwTfWPW"
+  },
+  {
+   "at": "2026-11-28T15:38:00+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0518E7DE08A22DF9CF3",
+   "result": "accepted"
   }
  ],
  "id": "test-live-20261129",
@@ -47,7 +55,7 @@
  "not_before": "2026-11-28T15:30:00+00:00",
  "rule_version": "decision-697:2026-11-29",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
