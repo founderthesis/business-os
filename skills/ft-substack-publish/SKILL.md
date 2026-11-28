@@ -37,7 +37,9 @@ Assemble everything, then **stop at the Publish button and hand back to the huma
 - Gather from this conversation (the ft-substack-article output): the **title**
   (the chosen one), **subtitle**, **body** (with block-quotes and the embed
   placeholders), the **YouTube URL**, the **guest name + LinkedIn**, **company +
-  website**, the **tags**, the **thumbnail** image, and any **infographic** images.
+  website**, the **tags**, the **thumbnail** image, any **infographic** images, the
+  **SEO title, SEO description and slug**, the **alt text** and captions, and the
+  **2 reverse links** named in the reviewer notes.
   If the thumbnail or an infographic image isn't ready yet (they render outside
   chat), note it and leave that step for the user — don't invent an image.
 - Then **resolve the podcast platform links** (next section) *before* you touch the
@@ -134,10 +136,15 @@ stuck repeating a step is a bug, not diligence.
 
 7. **Guest & company hyperlinks.** In the body, link the **guest's name** to their
    LinkedIn profile and the **company name** to the company website.
+   Add the 2 reverse links: open the older articles named in the notes and add the
+   woven sentence link to this new post. Skip this if the new post has no URL yet
+   and list it under "for the user after publish".
 
 8. **Infographics.** Insert each infographic PNG at the spot the article marks for
    it (upload image at that point in the body). Skip any image that isn't ready and
-   note it.
+   note it. After inserting each image, open its menu, choose Edit alt text, and
+   paste the alt text and caption given in the draft. If the menu is not found
+   after two tries, note it for the handoff.
 
 9. **Thumbnail / social preview.** Go to the post settings (the "Continue" /
    settings step) and upload the thumbnail image. The FT thumbnail is produced at
@@ -147,14 +154,20 @@ stuck repeating a step is a bug, not diligence.
    guest at the right; cropping cuts one of them). Do **not** proceed past settings
    into publishing.
 
-10. **Tags.** Add the 1–3 tags from the article (exactly as given).
+10. **SEO settings.** In post settings open the SEO section. Enter the SEO title,
+    SEO description and URL slug from the reviewer notes. Set the slug now: it must
+    not change after first publish. If any is missing, read it off the article
+    reviewer notes; if still missing, stop and list it as left for the user. Do not
+    leave the defaults.
 
-11. **Audience & email.** Audience = **Everyone**. For the **email** setting: send
+11. **Tags.** Add the 1–3 tags from the article (exactly as given).
+
+12. **Audience & email.** Audience = **Everyone**. For the **email** setting: send
     as email **only if this is the one weekly Founder Thesis episode**; for
     back-catalogue / extra posts, set it to **no email** (publishing to web only).
     If unsure which this is, ask the user before setting it.
 
-12. **Stop — the draft is done.** Substack **autosaves**, so there is nothing to
+13. **Stop — the draft is done.** Substack **autosaves**, so there is nothing to
     click to save and **no "Saved" state to wait for.** Take **one** final
     screenshot of the draft, then **STOP.** Do not re-open the body, do not re-check
     earlier steps, do not poll for a save/success state, and never click Publish or
@@ -165,13 +178,21 @@ stuck repeating a step is a bug, not diligence.
 Tell the user, plainly:
 - The draft is built and saved in Substack, with a link to it.
 - A quick checklist of what you set (title, YouTube/Spotify embeds, Apple/Amazon
-  links, thumbnail, tags, email on/off) and **anything you left for them** (a
+  links, thumbnail, tags, email on/off, SEO title, description and slug: set or
+  missing, alt text on N of N images) and **anything you left for them** (a
   missing image, any platform link you couldn't resolve — Spotify/Apple/Amazon —
   the email toggle).
 - That the last step — hitting **Publish** — is theirs.
 
 Then stop and let them review.
 
+## After the human publishes
+
+Open the live URL on founderthesis.com, check it loads on the custom domain, then in
+Search Console run URL Inspection and Request indexing. Log the URL and publish date
+in the Episodes row.
+
 ## Lessons
 
 - 2026-11-27 (Akshay with Ranjita, call 27 Nov 20:10 JST): every title carries the founder's name and the company name (SEO). Add imagery: license-free images or an image prompt showing the product in real life (e.g. an EV auto with the Fyn Mobility logo), never a dry text-only post. The preview image must be the right size; to get one, give Claude a previous thumbnail as the example and ask for the prompt. Ranjita decides keep or cut on anything sensitive or off the record. No editing inputs from the guest before publishing (decision 645).
+- 2026-11-28: SEO title, SEO description and slug in post settings; reverse links; alt text (Akshay approved the SEO playbook section 7, CTO chat, 28 Nov).

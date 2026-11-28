@@ -156,6 +156,11 @@ these terms deliberately in Step 3.
 
 Read `references/seo-aeo.md` for the search patterns these facts feed.
 
+**Expand-stub mode:** before rewriting, pull the stub URL's top 20 queries from
+Search Console (impressions, position). Every query with 50 or more impressions
+needs an answer sentence in the new text. Keep the slug. Add "Updated [date]" as
+the first line under the subtitle.
+
 ### Step 2 — Titles, subtitle, outline
 
 Propose:
@@ -176,8 +181,12 @@ Propose:
     pivot, the comeback, the famous name), not on a small figure. (Inside the body,
     all real numbers are fine — this rule is only for headline-level copy.)
 - **Subtitle** — one sentence under 155 characters containing the company, a hard
-  number, and the outcome. This *is* the Google snippet; Substack has no separate
-  meta-description field.
+  number, and the outcome. It is the fallback Google snippet if the SEO
+  description is blank.
+- **SEO title, SEO description, slug.** SEO title: under 60 characters, founder
+  and company first. SEO description: 150 to 160 characters, founder, company,
+  one number, the outcome. Slug: founder-company, lowercase, no dates, under 60
+  characters. Deliver all three in the reviewer notes.
 - **Outline** — the H2 sections as **plain editorial headings that name the
   entities** ("From EduGorilla to InfoBay.AI", "The founder who lost to Byju's").
   No search-phrase or question headings, unless the question is how a reader would
@@ -236,6 +245,14 @@ the site's worst performers. Structure:
    with no approval needed (decision 529).
 10. **A Sources section** at the end: the episode, plus every outside source by
    publication, title and date, each linked to its URL.
+11. **Reverse links:** name the 2 older related articles that should link to this
+   one, with the exact sentence in each where the link belongs, so the reviewer
+   can add them.
+12. **Alt text on every image and a caption on every infographic.** State the
+   numbers a chart shows in the body text as well.
+13. **Fast facts (test, 5 articles then review):** after the opening section, add
+   a "Fast facts" bullet list: founder and role, company, founded, funding to
+   date, status. Each line with its source link.
 
 ### Step 4 — SEO / AEO optimisation pass
 
@@ -328,6 +345,10 @@ missing. Every box must be ticked before you hand over.
 - [ ] 1–3 tags from the fixed taxonomy
 - [ ] Infographic(s) generated only where the data warrants (0–2); none forced; every charted number verified
 - [ ] Every number traceable to the transcript, the dossier or a cited public source; paid-database figures only when the guest's side has made them public — nothing invented
+- [ ] SEO title under 60 characters, SEO description 150 to 160, slug set
+- [ ] Alt text on every image
+- [ ] 2 reverse links identified
+- [ ] Every dated figure carries "as of" or a source date
 
 ## Output format
 
@@ -338,6 +359,7 @@ the Sources list), then **Reviewer notes** containing:
 
 - **5 title options** (the recommended one plus 4 alternates, with the 2 you'd
   A/B test flagged)
+- **SEO title, SEO description and slug**
 - **5 thumbnail copy lines** to choose from — short, punchy, each landing the hook
   (same $10M rule — a number only appears if it's ≥ $10M / ~₹80cr+)
 - **A ready-to-paste ChatGPT thumbnail prompt** — the **dark red FT design**
@@ -372,3 +394,4 @@ themselves.
 ## Lessons
 
 - 2026-11-27 (Akshay with Ranjita, call 27 Nov 20:10 JST): every title carries the founder's name and the company name (SEO). Add imagery: license-free images or an image prompt showing the product in real life (e.g. an EV auto with the Fyn Mobility logo), never a dry text-only post. The preview image must be the right size; to get one, give Claude a previous thumbnail as the example and ask for the prompt. Ranjita decides keep or cut on anything sensitive or off the record. No editing inputs from the guest before publishing (decision 645).
+- 2026-11-28: SEO title, SEO description and slug in post settings; reverse links; alt text (Akshay approved the SEO playbook section 7, CTO chat, 28 Nov).

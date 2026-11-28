@@ -58,6 +58,8 @@ Pick the single most interesting true thing from the call. Good hooks are specif
 
 Length: 600 to 900 words in the body (title, standfirst, About box, SOURCES and GAPS not counted). If the call does not support 600 honest words, write shorter and say so in GAPS. Never pad.
 
+Note: features under 600 words rank poorly on this site (median loser is about 330 words). If the call only supports 500, say so in GAPS and suggest a 15-minute follow-up call rather than padding.
+
 Structure:
 
 ```
@@ -78,9 +80,17 @@ Structure:
 
 Section headers are sentence case and specific to this story ("Apple at 21, then a startup he hated", not "Background"). Merge or drop a section the call does not cover; do not fill it with generalities. Keep the hook in the first two paragraphs.
 
-**Title:** founder name + company + the hook, under about 70 characters where possible, with the words a person would search ("cold email", "B2B lead generation", the city or sector). No clickbait, no question titles, no colon chains.
+**Opening paragraph:** it must state founder, role, company, what it does and one sourced number or fact in the first two sentences, as a standalone answer.
+
+**About box:** founder name and role on the first line, exactly as spelled on the company site. Link the founder's LinkedIn and the company site. Sourced facts only.
+
+**Title:** founder name + company + the hook, under about 70 characters where possible, with the words a person would search ("cold email", "B2B lead generation", the city or sector). No clickbait, no question titles, no colon chains. Also write an SEO title under 60 characters (founder name, company, one search word), an SEO description of 150 to 160 characters, and a slug in the form founder-company.
 
 **Voice:** third person, present tense for the company, past tense for the story. Plain and concrete. Let numbers carry weight. One idea per paragraph, two to four sentences each, with the odd one-liner.
+
+## Step 4b: Internal links
+
+Link to 2 related full Founder Thesis articles from the Episodes database (Substack field), woven into sentences, to give the feature context. These links carry no facts about the guest, so rule 1 still holds. Name them in the output so the reviewer can add 1 reverse link from each.
 
 ## Step 5: SOURCES and GAPS
 
@@ -88,6 +98,13 @@ After the feature, add:
 
 ```
 ---
+## SEO
+- SEO title: <under 60 characters>
+- SEO description: <150 to 160 characters>
+- Slug: <founder-company>
+- Alt text: <one line per image, if any>
+- Internal links: <the 2 FT articles linked, and the sentence in each for the reverse link>
+
 ## SOURCES
 1. "<claim as written in the feature>": [00:11:02] Founder: "<verbatim transcript line>"
 2. "<claim>": <URL> (opened <date>), "<the line on the page>"
@@ -114,11 +131,14 @@ Go through this list and fix anything that fails. Report the result in one line 
 - [ ] Headers in sentence case.
 - [ ] Body word count between 600 and 900, or the shortfall explained in GAPS.
 - [ ] Names spelled as the company spells them, or flagged in GAPS.
+- [ ] SEO title under 60, description 150 to 160, slug set.
+- [ ] Opening two sentences answer "who is X and what does Y do".
 
 ## Output
 
-Return the Markdown (feature, then SOURCES, then GAPS) in chat or write it to the file path you were given. Do not publish it, upload it, post it, mail it, or write it to Notion; the person who ran the skill hands it to Ranjita, who publishes it on founderthesis.com after review. If the founder later asks for changes, Akshay decides; facts the founder adds by mail still need a source line saying where they came from, and new facts beyond corrections need a call.
+Return the Markdown (feature, then the SEO block with SEO title, SEO description, slug and alt text for any image, then SOURCES, then GAPS) in chat or write it to the file path you were given. Do not publish it, upload it, post it, mail it, or write it to Notion; the person who ran the skill hands it to Ranjita, who publishes it on founderthesis.com after review. If the founder later asks for changes, Akshay decides; facts the founder adds by mail still need a source line saying where they came from, and new facts beyond corrections need a call.
 
 ## Lessons
 
 - 2026-11-27 (Akshay with Ranjita, call 27 Nov 20:10 JST): every title carries the founder's name and the company name (SEO). Add imagery: license-free images or an image prompt showing the product in real life (e.g. an EV auto with the Fyn Mobility logo), never a dry text-only post. The preview image must be the right size; to get one, give Claude a previous thumbnail as the example and ask for the prompt. Ranjita decides keep or cut on anything sensitive or off the record. No editing inputs from the guest before publishing (decision 645).
+- 2026-11-28: SEO title, SEO description and slug in post settings; reverse links; alt text (Akshay approved the SEO playbook section 7, CTO chat, 28 Nov).

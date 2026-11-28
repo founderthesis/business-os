@@ -41,11 +41,15 @@ single strongest predictor of a *low*-traffic article — avoid it.
 Good: `Arjun Vaidya's ~₹144 Crore Exit: Revitalizing a 150-Year-Old Brand`
 Bad: `Building the SUV of scooters | River`
 
-## Subtitle = the Google snippet
+## SEO title, SEO description, slug and subtitle
 
-Substack has no separate meta-description field. It uses the subtitle, or (if
-blank) the first line of the body. So **always** write a subtitle: one sentence,
-under 155 characters, with the company + a hard number + the outcome. Make
+Post settings has an SEO section with an SEO title (title tag, under 60
+characters), an SEO description (meta description, aim for 150 to 160
+characters) and a URL slug. If left blank they copy the post title and
+subtitle, so always write all three. The slug must be set before first publish.
+
+Still **always** write a subtitle: one sentence, under 155 characters, with the
+company + a hard number + the outcome. It is the fallback description. Make
 someone click.
 
 ## AEO — getting quoted by AI answer engines
@@ -54,9 +58,10 @@ Two halves:
 
 - **Google AI Overviews** — FT already surfaces here well; nothing special needed
   beyond ranking on Google.
-- **External LLMs (ChatGPT / Claude / Perplexity)** — FT is weak here. Substack
-  blocks the technical levers (no llms.txt, no custom schema), so AEO lives
-  entirely in how the article is written:
+- **External LLMs (ChatGPT / Claude / Perplexity)** — FT is weak here. Google's
+  own guidance says no llms.txt or special markup is needed, so lacking them
+  costs nothing. AEO is ranking plus clear, sourced, quotable passages, so it
+  lives in how the article is written:
   - **Answer-first fact block** — clean, quotable factual opener.
   - **Entity clarity** — full name + company + role, stated and repeated.
   - **Editorial H2s that name the entities** — no search-phrase or question headings; the answer goes in each section's first sentence.

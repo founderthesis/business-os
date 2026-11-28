@@ -95,7 +95,9 @@ of for an audio check before publishing.
 
 Follow the structure in `references/structure.md`. In short:
 
-1. **Open on the news** — dated, specific, framed as a question the news raises
+1. **Open on the news** — dated, specific, framed as a question the news raises.
+   The first two sentences must answer the news query as plainly as a news agency
+   would: who, what, when, the key number.
 2. **Unpack the news facts** — names, numbers, who did what
 3. **Pivot to the archive** — an explicit line that the best answer on record is the
    founder's own
@@ -110,6 +112,11 @@ Follow the structure in `references/structure.md`. In short:
 
 Length: **900–1,500 words.** Tighter than a standard FT dossier — this is a news piece
 with depth, not a full biography.
+
+**SEO title, slug, SEO description.** The SEO title must carry the company or founder
+name plus the event word people will type (raises, acquired, shuts down, Shark Tank)
+and fit under 60 characters. Slug: company-event, no date. SEO description: the event,
+the date, and an "in his own words" style hook, 150 to 160 characters.
 
 ## Editorial stance: accurate but generous — and careful
 
@@ -145,8 +152,11 @@ Run this checklist, then hand over:
 - [ ] 1–3 tags from the fixed taxonomy: Fintech · D2C · SaaS · Deeptech · Healthtech ·
       Edtech · Consumer Internet · Mobility & EV · ClimateTech · VC & Investing
 - [ ] Handled with dignity if the news is a death, shutdown or controversy
+- [ ] SEO title, description and slug set
+- [ ] Reverse link from evergreen article identified
 
-Deliver: the **title**, **subtitle**, **body**, **5 title options**, **tags**, the
+Deliver: the **title**, **subtitle**, **body**, **5 title options**, the **SEO title,
+SEO description and slug**, the **reverse link** sentence (Step 7), **tags**, the
 **YouTube + Spotify embed URLs**, the **Sources** list, and a **facts-to-verify** note.
 
 End with the meta line, as in the worked example:
@@ -154,3 +164,20 @@ End with the meta line, as in the worked example:
 
 **Publish with no email.** Newsjacks are extra posts, not the weekly episode — they go
 to the web without emailing subscribers. Then hand to `ft-substack-publish`.
+
+## Step 7: Link the evergreen
+
+Link the newsjack to the guest's full FT article, and name the sentence in the
+evergreen article where a link back to the newsjack belongs, so the reviewer adds it.
+Do not create a competing second article on the same query: if a full article exists,
+add an "Update" section there as well.
+
+## Step 8: After publish
+
+Within 24 hours run URL Inspection and Request indexing in Search Console. After 7
+days, check impressions. If the news has cooled, add "Update [date]: [what changed]"
+at the top and leave the post live.
+
+## Lessons
+
+- 2026-11-28: SEO title, SEO description and slug in post settings; reverse links; alt text (Akshay approved the SEO playbook section 7, CTO chat, 28 Nov).
