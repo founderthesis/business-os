@@ -1,0 +1,46 @@
+{
+ "action_key": "3f019a301a7f81f9a459f1bb181b10b2:decision:call-yourcall-2026-11-29",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, Your call: 'take the CMO call'",
+  "evidence_ref": "notion:yourcall:3f019a301a7f81f9a459f1bb181b10b2"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Simran,</p><p>thanks for waiting. Akshay would be happy to start with a call with the ReadyAssist CMO.</p><p>could the CMO pick any slot here: podm.in/30min?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\"><p>On Thu, 26 Nov 2026, Simran singh vats wrote:</p><blockquote>However, if you would like to understand more about the brand or need any additional information, we can arrange a call with the CMO.</blockquote></div>",
+  "subject": "Re: Exploring Podcast | How ReadyAssist is Building India\u2019s Largest AI-Led Roadside Assistance Network | Vimal Singh, Founder & CEO, ReadyAssist",
+  "text": "hi Simran,\n\nthanks for waiting. Akshay would be happy to start with a call with the ReadyAssist CMO.\n\ncould the CMO pick any slot here: podm.in/30min?\n\nbest,\nZoya \u2728\n\nOn Thu, 26 Nov 2026, Simran singh vats wrote:\n> However, if you would like to understand more about the brand or need any additional information, we can arrange a call with the CMO."
+ },
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81f9a459f1bb181b10b2",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-28T23:42:29+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "readyassist-cmo-call-20261129",
+ "mode": "live",
+ "not_before": "2026-11-29T00:45:00+00:00",
+ "recipient_note": "Reply on Simran's latest (26 Nov): To Simran, Cc Akshay.",
+ "rule_version": "rules-gate wake 29 Nov 08:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1475",
+ "to_refs": [
+  "people:3f019a301a7f81c0b7b1e70989a2971b"
+ ],
+ "voice": "zoya"
+}
