@@ -1,0 +1,52 @@
+{
+ "action_key": "3f019a301a7f81049f5dec32e9181d52:decision:call-yourcall-2026-11-29",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, Your call 29 Nov: Shai 'offer free article (Shai only)'; Ajay 'sponsored only, no article' (decision 707 holding reply answered)",
+  "evidence_ref": "notion:yourcall:3f019a301a7f81049f5dec32e9181d52+3f019a301a7f816580c1c65765fa601e"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f119a301a7f819babd9d30aecda38a5",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Bhoomika,</p><p>thanks for waiting. Akshay has gone through both profiles, and unfortunately neither story meets our bar for a video episode right now. here&#x27;s what we can offer each:</p><p>1/ Shai: a free written feature on founderthesis.com (~300k monthly search impressions), built from a 30-minute call with Akshay.<br>2/ Ajay: a sponsored video episode with Akshay.</p><p>let me know if either is of interest.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\"><p>On Wed, 25 Nov 2026, Bhoomika Dhakre wrote:</p><blockquote>Hi Zoya,<br><br>As mentioned earlier, we are only interested in exploring an organic podcast opportunity. If this works for you, we would be happy to connect you with the founder for a discussion.</blockquote></div>",
+  "subject": "Re: Exploring podcast opportunity for Livlong 365 X Founder Thesis with Akshay Datt",
+  "text": "hi Bhoomika,\n\nthanks for waiting. Akshay has gone through both profiles, and unfortunately neither story meets our bar for a video episode right now. here's what we can offer each:\n\n1/ Shai: a free written feature on founderthesis.com (~300k monthly search impressions), built from a 30-minute call with Akshay.\n2/ Ajay: a sponsored video episode with Akshay.\n\nlet me know if either is of interest.\n\nbest,\nZoya \u2728\n\nOn Wed, 25 Nov 2026, Bhoomika Dhakre wrote:\n> Hi Zoya,\n> \n> As mentioned earlier, we are only interested in exploring an organic podcast opportunity. If this works for you, we would be happy to connect you with the founder for a discussion."
+ },
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81049f5dec32e9181d52",
+   "property": "Status"
+  },
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f816580c1c65765fa601e",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-28T23:42:34+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "vicara-shai-ajay-20261129",
+ "mode": "live",
+ "not_before": "2026-11-29T00:45:00+00:00",
+ "recipient_note": "Reply to Bhoomika's 25 Nov message: To Bhoomika, Cc Sejal (on it) and Akshay. One mail answers both founders on this shared thread; each decision is Akshay's own on each row.",
+ "rule_version": "rules-gate wake 29 Nov 08:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1425",
+ "to_refs": [
+  "people:3f019a301a7f81d8bf2ef759b70b42f4"
+ ],
+ "voice": "zoya"
+}
