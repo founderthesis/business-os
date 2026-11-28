@@ -44,6 +44,7 @@ RE_EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 RE_PHONE = re.compile(r"(?<![\w/])\+?\d[\d \-().]{8,}\d(?![\w/])")
 RE_HANDLE = re.compile(r"(?<![\w.])@[A-Za-z][\w.]{1,30}")
 RE_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
+RE_URL = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+(?:\.[\w-]+)*\.(?:com|in|io|ai|co|app|link|fm|net|org)/\S*", re.I)
 RE_WA = re.compile(r"wa\.me/|api\.whatsapp\.com", re.I)
 
 REQUIRED = ["id", "action_key", "mode", "channel", "sender_identity", "voice", "to_refs",
@@ -72,7 +73,9 @@ def scan_privacy(obj, path="$"):
             m = rx.search(obj)
             if m:
                 hits.append(f"{path}: {name} '{m.group(0)[:40]}'")
-        for m in RE_PHONE.finditer(obj):
+        # A long digit run inside a URL (a Zencastr room id, a Drive id) is not a phone number.
+        bare = RE_URL.sub(" ", obj)
+        for m in RE_PHONE.finditer(bare):
             cand = m.group(0)
             if sum(ch.isdigit() for ch in cand) >= 10 and not RE_DATE.fullmatch(cand.strip()):
                 hits.append(f"{path}: phone '{cand[:40]}'")

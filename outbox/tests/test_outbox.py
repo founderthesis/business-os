@@ -38,6 +38,8 @@ class T(unittest.TestCase):
             r = rec(content={"subject": "s", "html": bad, "text": bad})
             self.assertTrue(any("privacy" in e for e in validate(r)), bad)
         self.assertEqual(validate(rec()), [])
+        ok = "your room: zencastr.com/record/akshaydatt/chat-on-291126-150000-am and https://zencastr.com/record/x/chat-on-123456-654321-pm"
+        self.assertEqual(validate(rec(content={"subject": "s", "html": ok, "text": ok})), [])
 
     def test_expect_compare_is_exact(self):
         pg = "42419a301a7f8199a597edb465333891"
