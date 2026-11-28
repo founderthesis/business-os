@@ -29,6 +29,12 @@
   {
    "at": "2026-11-28T23:42:32+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-28T23:44:12+00:00",
+   "by": "zoya-day 08:38",
+   "event": "cancelled",
+   "reason": "row Status moved after queueing; requeued as -r2 with the new expect"
   }
  ],
  "id": "thelo-offer-20261129",
@@ -37,7 +43,7 @@
  "recipient_note": "Reply on Akshay's loop-in (latest on the thread): To Pratham, Cc Akshay.",
  "rule_version": "rules-gate wake 29 Nov 08:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1504",
  "to_refs": [
   "people:42519a301a7f814f838dc54885426dfa"
