@@ -1,2 +1,2 @@
-MODE: shadow
-# shadow: wake chats send as before and write dry records. live: wake chats compose only; the Zoya sender sends. Flipped by the CTO (decision 697).
+MODE: live
+# shadow: wake chats send as before and write dry records. live: wake chats compose only; the Zoya sender sends. Flipped by the CTO (decision 697): live from 29 Nov 00:40 JST on Akshay's go.

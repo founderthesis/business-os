@@ -14,6 +14,7 @@ Each run:
    b. Pre-send checks. Every one must pass, or the outcome is `blocked` with the reason as evidence:
       - Authority: approval.authority names a real rule, decision or Akshay instruction. An Akshay-voice WhatsApp needs his ok on exactly approval.covers_revision.
       - Recipients: resolve to_refs and cc_refs from People now. Apply Rules for Zoya's RECIPIENTS (host and PR copies, never reply_all, ad@ never in To). A ref that no longer resolves blocks the record.
+        A ref "group:<exact name>" is a team WhatsApp group ("Zoya" or "Zoya <> Team" only): resolve it with Blueticks chats_read search by that exact name; any other group, or more than one match, blocks the record. sender_identity is one of "zoya-inbox" (MCP Emails), "ad@" (Gmail, Akshay's voice) or "whatsapp" (Blueticks).
       - Thread freshness: read the thread (email) or the chat (WhatsApp) now. If their side wrote after the record was composed, or our side already answered, outcome `blocked` "superseded by newer message". The wake chat recomposes.
       - Wording and links: the template version still matches rule_version. Every link is on the approved list.
       - Holds: no bounce, decline, unsubscribe or hold on the person or row.
