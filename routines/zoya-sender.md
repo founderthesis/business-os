@@ -20,6 +20,7 @@ Each run:
       - Quiet hours and caps: `ledger --day <today>` counts accepted, unknown and in-flight sends. Over a cap or inside quiet hours: release the claim with outcome `failed_retryable` evidence "cap/quiet hours" and do not count an attempt for it (the CTO tunes this).
    c. `check <id> --owner .. --attempt ..` immediately before the provider call. If ownership is lost, or a withdrawal was requested, don't send.
    d. Send. Email: draft reply on thread_ref, set To and Cc explicitly, read the draft back, then send it with idempotency_key = the record's action_key. WhatsApp: send only the parts in `unsent_parts`, one message each, in seq order, and record each part's outcome before sending the next.
+      Email with sender_identity ad@ (Akshay's voice, decision 700): send from his mailbox with the Gmail connector: reply on thread_ref, or send_message when content.new_thread is true. The Gmail message id is the provider id. Check approval.covers_revision matches the revision in the record; no match is `blocked`.
    e. Outcome from the provider's answer:
       - `accepted`: the provider message id is in hand.
       - `unknown`: timeout or error after the call left you, or no id came back. Never resend an unknown record; the monitor and CTO reconcile it from Sent or the chat.
