@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81999073d3bd3b7bb44b:park-close:2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42619a301a7f818683e8c581547bdb0e",
+  "at": "2026-11-28T23:39:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, 29 Nov: 'kill it - say something like we had a recent discussion on this guest and decided he is not aligned with the audience expectations from the channel, so let us park this' (CTO chat)",
@@ -52,6 +54,11 @@
    "evidence": "MCP Emails message id, domain dropped for privacy scan",
    "provider_id": "3756774e-9f70-4f1a-b79b-0d9be82402fc",
    "result": "accepted"
+  },
+  {
+   "activity": "42619a301a7f818683e8c581547bdb0e",
+   "at": "2026-11-28T23:39:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "chandola-park-20261129",
