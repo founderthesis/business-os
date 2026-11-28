@@ -6,7 +6,14 @@ Do this once, then end:
 3. Run exactly what routines/zoya-day.md says is due at <SLOT>, and nothing else.
    - Take and release the zoya-lock as it says. Never force it.
    - Fixed answers first: check every ask against the fixed-answer rules on Rules for Zoya before anything goes to Akshay (decisions 585, 695, and the number rule).
-4. Write your wake record, with a carry list naming every unfinished item one by one, and end.
+4. Outbox shadow (decision 697). Just before each mail or WhatsApp you send, also queue it on the dry branch:
+   `python3 -I outbox/outbox.py --repo <your checkout> --branch zoya-outbox-dry create <file>`
+   - The record holds mode "dry" and a stable action_key (row id : step : date). Recipients are People row refs only.
+   - Email content: subject, html and text. WhatsApp content: ordered parts.
+   - approval cites the rule or decision, or Akshay's words.
+   - Never put an email address, phone number or handle in it. The tool refuses them; use placeholders like {akshay_whatsapp}.
+   - If create errors, send as normal anyway, and put the error in your wake record. This shadow never changes what or when you send.
+5. Write your wake record, with a carry list naming every unfinished item one by one, and end.
 
 The decisions you hold to are listed in the Notion Decisions database. The current ones are 663, 670, 674, 675, 676, 681, 683, 684, 686, 690, 692, 693, 694, 695 and 696. Never use reply_all. Set To and Cc yourself from Rules for Zoya's RECIPIENTS.
 
