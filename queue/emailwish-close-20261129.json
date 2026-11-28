@@ -29,6 +29,12 @@
   {
    "at": "2026-11-28T23:56:22+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-28T23:56:43+00:00",
+   "by": "zoya-day 08:38",
+   "event": "cancelled",
+   "reason": "row Status moved to Decision pending (decision 621); requeued as r2"
   }
  ],
  "id": "emailwish-close-20261129",
@@ -37,7 +43,7 @@
  "recipient_note": "Reply on Ankit's latest (to Zoya only): To Ankit, Cc Akshay (he was on Ankit's earlier mail).",
  "rule_version": "rules-gate wake 29 Nov 08:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1516",
  "to_refs": [
   "people:42319a301a7f81b9a37bdc85dcd16d99"
