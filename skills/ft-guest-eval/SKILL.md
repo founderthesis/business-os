@@ -67,7 +67,7 @@ On a past-guest match: verdict = Decline, reason "Already a Founder Thesis guest
 
 Aim for 8 to 12 targeted web searches. Spend them on the LinkedIn URL, metrics, the career journey and the industry explainer first. Stop when you can score confidently and teach the business to a layperson.
 
-0. **LinkedIn URL (mandatory, never skip).** Find the guest's personal LinkedIn profile URL (`linkedin.com/in/...`). Check, in order: the pitch email or backgrounder, the Notion People `LinkedIn` field, then Reach (Reach_MCP scrape_search, account 374, URL `https://www.linkedin.com/search/results/people/?keywords=<First Last> <Company>` URL-encoded, count 3; it finds most profiles in one call and costs one unit per result from the 50-a-day quota, so search by name plus company, never name alone), then a web search `site:linkedin.com/in "<First Last>" <Company>`, then speaker bios and company leadership pages that link out to it. Confirm the profile matches by current role and company. If no profile can be found after these checks, record "LinkedIn not found" (never silently drop it). Also capture the company's LinkedIn page if easy.
+0. **LinkedIn URL (mandatory, never skip).** Find the guest's personal LinkedIn profile URL (`linkedin.com/in/...`). Check the pitch email or backgrounder and the Notion People `LinkedIn` field first. Then Reach (Akshay, 28 Nov): call Reach_MCP `list_accounts` for the account_id, run `scrape_search` on `https://www.linkedin.com/search/results/people/?keywords=<First Last> <Company>` (URL-encoded, count 3; one unit per result from the 50-a-day quota, so never search the name alone first), and confirm the pick with `scrape_profile` (current role, company, school, city). If the name finds nothing, retry with the name variant in the pitch email's display name or sender address (Pratham Shankar is "Pratt Shankar" on LinkedIn, the name on his Gmail), then with the company or school beside the name. Only then fall back to a web search `site:linkedin.com/in "<First Last>" <Company>` and to speaker bios or leadership pages that link out to it. A profile that fits on name, school and city but doesn't show the current company is a "likely match" and is labelled so, with the reason. Never write "LinkedIn not found" without listing every search tried (on the page's grey sources line). Also capture the company's LinkedIn page if easy.
 1. **Business metrics (the most important research, often decides the call).** Chase each of these until you have a number or have exhausted the sources:
    - Revenue or ARR, with the year. For Indian private companies, check Tofler, Entrackr, Inc42 and The Kredible (they report MCA/ROC filings); for others, Crunchbase, Tracxn, PitchBook snippets, press and founder interviews.
    - **No exact revenue? Collect revenue signals, never stop at "Not disclosed".** Revenue matters most to Akshay, so work down this ladder and report everything you find:
@@ -164,45 +164,48 @@ If the request is explicitly paid already, still score Audience Fit honestly. A 
 
 ## Step 6: Write the eval page in Notion
 
-The eval is a Notion page **inside the guest's Engagement** (a child page of the Engagement row; do Step 8's Engagement write first if the row doesn't exist yet). Title: `Eval: <Guest> @ <Company> (<D Mon YYYY>)`. Page icon: 🟢 Book immediately, 🟠 Strong consider, 🟡 Pre-call needed, 🔴 Decline. No claude.ai artifact: the page lives in Notion, so the artifact cap never blocks an eval. The model page is Jacob George @ Duroflex (18 Nov 2026), page 41c19a301a7f81d985f1f39a48f423f6.
+The eval is a Notion page **inside the guest's Engagement** (a child page of the Engagement row; do Step 8's Engagement write first if the row doesn't exist yet). Title: `Eval: <Guest> @ <Company> (<D Mon YYYY>)`. Page icon: 🟢 Book immediately, 🟠 Strong consider, 🟡 Pre-call needed, 🔴 Decline. No claude.ai artifact: the page lives in Notion, so the artifact cap never blocks an eval.
+
+**Page layout, Akshay 28 Nov (approved; model page: Eval: Pratham Shankar @ Thelo, 42519a301a7f814c8a0bfb8a3b33c2a8; it replaces the 23 Nov layout).** His ask: "I would like to read the pitch mail in this eval itself... I need more info about the business up top. Maybe put the business description up top with the verdict and put the industry context stand alone." So the business and the pitch come first, and the industry teaching gets its own section further down.
 
 Write it to be skimmed. Akshay should get the decision from the first screen, and go deeper only where he wants to. Rules that hold everywhere on the page:
 - Lead with the point. A line that needs more than one breath to read aloud is too long.
-- Bullets over paragraphs. Bold the one fact a skimmer must not miss in each bullet.
+- Bullets over paragraphs, except in The business, which uses short bold-led paragraphs. Bold the one fact a skimmer must not miss.
 - At most two columns side by side (Akshay, 9 Oct).
 - Detail goes in closed toggles, never in the main flow.
-- No em dashes. Use Notion-flavoured markdown (callout, columns, toggle, tables), never HTML.
+- No infographics (Akshay, 23 Nov): the scorecard, stack and comparables are Notion tables, never images.
+- No em dashes. Use Notion-flavoured markdown (callout, columns, toggle, tables, quote).
 
 Sections, in this order:
 
-**Page layout, Akshay 23 Nov (this wins over the section list below; model page: Eval: Vaibhav Pandey @ Instawork, 41e19a301a7f81518bc9cd92f62747fd).** (1) Lead with a short company TLDR: what the company is, who pays and how big it is, before any verdict ("Need to get a TLDR of the co first before I see the verdict"). (2) Then the verdict callout, then the scorecard as a table as wide as the verdict callout above it, never an image: `<table fit-page-width="true" header-row="true">` with `<colgroup><col /><col /><col width="459" /></colgroup>` for the Score | Value | Why table, so the Why column fills the page (Akshay, 25 Nov, on the EmailWish eval: "make this table as wide as the prev section"). (3) No infographics at all: no scorecard, stack or comparables images; the stack and comparables stay as tables. (4) Never write a bare "you replied": quote Akshay's actual reply in the callout, with its date. The rest of the order stays as listed; the sector-in-30-seconds part stays inside The business.
-
-1. **Verdict callout** (colour to match the verdict: green, orange, yellow or red background). Line 1, bold: verdict and route ("Strong consider · Editorial Tier 2, only if he'll share numbers"). Line 2: the arc and the reason to book or pass, in one sentence. Line 3: "**Your call:**" the decision Akshay must make, in one line. If an engagement already existed, say that history here ("Pitched in Jan, we declined; now Series B").
-2. **Scorecard image** (see Infographics). Verdict, Audience Fit and Sales Fit as bars out of 10, each with a one-line reason, and four tiles: Revenue (with year and YoY), Profit or burn, Funding (last round, lead, date), and the one status that matters most (IPO, valuation, team size). Each tile shows its source year. If no image can be made, use a 2-column table with the same content.
-3. **Why yes / Why not** in two columns, three bullets each. Audience Fit's comparables (past FT guests and their views) and Sales Fit's pitch angle or "skip the pitch" belong here.
-4. **## The business.** It teaches Akshay the business: after reading it he could explain it to someone else and ask an informed first question. Define every piece of jargon where it first appears. One number or named example per bullet; mark anything unverified "(uncertain)".
-   - **What it is** and **Who pays**: one short paragraph each (the product in plain terms; the buyer, what they pay, how the company earns, margin or capex in a phrase).
+1. **Verdict callout** (colour to match the verdict: green, orange, yellow or red background). Line 1, bold: verdict and route ("Strong consider · Editorial Tier 2, only if he'll share numbers"). Line 2: the arc and the reason to book or pass, in one sentence. Line 3: "**Your call:**" the decision Akshay must make, in one line. If Akshay has replied, quote his actual words with the date ("On 27 Nov you replied: ..."), never a bare "you replied". If an engagement already existed, say that history here ("Pitched in Jan, we declined; now Series B").
+2. **## The business**, right under the callout. It teaches Akshay the business: after reading it he could explain it to someone else and ask an informed first question. Five short paragraphs, each led by a bold label; define every piece of jargon where it first appears and mark anything unverified "(uncertain)":
+   - **What it is.** The product in plain terms, the legal company behind it, when it launched, and the site as a link.
+   - **Who pays and how much.** The buyer, the price points or contract size, and where the money goes (take rate, margin or capex in a phrase).
+   - **Scale.** Revenue, users or customers, with each figure labelled self-reported or outside estimate and its source. Where they disagree, show both.
+   - **How it grows.** The channel that actually brings customers (sales team, partners, ads, content, a marketplace).
+   - **Who's behind it.** The guest (school, base, co-founders), with their LinkedIn as a link from Step 2.0, labelled "(likely match: <why>)" when unconfirmed, and earlier ventures in one line.
+   For a simple business (a D2C brand, a restaurant chain), one line each is enough.
+3. **## The pitch**, with who sent it, to which inbox, the date and time in JST, and whether it came via PR (agency named) or from the guest, in the heading or the first line. Then **Subject:**, then the pitch word for word as a quote block, paragraphs and sign-off kept, with phone numbers and email addresses left out. Then Akshay's reply, if any, quoted with its date and time, and one line on anything the sender details tell you (a personal Gmail, a display name that differs from the signature). No written pitch (an outbound invite, or a booking made on a call or WhatsApp): one line saying so and how the contact came about.
+4. **Scorecard table**, as wide as the callout: `<table fit-page-width="true" header-row="true">` with `<colgroup><col /><col /><col width="459" /></colgroup>`, columns blank | Score | Why (Akshay, 25 Nov: "make this table as wide as the prev section"). Rows: Verdict, Audience Fit and Sales Fit (each out of 10 with a one-line reason), Revenue (with year and YoY), Funding (last round, lead, date), Profit or burn, and the one status that matters most (IPO, valuation, team size, installs). Each row names its source and year.
+5. **Why yes / Why not** in two columns, three bullets each. Audience Fit's comparables (past FT guests and their views) and Sales Fit's pitch angle or "skip the pitch" belong here.
+6. `---`, then **## Industry context**, standalone:
    - **### The sector in 30 seconds**: 3 to 5 bullets. Market size with year and source, how organised it is, who leads, why it's hard or easy to enter, and what is shifting now.
-   - **### Where <Company> sits in the stack**: a stack image (see Infographics) running from inputs to end customer, with the company's layers highlighted and labelled (core, the bet, where the money goes). Under it, 2 to 3 sentences: its moat and its bet.
-   - **### Comparable companies**: a comparables image of 4 to 6 named peers (revenue bar, growth, profit, stage), the company highlighted, each row labelled with its fiscal year. Pull peers and figures from Tracxn (competitors of the company, then the named leaders). Under it, one bold "Read it this way:" line saying what the comparison means for the decision.
-   - For a simple business (a D2C brand, a restaurant chain), keep What it is and Who pays to one line each, but always keep the sector, stack and comparables.
-5. **Toggles, closed:** "👤 Career" (chronological, oldest first, one bullet per role with dates, title, organisation and one line on the role; a total line at the end; "circa" for unconfirmed dates), "📊 Key numbers" (a revenue-by-year table, then rounds, valuation and filings), "🚩 Watch-outs" (diligence and interview risks, and pitch claims that didn't survive checking; include past history with us here), and "🙋 Better guest available?" only when Step 5's conditions for one hold.
-6. **## 🔗 Go deeper**, in two columns, every item a link Akshay can click:
-   - **The guest:** LinkedIn profile (if not found, write "no profile found" and give a LinkedIn people-search link for "<name> <company>"), 1 to 3 interviews, talks or podcasts he has done, and any news about him.
+   - **### Where <Company> sits in the stack**: a table (Layer | Who | <Company>) running from inputs or distribution to end customer, with the company's layers labelled (core, the bet, where the money goes). Under it, 2 to 3 sentences: its moat and its bet.
+   - **### Comparable companies**: a table of 4 to 6 named peers (Company | Revenue signal | Stage | Source), the company in bold, each figure labelled with its year. Pull peers and figures from Tracxn (competitors of the company, then the named leaders). Under it, one bold "Read it this way:" line saying what the comparison means for the decision.
+7. `---`, then **toggles, closed:** "👤 Career" (chronological, oldest first, one bullet per role with dates, title, organisation and one line on the role; a total line at the end; "circa" for unconfirmed dates), "📊 Key numbers" (a revenue-by-year table, then rounds, valuation and filings), "🚩 Watch-outs" (diligence and interview risks, and pitch claims that didn't survive checking; include past history with us here), and "🙋 Better guest available?" only when Step 5's conditions for one hold.
+8. `---`, then **## 🔗 Go deeper**, in two columns, every item a link Akshay can click:
+   - **The guest:** LinkedIn profile (labelled "likely match" when unconfirmed; if not found, write "no profile found" and give a LinkedIn people-search link for "<name> <company>"), 1 to 3 interviews, talks or podcasts he has done, and any news about him.
    - **The company:** website, company LinkedIn, Tracxn page, and 2 to 4 substantive news pieces (funding, IPO, strategy, results), each labelled with what it is and the outlet.
    - **Past FT episodes in this category:** the YouTube links of the comparable FT guests from Audience Fit, with views (from the Episodes database).
    - **Comparables on Tracxn:** each peer's Tracxn page.
    - **Booking:** the PR contact and a link to the pitch Activity.
-   End the page with one grey line naming the data sources and the date they were pulled.
-
-### Infographics
-
-Three images per eval: scorecard, stack and comparables. In Claude Code, build each as a small HTML card (Inter font, white background, 900px wide, orange highlight #f0a020 for the company, green #2e7d5b and red #b42318 for good and bad), render it to PNG with Playwright at deviceScaleFactor 2, clipped to the content height, and look at the PNG before using it. Upload each with Notion's create-file-upload, POST the file to the returned URL, and place it with `![alt text](file-upload://<id>)`. Every number in an image must also be in the eval's research with its source, and the image carries a one-line source note. Where images can't be made (no browser), use Notion tables and a callout instead and say so in the chat reply.
+   End the page with one grey line naming the data sources and the date they were pulled, including the LinkedIn searches tried.
 
 ### Tightening pass (before writing the page)
 
-- **Checks.** The Go deeper section has a LinkedIn link or a LinkedIn search link. The business section has the sector, stack and comparables. Every jargon word is defined. Fix any miss before writing.
-- **One home per fact.** Figures live in the scorecard and Key numbers, roles in Career, the business in The business, risks in Watch-outs. Delete second mentions.
+- **Checks.** The business names the guest's LinkedIn (or the searches tried), and Go deeper has a LinkedIn link or a LinkedIn search link. The pitch is quoted word for word, or the page says there was no written pitch. Industry context has the sector, stack and comparables. Every jargon word is defined. Fix any miss before writing.
+- **One home per fact.** Figures live in the scorecard and Key numbers, roles in Career, the business in The business, the sector in Industry context, risks in Watch-outs. Delete second mentions.
 - **Cut throat-clearing.** Remove "notably", "it's worth noting" and narration of your own process.
 - **Per-sentence test.** Every line either states a fact the host lacks or makes a judgment the host needs. If it does neither, cut it. Teaching the business counts as facts the host lacks.
 
@@ -264,3 +267,7 @@ For a past guest:
 - Concrete numbers ("Series B, $42M led by Sequoia"). If a number is unknown, write "Unknown". Never guess.
 - Flag uncertainty explicitly with "(uncertain)" or "(couldn't verify)". Never fabricate.
 - Sentence case for section titles in the source text (CSS can uppercase them)
+
+## Lessons
+
+- 2026-11-28: Eval layout: business description up top with the verdict, the pitch mail word for word, industry context standalone; LinkedIn via Reach, retrying the email display-name variant (Akshay approved the Thelo eval, CTO chat, 28 Nov).

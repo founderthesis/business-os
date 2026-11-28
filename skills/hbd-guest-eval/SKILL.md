@@ -129,7 +129,7 @@ The reply is the only first-hand evidence of how this person engages. Pull out:
   - *Anything commercial towards FastCode* (asks about services or a partnership) → note it. It lifts Sales Fit but never the verdict, and Arjun handles it off air.
 - **Tone signals:** length, warmth, specificity, speed, and whether they wrote it themselves. A specific, technical reply that already contains a story is the strongest openness signal you'll get before the recording.
 
-The reply feeds the score, the synthesis, the themes and the "From their reply" block in Act 3.
+The reply feeds the score, the synthesis, the themes and the "From their reply" section of the eval page, and its words go verbatim into The pitch.
 
 ## Workflow
 
@@ -194,7 +194,7 @@ Knowing someone is not working with them. Pulkit Agrawal, whom Arjun has "known 
 
 Fill the gaps the reply and the project docs leave. Go in this order.
 
-1. **Identity, current role and base.** LinkedIn (`"<Name>" "<Company>" linkedin` if no URL was given), the university faculty page and the company leadership page. Confirm the current title on a first-party page. Watch for the false-founder pattern documented in `HBD_guest_shortlist_v2_notes.md` (advisors, early employees, a former student's company) and for name collisions.
+1. **Identity, current role and base.** LinkedIn, the university faculty page and the company leadership page. Find LinkedIn through Reach (Akshay, 28 Nov): Reach_MCP `list_accounts` for the account_id, `scrape_search` on `https://www.linkedin.com/search/results/people/?keywords=<First Last> <Company or University>` (URL-encoded, count 3), then confirm the pick with `scrape_profile` (current role, company, school, city). If the name finds nothing, retry with the name variant in the reply email's display name or sender address (Pratham Shankar is "Pratt Shankar" on LinkedIn, the name on his Gmail), then with the company or university beside the name, and only then a web search `"<Name>" "<Company>" linkedin`. A profile that fits on name, school and city but doesn't show the current role is a "likely match" and is labelled so, with the reason. Never leave LinkedIn as "not found" without listing every search tried (on the page's grey sources line). Confirm the current title on a first-party page. Watch for the false-founder pattern documented in `HBD_guest_shortlist_v2_notes.md` (advisors, early employees, a former student's company) and for name collisions.
 2. **Google Scholar profile.** Record total citations, citations since 2021, h-index and i10-index from the live profile, with the read date. Compute the **multiple against Arjun's ~8,000**. If Scholar is unavailable, use research.com, Semantic Scholar or ResearchGate and label it "floor (source)". Those run 30 to 60% below Scholar, so never present a floor as the Scholar number. Use the correct profile ID; Dinesh Manocha's live ID is `Nqawxa0AAAAJ`, not the dead `X08l_4IAAAAJ`.
 3. **Key papers and venues.** The three most cited papers, the most recent first-author or senior-author paper, and where each appeared (NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, RSS, CoRL, ICRA, ACL, EMNLP, Nature, Science, top IEEE or ACM journals). Then make a judgment Arjun would make: did this work become infrastructure the field uses (FlashAttention, nuScenes, Drake, ImageNet), or is it a well-cited line of incremental results? Note best-paper awards only when the paper is load-bearing for the episode.
 4. **Lab and university affiliation.** The lab name and size, the institution and its rank. Top-50 means the union of QS and THE top 50, plus the CS-strong equivalents listed in the shortlist notes (CMU, UIUC, UW, Georgia Tech, Technion, Weizmann, KAIST, MBZUAI, KAUST, A*STAR, among others). European institutions in that union (Oxford, Cambridge, ETH Zurich, EPFL, TUM, Imperial, UCL and peers) count. Note when the institution's rank and the lab's real weight diverge.
@@ -360,50 +360,48 @@ For a Decline on a guest who has said yes, add one line to Notes (or to "Closing
 
 ### Step 6: Write the eval page in Notion
 
-The eval is a Notion page **inside the guest's Engagement**, as a child page of the Engagement row. Do Step 7's Engagement write first if the row doesn't exist yet. Title: `HBD eval: <Guest> @ <Company or University> (<D Mon YYYY>)`. Page icon: 🟢 Book immediately, 🟠 Strong consider, 🔴 Decline. No claude.ai artifact and no Eval slot (decision 612). The format follows the Founder Thesis model page (Notion 41c19a301a7f81d985f1f39a48f423f6) and ft-guest-eval Step 6, adapted to this show. Build the draft, run the Step 8 tightening pass, then write the page.
+The eval is a Notion page **inside the guest's Engagement**, as a child page of the Engagement row. Do Step 7's Engagement write first if the row doesn't exist yet. Title: `HBD eval: <Guest> @ <Company or University> (<D Mon YYYY>)`. Page icon: 🟢 Book immediately, 🟠 Strong consider, 🔴 Decline. No claude.ai artifact and no Eval slot (decision 612). The format follows ft-guest-eval Step 6 (Akshay, 28 Nov) and its model page, Eval: Pratham Shankar @ Thelo (Notion 42519a301a7f814c8a0bfb8a3b33c2a8), adapted to this show. Build the draft, run the Step 8 tightening pass, then write the page.
 
 Write it to be skimmed. Lead with the point. Use bullets over paragraphs, and bold the one fact a skimmer must not miss in each bullet. Put at most two columns side by side and put detail in closed toggles. Use Notion-flavoured markdown (callout, columns, toggle, tables), never HTML.
 
-**Act 1, The Call: decide in 30 seconds**
-**Page layout, Akshay 23 Nov (this wins over the section list below; model page: Eval: Vaibhav Pandey @ Instawork, 41e19a301a7f81518bc9cd92f62747fd).** (1) Lead with a short company TLDR: what the company is, who pays and how big it is, before any verdict ("Need to get a TLDR of the co first before I see the verdict"). (2) Then the verdict callout, then the scorecard as a table as wide as the verdict callout above it, never an image: `<table fit-page-width="true" header-row="true">` with `<colgroup><col /><col /><col width="459" /></colgroup>` for the Score | Value | Why table, so the Why column fills the page (Akshay, 25 Nov, on the EmailWish eval: "make this table as wide as the prev section"). (3) No infographics at all: no scorecard, stack or comparables images; the stack and comparables stay as tables. (4) Never write a bare "you replied": quote Akshay's actual reply in the callout, with its date. The rest of the order stays as listed; the sector-in-30-seconds part stays inside The business.
+**Page layout, Akshay 28 Nov (approved; model page: Eval: Pratham Shankar @ Thelo, 42519a301a7f814c8a0bfb8a3b33c2a8; it replaces the 23 Nov layout).** The business and the written message come first, and the field teaching stands alone further down. No infographics (Akshay, 23 Nov): the scorecard, stack and comparables are Notion tables, never images. Sections, in this order:
 
 1. **Verdict callout**, in a colour matching the verdict (green, orange or red background).
    - Line 1, bold: the verdict and the archetype in plain words ("Academic founder", "Deep builder", or none), plus any location flag ("European professor", "India-based").
    - Line 2: the synthesis. This is the arc plus the reason to book or pass, and it is the whole decision for a skimmer. If Arjun has seen this person before, or Notion holds history, open with it.
    - Line 3: "**For Arjun:**" the call to make, in one line.
-2. **Scorecard image** (see Infographics in ft-guest-eval).
-   - Audience Fit and Sales Fit as bars out of 10, each with a one-line reason. Audience Fit names the archetype, the citation multiple against Arjun, the novelty call against the roster and any cap applied. Sales Fit shows customer, money and influence out of 5 each, and the FastCode angle or "no pipeline here".
-   - Tiles: citations, h-index, the last round or role scope, and the alive check.
-   - If no image can be made, use a 2-column table with the same content.
-3. **No Watch-outs section.** Arjun doesn't want one (8 Oct 2026). A risk that changes the call goes into the synthesis in one clause; practical handling goes into Notes.
-
-**Act 2, The Context: what this actually is**
-4. **## The work, at your level.** Two short paragraphs:
-   - the technical problem, the contribution and where it sits in the field;
-   - whether the company is the research made real or a separate bet, and whether the core technical claim survives a sceptical read. End on the bet and the evidence for it so far.
-5. **### The field in 30 seconds.** 3 to 5 bullets: the research area or market, who leads it (labs and companies), what is shifting now, and where this work moves the human outcome (jobs, safety, access).
-6. **### Where <Company or lab> sits in the stack.** A stack image running from research to compute and models, then tooling, applications and the people affected, with the guest's layers highlighted. Under it, 2 to 3 sentences on the moat and the bet.
-7. **### Comparable labs and companies.** An image of 4 to 6 named peers (Tracxn for companies; citations or lab size for labs), with the guest highlighted. Under it, one bold "Read it this way:" line.
-8. **Toggles, closed:**
+   - If Akshay has replied to the guest, quote his actual words with the date, never a bare "you replied".
+2. **## The business**, right under the callout (for a pure academic with no company, the lab and its work). Short paragraphs, each led by a bold label, written at Arjun's level:
+   - **What it is**: the technical problem, the contribution and where it sits in the field; whether the company is the research made real or a separate bet, and whether the core technical claim survives a sceptical read.
+   - **Who pays and how much**: the customers and what they pay, or for a lab, who funds it.
+   - **Scale**: revenue, customers, deployments, headcount or lab size, each graded "(filing)" or "(press)", self-reported figures labelled as such.
+   - **How it grows**: the channel or the bet, and the evidence for it so far.
+   - **Who's behind it**: the guest and co-founders, with the guest's LinkedIn as a link, "(likely match: <why>)" when unconfirmed.
+3. **## The pitch**: the guest's reply, Deven's intro or the PR note, word for word as a quote block, with the subject, the sender, the date and time in JST, and whether it came from the guest, an EA, comms, Deven or a PR person. Leave out email addresses and phone numbers. Then Akshay's reply, if any, quoted with its date. No written message (our invite with no reply on file, or a name Arjun asked for): one line saying so.
+4. **Scorecard table**, as wide as the callout: `<table fit-page-width="true" header-row="true">` with `<colgroup><col /><col /><col width="459" /></colgroup>`, columns blank | Score | Why. Rows: Audience Fit (the archetype, the citation multiple against Arjun, the novelty call against the roster and any cap applied), Sales Fit (customer, money and influence out of 5 each, and the FastCode angle or "no pipeline here"), then citations, h-index, the last round or role scope, and the alive check.
+5. **Why book / Why not** in two columns, three bullets each. "Why not" holds the gaps behind the score (a cap, a topic overlap, a thin build story). There is still no Watch-outs section (Arjun, 8 Oct 2026): a risk that changes the call goes into the synthesis in one clause, practical handling into Notes.
+6. `---`, then **## Industry context**, standalone:
+   - **### The field in 30 seconds**: 3 to 5 bullets: the research area or market, who leads it (labs and companies), what is shifting now, and where this work moves the human outcome (jobs, safety, access).
+   - **### Where <Company or lab> sits in the stack**: a table running from research to compute and models, then tooling, applications and the people affected, with the guest's layers labelled. Under it, 2 to 3 sentences on the moat and the bet.
+   - **### Comparable labs and companies**: a table of 4 to 6 named peers (Tracxn for companies; citations or lab size for labs), with the guest in bold. Under it, one bold "Read it this way:" line.
+7. `---`, then **toggles, closed:**
    - "📚 Research record": a Scholar strip (total citations, since-2021 citations, h-index, the read date), then 3 to 5 key papers (title, venue, year, one line on why it matters), then patents if any. Mark floors as floors.
-   - "📊 Company and traction": last round, total raised, valuation, revenue, headcount and alive check, each graded and sourced, then one line on what the numbers mean. This is the only home for company numbers. For a corporate executive, call it "Scope of role" (team size, budget or remit, systems in production).
+   - "📊 Company and traction": last round, total raised, valuation, revenue, headcount and alive check, each graded and sourced, then one line on what the numbers mean. For a corporate executive, call it "Scope of role" (team size, budget or remit, systems in production).
    - "👤 Career": a lean dated spine, oldest first.
    - "📌 Key facts": 3 to 6 bullets.
    - "🧑‍🤝‍🧑 Human outcomes": 2 to 4 sentences.
    - "🙋 Better guest available?": only when the conditions below hold.
-
-**Act 3, The Prep: for the night before the record**
-9. **## From their reply**: stance, interests in their words, and each ask with the house answer. Omit it if there was no reply on file (say so in Notes).
-10. **## Themes to cover**: five to seven segments, as described below.
-11. **## Notes**: practical steers phrased as instructions. Omit it if there are none.
-12. **## 🔗 Go deeper**, in two columns, every item a link:
+8. **## From their reply**: stance, interests in their words, and each ask with the house answer. Omit it if there was no reply on file (say so in Notes).
+9. **## Themes to cover**: five to seven segments, as described below.
+10. **## Notes**: practical steers phrased as instructions. Omit it if there are none.
+11. **## 🔗 Go deeper**, in two columns, every item a link:
     - **The guest**: LinkedIn, faculty or lab page, Google Scholar, and the best long-form interview.
     - **The work**: company site, Tracxn, and 1 to 3 substantive press or primary links.
     - **Past HBD episodes on nearby topics**: from the Episodes database.
     - **Peers**: the comparables' pages.
     - **Booking**: the intro or PR contact, and a link to their message.
 
-    End the page with one grey line naming the sources and the date they were pulled.
+    End the page with one grey line naming the sources, the LinkedIn searches tried and the date they were pulled.
 
 **Short Decline.** For a Step 1 auto-decline, make no page. For a score-based Decline where the research was cut short, the page is only the red callout (with a "Closing it" line on how to close it gracefully if they said yes) and Go deeper.
 
@@ -447,13 +445,13 @@ If Sales Fit is 7 or above, add `FastCode angle: <one sentence>` to the callout.
 A first draft is always 30 to 40% too long and retells the same spine in several costumes. Before writing the page, re-read the whole page once as an editor whose only job is to cut. Keep the full section set; cut repetition, not sections.
 
 **Single ownership: each fact lives in exactly one section.** Delete every second mention.
-- what the problem, the field and the comparables are → **The work** only
+- what the guest builds, who pays and the scale story → **The business** only; the field, stack and comparables → **Industry context** only
 - citations, h-index, papers, venues, patents → **Research record** only
-- funding, valuation, revenue, headcount, alive status → **Company and traction** only
+- funding, valuation, revenue, headcount, alive status → **Company and traction** (The business carries only the headline scale)
 - when things happened → **Career timeline** only
 - why book or pass → **synthesis and scorecards** only
 - risks that change the call → **synthesis** only (one clause); practical flags → **Notes** only
-- what they asked for → **From their reply** only
+- their words → **The pitch** only; what they asked for → **From their reply** only
 - practical steers → **Notes** only
 
 **Strip the timeline to a spine.** A year and an event. No numbers and no re-describing entities.
@@ -569,3 +567,7 @@ Aim for five to seven themes. Each is a **bold title sentence** plus one or two 
 > Notion: created engagement.
 
 > Decline. 6,100 Scholar citations, below your ~8,000. Notion: logged.
+
+## Lessons
+
+- 2026-11-28: Eval layout: business description up top with the verdict, the pitch mail word for word, industry context standalone; LinkedIn via Reach, retrying the email display-name variant (Akshay approved the Thelo eval, CTO chat, 28 Nov).
