@@ -1,0 +1,44 @@
+{
+ "action_key": "42419a301a7f81b8a667cca053f2586e:release-date:2026-11-29",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "decision 698 (Akshay, 28 Nov): Zoya sets the release date by the rules and informs Sarika in Zoya <> Team",
+  "evidence_ref": "routines/zoya-day.md Release step 1"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Sarika: new episode Prasanna Rao @ Arya.ag, given release date Mon 19 Apr. Change it on the Episode if needed."
+   }
+  ]
+ },
+ "expect": [
+  {
+   "equals": "2027-04-19",
+   "page": "42419a301a7f81b8a667cca053f2586e",
+   "property": "Planned release"
+  }
+ ],
+ "expires": "2026-11-30T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-28T23:57:12+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "prasanna-release-date-sarika-20261129",
+ "mode": "live",
+ "not_before": "2026-11-29T00:45:00+00:00",
+ "rule_version": "rules-gate wake 29 Nov 08:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
