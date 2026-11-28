@@ -39,6 +39,23 @@ class T(unittest.TestCase):
             self.assertTrue(any("privacy" in e for e in validate(r)), bad)
         self.assertEqual(validate(rec()), [])
 
+    def test_expect_compare_is_exact(self):
+        pg = "42419a301a7f8199a597edb465333891"
+        r = rec(expect=[{"page": pg, "property": "Status", "equals": "Booked"},
+                        {"page": pg, "property": "Transcript", "empty": True}])
+        self.assertEqual(validate(r), [])
+        self.assertEqual(outbox.expect_check(r, {pg + ":Status": "Booked", pg + ":Transcript": ""}), (True, []))
+        ok, bad = outbox.expect_check(r, {pg + ":Status": "Recorded", pg + ":Transcript": ""})
+        self.assertFalse(ok); self.assertIn("Recorded", bad[0])
+        ok, bad = outbox.expect_check(r, {pg + ":Status": "Booked"})
+        self.assertFalse(ok); self.assertIn("not read", bad[0])
+        self.assertTrue(validate(rec(expect=[{"page": pg, "property": "Status"}])))
+        self.assertTrue(validate(rec(expect=[{"page": "x", "property": "Status", "equals": "a"}])))
+
+    def test_horizon_refused(self):
+        with self.assertRaises(ValueError):
+            self.qa.create(rec("m9", not_before="2098-01-01T00:00:00+00:00"))
+
     def test_akshay_voice_needs_revision_approval(self):
         r = rec(channel="whatsapp", voice="akshay")
         self.assertTrue(any("covers_revision" in e for e in validate(r)))

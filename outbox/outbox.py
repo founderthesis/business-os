@@ -19,13 +19,25 @@ Usage (all commands print JSON):
   outbox.py --repo DIR --branch B unapplied
   outbox.py --repo DIR --branch B applied ID --activity NOTION_ID
   outbox.py --repo DIR --branch B ledger --day YYYY-MM-DD
+  outbox.py --repo DIR --branch B expect ID --observed FILE.json
   outbox.py validate FILE.json
+
+expect (Akshay, 28 Nov): a scheduled record may carry "expect", a list of exact
+Notion property values as they were when it was queued:
+  [{"page": "<32-hex id>", "property": "Status", "equals": "Booked"},
+   {"page": "<32-hex id>", "property": "Transcript", "empty": true}]
+The sender only reads those properties and passes them in; the comparison is
+done here, in code, never judged by the model. Any difference blocks the send.
+The wake chat owns withdrawing and rewriting records when a row changes; this
+is the backstop. Records may not be queued more than MAX_HORIZON_DAYS ahead.
 """
 import argparse, datetime as dt, json, os, re, secrets, subprocess, sys
 
 STATES_OPEN = {"queued", "claimed", "unknown"}
 TERMINAL = {"accepted", "blocked", "expired", "cancelled"}
 MAX_ATTEMPTS = 2
+MAX_HORIZON_DAYS = 8
+RE_PAGE = re.compile(r"^[0-9a-f]{32}$")
 
 # Privacy (CLAUDE.md): no email addresses, phone numbers or handles in committed files.
 RE_EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
@@ -90,8 +102,41 @@ def validate(rec):
         errs.append("approval needs authority (rule, decision or Akshay) and evidence_ref")
     if rec.get("voice") == "akshay" and not ap.get("covers_revision"):
         errs.append("Akshay-voice message needs approval.covers_revision (the draft revision he approved)")
+    exp = rec.get("expect", [])
+    if not isinstance(exp, list):
+        errs.append("expect must be a list")
+        exp = []
+    for i, e in enumerate(exp):
+        if not isinstance(e, dict) or not RE_PAGE.match(str(e.get("page", "")).replace("-", "")) or not e.get("property"):
+            errs.append(f"expect[{i}] needs page (32-hex Notion id) and property")
+        elif ("equals" in e) == bool(e.get("empty")):
+            errs.append(f"expect[{i}] needs exactly one of equals or empty: true")
     errs += [f"privacy: {h}" for h in scan_privacy(rec)]
     return errs
+
+
+def norm(v):
+    """Normalise an observed Notion value for an exact compare."""
+    if v is None:
+        return ""
+    if isinstance(v, list):
+        return "|".join(sorted(norm(x) for x in v))
+    return str(v).strip()
+
+
+def expect_check(rec, observed):
+    """observed maps "<page>:<property>" to the value read just now. Returns (ok, mismatches)."""
+    bad = []
+    for e in rec.get("expect", []):
+        key = f"{e['page'].replace('-', '')}:{e['property']}"
+        if key not in observed:
+            bad.append(f"{e['property']}: not read")
+            continue
+        got = norm(observed[key])
+        want = "" if e.get("empty") else norm(e["equals"])
+        if got != want:
+            bad.append(f"{e['property']}: expected '{want}', now '{got}'")
+    return (not bad), bad
 
 
 class Queue:
@@ -173,6 +218,9 @@ class Queue:
         if rec.get("mode") != self.mode():
             raise ValueError(f"record mode {rec.get('mode')} does not match branch {self.branch}")
         errs = validate(rec)
+        horizon = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=MAX_HORIZON_DAYS)).isoformat()
+        if rec.get("not_before", "") > horizon:
+            errs.append(f"not_before is more than {MAX_HORIZON_DAYS} days ahead: queue it closer to its send time")
         if errs:
             raise ValueError("; ".join(errs))
 
@@ -348,6 +396,7 @@ def main(argv=None):
     s.add_argument("--result", required=True); s.add_argument("--evidence", required=True)
     sub.add_parser("unapplied")
     s = sub.add_parser("applied"); s.add_argument("id"); s.add_argument("--activity", required=True)
+    s = sub.add_parser("expect"); s.add_argument("id"); s.add_argument("--observed", required=True)
     s = sub.add_parser("ledger"); s.add_argument("--day", required=True)
     a = ap.parse_args(argv)
     if a.cmd == "validate":
@@ -366,6 +415,12 @@ def main(argv=None):
         elif a.cmd == "unapplied": out = q.unapplied()
         elif a.cmd == "applied": out = q.applied(a.id, a.activity)
         elif a.cmd == "ledger": out = q.ledger(a.day)
+        elif a.cmd == "expect":
+            q._sync(); r = q.read(a.id)
+            if r is None:
+                raise ValueError("no such record")
+            ok, bad = expect_check(r, json.load(open(a.observed)))
+            out = {"ok": ok, "mismatches": bad}
         print(json.dumps(out, indent=1))
     except (ValueError, Conflict) as e:
         print(json.dumps({"error": str(e)})); sys.exit(2)
