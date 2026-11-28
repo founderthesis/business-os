@@ -1,7 +1,7 @@
 {
  "action_key": "3f019a301a7f81999073d3bd3b7bb44b:park-close:2026-11-29",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, 29 Nov: 'kill it - say something like we had a recent discussion on this guest and decided he is not aligned with the audience expectations from the channel, so let us park this' (CTO chat)",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-28T22:51:52+00:00",
    "attempt": "att-newuvpkepc",
+   "evidence": "MCP Emails message id, domain dropped for privacy scan",
    "owner": "sender-20261128T2255Z",
-   "parts": {}
+   "parts": {},
+   "provider_id": "3756774e-9f70-4f1a-b79b-0d9be82402fc",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-28T22:51:52+00:00",
-  "attempt": "att-newuvpkepc",
-  "owner": "sender-20261128T2255Z"
- },
  "content": {
   "html": "<p>hi Abhinav,</p><p>hope you're feeling better. we had a recent discussion on Dr Rahul and decided he isn't aligned with what our audience expects from the channel, so let's park this for now. no need to line up the call.</p><p>thanks for thinking of us.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Re: Story/Interview Opportunity | Dr. Rahul Chandola \u2013 Heart & Lung Transplantation",
@@ -47,6 +45,13 @@
    "attempt": "att-newuvpkepc",
    "event": "claimed",
    "owner": "sender-20261128T2255Z"
+  },
+  {
+   "at": "2026-11-28T22:53:00+00:00",
+   "event": "outcome",
+   "evidence": "MCP Emails message id, domain dropped for privacy scan",
+   "provider_id": "3756774e-9f70-4f1a-b79b-0d9be82402fc",
+   "result": "accepted"
   }
  ],
  "id": "chandola-park-20261129",
@@ -54,7 +59,7 @@
  "not_before": "2026-11-28T22:45:00+00:00",
  "rule_version": "decision-705:2026-11-29",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1476",
  "to_refs": [
   "people:3ee19a301a7f81059537f26c5146cfbb"
