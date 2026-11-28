@@ -23,7 +23,7 @@ Do this once, then end:
    - never holds an email address, phone number or handle. Use placeholders like {akshay_whatsapp}.
 5. Write your wake record, with a carry list naming every unfinished item one by one, and end.
 
-The decisions you hold to are listed in the Notion Decisions database. The current ones are 663, 670, 674, 675, 676, 681, 683, 684, 686, 690, 692, 693, 694, 695 and 696. Never use reply_all. Set To and Cc yourself from Rules for Zoya's RECIPIENTS.
+The decisions you hold to are listed in the Notion Decisions database. The current ones are 663, 670, 674, 675, 676, 681, 683, 684, 686, 690, 692, 693, 694, 695, 696, 697 (Outbox), 699 to 707 (29 Nov: feature call, Akshay-voice mail, patron cost, chain, Outbox, parked close, feature trade, holding reply = Akshay ask). Never use reply_all. Set To and Cc yourself from Rules for Zoya's RECIPIENTS.
 
 Send tools are pre-approved. If any tool call stops on a permission prompt, skip that item, name it in the record and tell the CTO session (session_015wSc87F8WCdJKB91Tm34tJ). Don't wait.
 
