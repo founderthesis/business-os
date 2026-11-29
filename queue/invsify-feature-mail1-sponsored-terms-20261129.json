@@ -1,7 +1,9 @@
 {
  "action_key": "42519a301a7f81278a2bd9b943dd52b0:reply:msg-INBOX:1523",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8128ac2ec584a226749c",
+  "at": "2026-11-29T22:40:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answers: decision 706 feature trade Mail 1 (his yes to the free feature) and 'Sponsored commercials (FT)' plus 'Sponsored: what's included (FT)' (decisions 227, 332, 432): he asked cost, inclusions and timeline. Both questions answered in one mail (decision 623).",
@@ -52,6 +54,11 @@
    "evidence": "draft reply on INBOX:1523, To Shlok, Cc ad@, gmail_quote in html",
    "provider_id": "3dfe601e-005b-4d94-bcc7-2e976e570e12",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8128ac2ec584a226749c",
+   "at": "2026-11-29T22:40:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "invsify-feature-mail1-sponsored-terms-20261129",
