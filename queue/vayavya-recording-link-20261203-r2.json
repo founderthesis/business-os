@@ -1,0 +1,49 @@
+{
+ "action_key": "3f019a301a7f81c88babf69213d5eba4:reply:call-recording-link-uvh190qa7du1j13igl87r2jrb0:2026-12-03T18:30:00+09:00:r2",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Wording page 'Recording link' (decision 445, STEP 0r); same Zencastr room as the invite for the rebooked 3 Dec recording",
+  "evidence_ref": "notion:row:3f019a301a7f81c88babf69213d5eba4"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40519a301a7f81288273f02e67766fec",
+  "people:3f019a301a7f8114bca6da62f84bfb15",
+  "people:41b19a301a7f817cac93f822cea95cd0",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey RK,</p><p>here&#x27;s the recording link for your conversation with Akshay on Thu 3 Dec at 3:00 pm IST: zencastr.com/record/akshaydatt/chat-on-111226-100731-am</p><p>1/ open it in chrome on a laptop</p><p>2/ headphones on, in a quiet room</p><p>3/ use a background that isn&#x27;t a plain white wall</p><p>4/ raise the laptop so the webcam is level with your forehead</p><p>see you then</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\"><p>On Tue, 17 Nov 2026, Akshay Datt wrote:</p><blockquote>no worries sir - pls pick another slot using podm.in/book as per your convenience</blockquote></div>",
+  "subject": "Re: Re: Seeking Interaction Opportunity || Vayavya Labs: Driving India\u2019s shift to Software-Defined Vehicles & Semiconductors",
+  "text": "hey RK,\n\nhere's the recording link for your conversation with Akshay on Thu 3 Dec at 3:00 pm IST: zencastr.com/record/akshaydatt/chat-on-111226-100731-am\n\n1/ open it in chrome on a laptop\n\n2/ headphones on, in a quiet room\n\n3/ use a background that isn't a plain white wall\n\n4/ raise the laptop so the webcam is level with your forehead\n\nsee you then\n\nbest,\nZoya \u2728\n\nOn Tue, 17 Nov 2026, Akshay Datt wrote:\n> no worries sir - pls pick another slot using podm.in/book as per your convenience"
+ },
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "3f019a301a7f81c88babf69213d5eba4",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-02T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-29T03:40:31+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "vayavya-recording-link-20261203-r2",
+ "mode": "live",
+ "not_before": "2026-11-29T03:50:00+00:00",
+ "recipient_note": "Reply on INBOX:1134 (latest on the thread): To RK; Cc exactly the latest message Cc: Sparshy, Harsh Oza, Marylou (Synapse PR), plus Akshay. Sakshi Etam not on it, so not added (decision 702). Recomposed after the sender blocked r1.",
+ "rule_version": "rules-gate wake 29 Nov 12:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1134",
+ "to_refs": [
+  "people:3f019a301a7f811fb6b4c486bb540ce2"
+ ],
+ "voice": "zoya"
+}
