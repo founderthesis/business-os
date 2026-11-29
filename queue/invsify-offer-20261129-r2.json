@@ -1,7 +1,9 @@
 {
  "action_key": "42519a301a7f81278a2bd9b943dd52b0:decision:call-yourcall-2026-11-29:r2",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f81cb856df14c6459911b",
+  "at": "2026-11-29T03:52:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call: 'offer sponsored video or free article'; template 'Sponsored: founder wrote directly' (decision 636)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "msgid-1198da47",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f81cb856df14c6459911b",
+   "at": "2026-11-29T03:52:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "invsify-offer-20261129-r2",
