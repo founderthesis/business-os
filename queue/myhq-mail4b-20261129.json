@@ -1,7 +1,9 @@
 {
  "action_key": "3ed19a301a7f819aa7e0fbe6245eb664:release:mail4b:2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8140b688e08c27eb8372",
+  "at": "2026-11-29T03:52:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 Mail 4b (decision 601): Utkarsh's post found 27 Nov (CTO audit, Guest shared Posted)",
@@ -54,6 +56,11 @@
    "evidence": null,
    "provider_id": "msgid-c51197e1",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8140b688e08c27eb8372",
+   "at": "2026-11-29T03:52:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "myhq-mail4b-20261129",
