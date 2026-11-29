@@ -1,7 +1,9 @@
 {
  "action_key": "42519a301a7f8169a96ed29be960facc:decision:call-yourcall-2026-11-29:r2",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f81ecb88ceacd93dc5779",
+  "at": "2026-11-29T03:52:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call: 'offer sponsored video or free article'; template 'Sponsored: founder wrote directly' (decision 636)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "msgid-cc630cd0",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f81ecb88ceacd93dc5779",
+   "at": "2026-11-29T03:52:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "thelo-offer-20261129-r2",
