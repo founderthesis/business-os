@@ -1,7 +1,7 @@
 {
  "action_key": "3ed19a301a7f819aa7e0fbe6245eb664:reply:msg-INBOX:1524",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "FT Release v2 wording (decision 601, Mails 3 and 4 parts: posts doc, Akshay's post, short link; approved release links, decision 666): a routine answer to 'what else do you need to promote it'",
@@ -11,8 +11,11 @@
   {
    "at": "2026-11-29T11:52:34+00:00",
    "attempt": "att-zwvpvduftj",
+   "evidence": "draft reply on INBOX:1524, To Utkarsh, Cc as latest message, gmail_quote in html",
    "owner": "sender-0929-2050",
-   "parts": {}
+   "parts": {},
+   "provider_id": "73550714-ceb4-4634-98b5-b7f78b1595cc",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "thread-cc:Kuldeep Singh (myHQ)"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-29T11:52:34+00:00",
-  "attempt": "att-zwvpvduftj",
-  "owner": "sender-0929-2050"
- },
  "content": {
   "html": "<p>hey Utkarsh,</p><p>thank you! three things help most from here:</p><p>1/ a post from myHQ's company page, post options here: <a href=\"https://docs.google.com/document/d/1IxHH8Eq9nygYK8DIrQ--DlWqntqbhRZ5h-VtAL1Vjog/edit?tab=t.0\">https://docs.google.com/document/d/1IxHH8Eq9nygYK8DIrQ--DlWqntqbhRZ5h-VtAL1Vjog/edit?tab=t.0</a></p><p>2/ a repost of Akshay's post: <a href=\"https://lnkd.in/p/gheXG6Za\">https://lnkd.in/p/gheXG6Za</a></p><p>3/ share the episode link with the myHQ team and ask them to watch and comment: <a href=\"https://podm.in/myhq\">podm.in/myhq</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026, Utkarsh Kawatra wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hey Zoya,<br><br>Yes. Lets promote this a bit more. Let me know what else do you need to promote it?<br><br>Thanks Akshay for the podcast! :)</blockquote></div>",
   "subject": "Re: myHQ Episode releasing this Thursday | Founder Thesis pod",
@@ -52,6 +50,13 @@
    "attempt": "att-zwvpvduftj",
    "event": "claimed",
    "owner": "sender-0929-2050"
+  },
+  {
+   "at": "2026-11-29T11:54:49+00:00",
+   "event": "outcome",
+   "evidence": "draft reply on INBOX:1524, To Utkarsh, Cc as latest message, gmail_quote in html",
+   "provider_id": "73550714-ceb4-4634-98b5-b7f78b1595cc",
+   "result": "accepted"
   }
  ],
  "id": "myhq-promote-reply-20261129",
@@ -60,7 +65,7 @@
  "recipient_note": "Reply on INBOX:1524 (Utkarsh's 29 Nov 08:47Z reply on the release thread): To Utkarsh; Cc exactly the latest message's Cc: Disha and Aayushi (Communicate India PR), Akshay (ad@), team inbox, Suha Riad Muzavor and Kuldeep Singh (myHQ).",
  "rule_version": "rules-gate wake 29 Nov 20:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1524",
  "to_refs": [
   "people:3ed19a301a7f8106a6d1d2d3bf9fa0bd"
