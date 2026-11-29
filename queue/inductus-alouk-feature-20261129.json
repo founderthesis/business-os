@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81dfbf03e2afa5999b1e:decision:call-yourcall-2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f812db6b2eb3edb209edf",
+  "at": "2026-11-29T03:51:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call: 'write from transcript, don't need another call'; Mail 7 of the feature trade (decision 706)",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "msgid-6890c6c5",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f812db6b2eb3edb209edf",
+   "at": "2026-11-29T03:51:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "inductus-alouk-feature-20261129",
