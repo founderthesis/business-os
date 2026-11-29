@@ -1,7 +1,7 @@
 {
  "action_key": "3f019a301a7f8124a04cedded2e6808d:decision:yourcall-offer-sponsored:2026-11-29",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, Your call 29 Nov: 'offer sponsored'; wording 'Sponsored: no organic slot (via PR)' (decision 636)",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-29T11:52:36+00:00",
    "attempt": "att-qzrnawmmvb",
+   "evidence": "draft reply on INBOX:1484, To Akanksha, Cc ad@, gmail_quote in html",
    "owner": "sender-0929-2050",
-   "parts": {}
+   "parts": {},
+   "provider_id": "7fff7f6e-af36-474c-a52f-5ce51cecbd65",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-29T11:52:36+00:00",
-  "attempt": "att-qzrnawmmvb",
-  "owner": "sender-0929-2050"
- },
  "content": {
   "html": "<p>hey Akanksha!</p><p>thanks for proposing Suman for Founder Thesis. Akshay loves what Suman is building at Vobiz AI, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but there are two ways we can feature Suman:</p><p>1/ a free written feature on <a href=\"http://founderthesis.com\">founderthesis.com</a> (~300k monthly search impressions).</p><p>2/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 280k LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested in either?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\"><p>On Thu, 26 Nov 2026, Akanksha Shukla wrote:</p><blockquote>Hi Akshay and Zoya,<br><br>Any thoughts on hosting Suman Gandham of Vobiz AI on Founder Thesis? Let me know.</blockquote></div>",
   "subject": "Re: Exploring a Podcast Opportunity - Vobiz AI",
@@ -47,6 +45,13 @@
    "attempt": "att-qzrnawmmvb",
    "event": "claimed",
    "owner": "sender-0929-2050"
+  },
+  {
+   "at": "2026-11-29T11:55:13+00:00",
+   "event": "outcome",
+   "evidence": "draft reply on INBOX:1484, To Akanksha, Cc ad@, gmail_quote in html",
+   "provider_id": "7fff7f6e-af36-474c-a52f-5ce51cecbd65",
+   "result": "accepted"
   }
  ],
  "id": "vobiz-sponsored-offer-20261129",
@@ -55,7 +60,7 @@
  "recipient_note": "Reply on INBOX:1484 (Akanksha's 26 Nov chase, latest inbound; our holding reply of 26 Nov after it): To Akanksha (Storynmore), Cc Akshay as on the latest. Shreya (Confiance) is not on this thread, not added.",
  "rule_version": "rules-gate wake 29 Nov 20:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1484",
  "to_refs": [
   "people:3f019a301a7f81488921dce68eb51cc5"
