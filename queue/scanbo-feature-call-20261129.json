@@ -1,7 +1,7 @@
 {
  "action_key": "3f019a301a7f81398033d155d0bbb727:reply:msg-INBOX-1397",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Fixed answer decision 699 (Akshay's Your call 28 Nov); feature trade Mail 8b decision 706",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-29T00:56:10+00:00",
    "attempt": "att-khqavsqyzv",
+   "evidence": null,
    "owner": "sender-sun-ten",
-   "parts": {}
+   "parts": {},
+   "provider_id": "msgid-6543c53e",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-29T00:56:10+00:00",
-  "attempt": "att-khqavsqyzv",
-  "owner": "sender-sun-ten"
- },
  "content": {
   "html": "<p>hi Pritha,</p><p>thanks for waiting. the call is only for the written profile: it isn&#x27;t published, even if we record it, and the only thing that comes out of it is the article on founderthesis.com. a video episode is possible only through the sponsored appearance we shared earlier.</p><p>one thing to confirm before Ashissh&#x27;s call with Akshay: the feature is free, and in return we ask for one LinkedIn post from Ashissh tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building Scanbo. check it out here: &lt;link&gt;&quot;</p><p>if that works, could Ashissh pick a slot here: podm.in/30min?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\"><p>On Thu, 26 Nov 2026, Pritha Panda wrote:</p><blockquote>Hi Zoya,<br><br>Could you please provide me an update accordingly?<br><br>Thanks!<br><br>&gt; We&#x27;d be happy to take this forward. Just awaiting your confirmation on whether the interaction will also be recorded for a podcast/video episode or will be solely for the written profile.</blockquote></div>",
   "subject": "Re: Ashissh Raichura, Founder & CEO, Scanbo | Building the clinical intelligence layer for AI-led healthcare",
@@ -47,6 +45,13 @@
    "attempt": "att-khqavsqyzv",
    "event": "claimed",
    "owner": "sender-sun-ten"
+  },
+  {
+   "at": "2026-11-29T00:56:34+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "msgid-6543c53e",
+   "result": "accepted"
   }
  ],
  "id": "scanbo-feature-call-20261129",
@@ -55,7 +60,7 @@
  "recipient_note": "Reply on Pritha's 26 Nov chase (she wrote to Zoya only): To Pritha, Cc Akshay. Sample post line: the @ before Akshay's name is dropped (privacy scan), the text says to tag him.",
  "rule_version": "rules-gate wake 29 Nov 08:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1482",
  "to_refs": [
   "people:3ee19a301a7f81a39089c9ba0338a894"
