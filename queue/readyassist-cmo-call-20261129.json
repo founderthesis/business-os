@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81f9a459f1bb181b10b2:decision:call-yourcall-2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8149b5c7e77a54ff5800",
+  "at": "2026-11-29T03:52:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call: 'take the CMO call'",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "msgid-bafa9041",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8149b5c7e77a54ff5800",
+   "at": "2026-11-29T03:52:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "readyassist-cmo-call-20261129",
