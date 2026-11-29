@@ -7,8 +7,20 @@
   "authority": "decision 698 (Akshay, 28 Nov): Zoya sets the release date by the rules and informs Sarika in Zoya <> Team",
   "evidence_ref": "routines/zoya-day.md Release step 1"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-29T00:58:01+00:00",
+   "attempt": "att-phusqvbrwq",
+   "owner": "sender-sun-ten",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-11-29T00:58:01+00:00",
+  "attempt": "att-phusqvbrwq",
+  "owner": "sender-sun-ten"
+ },
  "content": {
   "parts": [
    {
@@ -29,6 +41,12 @@
   {
    "at": "2026-11-28T23:57:12+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-29T00:58:01+00:00",
+   "attempt": "att-phusqvbrwq",
+   "event": "claimed",
+   "owner": "sender-sun-ten"
   }
  ],
  "id": "prasanna-release-date-sarika-20261129",
@@ -36,7 +54,7 @@
  "not_before": "2026-11-29T00:45:00+00:00",
  "rule_version": "rules-gate wake 29 Nov 08:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
