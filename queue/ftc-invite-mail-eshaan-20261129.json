@@ -1,7 +1,7 @@
 {
  "action_key": "42619a301a7f81f7b347f84922f5a4c0:ftc-invite-mail",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, 29 Nov chat: 'edited, good to send' on the FT Community invite-by-mail draft",
@@ -12,17 +12,15 @@
   {
    "at": "2026-11-29T11:52:29+00:00",
    "attempt": "att-ydhtdpmnfd",
+   "evidence": "Gmail send_message from ad@, new thread, To eshaan only",
    "owner": "sender-0929-2050",
-   "parts": {}
+   "parts": {},
+   "provider_id": "1a22728cc84bed33",
+   "result": "accepted"
   }
  ],
  "cc_refs": [],
  "channel": "email",
- "claim": {
-  "at": "2026-11-29T11:52:29+00:00",
-  "attempt": "att-ydhtdpmnfd",
-  "owner": "sender-0929-2050"
- },
  "content": {
   "html": "<p>Hi Eshaan,</p><p>Thanks again for speaking to me the other day, I learnt a lot from it!</p><p>I&#x27;d like to invite you to the curated community of founders and VCs I have interviewed till date: 550+ folks, ranging from bootstrapped founders to unicorns and IPOed companies.</p><p>A few of the folks in the group:</p><p>Abhishek Goyal (Tracxn), Alok Goyal (Stellaris Venture Partners), Amit Jain (CarDekho), Aneesh Reddy (Capillary Technologies), Ankit Garg (Wakefit), Ankit Mehta (ideaForge), Ashish Singhal (CoinSwitch), Bhavin Shah (Moveworks), Gaurav Khatri (Noise), Jaydeep Barman (Rebel Foods), Krishna Kumar (Simplilearn), Mark Kahn (Omnivore), Neeraj Khandelwal (CoinDCX), Pranav Pai (3one4 Capital), Rohit Chennamaneni (Darwinbox), Sasha Mirchandani (Kae Capital), Shan Kadavil (FreshToHome), Srinath Ravichandran (Agnikul Cosmos), Vishal Gondal (GOQii) and Vivek Narain (The Quorum)</p><p>... and 500+ more, full list at: <a href=\"http://podm.in/community\">podm.in/community</a></p><p>It&#x27;s a WhatsApp group. If you&#x27;d like to be added and introduced to the community, just reply with your WhatsApp number.</p><p>Thanks &amp; Regards,<br>Akshay Datt</p>",
   "new_thread": true,
@@ -48,6 +46,13 @@
    "attempt": "att-ydhtdpmnfd",
    "event": "claimed",
    "owner": "sender-0929-2050"
+  },
+  {
+   "at": "2026-11-29T11:55:26+00:00",
+   "event": "outcome",
+   "evidence": "Gmail send_message from ad@, new thread, To eshaan only",
+   "provider_id": "1a22728cc84bed33",
+   "result": "accepted"
   }
  ],
  "id": "ftc-invite-mail-eshaan-20261129",
@@ -56,7 +61,7 @@
  "recipient_note": "Fresh mail to the guest alone, no Cc (personal invite, template 'FT Community invite by mail').",
  "rule_version": "CTO 29 Nov, decision 700",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f019a301a7f81739947f2465f724dcf"
  ],
