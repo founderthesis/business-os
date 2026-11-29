@@ -140,12 +140,38 @@ class T(unittest.TestCase):
         r = self.qa.outcome("w1", "A", att, "failed_retryable", part=2, evidence="engine offline")
         self.assertEqual(r["status"], "queued")
         self.assertEqual([p["seq"] for p in self.qa.unsent_parts(r)], [2])
+        # attempt B sends only part 2 and completes the record (Codex CX-20261129T0800 #1)
+        c2 = self.qb.claim("w1", "B")
+        att2 = c2["claim"]["attempt"]
+        r = self.qb.outcome("w1", "B", att2, "accepted", part=2, provider_id="wa2")
+        self.assertEqual(r["status"], "accepted")
+        self.assertEqual(r["application"]["state"], "pending")
+        ids = sorted(v["provider_id"] for a in r["attempts"] for v in a["parts"].values() if v["result"] == "accepted")
+        self.assertEqual(ids, ["wa1", "wa2"])
+        self.assertEqual(self.qb.unsent_parts(r), [])
+        # the accepted part 1 counted on its JST day even while the record was queued
+        self.assertEqual(self.qa.ledger(outbox.jst_day(r["attempts"][0]["parts"]["1"]["at"]))["people:abc"], 1)
+
+    def test_partial_whatsapp_unknown_part_holds(self):
+        self.qa.create(rec("w2", channel="whatsapp"))
+        c = self.qa.claim("w2", "A"); att = c["claim"]["attempt"]
+        self.qa.outcome("w2", "A", att, "accepted", part=1, provider_id="wa1")
+        r = self.qa.outcome("w2", "A", att, "unknown", part=2)
+        self.assertEqual(r["status"], "unknown")
+        with self.assertRaises(ValueError):
+            self.qb.claim("w2", "B")
+
+    def test_ledger_uses_jst_day(self):
+        self.assertEqual(outbox.jst_day("2026-11-28T23:50:00+00:00"), "2026-11-29")  # 08:50 JST
+        self.assertEqual(outbox.jst_day("2026-11-29T00:10:00+00:00"), "2026-11-29")  # 09:10 JST
+        self.assertEqual(outbox.jst_day("2026-11-28T14:59:00+00:00"), "2026-11-28")  # 23:59 JST
+        self.assertEqual(outbox.jst_day("2026-11-28T15:00:00+00:00"), "2026-11-29")  # JST midnight
 
     def test_caps_count_inflight_and_unknown(self):
         self.qa.create(rec("m1")); self.qa.create(rec("m2", action_key="k2"))
         c1 = self.qa.claim("m1", "A"); self.qa.claim("m2", "A")
         self.qa.outcome("m1", "A", c1["claim"]["attempt"], "unknown")
-        day = c1["claim"]["at"][:10]
+        day = outbox.jst_day(c1["claim"]["at"])
         self.assertEqual(self.qb.ledger(day)["people:abc"], 2)
 
     def test_application_pending_until_applied(self):

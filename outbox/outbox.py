@@ -55,6 +55,14 @@ class Conflict(Exception):
     pass
 
 
+JST = dt.timezone(dt.timedelta(hours=9))
+
+
+def jst_day(iso):
+    """The Asia/Tokyo calendar day of an ISO timestamp."""
+    return dt.datetime.fromisoformat(iso).astimezone(JST).date().isoformat()
+
+
 def now_iso():
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
@@ -322,7 +330,9 @@ class Queue:
             if part is not None:  # one WhatsApp part
                 att["parts"][str(part)] = {"result": result, "provider_id": provider_id, "at": now_iso()}
                 total = len(rec["content"]["parts"])
-                done = [p for p, v in att["parts"].items() if v["result"] == "accepted"]
+                # Completion counts accepted parts across ALL attempts (same set unsent_parts uses):
+                # a resumed attempt that sends only the missing part completes the record.
+                done = {p for a in rec["attempts"] for p, v in a.get("parts", {}).items() if v["result"] == "accepted"}
                 if result == "unknown":
                     rec["status"] = "unknown"
                 elif result in ("failed_retryable", "blocked"):
@@ -385,11 +395,29 @@ class Queue:
         return self.cas(rid, m, f"applied {rid}")
 
     def ledger(self, day):
-        """Sends that count against caps: accepted, unknown and in-flight, by recipient ref."""
+        """Sends that count against the daily caps, by recipient ref, for one JST day (YYYY-MM-DD, Asia/Tokyo).
+
+        Unit (CTO, 29 Nov): one logical record is one send, as Cadences counts it; a WhatsApp set
+        of several parts counts once, like one mail. A record counts on the JST day of its first
+        accepted or uncertain provider event, or of its live claim while in flight. Accepted parts
+        count even if the record later went back to queued or to blocked.
+        """
         self._sync()
         counts = {}
         for r in self.all():
-            if r["status"] in ("accepted", "unknown", "claimed") and any(a["at"][:10] == day for a in r["attempts"]):
+            days = set()
+            for a in r.get("attempts", []):
+                parts = a.get("parts", {})
+                for v in parts.values():
+                    if v.get("result") in ("accepted", "unknown"):
+                        days.add(jst_day(v["at"]))
+                if not parts and a.get("result") in ("accepted", "unknown"):
+                    days.add(jst_day(a["at"]))
+            if r["status"] == "claimed" and r.get("claim"):
+                days.add(jst_day(r["claim"]["at"]))
+            if r["status"] == "unknown" and not days and r.get("attempts"):
+                days.add(jst_day(r["attempts"][-1]["at"]))
+            if day in days:
                 for ref in r["to_refs"]:
                     counts[ref] = counts.get(ref, 0) + 1
         return counts
