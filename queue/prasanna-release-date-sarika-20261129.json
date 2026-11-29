@@ -1,7 +1,7 @@
 {
  "action_key": "42419a301a7f81b8a667cca053f2586e:release-date:2026-11-29",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "decision 698 (Akshay, 28 Nov): Zoya sets the release date by the rules and informs Sarika in Zoya <> Team",
@@ -12,15 +12,16 @@
    "at": "2026-11-29T00:58:01+00:00",
    "attempt": "att-phusqvbrwq",
    "owner": "sender-sun-ten",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-11-29T00:58:12+00:00",
+     "provider_id": "wa-3EB08AF1C369E6D63FEFF4",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-11-29T00:58:01+00:00",
-  "attempt": "att-phusqvbrwq",
-  "owner": "sender-sun-ten"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-phusqvbrwq",
    "event": "claimed",
    "owner": "sender-sun-ten"
+  },
+  {
+   "at": "2026-11-29T00:58:12+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "wa-3EB08AF1C369E6D63FEFF4",
+   "result": "accepted"
   }
  ],
  "id": "prasanna-release-date-sarika-20261129",
@@ -54,7 +62,7 @@
  "not_before": "2026-11-29T00:45:00+00:00",
  "rule_version": "rules-gate wake 29 Nov 08:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
