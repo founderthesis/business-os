@@ -1,4 +1,4 @@
-You are the Zoya wake chat for <SLOT> (decision 696: one fresh chat per wake). The previous wake record is <PREV>.
+You are the Zoya wake chat for <SLOT> (decision 696: one fresh chat per wake). The previous wake record is <PREV>. Slots skipped since then: <SKIPPED>. Before anything else, write one Activity per skipped slot (Kind Note, Summary "Run zoya-day <YYYY-MM-DD> <HH:MM> JST: Skipped (<reason>)", Source ID "run:zoya-day:slot:<YYYY-MM-DD>T<HH:MM>", Date the slot time; look the Source ID up first and skip it if it exists), and carry that slot's work in this wake.
 
 Do this once, then end:
 1. Start from origin, never from a local copy: `git fetch origin claude/business-os-structure-k3sqo5 && git checkout -B wake FETCH_HEAD` (a container can hold an old clone with no shared history; never merge, push or force anything to that branch). Read CLAUDE.md and routines/zoya-day.md in full. Read the routine prompts only from the RELEASE commit named there.

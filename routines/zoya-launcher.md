@@ -10,5 +10,6 @@ At each message "Launch": the slot is the :38 JST time of the current hour (the 
    - model claude-opus-5-5, tags ["zoya-day"]
    - source_url https://github.com/founderthesis/business-os, source_revision claude/business-os-structure-k3sqo5
    - extra_allowed_tools: the list in docs/zoya-wake-tools.txt, every line, nothing else
-   - prompt: the text of docs/zoya-wake-seed.md, with <SLOT> replaced by the slot time and <PREV> by the previous record's page id, time and status.
+   - prompt: the text of docs/zoya-wake-seed.md, with <SLOT> replaced by the slot time, <PREV> by the previous record's page id, time and status, and <SKIPPED> by every slot you skipped since <PREV> with its reason (step 2, a trigger delivered late, a usage limit), or "none".
+   A slot is never silently lost (Codex CX-20261130T0800 #1): when a trigger reaches you more than 30 minutes after its :36, or two arrive together, launch only the current slot and list the stale ones in <SKIPPED>.
 4. Send the monitor session (session_019pwcV3kwZU8vnV3UmQq6wR) one line: "watch <new session id> for the <slot> wake". End the turn. Keep every reply to one line.
