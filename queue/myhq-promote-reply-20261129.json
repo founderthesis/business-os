@@ -1,7 +1,9 @@
 {
  "action_key": "3ed19a301a7f819aa7e0fbe6245eb664:reply:msg-INBOX:1524",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f81fca28fef1943553272",
+  "at": "2026-11-29T22:40:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 wording (decision 601, Mails 3 and 4 parts: posts doc, Akshay's post, short link; approved release links, decision 666): a routine answer to 'what else do you need to promote it'",
@@ -57,6 +59,11 @@
    "evidence": "draft reply on INBOX:1524, To Utkarsh, Cc as latest message, gmail_quote in html",
    "provider_id": "73550714-ceb4-4634-98b5-b7f78b1595cc",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f81fca28fef1943553272",
+   "at": "2026-11-29T22:40:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "myhq-promote-reply-20261129",
