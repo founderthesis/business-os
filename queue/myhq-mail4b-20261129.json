@@ -7,13 +7,25 @@
   "authority": "FT Release v2 Mail 4b (decision 601): Utkarsh's post found 27 Nov (CTO audit, Guest shared Posted)",
   "evidence_ref": "notion:row:3ed19a301a7f819aa7e0fbe6245eb664"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-29T00:57:27+00:00",
+   "attempt": "att-kcxsumzbdw",
+   "owner": "sender-sun-ten",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3ed19a301a7f81fbbbc9cac1707e3aef",
   "people:3ed19a301a7f8174bb71f9e1853c2ea7",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-11-29T00:57:27+00:00",
+  "attempt": "att-kcxsumzbdw",
+  "owner": "sender-sun-ten"
+ },
  "content": {
   "html": "<p>hey Utkarsh,</p><p>saw your post, thank you! \ud83d\ude4f</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: myHQ Episode releasing this Thursday | Founder Thesis pod",
@@ -31,6 +43,12 @@
   {
    "at": "2026-11-28T23:56:24+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-29T00:57:27+00:00",
+   "attempt": "att-kcxsumzbdw",
+   "event": "claimed",
+   "owner": "sender-sun-ten"
   }
  ],
  "id": "myhq-mail4b-20261129",
@@ -39,7 +57,7 @@
  "recipient_note": "Reply on the release thread (our Mail 3 is latest): To Utkarsh, Cc Disha and the other stakeholder on the row, Akshay and the team inbox as on Mail 3.",
  "rule_version": "rules-gate wake 29 Nov 08:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1775",
  "to_refs": [
   "people:3ed19a301a7f8106a6d1d2d3bf9fa0bd"
