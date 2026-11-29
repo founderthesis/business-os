@@ -7,11 +7,23 @@
   "authority": "Akshay, Your call 29 Nov: 'offer Ankit a free article' (applied by inbox actions 12:44 JST); feature trade wording per decision 706 (Mail 3/7 offer lines)",
   "evidence_ref": "notion:yourcall:42319a301a7f813980b1c9c963b4470e"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-29T11:52:26+00:00",
+   "attempt": "att-xkxhgvhgex",
+   "owner": "sender-0929-2050",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-11-29T11:52:26+00:00",
+  "attempt": "att-xkxhgvhgex",
+  "owner": "sender-0929-2050"
+ },
  "content": {
   "html": "<p>hi Ankit,</p><p>coming back on the link exchange: instead of that, Akshay would be happy to offer you a free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a>. guest profiles there get 300k+ impressions a month from Google search alone.</p><p>we&#x27;d write it on you and EmailWish, built from a 30-minute call with Akshay. in return, we&#x27;d ask for one LinkedIn post from your own profile tagging Akshay with the article link, something like: &quot;had an interesting chat with Akshay Datt on the journey of building EmailWish. check it out here: &lt;link&gt;&quot;</p><p>interested?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 28 Nov 2026, Ankit From Emailwish wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thanks, and please pass on my thanks to Akshay. As a bootstrapped startup, paid episodes are hard for us right now. Would you be open to a link exchange instead?<br><br>Thanks,<br>Ankit</blockquote></div>",
   "subject": "Re: Bootstrapping a global SaaS from India",
@@ -29,6 +41,12 @@
   {
    "at": "2026-11-29T03:48:52+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-29T11:52:26+00:00",
+   "attempt": "att-xkxhgvhgex",
+   "event": "claimed",
+   "owner": "sender-0929-2050"
   }
  ],
  "id": "emailwish-feature-offer-20261129",
@@ -37,7 +55,7 @@
  "recipient_note": "Reply on Sent:1831 (our 29 Nov close note, the thread's latest): To Ankit, Cc Akshay, as on it. Answers Ankit's 28 Nov link exchange ask (INBOX:1516), where our last word was a holding line.",
  "rule_version": "rules-gate wake 29 Nov 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1831",
  "to_refs": [
   "people:42319a301a7f81b9a37bdc85dcd16d99"
