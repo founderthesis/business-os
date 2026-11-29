@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81398033d155d0bbb727:reply:msg-INBOX-1397",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8183be69f331b25ba623",
+  "at": "2026-11-29T03:52:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer decision 699 (Akshay's Your call 28 Nov); feature trade Mail 8b decision 706",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "msgid-6543c53e",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8183be69f331b25ba623",
+   "at": "2026-11-29T03:52:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "scanbo-feature-call-20261129",
