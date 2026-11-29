@@ -1,7 +1,9 @@
 {
  "action_key": "42519a301a7f8169a96ed29be960facc:reply:msg-INBOX-1520",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8192b4a5c7bb8295dfc5",
+  "at": "2026-11-29T22:40:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature trade Mail 1 (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov): Pratham chose option 1, the free feature, 29 Nov 03:33 UTC",
@@ -52,6 +54,11 @@
    "evidence": "draft reply on INBOX:1520, To Pratham, Cc ad@, html ends with gmail_quote",
    "provider_id": "b439e04f-2b6d-41e4-938a-d211fdc678ae",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8192b4a5c7bb8295dfc5",
+   "at": "2026-11-29T22:40:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "thelo-feature-mail1-20261129",
