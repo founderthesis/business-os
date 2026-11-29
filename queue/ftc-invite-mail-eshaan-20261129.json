@@ -1,7 +1,9 @@
 {
  "action_key": "42619a301a7f81f7b347f84922f5a4c0:ftc-invite-mail",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8135892addef07f74398",
+  "at": "2026-11-29T22:40:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, 29 Nov chat: 'edited, good to send' on the FT Community invite-by-mail draft",
@@ -53,6 +55,11 @@
    "evidence": "Gmail send_message from ad@, new thread, To eshaan only",
    "provider_id": "1a22728cc84bed33",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8135892addef07f74398",
+   "at": "2026-11-29T22:40:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "ftc-invite-mail-eshaan-20261129",
