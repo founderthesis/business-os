@@ -1,7 +1,9 @@
 {
  "action_key": "42419a301a7f81b8a667cca053f2586e:release-date:2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f818e9164f7aa5232f4c1",
+  "at": "2026-11-29T03:52:05+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "decision 698 (Akshay, 28 Nov): Zoya sets the release date by the rules and informs Sarika in Zoya <> Team",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "wa-3EB08AF1C369E6D63FEFF4",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f818e9164f7aa5232f4c1",
+   "at": "2026-11-29T03:52:05+00:00",
+   "event": "applied"
   }
  ],
  "id": "prasanna-release-date-sarika-20261129",
