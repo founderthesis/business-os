@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81049f5dec32e9181d52:decision:call-yourcall-2026-11-29:r2",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f819881b1de0b66dc09fd",
+  "at": "2026-11-29T03:52:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 29 Nov: Shai 'offer free article (Shai only)'; Ajay 'sponsored only, no article' (decision 707 holding reply answered)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "msgid-6627871c",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f819881b1de0b66dc09fd",
+   "at": "2026-11-29T03:52:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "vicara-shai-ajay-20261129-r2",
