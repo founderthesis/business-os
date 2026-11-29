@@ -1,0 +1,45 @@
+{
+ "action_key": "40119a301a7f81e5943def42fd359bcc:transcript-ask:2026-11-30",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Transcript ask to Ranjita by DM after every recording (decisions 644, 698; routines/zoya-day.md Duties)",
+  "evidence_ref": "routines/zoya-day.md Duties: Every Episode carries its transcript as a file"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Prasanna Rao @ Arya.ag (Founder Thesis) was recorded on Thu 26 Nov. please send me the transcript when you can"
+   }
+  ]
+ },
+ "engagement_ref": "40119a301a7f81e5943def42fd359bcc",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "40119a301a7f81e5943def42fd359bcc",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-29T22:52:07+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "prasanna-transcript-ask-ranjita-20261130",
+ "mode": "live",
+ "not_before": "2026-11-30T03:30:00+00:00",
+ "rule_version": "rules-gate wake 30 Nov 07:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
