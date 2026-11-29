@@ -1,7 +1,9 @@
 {
  "action_key": "42619a301a7f8133886de008488d3c85:decision:call-yourcall-2026-11-29:r2",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8139821ac858936ebbc7",
+  "at": "2026-11-29T03:52:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call: 'invite to precall'; template 'FT precall invite to PR' (Tier 1.5 purpose line)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "msgid-27b72560",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8139821ac858936ebbc7",
+   "at": "2026-11-29T03:52:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "phitku-precall-invite-20261129-r2",
