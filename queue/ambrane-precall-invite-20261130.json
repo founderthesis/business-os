@@ -1,7 +1,7 @@
 {
  "action_key": "42719a301a7f81669726f22ae660ee28:decision:yourcall-invite-to-precall:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, Your call 30 Nov: 'invite to precall' (recommendation was a Tier 2 precall); wording 'FT precall invite to PR', Tier 2 purpose line",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-29T22:50:58+00:00",
    "attempt": "att-dywhrqbctm",
+   "evidence": "MCP Emails draft send; sent copy Sent Mail 1847, To PR contact, Cc ad, gmail_quote present",
    "owner": "sender-zoya-hourly",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:Sent-Mail-1847:89364af1-f27b-4160-ae0b-76714af1620a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-29T22:50:58+00:00",
-  "attempt": "att-dywhrqbctm",
-  "owner": "sender-zoya-hourly"
- },
  "content": {
   "html": "<p>hey Samarth!</p><p>thanks for sending Ashok's profile our way.</p><p>we'd love to kick this off with an informal 30 min call with Ashok. it's how we start with every guest: it helps us understand his journey and venture and find the angle our audience will enjoy most.</p><p>could you grab a slot here? <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>just add Ashok's email when you book, and everyone gets a calendar invite with a Meet link.</p><p>a bit about us, for the team there:</p><ul><li>600+ founders interviewed so far (<a href=\"https://podm.in/guest-list\">podm.in/guest-list</a>), including Manish Sabharwal, Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods), Dinesh Agarwal (IndiaMART), Bhavin Turakhia (Zeta) and Rajendra S. Pawar (NIIT)</li><li>280k+ followers on LinkedIn, 50k+ of them director level and above</li><li>1.25mn views on YouTube, and 300k+ listens across ~30 audio apps</li><li>55% of our mobile listeners are on an iPhone</li><li>300k+ Google search impressions a month for guest profiles on <a href=\"https://founderthesis.com\">founderthesis.com</a></li></ul><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 24 Nov 2026, Ambrane Team (Synapse PR) wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay Sir, Greetings!<br><br>This is Samarth on behalf of Ambrane India. I wanted to initiate an exclusive podcast opportunity with Mr. Ashok Rajpal, Managing Director, Ambrane India, a first-generation entrepreneur. Mr. Rajpal started Ambrane 14 years ago from a small shop with an initial investment of just Rs 10 lakhs.<br><br>Do let us know your thoughts on taking this forward.<br><br>Regards,<br>Samarth Kumbhar<br>Synapse PR</blockquote></div>",
   "subject": "Re: Seeking Podcast Opportunity || Mr. Ashok Rajpal, Managing Director - Ambrane India.",
@@ -48,6 +46,13 @@
    "attempt": "att-dywhrqbctm",
    "event": "claimed",
    "owner": "sender-zoya-hourly"
+  },
+  {
+   "at": "2026-11-29T22:52:05+00:00",
+   "event": "outcome",
+   "evidence": "MCP Emails draft send; sent copy Sent Mail 1847, To PR contact, Cc ad, gmail_quote present",
+   "provider_id": "mcpemails:Sent-Mail-1847:89364af1-f27b-4160-ae0b-76714af1620a",
+   "result": "accepted"
   }
  ],
  "id": "ambrane-precall-invite-20261130",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on INBOX:1517 (Akshay's 29 Nov loop-in from his other address, the thread's latest): To Samarth (Synapse PR), Cc Akshay at ad@ only; Akshay's other alias and Zoya dropped per RECIPIENTS 1.",
  "rule_version": "rules-gate wake 30 Nov 07:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1517",
  "to_refs": [
   "people:42719a301a7f819cb5a8f757662f3f59"
