@@ -1,0 +1,51 @@
+{
+ "action_key": "3ed19a301a7f819aa7e0fbe6245eb664:reply:msg-INBOX:1524",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "FT Release v2 wording (decision 601, Mails 3 and 4 parts: posts doc, Akshay's post, short link; approved release links, decision 666): a routine answer to 'what else do you need to promote it'",
+  "evidence_ref": "notion:activity:42719a301a7f81a192fae4ddcdb0d544"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ed19a301a7f81fbbbc9cac1707e3aef",
+  "people:3ed19a301a7f8174bb71f9e1853c2ea7",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "role:team-inbox",
+  "thread-cc:Suha Riad Muzavor (myHQ)",
+  "thread-cc:Kuldeep Singh (myHQ)"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Utkarsh,</p><p>thank you! three things help most from here:</p><p>1/ a post from myHQ's company page, post options here: <a href=\"https://docs.google.com/document/d/1IxHH8Eq9nygYK8DIrQ--DlWqntqbhRZ5h-VtAL1Vjog/edit?tab=t.0\">https://docs.google.com/document/d/1IxHH8Eq9nygYK8DIrQ--DlWqntqbhRZ5h-VtAL1Vjog/edit?tab=t.0</a></p><p>2/ a repost of Akshay's post: <a href=\"https://lnkd.in/p/gheXG6Za\">https://lnkd.in/p/gheXG6Za</a></p><p>3/ share the episode link with the myHQ team and ask them to watch and comment: <a href=\"https://podm.in/myhq\">podm.in/myhq</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026, Utkarsh Kawatra wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hey Zoya,<br><br>Yes. Lets promote this a bit more. Let me know what else do you need to promote it?<br><br>Thanks Akshay for the podcast! :)</blockquote></div>",
+  "subject": "Re: myHQ Episode releasing this Thursday | Founder Thesis pod",
+  "text": "hey Utkarsh,\n\nthank you! three things help most from here:\n\n1/ a post from myHQ's company page, post options here: https://docs.google.com/document/d/1IxHH8Eq9nygYK8DIrQ--DlWqntqbhRZ5h-VtAL1Vjog/edit?tab=t.0\n\n2/ a repost of Akshay's post: https://lnkd.in/p/gheXG6Za\n\n3/ share the episode link with the myHQ team and ask them to watch and comment: podm.in/myhq\n\nbest,\nZoya \u2728\n\nOn Sun, 29 Nov 2026, Utkarsh Kawatra wrote:\n> Hey Zoya,\n> \n> Yes. Lets promote this a bit more. Let me know what else do you need to promote it?\n> \n> Thanks Akshay for the podcast! :)"
+ },
+ "expect": [
+  {
+   "equals": "Form filled",
+   "page": "3ed19a301a7f819aa7e0fbe6245eb664",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-01T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-29T11:47:12+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "myhq-promote-reply-20261129",
+ "mode": "live",
+ "not_before": "2026-11-29T11:50:00+00:00",
+ "recipient_note": "Reply on INBOX:1524 (Utkarsh's 29 Nov 08:47Z reply on the release thread): To Utkarsh; Cc exactly the latest message's Cc: Disha and Aayushi (Communicate India PR), Akshay (ad@), team inbox, Suha Riad Muzavor and Kuldeep Singh (myHQ).",
+ "rule_version": "rules-gate wake 29 Nov 20:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1524",
+ "to_refs": [
+  "people:3ed19a301a7f8106a6d1d2d3bf9fa0bd"
+ ],
+ "voice": "zoya"
+}
