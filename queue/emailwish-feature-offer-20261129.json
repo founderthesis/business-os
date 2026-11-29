@@ -1,7 +1,9 @@
 {
  "action_key": "42319a301a7f813980b1c9c963b4470e:decision:call-yourcall-2026-11-29T12:44",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8168a212d137168d77cb",
+  "at": "2026-11-29T22:40:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 29 Nov: 'offer Ankit a free article' (applied by inbox actions 12:44 JST); feature trade wording per decision 706 (Mail 3/7 offer lines)",
@@ -52,6 +54,11 @@
    "evidence": "draft reply on Sent:1831, To ankit, Cc ad@, html ends with gmail_quote",
    "provider_id": "88c0355a-febb-4b8e-81d1-a4715df3a88f",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8168a212d137168d77cb",
+   "at": "2026-11-29T22:40:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "emailwish-feature-offer-20261129",
