@@ -1,7 +1,9 @@
 {
  "action_key": "3ed19a301a7f81249675cb216e4325bb:release:mail4b:2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f810f8b88c64ad7b664b4",
+  "at": "2026-11-29T11:38:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 Mail 4b (decision 601): Mandar's own post found 24 Nov (Reach list_user_posts, wake 29 Nov 12:38 JST); carried +24h/+72h check",
@@ -54,6 +56,11 @@
    "evidence": "MCP Emails draft send accepted 03:53:35Z, mcpemails message id",
    "provider_id": "120b3afe-4062-4166-abd0-8835e6607647",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f810f8b88c64ad7b664b4",
+   "at": "2026-11-29T11:38:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "mandar-mail4b-20261129",
