@@ -1,7 +1,9 @@
 {
  "action_key": "42319a301a7f813980b1c9c963b4470e:reply:msg-INBOX-1515:r2",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8125b799cdb655764332",
+  "at": "2026-11-29T03:51:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Sponsored turned down: close note' (decision 196, 379); no free feature line per Akshay 26 Nov; link exchange held for Akshay (decision 707)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "SentMail-1831-742cc16b",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8125b799cdb655764332",
+   "at": "2026-11-29T03:51:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "emailwish-close-20261129-r2",
