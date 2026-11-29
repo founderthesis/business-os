@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81c88babf69213d5eba4:reply:call-recording-link-uvh190qa7du1j13igl87r2jrb0:2026-12-03T18:30:00+09:00:r2",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f815abd80eeb990bf502c",
+  "at": "2026-11-29T11:38:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Recording link' (decision 445, STEP 0r); same Zencastr room as the invite for the rebooked 3 Dec recording",
@@ -55,6 +57,11 @@
    "evidence": "MCP Emails draft send accepted 03:54:09Z",
    "provider_id": "5fb6c2ad-8df5-4af4-b583-26db2b969e99",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f815abd80eeb990bf502c",
+   "at": "2026-11-29T11:38:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "vayavya-recording-link-20261203-r2",
