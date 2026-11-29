@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f8124a04cedded2e6808d:decision:yourcall-offer-sponsored:2026-11-29",
  "application": {
-  "state": "pending"
+  "activity": "42719a301a7f8147a827dbed7312e75c",
+  "at": "2026-11-29T22:40:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 29 Nov: 'offer sponsored'; wording 'Sponsored: no organic slot (via PR)' (decision 636)",
@@ -52,6 +54,11 @@
    "evidence": "draft reply on INBOX:1484, To Akanksha, Cc ad@, gmail_quote in html",
    "provider_id": "7fff7f6e-af36-474c-a52f-5ce51cecbd65",
    "result": "accepted"
+  },
+  {
+   "activity": "42719a301a7f8147a827dbed7312e75c",
+   "at": "2026-11-29T22:40:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "vobiz-sponsored-offer-20261129",
