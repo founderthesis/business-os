@@ -1,7 +1,7 @@
 {
  "action_key": "42519a301a7f8169a96ed29be960facc:reply:msg-INBOX-1520",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 1 (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov): Pratham chose option 1, the free feature, 29 Nov 03:33 UTC",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-29T11:52:28+00:00",
    "attempt": "att-qbaxzxurdm",
+   "evidence": "draft reply on INBOX:1520, To Pratham, Cc ad@, html ends with gmail_quote",
    "owner": "sender-0929-2050",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b439e04f-2b6d-41e4-938a-d211fdc678ae",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-29T11:52:28+00:00",
-  "attempt": "att-qbaxzxurdm",
-  "owner": "sender-0929-2050"
- },
  "content": {
   "html": "<p>hey Pratham,</p><p>great! two things before we start:</p><p>1/ we write every feature from a 30-minute conversation between Akshay and the founder, not from written answers, so the call comes first. could you pick a slot here: <a href=\"https://podm.in/30min\">podm.in/30min</a>? it&#x27;s one-on-one, just you and Akshay.</p><p>2/ the feature is free, and in return we ask for one thing: a LinkedIn post from your own profile tagging Akshay, with the link to the article. something like: &quot;had an interesting chat with Akshay Datt on the journey of building Thelo. check it out here: &lt;link&gt;&quot;</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026, Pratt Shankar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thanks for writing back!<br><br>I think option 1 would be great to start with :)<br><br>Let me know how we can do this?<br><br>Best,<br>PS</blockquote></div>",
   "subject": "Re: A Founder Thesis episode on building distribution from scratch",
@@ -47,6 +45,13 @@
    "attempt": "att-qbaxzxurdm",
    "event": "claimed",
    "owner": "sender-0929-2050"
+  },
+  {
+   "at": "2026-11-29T11:54:00+00:00",
+   "event": "outcome",
+   "evidence": "draft reply on INBOX:1520, To Pratham, Cc ad@, html ends with gmail_quote",
+   "provider_id": "b439e04f-2b6d-41e4-938a-d211fdc678ae",
+   "result": "accepted"
   }
  ],
  "id": "thelo-feature-mail1-20261129",
@@ -55,7 +60,7 @@
  "recipient_note": "Reply on INBOX:1520 (Pratham to Zoya only): To Pratham; Akshay added back in Cc (rule 9: team is always re-added).",
  "rule_version": "rules-gate wake 29 Nov 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1520",
  "to_refs": [
   "people:42519a301a7f814f838dc54885426dfa"
