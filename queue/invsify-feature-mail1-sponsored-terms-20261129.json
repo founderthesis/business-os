@@ -1,0 +1,46 @@
+{
+ "action_key": "42519a301a7f81278a2bd9b943dd52b0:reply:msg-INBOX:1523",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Fixed answers: decision 706 feature trade Mail 1 (his yes to the free feature) and 'Sponsored commercials (FT)' plus 'Sponsored: what's included (FT)' (decisions 227, 332, 432): he asked cost, inclusions and timeline. Both questions answered in one mail (decision 623).",
+  "evidence_ref": "notion:activity:42719a301a7f81518314cd8d207531e4"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Shlok,</p><p>great! on the free feature, two things before we start:</p><p>1/ we write every feature from a 30-minute conversation between Akshay and the founder, not from written answers, so the call comes first. could you pick a slot here: <a href=\"https://podm.in/30min\">podm.in/30min</a>? it's one-on-one, just you and Akshay.</p><p>2/ the feature is free, and in return we ask for one thing: a LinkedIn post from your own profile tagging Akshay, with the link to the article. something like: \"had an interesting chat with Akshay Datt on the journey of building Invsify. check it out here: &lt;link&gt;\". does that work?</p><p>on the sponsored episode: the fee is INR 1,00,000 + GST. it includes a 60 to 90 minute conversation with Akshay with a pre-call and a prep note, the full edit with one round of review, and the episode on YouTube, Spotify, Apple Podcasts and 20+ audio apps, plus Shorts, Reels, LinkedIn posts and a written profile on <a href=\"https://founderthesis.com\">founderthesis.com</a>. it goes live within 2 to 3 weeks of recording. all the details are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026, Shlok Sobti wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thanks, and please thank Akshay for me. I&#x27;d love to do the free written feature on founderthesis.com. What do you need from me to get started: a written Q&amp;A, a short call with your writer, or materials like a founder bio and photos?<br><br>I&#x27;d also like to understand the sponsored episode better. Could you share the cost, what&#x27;s included, and the usual timeline from booking to release?</blockquote></div>",
+  "subject": "Re: Founder Thesis pitch: building a fee-only SEBI RIA at a flat \u20b98,999",
+  "text": "hey Shlok,\n\ngreat! on the free feature, two things before we start:\n\n1/ we write every feature from a 30-minute conversation between Akshay and the founder, not from written answers, so the call comes first. could you pick a slot here: podm.in/30min? it's one-on-one, just you and Akshay.\n\n2/ the feature is free, and in return we ask for one thing: a LinkedIn post from your own profile tagging Akshay, with the link to the article. something like: \"had an interesting chat with Akshay Datt on the journey of building Invsify. check it out here: <link>\". does that work?\n\non the sponsored episode: the fee is INR 1,00,000 + GST. it includes a 60 to 90 minute conversation with Akshay with a pre-call and a prep note, the full edit with one round of review, and the episode on YouTube, Spotify, Apple Podcasts and 20+ audio apps, plus Shorts, Reels, LinkedIn posts and a written profile on founderthesis.com. it goes live within 2 to 3 weeks of recording. all the details are here: podm.in/why-sponsor\n\nbest,\nZoya \u2728\n\nOn Sun, 29 Nov 2026, Shlok Sobti wrote:\n> Hi Zoya,\n> \n> Thanks, and please thank Akshay for me. I'd love to do the free written feature on founderthesis.com. What do you need from me to get started: a written Q&A, a short call with your writer, or materials like a founder bio and photos?\n> \n> I'd also like to understand the sponsored episode better. Could you share the cost, what's included, and the usual timeline from booking to release?"
+ },
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "42519a301a7f81278a2bd9b943dd52b0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-01T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-29T11:47:10+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "invsify-feature-mail1-sponsored-terms-20261129",
+ "mode": "live",
+ "not_before": "2026-11-29T11:50:00+00:00",
+ "recipient_note": "Reply on INBOX:1523 (Shlok's 29 Nov 07:30Z mail): To Shlok, Cc Akshay (ad@) exactly as on it. Founder wrote directly, no PR.",
+ "rule_version": "rules-gate wake 29 Nov 20:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1523",
+ "to_refs": [
+  "people:42519a301a7f8135abd9d3d3a7975701"
+ ],
+ "voice": "zoya"
+}
