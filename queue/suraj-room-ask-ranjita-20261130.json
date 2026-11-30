@@ -7,9 +7,21 @@
   "authority": "ROOM ASK (decision 558; Rules for Zoya section 5, Zencastr rooms are Ranjita's): row reached Booked with no room link",
   "evidence_ref": "notion:3f119a301a7f816fa863ed28c9273c9f"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-30T10:54:20+00:00",
+   "attempt": "att-syshfmmeqr",
+   "owner": "zoya-sender-1050",
+   "parts": {}
+  }
+ ],
  "cc_refs": null,
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-11-30T10:54:20+00:00",
+  "attempt": "att-syshfmmeqr",
+  "owner": "zoya-sender-1050"
+ },
  "content": {
   "parts": [
    {
@@ -24,6 +36,12 @@
   {
    "at": "2026-11-30T10:52:54+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-30T10:54:20+00:00",
+   "attempt": "att-syshfmmeqr",
+   "event": "claimed",
+   "owner": "zoya-sender-1050"
   }
  ],
  "id": "suraj-room-ask-ranjita-20261130",
@@ -32,7 +50,7 @@
  "recipient_note": "Ranjita's own WhatsApp chat (team).",
  "rule_version": "rules-gate wake 30 Nov 19:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
