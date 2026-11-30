@@ -1,7 +1,9 @@
 {
  "action_key": "3f119a301a7f816fa863ed28c9273c9f:team:room-ask:2026-11-30T00:00:00+09:00",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81c391c9f8409bef4adf",
+  "at": "2026-11-30T12:51:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "ROOM ASK (decision 558; Rules for Zoya section 5, Zencastr rooms are Ranjita's): row reached Booked with no room link",
@@ -50,6 +52,11 @@
    "part": 1,
    "provider_id": "3EB09D5C26A71EC5890B8A",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81c391c9f8409bef4adf",
+   "at": "2026-11-30T12:51:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-room-ask-ranjita-20261130",
