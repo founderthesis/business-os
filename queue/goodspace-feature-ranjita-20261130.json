@@ -1,7 +1,7 @@
 {
  "action_key": "41c19a301a7f817498c0d347eb73c1bd:team:feature-ranjita:2026-11-30T00:00:00+09:00",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature step 3 (decisions 636, 645, 706): post agreed, Zoya puts the feature on Ranjita's list and WhatsApps her",
@@ -12,16 +12,17 @@
    "at": "2026-11-30T13:53:18+00:00",
    "attempt": "att-uyacrgqpnw",
    "owner": "sender-0050",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-11-30T13:55:01+00:00",
+     "provider_id": "wa:3EB004B3A028CBD8900F61",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": null,
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-11-30T13:53:18+00:00",
-  "attempt": "att-uyacrgqpnw",
-  "owner": "sender-0050"
- },
  "content": {
   "parts": [
    {
@@ -42,6 +43,13 @@
    "attempt": "att-uyacrgqpnw",
    "event": "claimed",
    "owner": "sender-0050"
+  },
+  {
+   "at": "2026-11-30T13:55:01+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "wa:3EB004B3A028CBD8900F61",
+   "result": "accepted"
   }
  ],
  "id": "goodspace-feature-ranjita-20261130",
@@ -50,7 +58,7 @@
  "recipient_note": "Ranjita's own WhatsApp chat (team).",
  "rule_version": "rules-gate wake 30 Nov 21:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
