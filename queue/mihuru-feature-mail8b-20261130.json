@@ -1,7 +1,7 @@
 {
  "action_key": "42419a301a7f8147a806ccf6691a307d:reply:feature-mail8b:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 8b, one-time backfill to features agreed before 29 Nov whose call hasn't happened (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -11,8 +11,11 @@
   {
    "at": "2026-11-30T03:55:33+00:00",
    "attempt": "att-pumskdpbsj",
+   "evidence": null,
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": "efddb7e3-3ecd-4436-9281-b088ffbe49ab",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -20,11 +23,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T03:55:33+00:00",
-  "attempt": "att-pumskdpbsj",
-  "owner": "sender-abcsession"
- },
  "content": {
   "html": "<p>hi Maurya,</p><p>one thing to confirm before Shruti&#x27;s call with Akshay: the feature is free, and in return we ask for one LinkedIn post from Shruti tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building Mihuru. check it out here: &lt;link&gt;&quot;</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 08:55 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Maurya,<br><br>great! answers to your questions:<br><br>1/ format: a written profile of 600 to 900 words in short sections, with an About box on Mihuru. we&#x27;ll send you Shruti&#x27;s link once it&#x27;s live.<br><br>2/ what we need: a 30-minute call between Akshay and Shruti. we write every feature from that conversation, not from written answers or source material, so the call comes first. could Shruti pick a slot here: podm.in/30min? it&#x27;s a one-on-one, so just Shruti and Akshay on the call.<br><br>3/ byline: our team writes it from the conversation, and it runs on founderthesis.com.<br><br>4/ review: we don&#x27;t share drafts before publishing, but once it&#x27;s live we&#x27;re happy to correct any factual errors you spot.<br><br>thanks for the framing notes, we&#x27;ll keep them in front of Akshay for the call.</blockquote></div>",
   "subject": "Re: Founder Thesis guest pitch: Shruti Mehrotra, Mihuru",
@@ -49,6 +47,13 @@
    "attempt": "att-pumskdpbsj",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T03:57:17+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "efddb7e3-3ecd-4436-9281-b088ffbe49ab",
+   "result": "accepted"
   }
  ],
  "id": "mihuru-feature-mail8b-20261130",
@@ -57,7 +62,7 @@
  "recipient_note": "Reply on Zoya's own 27 Nov 08:55Z mail (Sent 1796, the thread's latest; To Maurya, Cc Shruti and ad@): To Maurya, Cc Shruti and Akshay.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1796",
  "to_refs": [
   "people:42419a301a7f812c9ae9c7cb2d6d1a65"
