@@ -1,7 +1,7 @@
 {
  "action_key": "41b19a301a7f81019d86d67675ca59af:day-before:v2u5h7sadfj0ujvoejeqgctiso",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Founder Thesis day-before note (calendar STEP 3b, decisions 235, 462): wording page 'Recording tomorrow: looking forward, prep note', prep note pasted (decision 143), host in third person",
@@ -11,8 +11,11 @@
   {
    "at": "2026-11-30T22:51:32+00:00",
    "attempt": "att-brnyqfgwxc",
+   "evidence": "MCP Emails msgid, domain mcpemails.com dropped (privacy filter)",
    "owner": "sender-run-alpha",
-   "parts": {}
+   "parts": {},
+   "provider_id": "d78469d5-53b7-455c-b971-7564391302da",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -21,11 +24,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T22:51:32+00:00",
-  "attempt": "att-brnyqfgwxc",
-  "owner": "sender-run-alpha"
- },
  "content": {
   "html": "<p>hey Gaurav!</p><p>Akshay's looking forward to the conversation tomorrow on Founder Thesis.</p><p>The recording link is the same as in the calendar invite: <a href=\"https://zencastr.app.link/rEG3jcQKq8b\">zencastr.app.link/rEG3jcQKq8b</a></p><p>here's a short note to help you prepare.</p><p><b>Recording basics</b></p><ul><li><b>Show:</b> Founder Thesis, hosted by Akshay Datt</li><li><b>Date and time:</b> Wednesday 2 December 2026, 4:00 PM to 6:00 PM IST</li><li><b>Format:</b> a remote audio and video recording. The link is in your calendar invite. We've held two hours so there's room for the full conversation.</li></ul><p><b>About the show</b></p><p>Founder Thesis is a long-form interview show about how businesses actually get built. Akshay has recorded around 600 conversations with founders and operators, across deep tech, space, consumer brands and finance. The audience includes founders, investors and curious people who are new to a field, so he'll often ask you to explain things in plain words, the way you did when you spoke. The conversation is free-flowing.</p><p><b>Themes we'll cover</b></p><ul><li>How radar satellites work, in simple terms</li><li>Your years at ISRO</li><li>Leaving a government lab to start a company</li><li>Building space hardware in India</li><li>How countries buy satellites and data</li><li>What's next for PierSight</li></ul><p><b>Practical</b></p><ul><li>Raise the laptop higher than feels natural so the camera is at eye level or a little above. A stack of books works well.</li><li>There is no background blur, so pick a background that looks good on camera: a bookshelf, plants, art, or a textured or coloured wall. Please avoid a plain white wall, which looks flat and tires viewers.</li><li>AirPods or any decent earphones are fine.</li><li>A quiet room and a stable internet connection make the biggest difference, especially if you're travelling that day.</li></ul><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 28 Nov 2026 at 11:48 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Gaurav,<br><br>here's the recording link for your conversation with Akshay Datt on Wed 2 Dec at 4 pm IST: zencastr.app.link/rEG3jcQKq8b<br><br>1/ open it in chrome on a laptop<br>2/ headphones on, in a quiet room<br>3/ use a background that isn't a plain white wall<br>4/ raise the laptop so the webcam is level with your forehead<br><br>see you then<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Exploring Founder's Thesis Podcast for Gaurav Seth, Founder & CEO of PierSight, an Indian space-tech startup",
@@ -55,6 +53,13 @@
    "attempt": "att-brnyqfgwxc",
    "event": "claimed",
    "owner": "sender-run-alpha"
+  },
+  {
+   "at": "2026-11-30T22:53:26+00:00",
+   "event": "outcome",
+   "evidence": "MCP Emails msgid, domain mcpemails.com dropped (privacy filter)",
+   "provider_id": "d78469d5-53b7-455c-b971-7564391302da",
+   "result": "accepted"
   }
  ],
  "id": "gaurav-day-before-20261201",
@@ -63,7 +68,7 @@
  "recipient_note": "Latest on the thread: Zoya's recording-link mail 28 Nov, To Gaurav, Cc Saurav (PR), Steffi (PierSight), Akshay. Same set; no reply since. Leak check: no Series A mention.",
  "rule_version": "rules-gate wake 1 Dec 07:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1823",
  "to_refs": [
   "people:41b19a301a7f81c28f40e238333c4e1a"
