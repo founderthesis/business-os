@@ -1,0 +1,44 @@
+{
+ "action_key": "d2b5aa1ecdc7428388655418b0dbe831:transcript-ask:2026-11-30:r2",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md, decision 698): DM Ranjita at the first wake of each recording day",
+  "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Satya Chakravarthy @ The ePlane Company (Built to Share) recording expected today at 4:00 pm IST. please send me the transcript once done"
+   }
+  ]
+ },
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "d2b5aa1ecdc7428388655418b0dbe831",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T10:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T04:45:45+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "satya-transcript-ask-ranjita-20261130-r2",
+ "mode": "live",
+ "not_before": "2026-11-30T04:50:00+00:00",
+ "rule_version": "rules-gate wake 29 Nov 12:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
