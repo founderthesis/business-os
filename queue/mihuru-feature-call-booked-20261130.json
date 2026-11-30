@@ -1,7 +1,9 @@
 {
  "action_key": "42419a301a7f8147a806ccf6691a307d:reply:msg-INBOX:1547",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81989527d513521657a2",
+  "at": "2026-11-30T10:51:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature trade Mail 2 (decision 706), the feature call is booked",
@@ -46,6 +48,11 @@
    "evidence": null,
    "provider_id": "mcpemails-79f018c9-6306-4903-b211-96c468ca56a6",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81989527d513521657a2",
+   "at": "2026-11-30T10:51:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "mihuru-feature-call-booked-20261130",
