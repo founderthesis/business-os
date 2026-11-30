@@ -1,7 +1,9 @@
 {
  "action_key": "40219a301a7f81cf9331c31d14f879c0:reply:msg-INBOX:1552",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f8187a85ef0b473b6cb92",
+  "at": "2026-11-30T10:51:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Answer from the wording page facts (decision 585): free written feature (decision 636) and sponsored offer already on the row",
@@ -47,6 +49,11 @@
    "evidence": null,
    "provider_id": "mcpemails-7cd5f19d-32dd-4115-b91c-e27544d1ddc8",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f8187a85ef0b473b6cb92",
+   "at": "2026-11-30T10:51:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohh-site-active-20261130",
