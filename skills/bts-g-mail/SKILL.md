@@ -371,3 +371,7 @@ lived it. Cut it.
   one-liner, and the web-verified link, and note the pick in Notes. Never a blank slot, never invented,
   never a Founder Thesis episode passed off as BTS.
 - Guests are never called clients.
+
+## Lessons
+
+- 2026-11-30 (Akshay, CTO chat, Mohit Aron invite): for a guest based outside India, "drop the indian names - mohit is US based, those names will not appeal to him". Replace the "230k+ community, past guests include founders of CarDekho, Cashify, and Fibe. More at built2share.in/note" line with the Built-2-Share YouTube subscriber count (25K on 30 Nov; read it fresh from youtube.com/@built2share each time), and leave out the built2share.in/note link ("let us remove the link"). Follow-up 2 then names no Indian guest either.
