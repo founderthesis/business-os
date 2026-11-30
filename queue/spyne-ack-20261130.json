@@ -1,7 +1,7 @@
 {
  "action_key": "3ed19a301a7f81b68d05c102ba22adda:ack:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement of a no-ask update (decision 404), once per thread per 7 days",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T06:52:22+00:00",
    "attempt": "att-rtnggqxktm",
+   "evidence": null,
    "owner": "zoya-sender-20261130-0650Z",
-   "parts": {}
+   "parts": {},
+   "provider_id": "msgid:58b6b933-cf55-46eb-b454-effd2dc47557",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T06:52:22+00:00",
-  "attempt": "att-rtnggqxktm",
-  "owner": "zoya-sender-20261130-0650Z"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Shrasti Salgia, Mon, 30 Nov 2026 at 06:24 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>This is good to go from our side.</p></blockquote></div>",
   "subject": "Re: Introducing Sanjay Varnwal, CEO & Co-Founder for The Founder Thesis podcast",
@@ -41,6 +39,13 @@
    "attempt": "att-rtnggqxktm",
    "event": "claimed",
    "owner": "zoya-sender-20261130-0650Z"
+  },
+  {
+   "at": "2026-11-30T06:54:39+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "msgid:58b6b933-cf55-46eb-b454-effd2dc47557",
+   "result": "accepted"
   }
  ],
  "id": "spyne-ack-20261130",
@@ -49,7 +54,7 @@
  "recipient_note": "Reply on Shrasti's 30 Nov 06:24Z (INBOX:1542, Cc ad@): To Shrasti, Cc Akshay. No signature.",
  "rule_version": "rules-gate wake 30 Nov 15:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1542",
  "to_refs": [
   "people:3ed19a301a7f811abd5cc43cfa426f3e"
