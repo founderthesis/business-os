@@ -1,7 +1,9 @@
 {
  "action_key": "42719a301a7f81669726f22ae660ee28:decision:yourcall-invite-to-precall:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81e794e9cb1627cbf655",
+  "at": "2026-11-30T00:38:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 30 Nov: 'invite to precall' (recommendation was a Tier 2 precall); wording 'FT precall invite to PR', Tier 2 purpose line",
@@ -53,6 +55,11 @@
    "evidence": "MCP Emails draft send; sent copy Sent Mail 1847, To PR contact, Cc ad, gmail_quote present",
    "provider_id": "mcpemails:Sent-Mail-1847:89364af1-f27b-4160-ae0b-76714af1620a",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81e794e9cb1627cbf655",
+   "at": "2026-11-30T00:38:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "ambrane-precall-invite-20261130",
