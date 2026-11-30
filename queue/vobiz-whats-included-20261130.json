@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f8124a04cedded2e6808d:reply:uid-zoya-INBOX-1557",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81a2b40ffa84515d79b7",
+  "at": "2026-11-30T12:51:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored: what's included (FT) (decision 332), after the commercials they ask for the details; remote recording per the recording booking page",
@@ -46,6 +48,11 @@
    "evidence": "mcp emails message-id local part",
    "provider_id": "d15468dc-77ba-442a-bf26-f191fbc6717d",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81a2b40ffa84515d79b7",
+   "at": "2026-11-30T12:51:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "vobiz-whats-included-20261130",
