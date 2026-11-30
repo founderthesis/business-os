@@ -51,6 +51,12 @@
    "event": "reconciled",
    "evidence": "stale-owner block, record content never sent; superseded by Sent 1885 (ack to Unni, 10:04Z) and Sent 1886 (corrections forwarded to Ranjita by mail, 10:04Z), sent outside the Outbox",
    "result": "failed_retryable"
+  },
+  {
+   "at": "2026-11-30T10:39:47+00:00",
+   "by": "zoya-day session_019pwcV4dWrmZnqppmPptFDh",
+   "event": "cancelled",
+   "reason": "superseded by Sent 1885/1886; do not resend"
   }
  ],
  "id": "othor-feature-ranjita-20261130",
@@ -58,7 +64,7 @@
  "not_before": "2026-11-30T09:50:00+00:00",
  "rule_version": "rules-gate wake 30 Nov 17:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
