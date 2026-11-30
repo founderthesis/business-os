@@ -7,11 +7,23 @@
   "authority": "Feature trade Mail 8a, one-time backfill to features agreed before 29 Nov whose call is done (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
   "evidence_ref": "notion:row:3fa19a301a7f814a83a8f28c4d25a7f1"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-30T03:55:47+00:00",
+   "attempt": "att-yktpprbmsb",
+   "owner": "sender-abcsession",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-11-30T03:55:47+00:00",
+  "attempt": "att-yktpprbmsb",
+  "owner": "sender-abcsession"
+ },
  "content": {
   "html": "<p>hi Vishnupriya,</p><p>Sandeep&#x27;s feature on founderthesis.com is nearly ready. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building Optimized Group. check it out here: &lt;link&gt;&quot;</p><p>could you confirm Sandeep is ready to do that? we&#x27;ll publish as soon as we hear back.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 23 Nov 2026 at 06:53 UTC, Vishnupriya Puthiyaveetil wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Sure, Thank you!<br><br>Best Regards,<br>Vishnupriya MP (VP)</blockquote></div>",
   "subject": "Re: Guest idea: Sandeep Shah on enabling India\u2019s space and defence ecosystem",
@@ -30,6 +42,12 @@
   {
    "at": "2026-11-30T02:54:15+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-30T03:55:47+00:00",
+   "attempt": "att-yktpprbmsb",
+   "event": "claimed",
+   "owner": "sender-abcsession"
   }
  ],
  "id": "optimized-feature-mail8a-20261130",
@@ -38,7 +56,7 @@
  "recipient_note": "Reply on Vishnupriya's 23 Nov 06:53Z mail (INBOX 1328, the thread's latest; To Zoya, no Cc): To Vishnupriya, Akshay added in Cc. Separate company and thread from Mindgrove (one company per conversation).",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1328",
  "to_refs": [
   "people:3fa19a301a7f818b9677d7e8d080adcf"
