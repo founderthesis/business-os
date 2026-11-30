@@ -1,0 +1,40 @@
+{
+ "action_key": "3f019a301a7f8124a04cedded2e6808d:reply:uid-zoya-INBOX-1557",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Sponsored: what's included (FT) (decision 332), after the commercials they ask for the details; remote recording per the recording booking page",
+  "evidence_ref": "zoya-inbox:INBOX:1557"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Akanksha!</p><p>it&#x27;s a remote recording, so Suman can join from anywhere. here&#x27;s what Suman gets:</p><p>- A 60 to 90 minute conversation with Akshay, with a pre-call and a prep note on the themes<br>- The full edit with one round of review, live within 2 to 3 weeks of recording<br>- The episode on YouTube, Spotify, Apple Podcasts and 20+ audio apps, plus 3 Shorts, 3 Reels, 2 to 3 LinkedIn posts, a newsletter article and a written profile on <a href=\"https://founderthesis.com\">founderthesis.com</a><br>- Clips sized for Suman&#x27;s and Vobiz.ai&#x27;s own channels</p><p>All the numbers are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 09:00 UTC, Akanksha Shukla wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Would this be an in-person or virtual recording session? Can you share the<br>rest of the details so that I can share it with the client?</blockquote></div>",
+  "subject": "Re: Exploring a Podcast Opportunity - Vobiz AI",
+  "text": "hey Akanksha!\n\nit's a remote recording, so Suman can join from anywhere. here's what Suman gets:\n\n- A 60 to 90 minute conversation with Akshay, with a pre-call and a prep note on the themes\n- The full edit with one round of review, live within 2 to 3 weeks of recording\n- The episode on YouTube, Spotify, Apple Podcasts and 20+ audio apps, plus 3 Shorts, 3 Reels, 2 to 3 LinkedIn posts, a newsletter article and a written profile on founderthesis.com\n- Clips sized for Suman's and Vobiz.ai's own channels\n\nAll the numbers are here: podm.in/why-sponsor\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f8124a04cedded2e6808d",
+ "expires": "2026-11-30T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T10:42:15+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "vobiz-whats-included-20261130",
+ "mode": "live",
+ "not_before": "2026-11-30T10:43:00+00:00",
+ "recipient_note": "Akanksha To Zoya, Cc ad@: To Akanksha, Cc Akshay.",
+ "rule_version": "rules-gate wake 30 Nov 19:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1557",
+ "to_refs": [
+  "people:3f019a301a7f81488921dce68eb51cc5"
+ ],
+ "voice": "zoya"
+}
