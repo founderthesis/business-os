@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T13:52:18+00:00",
    "attempt": "att-jjwdewcfxu",
+   "evidence": "superseded by newer message: Pratham wrote again INBOX:1572 at 12:47 UTC after record composed on 1566",
    "owner": "sender-0050",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T13:52:18+00:00",
-  "attempt": "att-jjwdewcfxu",
-  "owner": "sender-0050"
- },
  "content": {
   "html": "<p>hi Pratham,</p><p>thanks for letting us know. a post from your new account is fine, as long as it tags Akshay and links the article.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 11:11 UTC, Pratt Shankar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Great!<br><br>I&#x27;m happy to do the LinkedIn post, but my current account is most likely getting shut down due to heavy automation use for outreach.. my team is working on it, but we are likely expecting a bad result as I haven&#x27;t been allowed to log in for a few weeks now.<br><br>I&#x27;m willing to post him on my new account - just setting expectations straight.</blockquote></div>",
   "subject": "Re: A Founder Thesis episode on building distribution from scratch",
@@ -41,6 +39,13 @@
    "attempt": "att-jjwdewcfxu",
    "event": "claimed",
    "owner": "sender-0050"
+  },
+  {
+   "at": "2026-11-30T13:52:27+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Pratham wrote again INBOX:1572 at 12:47 UTC after record composed on 1566",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "thelo-newaccount-ack-20261130",
@@ -49,7 +54,7 @@
  "recipient_note": "Pratham To Zoya, Cc ad@: To Pratham, Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 21:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:1566",
  "to_refs": [
   "people:42519a301a7f814f838dc54885426dfa"
