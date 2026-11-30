@@ -1,7 +1,9 @@
 {
  "action_key": "41019a301a7f8100ba38fbe9e49d920c:reply:uid-zoya-INBOX-1571",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f816d959dc27a7afd4ef6",
+  "at": "2026-11-30T14:49:37+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature trade Mail 8b answered yes (decision 706); call link per Mail 1 wording and decision 666 (share the link again); Sung asked to book 25 Nov, no call on Akshay's calendar",
@@ -46,6 +48,11 @@
    "evidence": null,
    "provider_id": "mcpemails:210fa3f2-9c44-4db3-a8bb-95045c283c70",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f816d959dc27a7afd4ef6",
+   "at": "2026-11-30T14:49:37+00:00",
+   "event": "applied"
   }
  ],
  "id": "patlytics-post-agreed-book-20261130",
