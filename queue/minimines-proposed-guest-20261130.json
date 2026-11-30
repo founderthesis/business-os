@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81d99ed6d962255e41f3:reply:msg-INBOX:1550",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81bab5b9ff8b10fbb45d",
+  "at": "2026-11-30T10:51:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "A different guest is proposed (decision 372): fixed reply only; ask on Akshay's list",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-18d7320c-d4a1-43dd-8575-30c284ba054b",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81bab5b9ff8b10fbb45d",
+   "at": "2026-11-30T10:51:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "minimines-proposed-guest-20261130",
