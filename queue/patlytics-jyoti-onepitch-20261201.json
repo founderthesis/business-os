@@ -1,0 +1,47 @@
+{
+ "action_key": "41019a301a7f8100ba38fbe9e49d920c:profiles-doc:INBOX-1577",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's 27 Nov answer on this thread (Claude note 2026-11-27: yes to other profiles, one email per founder with a short pitch and LinkedIn, Akshay decides each); capture Row change rowchange:cse_019pwcV2xY3CPiHqpyjLpuqE:patlytics",
+  "evidence_ref": "zoya-inbox:INBOX:1577"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Jyoti,</p><p>thanks for sharing the doc. we don't pick from a list though: could you send each founder as a separate email, with a short pitch and their LinkedIn? Akshay looks at each one and we come back to you on each.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 15:21 UTC, Jyoti Chaurasiya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>I am sharing the profile document with you for review. Please let me know which candidates you would like to select for the founder&#x27;s thesis substakes. Once approved, I will reach out to share the opportunity and await their confirmation.<br><br>Best,<br>Jyoti</blockquote></div>",
+  "subject": "Re: Podcast guest suggestion: Sung Hong, VP of Product at Patlytics, on building products enterprises adopt",
+  "text": "hi Jyoti,\n\nthanks for sharing the doc. we don't pick from a list though: could you send each founder as a separate email, with a short pitch and their LinkedIn? Akshay looks at each one and we come back to you on each.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41019a301a7f8100ba38fbe9e49d920c",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "41019a301a7f8100ba38fbe9e49d920c",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-01T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T22:44:17+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "patlytics-jyoti-onepitch-20261201",
+ "mode": "live",
+ "not_before": "2026-11-30T22:50:00+00:00",
+ "recipient_note": "Jyoti To Zoya, Cc ad@: To Jyoti, Cc Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 07:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1577",
+ "to_refs": [
+  "people:41019a301a7f81fe9952c916a12d4723"
+ ],
+ "voice": "zoya"
+}
