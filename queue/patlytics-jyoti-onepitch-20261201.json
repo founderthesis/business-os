@@ -1,7 +1,9 @@
 {
  "action_key": "41019a301a7f8100ba38fbe9e49d920c:profiles-doc:INBOX-1577",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f815eb9c3e66e61e6b65e",
+  "at": "2026-11-30T22:56:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's 27 Nov answer on this thread (Claude note 2026-11-27: yes to other profiles, one email per founder with a short pitch and LinkedIn, Akshay decides each); capture Row change rowchange:cse_019pwcV2xY3CPiHqpyjLpuqE:patlytics",
@@ -53,6 +55,11 @@
    "evidence": "MCP Emails msgid, domain dropped",
    "provider_id": "d5cbe075-3ab8-48ac-bd52-0e330a2d1525",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f815eb9c3e66e61e6b65e",
+   "at": "2026-11-30T22:56:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "patlytics-jyoti-onepitch-20261201",
