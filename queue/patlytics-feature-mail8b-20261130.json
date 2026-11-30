@@ -1,7 +1,7 @@
 {
  "action_key": "41019a301a7f8100ba38fbe9e49d920c:reply:feature-mail8b:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 8b, one-time backfill to features agreed before 29 Nov whose call hasn't happened (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T03:55:37+00:00",
    "attempt": "att-gzspdyumzw",
+   "evidence": null,
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b80bb79d-9fa2-4b63-b401-1196afafb8fc",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T03:55:37+00:00",
-  "attempt": "att-gzspdyumzw",
-  "owner": "sender-abcsession"
- },
  "content": {
   "html": "<p>hi Jyoti,</p><p>one thing to confirm before Sung&#x27;s call with Akshay: the feature is free, and in return we ask for one LinkedIn post from Sung tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building Patlytics. check it out here: &lt;link&gt;&quot;</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 10:51 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Jyoti,<br><br>on the other profiles in your network: yes, happy to look at them. please send one email per founder, with a short pitch and their LinkedIn, and Akshay will decide on each one.</blockquote></div>",
   "subject": "Re: Podcast guest suggestion: Sung Hong, VP of Product at Patlytics, on building products enterprises adopt",
@@ -48,6 +46,13 @@
    "attempt": "att-gzspdyumzw",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T03:58:37+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "b80bb79d-9fa2-4b63-b401-1196afafb8fc",
+   "result": "accepted"
   }
  ],
  "id": "patlytics-feature-mail8b-20261130",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on Zoya's own 27 Nov 10:51Z mail (Sent 1809, the thread's latest; To Jyoti, Cc ad@): To Jyoti, Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1809",
  "to_refs": [
   "people:41019a301a7f81fe9952c916a12d4723"
