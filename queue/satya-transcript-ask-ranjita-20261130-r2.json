@@ -55,6 +55,14 @@
    "owner": "sender-0450",
    "provider_id": null,
    "result": "blocked"
+  },
+  {
+   "at": "2026-11-30T04:51:20+00:00",
+   "attempt": "1",
+   "event": "late_outcome_from_stale_owner",
+   "owner": "sender-0450",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "satya-transcript-ask-ranjita-20261130-r2",
