@@ -1,7 +1,7 @@
 {
  "action_key": "3ed19a301a7f81249675cb216e4325bb:release-mail6:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "FT Release v2 Mail 6 (decision 601), +7 days after the 23 Nov release, guest shared (post found 24 Nov); not sponsored, no patron no on the row",
@@ -55,6 +55,13 @@
    "evidence": "MISROUTED: reply on our own Sent msg 1840 put To=Zoya's own inbox, not Mandar. Cc Pragatti, Vishwanath, Akshay got it. Mandar did NOT receive it. Human reconcile; do not resend blindly.",
    "provider_id": "058ad798-6b99-4b11-8360-2bc2cc87e49d",
    "result": "unknown"
+  },
+  {
+   "at": "2026-11-30T12:55:48+00:00",
+   "by": "zoya-day session_019pwcV4dWrmZnqppmPptFDh on CTO instruction",
+   "event": "reconciled",
+   "evidence": "sent by CTO: patron ask resent 30 Nov 21:55 JST on Akshay's ok as a reply on Mandar's own 23 Nov message (INBOX:1338), Cc Pragatti, Vishwanath, Akshay, msgid c5fedf84-2651-479a-ae5c-c1d313ef4a8e; the 08:52Z attempt was misrouted to Zoya's inbox",
+   "result": "accepted"
   }
  ],
  "id": "mandar-mail6-patron-20261130",
@@ -63,7 +70,7 @@
  "recipient_note": "Reply on Sent:1840 (our Mail 4b, 29 Nov, the release thread's latest): To Mandar; Cc Pragatti and Vishwanath (Stratink), Akshay and the team inbox as on 4b.",
  "rule_version": "rules-gate wake 30 Nov 07:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "unknown",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1840",
  "to_refs": [
   "people:3ed19a301a7f8197b29acd7b0e711a5b"
