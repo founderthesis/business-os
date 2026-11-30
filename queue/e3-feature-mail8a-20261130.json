@@ -1,7 +1,7 @@
 {
  "action_key": "3f019a301a7f819288bad283da0e4e60:reply:feature-mail8a:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 8a, one-time backfill to features agreed before 29 Nov whose call is done (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -53,6 +53,13 @@
    "evidence": "Bad Gateway on draft send; Sent folder shows Sent Mail:1861 to the right recipient at 03:59:53Z, so likely delivered; reconcile, do not resend",
    "provider_id": null,
    "result": "unknown"
+  },
+  {
+   "at": "2026-11-30T04:45:33+00:00",
+   "by": "zoya-wake-13:38",
+   "event": "reconciled",
+   "evidence": "Zoya Sent Mail:1861 at 03:59:53Z, To Vanshika, Cc ad@, Mail 8a text, In-Reply-To on the thread; delivered",
+   "result": "accepted"
   }
  ],
  "id": "e3-feature-mail8a-20261130",
@@ -61,7 +68,7 @@
  "recipient_note": "Reply on Vanshika's 20 Nov 13:19Z mail (INBOX 1289, the thread's latest; To Zoya, Cc ad@): To Vanshika, Cc Akshay. Vanshika's People Email filled this wake from the thread.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "unknown",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1289",
  "to_refs": [
   "people:3f019a301a7f8192907cf72773645fb8"
