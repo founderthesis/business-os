@@ -1,0 +1,50 @@
+{
+ "action_key": "41b19a301a7f81019d86d67675ca59af:transcript-ask:2026-12-02",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md, decision 698): DM Ranjita on the recording day; scheduled ahead (Akshay, 28 Nov)",
+  "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Gaurav Seth @ PierSight (Founder Thesis) recording expected today at 4:00 pm IST. please send me the transcript once done"
+   }
+  ]
+ },
+ "engagement_ref": "41b19a301a7f81019d86d67675ca59af",
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "41b19a301a7f81019d86d67675ca59af",
+   "property": "Status"
+  },
+  {
+   "equals": "2026-12-02",
+   "page": "41b19a301a7f81019d86d67675ca59af",
+   "property": "Next date"
+  }
+ ],
+ "expires": "2026-12-02T10:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T00:46:07+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "gaurav-transcript-ask-ranjita-20261202",
+ "mode": "live",
+ "not_before": "2026-12-02T03:30:00+00:00",
+ "rule_version": "rules-gate wake 30 Nov 09:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
