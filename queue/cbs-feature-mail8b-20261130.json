@@ -1,7 +1,7 @@
 {
  "action_key": "41d19a301a7f81ad88a7d3e4e7fc2882:reply:feature-mail8b:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 8b, one-time backfill to features agreed before 29 Nov whose call hasn't happened (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T03:55:27+00:00",
    "attempt": "att-kxqpqrqrtw",
+   "evidence": null,
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": "4b140291-a14d-44d1-9131-0e42cb9efd58",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T03:55:27+00:00",
-  "attempt": "att-kxqpqrqrtw",
-  "owner": "sender-abcsession"
- },
  "content": {
   "html": "<p>hi Anand,</p><p>one thing to confirm before Sanjay&#x27;s call with Akshay: the feature is free, and in return we ask for one LinkedIn post from Sanjay tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building CBS Technologies. check it out here: &lt;link&gt;&quot;</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 14:50 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Anand!<br><br>great! we write every feature from a 30-minute conversation between Akshay and the founder, not from written answers, so the call comes first. could Sanjay pick a slot here: podm.in/30min? it&#x27;s a one-on-one, so just Sanjay and Akshay on the call. nothing else is needed from your side, and we&#x27;ll share the link once the feature is live.</blockquote></div>",
   "subject": "Re: Industry deep-dive idea: oil purification and transformer protection",
@@ -48,6 +46,13 @@
    "attempt": "att-kxqpqrqrtw",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T03:57:09+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "4b140291-a14d-44d1-9131-0e42cb9efd58",
+   "result": "accepted"
   }
  ],
  "id": "cbs-feature-mail8b-20261130",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on Zoya's own 27 Nov 14:50Z mail (Sent 1815, the thread's latest; To Anand at CBS's marketing mailbox, Cc ad@): To Anand, Cc Akshay. Anand's People Email filled this wake from the thread.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1815",
  "to_refs": [
   "people:41d19a301a7f811281e9c5fe7bef42f1"
