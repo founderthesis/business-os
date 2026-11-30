@@ -1,7 +1,7 @@
 {
  "action_key": "40119a301a7f81e5943def42fd359bcc:transcript-ask:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Transcript ask to Ranjita by DM after every recording (decisions 644, 698; routines/zoya-day.md Duties)",
@@ -12,15 +12,16 @@
    "at": "2026-11-30T04:01:03+00:00",
    "attempt": "att-tzmtdrkbbm",
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-11-30T04:01:17+00:00",
+     "provider_id": "3EB02CAA5AE02E7EFD070D",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-11-30T04:01:03+00:00",
-  "attempt": "att-tzmtdrkbbm",
-  "owner": "sender-abcsession"
- },
  "content": {
   "parts": [
    {
@@ -48,6 +49,13 @@
    "attempt": "att-tzmtdrkbbm",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T04:01:17+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB02CAA5AE02E7EFD070D",
+   "result": "accepted"
   }
  ],
  "id": "prasanna-transcript-ask-ranjita-20261130",
@@ -55,7 +63,7 @@
  "not_before": "2026-11-30T03:30:00+00:00",
  "rule_version": "rules-gate wake 30 Nov 07:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
