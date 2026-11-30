@@ -1,0 +1,47 @@
+{
+ "action_key": "3f019a301a7f8124a04cedded2e6808d:reply:msg-INBOX:1544:r2",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Wording page \"Sponsored commercials (FT)\" (decisions 227, 332), price ask after the FT sponsored offer of 29 Nov",
+  "evidence_ref": "zoya-inbox:INBOX:1544"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Akanksha!</p><p>The fee for Suman&#x27;s sponsored appearance on Founder Thesis is INR 1,00,000 + GST (or USD 1,200 for dollar invoicing).</p><p>The easiest way to think about it is B2B influencer spend. Instead of paying for impressions, Suman gets an hour of attention from the people Vobiz.ai sells to, hires from and raises from.</p><p>a few hints on who that is:</p><ul><li>50k+ director level and above folks follow us on LinkedIn (285k+ followers in all)</li><li>55% of our audio listens are on an iPhone, and 43% of YouTube watch time is on laptops and TVs, so mostly people watching at work</li><li>Guest profiles on founderthesis.com get 300k+ Google search impressions a month</li><li>Every sponsored guest also joins our highly curated community of past guests: 500+ founders and VCs, with a combined net worth of over $10bn</li></ul><p>And it keeps paying back. Recent guests have told us about investor pings, inbound demos and candidates bringing up the episode in interviews.</p><p>More on the feature: <a href=\"https://podm.in/sponsored\">podm.in/sponsored</a></p><p>let me know if Suman is interested and I&#x27;ll share what&#x27;s included and how it happens!</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Akanksha Shukla, Mon, 30 Nov 2026 at 06:34 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Can you share the commercials for the second option? A sponsored video episode.</p><p>Thanks,</p><p>Akanksha Shukla</p></blockquote></div>",
+  "subject": "Re: Exploring a Podcast Opportunity - Vobiz AI",
+  "text": "hey Akanksha!\n\nThe fee for Suman's sponsored appearance on Founder Thesis is INR 1,00,000 + GST (or USD 1,200 for dollar invoicing).\n\nThe easiest way to think about it is B2B influencer spend. Instead of paying for impressions, Suman gets an hour of attention from the people Vobiz.ai sells to, hires from and raises from.\n\na few hints on who that is:\n\n- 50k+ director level and above folks follow us on LinkedIn (285k+ followers in all)\n- 55% of our audio listens are on an iPhone, and 43% of YouTube watch time is on laptops and TVs, so mostly people watching at work\n- Guest profiles on founderthesis.com get 300k+ Google search impressions a month\n- Every sponsored guest also joins our highly curated community of past guests: 500+ founders and VCs, with a combined net worth of over $10bn\n\nAnd it keeps paying back. Recent guests have told us about investor pings, inbound demos and candidates bringing up the episode in interviews.\n\nMore on the feature: podm.in/sponsored\n\nlet me know if Suman is interested and I'll share what's included and how it happens!\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f8124a04cedded2e6808d",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "3f019a301a7f8124a04cedded2e6808d",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T08:40:28+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "vobiz-commercials-20261130-r2",
+ "mode": "live",
+ "not_before": "2026-11-30T08:50:00+00:00",
+ "recipient_note": "Reply on Akanksha's 30 Nov 06:34Z ask (INBOX:1544, To Zoya, Cc ad@): To Akanksha, Cc Akshay.",
+ "rule_version": "rules-gate wake 30 Nov 17:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1544",
+ "to_refs": [
+  "people:3f019a301a7f81488921dce68eb51cc5"
+ ],
+ "voice": "zoya"
+}
