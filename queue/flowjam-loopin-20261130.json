@@ -31,6 +31,12 @@
   {
    "at": "2026-11-30T02:48:07+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-30T02:49:45+00:00",
+   "by": "cse_019pwcV2oP88D29VNmxJqYEK",
+   "event": "cancelled",
+   "reason": "thread_ref was an MCP Emails id; ad@ sends need the Gmail message id (r2)"
   }
  ],
  "id": "flowjam-loopin-20261130",
@@ -39,7 +45,7 @@
  "recipient_note": "Loop-in reply on Rishav's 30 Nov 00:50Z mail (ad@ All Mail 112704, the thread's latest, To ad@ only): To Rishav, Cc Zoya. No link. Keyed loopin by the thread's latest message (provider id 112704).",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "ad@",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:[Gmail]/All Mail:112704",
  "to_refs": [
   "people:42819a301a7f81e6a465c019ab25fd1e"
