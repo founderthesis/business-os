@@ -1,7 +1,9 @@
 {
  "action_key": "41c19a301a7f817498c0d347eb73c1bd:reply:uid-zoya-INBOX-1565",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81c1a104c2805e7d1d5a",
+  "at": "2026-11-30T14:49:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200) of the feature trade yes (decision 706, Mail 8a answered)",
@@ -46,6 +48,11 @@
    "evidence": null,
    "provider_id": "mcpemails:0d8d1d72-f724-424f-a5bf-1c373821355b",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81c1a104c2805e7d1d5a",
+   "at": "2026-11-30T14:49:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "goodspace-post-agreed-ack-20261130",
