@@ -1,7 +1,9 @@
 {
  "action_key": "3ed19a301a7f81b68d05c102ba22adda:release-confirm:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81d8968ac0f224776ece",
+  "at": "2026-11-30T02:39:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 2 (decisions 628, 638): 10 days before Planned release, ask Sarika in Zoya <> Team to confirm that exact date; missed steps compressed, never skipped",
@@ -56,6 +58,11 @@
    "part": 1,
    "provider_id": "3EB09E81E4E4A6A1024C4B",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81d8968ac0f224776ece",
+   "at": "2026-11-30T02:39:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "spyne-release-confirm-sarika-20261130",
