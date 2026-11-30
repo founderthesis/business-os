@@ -1,7 +1,9 @@
 {
  "action_key": "42819a301a7f81149660cc53a8ea31b3:holding:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81f89c26e4c3673aab7f",
+  "at": "2026-11-30T06:49:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply on a row waiting on Akshay's decision (decisions 390, 418, 571); decision 707: the ask is on his list (row Waiting on Akshay)",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "msg:1dc175c7-0868-44e1-ad9b-67af0fec6794",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81f89c26e4c3673aab7f",
+   "at": "2026-11-30T06:49:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "flowjam-holding-20261130",
