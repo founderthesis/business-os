@@ -1,0 +1,48 @@
+{
+ "action_key": "42819a301a7f81149660cc53a8ea31b3:loopin:adid-112704",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Standing loop-in from ad@ (Rules for Zoya section 1 sender table and section 3 step 2; decisions 195, 420, 421: no fixed words, their side wrote last, thanks plus adding Zoya to coordinate)",
+  "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
+  "evidence_ref": "routines/zoya-day.md step 5 (loop-ins from capture); capture 11:41 JST report"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40b19a301a7f8191b28aea35a41a26c4"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Rishav, adding Zoya to coordinate</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026, Rishav Kumar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hey Akshay,<br><br>Still think Adam would be a great fit for Founder Thesis, especially<br>given your focus on disruptive builders and zero-to-one journeys.<br><br>Adam&#x27;s unusual path (bootstrap to exit at 19, then building for YC<br>founders) lines up with the candid founder stories your audience comes<br>for.<br><br>Open to it?<br><br>Rishav<br></blockquote></div>",
+  "subject": "Re: guest idea for founder thesis",
+  "text": "thanks Rishav, adding Zoya to coordinate"
+ },
+ "engagement_ref": "42819a301a7f81149660cc53a8ea31b3",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "42819a301a7f81149660cc53a8ea31b3",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T02:49:47+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "flowjam-loopin-20261130-r2",
+ "mode": "live",
+ "not_before": "2026-11-30T02:48:00+00:00",
+ "recipient_note": "Loop-in reply on Rishav's 30 Nov 00:50Z mail (ad@ All Mail 112704, the thread's latest, To ad@ only): To Rishav, Cc Zoya. No link. Keyed loopin by the thread's latest message (provider id 112704). Gmail message id 1a229ee5675f0778 (MCP Emails ad@ All Mail 112704).",
+ "rule_version": "rules-gate wake 30 Nov 11:38 JST",
+ "sender_identity": "ad@",
+ "status": "queued",
+ "thread_ref": "msg:gmail:1a229ee5675f0778",
+ "to_refs": [
+  "people:42819a301a7f81e6a465c019ab25fd1e"
+ ],
+ "voice": "akshay"
+}
