@@ -1,7 +1,9 @@
 {
  "action_key": "42819a301a7f810d8913effc04746275:reply:msg-INBOX:1553",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f8116a853c6bf78bd2f34",
+  "at": "2026-11-30T10:51:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Commercials asked before the precall (decision 396), booking line held until Akshay decides the pitch",
@@ -46,6 +48,11 @@
    "evidence": null,
    "provider_id": "mcpemails-7a66944e-02e6-4b6b-9985-cf32e04b0253",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f8116a853c6bf78bd2f34",
+   "at": "2026-11-30T10:51:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "kpcirc-commercials-before-precall-20261130",
