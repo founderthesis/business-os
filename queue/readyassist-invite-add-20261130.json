@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81f9a459f1bb181b10b2:reply:uid-zoya-INBOX-1563",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f813f9d95e5f5a126540d",
+  "at": "2026-11-30T12:51:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Attendee adds their side asks for (decision 577): added to event 00nr8qdnsu6tfu1mu0suvkc4kc 10:40Z; one-line confirm",
@@ -46,6 +48,11 @@
    "evidence": "mcp emails message-id local part",
    "provider_id": "766cf3e4-ba44-45fc-b70f-f00c67bfddf0",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f813f9d95e5f5a126540d",
+   "at": "2026-11-30T12:51:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "readyassist-invite-add-20261130",
