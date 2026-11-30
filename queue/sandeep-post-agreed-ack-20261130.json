@@ -1,7 +1,7 @@
 {
  "action_key": "3fa19a301a7f814a83a8f28c4d25a7f1:ack:msg-INBOX:1548",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): no-ask update; no \ud83d\udc4d on this thread in 7 days",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T09:52:33+00:00",
    "attempt": "att-hjntwqwwwj",
+   "evidence": null,
    "owner": "zoya-sender-20261130-0950Z",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails-ef42c14f-bf73-4db1-9f74-6a9ed8a7cfac",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T09:52:33+00:00",
-  "attempt": "att-hjntwqwwwj",
-  "owner": "zoya-sender-20261130-0950Z"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Vishnupriya MP, Mon, 30 Nov 2026 at 08:00 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Sure, Sandeep can share a post linking the article to it.</p></blockquote></div>",
   "subject": "Re: Guest idea: Sandeep Shah on enabling India\u2019s space and defence ecosystem",
@@ -41,6 +39,13 @@
    "attempt": "att-hjntwqwwwj",
    "event": "claimed",
    "owner": "zoya-sender-20261130-0950Z"
+  },
+  {
+   "at": "2026-11-30T09:55:06+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails-ef42c14f-bf73-4db1-9f74-6a9ed8a7cfac",
+   "result": "accepted"
   }
  ],
  "id": "sandeep-post-agreed-ack-20261130",
@@ -49,7 +54,7 @@
  "recipient_note": "To Vishnupriya, Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 17:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1548",
  "to_refs": [
   "people:3fa19a301a7f818b9677d7e8d080adcf"
