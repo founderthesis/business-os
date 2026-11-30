@@ -1,7 +1,9 @@
 {
  "action_key": "41c19a301a7f81b0b153f3dc8acfbd0e:ack:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f8178bb0de22e411b5ccb",
+  "at": "2026-11-30T06:49:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of a no-ask update (decision 404), once per thread per 7 days",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "msg:b8541450-6db7-4f29-97eb-3723caa7b1b9",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f8178bb0de22e411b5ccb",
+   "at": "2026-11-30T06:49:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "hero-ack-20261130",
