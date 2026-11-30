@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T03:55:41+00:00",
    "attempt": "att-szyxfebrrk",
+   "evidence": "Bad Gateway on draft send; Sent folder shows Sent Mail:1861 to the right recipient at 03:59:53Z, so likely delivered; reconcile, do not resend",
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "unknown"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T03:55:41+00:00",
-  "attempt": "att-szyxfebrrk",
-  "owner": "sender-abcsession"
- },
  "content": {
   "html": "<p>hi Vanshika,</p><p>Sanjeev&#x27;s feature on founderthesis.com is nearly ready. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building E3 Electric.AI. check it out here: &lt;link&gt;&quot;</p><p>could you confirm Sanjeev is ready to do that? we&#x27;ll publish as soon as we hear back.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 20 Nov 2026 at 13:19 UTC, Vanshika Srivastava wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Ok, thank you.</blockquote></div>",
   "subject": "Re: Exploring Podcast Opportunity | P. Sanjeev, Founder and CEO of E3 Electric.AI | The Founder Thesis",
@@ -48,6 +46,13 @@
    "attempt": "att-szyxfebrrk",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T04:00:44+00:00",
+   "event": "outcome",
+   "evidence": "Bad Gateway on draft send; Sent folder shows Sent Mail:1861 to the right recipient at 03:59:53Z, so likely delivered; reconcile, do not resend",
+   "provider_id": null,
+   "result": "unknown"
   }
  ],
  "id": "e3-feature-mail8a-20261130",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on Vanshika's 20 Nov 13:19Z mail (INBOX 1289, the thread's latest; To Zoya, Cc ad@): To Vanshika, Cc Akshay. Vanshika's People Email filled this wake from the thread.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "unknown",
  "thread_ref": "msg:INBOX:1289",
  "to_refs": [
   "people:3f019a301a7f8192907cf72773645fb8"
