@@ -1,7 +1,7 @@
 {
  "action_key": "40519a301a7f81ddbd36dfd1a539ee1c:reply:feature-mail8b:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 8b, one-time backfill to features agreed before 29 Nov whose call hasn't happened (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov); recipient per CTO 30 Nov: use Millie's People address",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T03:55:42+00:00",
    "attempt": "att-hwhukknrmm",
+   "evidence": null,
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": "8c9a882a-8266-452f-8f79-c6879ed13caa",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T03:55:42+00:00",
-  "attempt": "att-hwhukknrmm",
-  "owner": "sender-abcsession"
- },
  "content": {
   "html": "<p>hi Millie,</p><p>one thing to confirm before Jenny&#x27;s call with Akshay: the feature is free, and in return we ask for one LinkedIn post from Jenny tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building her exit planning practice. check it out here: &lt;link&gt;&quot;</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 10:46 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Millie,<br><br>great! we write every feature from a 30-minute conversation between Akshay and the founder, not from written answers, so the call comes first. could Jenny pick a slot here: podm.in/30min?<br><br>it&#x27;s a one-on-one, so just Jenny and Akshay on the call.</blockquote></div>",
   "subject": "Re: PODCAST GUEST PITCH: Why founders leave exit planning too late",
@@ -48,6 +46,13 @@
    "attempt": "att-hwhukknrmm",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T04:00:29+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "8c9a882a-8266-452f-8f79-c6879ed13caa",
+   "result": "accepted"
   }
  ],
  "id": "exitplanning-feature-mail8b-20261130",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on Zoya's own 27 Nov 10:46Z mail (Sent 1803, the thread's latest; To Millie, Cc ad@): To Millie (People address, per the CTO 30 Nov), Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1803",
  "to_refs": [
   "people:3f019a301a7f8150a674cdb5f981ee5c"
