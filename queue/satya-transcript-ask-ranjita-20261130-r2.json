@@ -11,16 +11,14 @@
   {
    "at": "2026-11-30T04:51:06+00:00",
    "attempt": "att-brrmmdykfg",
+   "evidence": "superseded by newer message: Ranjita wrote 04:48Z (Prasanna Arya part 2 transcript) after record composed 04:45Z; wake chat to recompose",
    "owner": "sender-0450",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-11-30T04:51:06+00:00",
-  "attempt": "att-brrmmdykfg",
-  "owner": "sender-0450"
- },
  "content": {
   "parts": [
    {
@@ -63,6 +61,13 @@
    "owner": "sender-0450",
    "provider_id": null,
    "result": "blocked"
+  },
+  {
+   "at": "2026-11-30T04:51:25+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita wrote 04:48Z (Prasanna Arya part 2 transcript) after record composed 04:45Z; wake chat to recompose",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "satya-transcript-ask-ranjita-20261130-r2",
@@ -71,7 +76,7 @@
  "not_before": "2026-11-30T04:50:00+00:00",
  "rule_version": "rules-gate wake 29 Nov 12:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
