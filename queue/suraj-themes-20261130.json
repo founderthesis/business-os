@@ -1,7 +1,9 @@
 {
  "action_key": "3f119a301a7f816fa863ed28c9273c9f:reply:uid-zoya-INBOX-1559-themes",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81ab9b8ed326db193730",
+  "at": "2026-11-30T14:49:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Themes on request (decision 453): prep note link landed (42819a301a7f8194a8cfd5fbbdd28583), broad themes only, never a question list; open step 'Zoya: send Vibhuti the broad themes once the prep note is in'",
@@ -47,6 +49,11 @@
    "evidence": null,
    "provider_id": "mcpemails:477ff86e-44b0-4442-96b2-497401ab851a",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81ab9b8ed326db193730",
+   "at": "2026-11-30T14:49:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-themes-20261130",
