@@ -1,7 +1,7 @@
 {
  "action_key": "41c19a301a7f81b0b153f3dc8acfbd0e:reply:feature-mail8b:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 8b, one-time backfill to features agreed before 29 Nov whose call hasn't happened (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T03:55:31+00:00",
    "attempt": "att-ebcsvsrkhs",
+   "evidence": null,
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": "f553be7b-d9f0-4230-874e-66dea00cd8be",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T03:55:31+00:00",
-  "attempt": "att-ebcsvsrkhs",
-  "owner": "sender-abcsession"
- },
  "content": {
   "html": "<p>hi Himanshu,</p><p>one thing to confirm before Mr. Munjal&#x27;s call with Akshay: the feature is free, and in return we ask for one LinkedIn post from Mr. Munjal tagging Akshay with the link, something like:</p><p>\"had an interesting chat with Akshay Datt on the journey of building Hero Education. check it out here: &lt;link&gt;\"</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 04:54 UTC, Himanshu Gonsola wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Alright, Zoya. Allow us time till this week. We will close the slot asap.</blockquote></div>",
   "subject": "Re: Exploring podcast for Akshay Munjal, Founder, Hero Education and Pro-Chancellor, BML Munjal University (BMU).",
@@ -48,6 +46,13 @@
    "attempt": "att-ebcsvsrkhs",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T03:57:15+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "f553be7b-d9f0-4230-874e-66dea00cd8be",
+   "result": "accepted"
   }
  ],
  "id": "hero-feature-mail8b-20261130",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on Himanshu's 25 Nov 04:54Z mail (INBOX 1422, the thread's latest; To Zoya, Cc ad@): To Himanshu, Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1422",
  "to_refs": [
   "people:3ed19a301a7f8105a3f8f6203a0f9b76"
