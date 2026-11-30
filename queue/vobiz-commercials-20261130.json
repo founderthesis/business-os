@@ -61,16 +61,22 @@
    "evidence": "wording: LinkedIn followers line says 280k+, approved template Sponsored commercials (FT) says 285k+; wake chat recomposes. (an earlier outcome call used a wrong attempt id and was logged as stale)",
    "provider_id": null,
    "result": "blocked"
+  },
+  {
+   "at": "2026-11-30T08:40:34+00:00",
+   "by": "zoya-day 17:38 wake",
+   "event": "reconciled",
+   "evidence": "blocked by sender for the 280k+ line; recomposed as vobiz-commercials-20261130-r2 with 285k+",
+   "result": "blocked"
   }
  ],
  "id": "vobiz-commercials-20261130",
  "mode": "live",
- "needs_reconcile": true,
  "not_before": "2026-11-30T06:50:00+00:00",
  "recipient_note": "Reply on Akanksha's 30 Nov 06:34Z ask (INBOX:1544, To Zoya, Cc ad@): To Akanksha, Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 15:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "blocked",
+ "status": "queued",
  "thread_ref": "msg:INBOX:1544",
  "to_refs": [
   "people:3f019a301a7f81488921dce68eb51cc5"
