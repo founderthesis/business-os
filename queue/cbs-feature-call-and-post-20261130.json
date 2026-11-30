@@ -1,7 +1,9 @@
 {
  "action_key": "41d19a301a7f81ad88a7d3e4e7fc2882:reply:feature-mail1-adapted:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f816c8f2bfe0700d7afd3",
+  "at": "2026-11-30T06:49:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature trade Mail 1 adapted (decision 706, wording page 'Free feature: the LinkedIn post trade'): feature call via podm.in/30min, founder only (decision 636); post consent is the gate",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "msg:464cc3d7-714d-499b-a61c-318bfc0f970b",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f816c8f2bfe0700d7afd3",
+   "at": "2026-11-30T06:49:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "cbs-feature-call-and-post-20261130",
