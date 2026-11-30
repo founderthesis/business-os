@@ -1,7 +1,7 @@
 {
  "action_key": "40219a301a7f81cf9331c31d14f879c0:reply:msg-INBOX:1552",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Answer from the wording page facts (decision 585): free written feature (decision 636) and sponsored offer already on the row",
@@ -11,8 +11,11 @@
   {
    "at": "2026-11-30T09:52:31+00:00",
    "attempt": "att-bbekjjfxbu",
+   "evidence": null,
    "owner": "zoya-sender-20261130-0950Z",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails-7cd5f19d-32dd-4115-b91c-e27544d1ddc8",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -20,11 +23,6 @@
   "people:40219a301a7f81bca91fc1579973a85b"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T09:52:31+00:00",
-  "attempt": "att-bbekjjfxbu",
-  "owner": "zoya-sender-20261130-0950Z"
- },
  "content": {
   "html": "<p>hi Melissa,</p><p>yes, founderthesis.com is active. we publish new written features there regularly, and the newest ones are on the home page: founderthesis.com</p><p>the written feature is free, built from a 30-minute call between Akshay and Pritika. a video episode with Akshay is open to Pritika as a sponsored appearance on the pod.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Melissa Vaz, Mon, 30 Nov 2026 at 08:42 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>We are looking at editorial podcast opportunities for Mohh currently. With regard to the website, the last few articles seem to be from 2023 - 2025. Is the website active? Would you be able to share recent links for our reference please?</p><p>Thanks &amp; Regards,</p><p>Melissa</p></blockquote></div>",
   "subject": "Re: Podcast Guest Opportunity | Pritika Singh, Founder, MOHH",
@@ -42,6 +40,13 @@
    "attempt": "att-bbekjjfxbu",
    "event": "claimed",
    "owner": "zoya-sender-20261130-0950Z"
+  },
+  {
+   "at": "2026-11-30T09:54:37+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails-7cd5f19d-32dd-4115-b91c-e27544d1ddc8",
+   "result": "accepted"
   }
  ],
  "id": "mohh-site-active-20261130",
@@ -50,7 +55,7 @@
  "recipient_note": "To Melissa, Cc Akshay and Shweta (both on her mail).",
  "rule_version": "rules-gate wake 30 Nov 17:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1552",
  "to_refs": [
   "people:40019a301a7f81728548e3b07a2d5e86"
