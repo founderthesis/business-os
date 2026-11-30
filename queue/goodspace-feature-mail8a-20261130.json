@@ -1,7 +1,9 @@
 {
  "action_key": "41c19a301a7f817498c0d347eb73c1bd:reply:feature-mail8a:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81979504df1a4074e978",
+  "at": "2026-11-30T04:43:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature trade Mail 8a, one-time backfill to features agreed before 29 Nov whose call is done (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "81b72d2c-b08b-4dcf-8e32-0594e7dfb6c3",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81979504df1a4074e978",
+   "at": "2026-11-30T04:43:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "goodspace-feature-mail8a-20261130",
