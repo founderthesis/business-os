@@ -1,7 +1,7 @@
 {
  "action_key": "3f019a301a7f81d99ed6d962255e41f3:reply:msg-INBOX:1550",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "A different guest is proposed (decision 372): fixed reply only; ask on Akshay's list",
@@ -11,8 +11,11 @@
   {
    "at": "2026-11-30T09:52:28+00:00",
    "attempt": "att-tmnmtnxcng",
+   "evidence": null,
    "owner": "zoya-sender-20261130-0950Z",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails-18d7320c-d4a1-43dd-8575-30c284ba054b",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -21,11 +24,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T09:52:28+00:00",
-  "attempt": "att-tmnmtnxcng",
-  "owner": "zoya-sender-20261130-0950Z"
- },
  "content": {
   "html": "<p>thanks Aashi, noted. will come back to you shortly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Aashi Keshari, Mon, 30 Nov 2026 at 08:15 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Firstly, apologies that we haven&#x27;t been able to take the Medusa podcast forward despite your continued follow-ups and patience. Avneet has been occupied with other commitments, and unfortunately, we haven&#x27;t been able to get a confirmed slot from the team.</p><p>Meanwhile, we wanted to check if we could explore another client, MiniMines Cleantech Solutions, for Founder Thesis.</p><p>The founders would be available as early as next week for a preliminary call. Would you be open to exploring this opportunity?</p></blockquote></div>",
   "subject": "Re: Re: Medusa Beverages Profile | Podcast Feature Opportunity",
@@ -43,6 +41,13 @@
    "attempt": "att-tmnmtnxcng",
    "event": "claimed",
    "owner": "zoya-sender-20261130-0950Z"
+  },
+  {
+   "at": "2026-11-30T09:54:11+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails-18d7320c-d4a1-43dd-8575-30c284ba054b",
+   "result": "accepted"
   }
  ],
  "id": "minimines-proposed-guest-20261130",
@@ -51,7 +56,7 @@
  "recipient_note": "To Aashi, Cc Dakshita, the One Source Medusa inbox and Akshay (all on her mail).",
  "rule_version": "rules-gate wake 30 Nov 17:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1550",
  "to_refs": [
   "people:3ed19a301a7f8119aeedd26bf6a40e7d"
