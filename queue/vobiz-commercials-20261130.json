@@ -85,10 +85,19 @@
    "attempt": "att-dtjytbazmx",
    "event": "claimed",
    "owner": "zoya-sender-20261130-0950Z"
+  },
+  {
+   "at": "2026-11-30T09:52:10+00:00",
+   "attempt": "None",
+   "event": "late_outcome_from_stale_owner",
+   "owner": "zoya-sender-20261130-0950Z",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "vobiz-commercials-20261130",
  "mode": "live",
+ "needs_reconcile": true,
  "not_before": "2026-11-30T06:50:00+00:00",
  "recipient_note": "Reply on Akanksha's 30 Nov 06:34Z ask (INBOX:1544, To Zoya, Cc ad@): To Akanksha, Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 15:38 JST",
