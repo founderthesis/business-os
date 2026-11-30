@@ -1,7 +1,9 @@
 {
  "action_key": "42819a301a7f81149660cc53a8ea31b3:loopin:adid-112704",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81bc8e71ebfa7278f004",
+  "at": "2026-11-30T04:43:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (Rules for Zoya section 1 sender table and section 3 step 2; decisions 195, 420, 421: no fixed words, their side wrote last, thanks plus adding Zoya to coordinate)",
@@ -54,6 +56,11 @@
    "evidence": "gmail reply sent from ad@, thread 1a229ee5675f0778",
    "provider_id": "1a22a5d2185d04e9",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81bc8e71ebfa7278f004",
+   "at": "2026-11-30T04:43:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "flowjam-loopin-20261130-r2",
