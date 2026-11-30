@@ -1,7 +1,9 @@
 {
  "action_key": "3f119a301a7f816fa863ed28c9273c9f:reply:uid-zoya-INBOX-1559",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f8156a523fc0e8013f397",
+  "at": "2026-11-30T12:51:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Themes on request (decision 453): no prep note yet, one holding line 'will share the themes shortly'; booking acknowledged (decision 200)",
@@ -47,6 +49,11 @@
    "evidence": "mcp emails message-id local part",
    "provider_id": "0fd2a618-0f3d-4a26-80b5-5b6d732d12dc",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f8156a523fc0e8013f397",
+   "at": "2026-11-30T12:51:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-themes-hold-20261130",
