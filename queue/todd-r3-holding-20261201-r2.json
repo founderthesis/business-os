@@ -1,7 +1,9 @@
 {
  "action_key": "3f119a301a7f81f0b3e9f9d4ed8a2cf6:waiting-host:INBOX-1579:holding",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f814d9a3cec6f64ce8349",
+  "at": "2026-11-30T22:56:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply when someone chases a row waiting on Akshay (decisions 390, 418, 571; decision 707: the ask is on Akshay's list, set by inbox actions 1 Dec: 'Akshay: ask Sri for December slots on his board?')",
@@ -53,6 +55,11 @@
    "evidence": "MCP Emails msgid, domain dropped",
    "provider_id": "c23bff87-c3fb-4741-a887-7120c1b30b3c",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f814d9a3cec6f64ce8349",
+   "at": "2026-11-30T22:56:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "todd-r3-holding-20261201-r2",
