@@ -1,7 +1,7 @@
 {
  "action_key": "3f219a301a7f815e8d20d3583af31ee2:reply:feature-mail8a:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 8a, one-time backfill to features agreed before 29 Nov whose call is done (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov); CTO 30 Nov: Parked is the sponsored track only, the feature is live",
@@ -11,8 +11,11 @@
   {
    "at": "2026-11-30T03:55:49+00:00",
    "attempt": "att-khbvbefyzk",
+   "evidence": null,
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": "34be5b14-b488-4178-af9f-75bad2d2a956",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -20,11 +23,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T03:55:49+00:00",
-  "attempt": "att-khbvbefyzk",
-  "owner": "sender-abcsession"
- },
  "content": {
   "html": "<p>hi Hasti,</p><p>Vivek&#x27;s feature on founderthesis.com is nearly ready. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building HOSMAC. check it out here: &lt;link&gt;&quot;</p><p>could you confirm Vivek is ready to do that? we&#x27;ll publish as soon as we hear back.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 23 Nov 2026 at 05:06 UTC, Hasti Bhanushali wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Awesome, thank you so much!</blockquote></div>",
   "subject": "Re: Re: Podcast Guest Opportunity | Dr. Vivek Desai, Founder & Managing Director, HOSMAC",
@@ -49,6 +47,13 @@
    "attempt": "att-khbvbefyzk",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T04:00:36+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "34be5b14-b488-4178-af9f-75bad2d2a956",
+   "result": "accepted"
   }
  ],
  "id": "hosmac-feature-mail8a-20261130",
@@ -57,7 +62,7 @@
  "recipient_note": "Reply on Hasti's 23 Nov 05:06Z mail (INBOX 1322, the thread's latest; To Zoya, Cc Vivek and ad@): To Hasti, Cc Vivek and Akshay. Vivek's People Email filled from the thread this wake.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1322",
  "to_refs": [
   "people:3f219a301a7f81b98b60ff67e6805566"
