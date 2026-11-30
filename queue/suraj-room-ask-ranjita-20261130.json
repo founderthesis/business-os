@@ -1,0 +1,41 @@
+{
+ "action_key": "3f119a301a7f816fa863ed28c9273c9f:team:room-ask:2026-11-30T00:00:00+09:00",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "ROOM ASK (decision 558; Rules for Zoya section 5, Zencastr rooms are Ranjita's): row reached Booked with no room link",
+  "evidence_ref": "notion:3f119a301a7f816fa863ed28c9273c9f"
+ },
+ "attempts": [],
+ "cc_refs": null,
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, a Zencastr room please for Suraj Dodeja (Vashi Integrated Solutions), Founder Thesis recording Fri 11 Dec, 10:00 IST. send me the link once it's ready"
+   }
+  ]
+ },
+ "engagement_ref": "3f119a301a7f816fa863ed28c9273c9f",
+ "expires": "2026-11-30T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T10:52:54+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "suraj-room-ask-ranjita-20261130",
+ "mode": "live",
+ "not_before": "2026-11-30T10:53:00+00:00",
+ "recipient_note": "Ranjita's own WhatsApp chat (team).",
+ "rule_version": "rules-gate wake 30 Nov 19:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
