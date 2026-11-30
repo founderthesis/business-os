@@ -7,8 +7,20 @@
   "authority": "Release step 2 (decisions 628, 638): 10 days before Planned release, ask Sarika in Zoya <> Team to confirm that exact date; missed steps compressed, never skipped",
   "evidence_ref": "routines/zoya-day.md Release step 2"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-30T00:51:50+00:00",
+   "attempt": "att-cwjehwjbsz",
+   "owner": "sender-019pwc",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-11-30T00:51:50+00:00",
+  "attempt": "att-cwjehwjbsz",
+  "owner": "sender-019pwc"
+ },
  "content": {
   "parts": [
    {
@@ -30,6 +42,12 @@
   {
    "at": "2026-11-30T00:45:01+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-30T00:51:50+00:00",
+   "attempt": "att-cwjehwjbsz",
+   "event": "claimed",
+   "owner": "sender-019pwc"
   }
  ],
  "id": "spyne-release-confirm-sarika-20261130",
@@ -37,7 +55,7 @@
  "not_before": "2026-11-30T00:45:00+00:00",
  "rule_version": "rules-gate wake 30 Nov 09:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
