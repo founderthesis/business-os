@@ -1,7 +1,9 @@
 {
  "action_key": "42519a301a7f8169a96ed29be960facc:reply:msg-INBOX-1526",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f8195943de14be957e28d",
+  "at": "2026-11-30T02:39:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature trade Mail 2, the day the feature call is booked (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov); Pratham agreed 29 Nov 12:03Z ('Sure sounds good!') and booked Tue 1 Dec 17:30 JST",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "6e63f121-de6d-455b-aa31-b8d4fa70cb53",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f8195943de14be957e28d",
+   "at": "2026-11-30T02:39:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "thelo-feature-mail2-20261130",
