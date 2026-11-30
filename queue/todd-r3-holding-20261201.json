@@ -1,0 +1,47 @@
+{
+ "action_key": "3f119a301a7f81f0b3e9f9d4ed8a2cf6:waiting-host:INBOX-1579",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Client show mails C6 'Waiting on the host' (un#, decision 446: Sri picks slots; Akshay already said book, Status Booking), no date promised (decision 418)",
+  "evidence_ref": "zoya-inbox:INBOX:1579"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Lauren,</p><p>thanks for picking this up, and good to hear EPIC is live.</p><p>we've shared Todd's details with Sri and are waiting on his availability for December. will come back to you with slots.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 17:15 UTC, Lauren Bukoskey wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya and Akshay,<br><br>Picking up our thread on Todd&#x27;s episode. Timing has gotten better: Corda&#x27;s first product, EPIC, went live on Solana on Nov 16. That gives Todd a live product to walk through, including how it works under the hood, which suits Unhashed&#x27;s technical depth. Your Nikhil Chandhok episode on the internet becoming a capital market is the bigger picture he&#x27;d build on.<br><br>Could we lock in a date in December?<br><br>Lauren</blockquote></div>",
+  "subject": "Re: Podcast Guest: Todd McDonald, Co-Founder of R3 Corda",
+  "text": "hi Lauren,\n\nthanks for picking this up, and good to hear EPIC is live.\n\nwe've shared Todd's details with Sri and are waiting on his availability for December. will come back to you with slots.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f119a301a7f81f0b3e9f9d4ed8a2cf6",
+ "expect": [
+  {
+   "equals": "Booking",
+   "page": "3f119a301a7f81f0b3e9f9d4ed8a2cf6",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-01T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T22:44:15+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "todd-r3-holding-20261201",
+ "mode": "live",
+ "not_before": "2026-11-30T22:50:00+00:00",
+ "recipient_note": "Lauren To Zoya, Cc ad@ and Mamatha: To Lauren, Cc Akshay; Mamatha left off (long break, RECIPIENTS 1). Show check: un# words only (Sri), nothing from other shows.",
+ "rule_version": "rules-gate wake 1 Dec 07:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1579",
+ "to_refs": [
+  "people:40019a301a7f8168a6a1c8a8233baf5d"
+ ],
+ "voice": "zoya"
+}
