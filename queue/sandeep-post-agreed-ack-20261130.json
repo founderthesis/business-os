@@ -1,7 +1,9 @@
 {
  "action_key": "3fa19a301a7f814a83a8f28c4d25a7f1:ack:msg-INBOX:1548",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f8150ad23c5bb26b0d7cd",
+  "at": "2026-11-30T10:51:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): no-ask update; no \ud83d\udc4d on this thread in 7 days",
@@ -46,6 +48,11 @@
    "evidence": null,
    "provider_id": "mcpemails-ef42c14f-bf73-4db1-9f74-6a9ed8a7cfac",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f8150ad23c5bb26b0d7cd",
+   "at": "2026-11-30T10:51:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "sandeep-post-agreed-ack-20261130",
