@@ -65,6 +65,10 @@ Name the font style in the prompt so ChatGPT gets close.
 
 Then add, on its own line after the prompt, for the user:
 
+> *Upload the 1260 x 900 file itself, never a 420 x 300 export: four of the last six
+articles were uploaded at 420 x 300 and Substack stretched them to 1200 x 675 for
+social previews and the schema image. The publish skill checks the width before upload.*
+
 > *Attach the founder's photo before sending. Substack's thumbnail slot is **420 × 300**
 > (7:5) — generate at **1260 × 900** (same ratio, 3× for retina) and let Substack
 > downscale, so it stays sharp. It's text-heavy, so if ChatGPT misspells any word,

@@ -132,6 +132,11 @@ by publication and date. Tracxn figures (funding, revenue, valuation, headcount)
 may be used, each cited as "Source: Tracxn" (decision 532). If a number has no
 source, **leave it out — never invent a figure.**
 
+**Gaps must be stated, not skipped.** For each of revenue, funding and valuation, the
+article either gives a sourced figure or says in one plain sentence that it is
+undisclosed (or that the company is bootstrapped). A missing answer is a gap in what
+searchers and AI answers can quote. Do not write a number that has no source.
+
 **On background:** include the verified background people actually search for —
 IIT/IIM or other alma mater, ex-employer, a previous startup. If a specific
 detail (which college, exact net worth) can't be verified, simply leave it out
@@ -176,8 +181,19 @@ Propose:
     pivot, the comeback, the famous name), not on a small figure. (Inside the body,
     all real numbers are fine — this rule is only for headline-level copy.)
 - **Subtitle** — one sentence under 155 characters containing the company, a hard
-  number, and the outcome. This *is* the Google snippet; Substack has no separate
-  meta-description field.
+  number, and the outcome. It is the fallback Google snippet.
+- **SEO title**: 60 characters or fewer, founder full name and company first, the
+  hook second. Substack lets the SEO title differ from the page headline, so the
+  headline can stay curiosity-led while the SEO title carries the search words. The
+  founder and company must be in the SEO title even when they are not in the headline.
+- **SEO description**: 150 to 160 characters: founder, company, one hard number, the
+  outcome. Substack has a separate SEO description field in post settings (it
+  defaults to the subtitle); write it, do not leave the default.
+- **Slug**: the full founder-company phrase in lowercase, for example
+  `vivek-sinha-emversity`. No possessives fused into a word (`kawatras`), no dates, no
+  filler, and it must not end mid-phrase on a word like `the`, `that` or `became`.
+  The slug is set once, before first publish, and never edited afterwards, so get it
+  right here.
 - **Outline** — the H2 sections as **plain editorial headings that name the
   entities** ("From EduGorilla to InfoBay.AI", "The founder who lost to Byju's").
   No search-phrase or question headings, unless the question is how a reader would
@@ -222,7 +238,7 @@ the site's worst performers. Structure:
 6. **2–5 pull quotes** from the guest, from the transcript, as block quotes,
    spread across the piece. Edit for grammar and filler only; never change the
    meaning or join two separate statements.
-7. **3+ internal links** to related Founder Thesis articles. Query the **Notion
+7. **3+ internal links (hard gate; fewer than 3 means the article is not finished)** to related Founder Thesis articles. Query the **Notion
    Episodes database** for rows whose "Substack" field holds a founderthesis.com
    URL, in the same sector or with a similar story, and pick the closest three.
    **Weave each link into a sentence** ("the same trick Decentro pulled in API
@@ -235,7 +251,15 @@ the site's worst performers. Structure:
    their LinkedIn and the company site. Published content can link to any source
    with no approval needed (decision 529).
 10. **A Sources section** at the end: the episode, plus every outside source by
-   publication, title and date, each linked to its URL.
+   publication, title and date, each linked to its URL. Never cite an internal or
+   unpublished document (a "research dossier", a call transcript the reader cannot
+   open); the interview itself is cited as the episode. Dated figures carry "as of".
+11. **Reverse links.** Name the 2 older related articles that should link to this one,
+   and write the exact sentence in each where the link belongs. Older articles with
+   traffic are what pass authority to the new one. Deliver these in the settings block.
+12. **Image text.** Every image gets alt text and every infographic a one-line caption.
+   State the numbers a chart shows in the body text as well, because crawlers and AI
+   answers read text, not pictures.
 
 ### Step 4 — SEO / AEO optimisation pass
 
@@ -301,6 +325,12 @@ all-caps white headline, subtitle, `founderthesis.com`, guest cut-out on the rig
 with the slots filled. The user runs it in ChatGPT with the founder's photo
 attached. Never spec a white/light background.
 
+**Run the lint script.** Save the article as Markdown with the settings block at the
+top (format under "Output format") and run `python3 scripts/lint_article.py <file>`.
+Fix every FAIL and read every WARN. The script checks what instructions alone have
+missed in practice: keyword placement, link counts, SEO field lengths, tags, alt text
+and the banned-word list. Nothing is ready until it prints no FAIL.
+
 Then run the final checklist below against the draft and fix anything still
 missing. Every box must be ticked before you hand over.
 
@@ -312,6 +342,11 @@ missing. Every box must be ticked before you hand over.
 - [ ] $10M rule respected — no sub-$10M / sub-₹80cr figure headlines a title or thumbnail line
 - [ ] SEO/AEO pass done — every Step-1 search intent has an answer sentence; a clean quotable answer sentence sits up top; gaps rewritten, not just noted
 - [ ] Subtitle < 155 chars: company + number + outcome
+- [ ] SEO title <= 60 chars with founder and company; SEO description 150 to 160 chars; slug is the full founder-company phrase
+- [ ] Revenue, funding and valuation each have a sourced figure or an explicit "undisclosed" sentence
+- [ ] Alt text on every image, a caption on every infographic
+- [ ] 2 reverse links named, each with its exact sentence
+- [ ] `scripts/lint_article.py` prints no FAIL
 - [ ] Answer-first fact sentence woven into the opening (founder, company, headline number)
 - [ ] Primary keyword (founder full name + company) in the title, first sentence, subtitle, and an H2
 - [ ] 1,200–1,800 words (up to ~2,500 only for a famous, high-competition name); no padding
@@ -321,10 +356,10 @@ missing. Every box must be ticked before you hand over.
 - [ ] A hard number in the first 200 words
 - [ ] Full name + company + role stated and repeated
 - [ ] 2–5 guest pull quotes, edited for grammar only
-- [ ] 3+ internal FT links from the Episodes database, woven into sentences
+- [ ] 3+ internal FT links from the Episodes database, woven into sentences (hard gate)
 - [ ] YouTube and Spotify embeds plus the Apple Podcasts · Amazon Music line near the top; facts also in text
 - [ ] Guest and company linked on first mention
-- [ ] Sources section: the episode plus every outside source by publication and date
+- [ ] Sources section: the episode plus every outside source by publication and date, all linked; no internal documents cited
 - [ ] 1–3 tags from the fixed taxonomy
 - [ ] Infographic(s) generated only where the data warrants (0–2); none forced; every charted number verified
 - [ ] Every number traceable to the transcript, the dossier or a cited public source; paid-database figures only when the guest's side has made them public — nothing invented
@@ -332,12 +367,31 @@ missing. Every box must be ticked before you hand over.
 ## Output format
 
 Write it into the **Substack article** tab of the episode's copy doc, in this
-order: **Pick a title** (the five options, two starred), the **subtitle**, the
+order: the **Publish settings** block, **Pick a title** (the five options, two starred), the **subtitle**, the
 **article** (embeds as bare URL lines, pull quotes, the timeline image in place,
 the Sources list), then **Reviewer notes** containing:
 
 - **5 title options** (the recommended one plus 4 alternates, with the 2 you'd
   A/B test flagged)
+- the **Publish settings** block is repeated at the top of the saved Markdown file
+  in exactly this form, because `ft-substack-publish` and the lint script both read it:
+
+  ```
+  FOUNDER: Vivek Sinha
+  COMPANY: Emversity
+  TYPE: episode            (episode | feature | newsjack)
+  SLUG: vivek-sinha-emversity
+  SEO_TITLE: Vivek Sinha, Emversity: why Kota beat a billion dollars
+  SEO_DESCRIPTION: 150 to 160 characters ...
+  TAGS: Edtech
+  ALT_TEXT_1: description of infographic 1
+  CAPTION_1: one-line caption
+  REVERSE_LINKS:
+  - older-article-slug | the exact sentence where the link to this article goes
+  - another-older-slug | the exact sentence
+  ---
+  (article body follows)
+  ```
 - **5 thumbnail copy lines** to choose from — short, punchy, each landing the hook
   (same $10M rule — a number only appears if it's ≥ $10M / ~₹80cr+)
 - **A ready-to-paste ChatGPT thumbnail prompt** — the **dark red FT design**
@@ -355,6 +409,13 @@ the Sources list), then **Reviewer notes** containing:
 
 Do not publish — the person picks the title and thumbnail line and publishes
 themselves.
+
+## Lessons
+
+- 27 Nov 2026, audit of the last six live articles: tags missing on five, alt text
+  missing everywhere, slugs cut off mid-phrase, two titles without the founder name,
+  no reverse links, meta description left as the subtitle. The settings block and the
+  lint script exist to stop these.
 
 ## Reference files
 
