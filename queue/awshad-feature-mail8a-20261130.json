@@ -1,7 +1,7 @@
 {
  "action_key": "41a19a301a7f81608140e7ec3ee900af:reply:feature-mail8a:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 8a, one-time backfill to features agreed before 29 Nov whose call is done (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T03:55:39+00:00",
    "attempt": "att-yufuybhdkm",
+   "evidence": null,
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": "f2f08474-6d6e-4195-b0d5-09675a086b4a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T03:55:39+00:00",
-  "attempt": "att-yufuybhdkm",
-  "owner": "sender-abcsession"
- },
  "content": {
   "html": "<p>hi Ananya,</p><p>Richa&#x27;s feature on founderthesis.com is nearly ready. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building Awshad. check it out here: &lt;link&gt;&quot;</p><p>could you confirm Richa is ready to do that? we&#x27;ll publish as soon as we hear back.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 24 Nov 2026 at 06:44 UTC, Ananya Anand wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Noted, Zoya. We look forward to it</blockquote></div>",
   "subject": "Re: Exploring Podcast Opportunity | Richa Jaggi \u2013 From Personal Loss to Building a Business in India's Medical Cannabis Industry",
@@ -48,6 +46,13 @@
    "attempt": "att-yufuybhdkm",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T03:58:39+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "f2f08474-6d6e-4195-b0d5-09675a086b4a",
+   "result": "accepted"
   }
  ],
  "id": "awshad-feature-mail8a-20261130",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on Ananya's 24 Nov 06:44Z mail (INBOX 1365, the thread's latest; To Zoya, Cc ad@): To Ananya, Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1365",
  "to_refs": [
   "people:3f019a301a7f81b7ba32fbc52296c6f4"
