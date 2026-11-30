@@ -1,7 +1,7 @@
 {
  "action_key": "3f019a301a7f819288bad283da0e4e60:ack:2026-11-30",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement of a no-ask update (decision 404), once per thread per 7 days",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T05:51:15+00:00",
    "attempt": "att-dasffazgcb",
+   "evidence": null,
    "owner": "zoya-sender-session_019pwcV1T7",
-   "parts": {}
+   "parts": {},
+   "provider_id": "msg:746aeb4b-30e7-4dc6-9b3c-aaeb1343a551",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T05:51:15+00:00",
-  "attempt": "att-dasffazgcb",
-  "owner": "zoya-sender-session_019pwcV1T7"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Vanshika Srivastava, Mon, 30 Nov 2026 at 04:26 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Sure allow us some time.</p></blockquote></div>",
   "subject": "Re: Exploring Podcast Opportunity | P. Sanjeev, Founder and CEO of E3 Electric.AI | The Founder Thesis",
@@ -41,6 +39,13 @@
    "attempt": "att-dasffazgcb",
    "event": "claimed",
    "owner": "zoya-sender-session_019pwcV1T7"
+  },
+  {
+   "at": "2026-11-30T05:54:03+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "msg:746aeb4b-30e7-4dc6-9b3c-aaeb1343a551",
+   "result": "accepted"
   }
  ],
  "id": "e3-ack-20261130",
@@ -49,7 +54,7 @@
  "recipient_note": "Reply on Vanshika's 30 Nov 04:26Z reply to Mail 8a: To Vanshika, Cc ad@ (as on her message). No signature.",
  "rule_version": "rules-gate wake 30 Nov 13:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1535",
  "to_refs": [
   "people:3f019a301a7f8192907cf72773645fb8"
