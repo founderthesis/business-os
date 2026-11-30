@@ -11,16 +11,14 @@
   {
    "at": "2026-11-30T04:01:05+00:00",
    "attempt": "att-wasjssbmht",
+   "evidence": "superseded by newer message: Ranjita wrote 29 Nov 04:05Z to 05:30Z (after compose 03:41Z), unrelated topic; wake chat to recompose",
    "owner": "sender-abcsession",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-11-30T04:01:05+00:00",
-  "attempt": "att-wasjssbmht",
-  "owner": "sender-abcsession"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +45,13 @@
    "attempt": "att-wasjssbmht",
    "event": "claimed",
    "owner": "sender-abcsession"
+  },
+  {
+   "at": "2026-11-30T04:01:06+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita wrote 29 Nov 04:05Z to 05:30Z (after compose 03:41Z), unrelated topic; wake chat to recompose",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "satya-transcript-ask-ranjita-20261130",
@@ -54,7 +59,7 @@
  "not_before": "2026-11-30T03:30:00+00:00",
  "rule_version": "rules-gate wake 29 Nov 12:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
