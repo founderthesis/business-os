@@ -1,7 +1,9 @@
 {
  "action_key": "41019a301a7f8100ba38fbe9e49d920c:reply:feature-mail8b:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f817d8bfbec500f13af6f",
+  "at": "2026-11-30T04:43:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature trade Mail 8b, one-time backfill to features agreed before 29 Nov whose call hasn't happened (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "b80bb79d-9fa2-4b63-b401-1196afafb8fc",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f817d8bfbec500f13af6f",
+   "at": "2026-11-30T04:43:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "patlytics-feature-mail8b-20261130",
