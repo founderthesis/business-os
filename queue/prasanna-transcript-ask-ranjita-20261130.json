@@ -1,7 +1,9 @@
 {
  "action_key": "40119a301a7f81e5943def42fd359bcc:transcript-ask:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f811eb700c96b769d205a",
+  "at": "2026-11-30T04:43:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Transcript ask to Ranjita by DM after every recording (decisions 644, 698; routines/zoya-day.md Duties)",
@@ -56,6 +58,11 @@
    "part": 1,
    "provider_id": "3EB02CAA5AE02E7EFD070D",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f811eb700c96b769d205a",
+   "at": "2026-11-30T04:43:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "prasanna-transcript-ask-ranjita-20261130",
