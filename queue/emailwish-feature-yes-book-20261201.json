@@ -1,7 +1,9 @@
 {
  "action_key": "42319a301a7f813980b1c9c963b4470e:feature-mail1:INBOX-1580",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f8193b57ff787e724d00d",
+  "at": "2026-11-30T22:56:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 1 (decision 706), adapted: he already agreed the post; booking link per decision 425 (self-service slot ask)",
@@ -53,6 +55,11 @@
    "evidence": "MCP Emails msgid, domain dropped",
    "provider_id": "ea684b23-357c-4dd7-b166-329ea65d7ae2",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f8193b57ff787e724d00d",
+   "at": "2026-11-30T22:56:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "emailwish-feature-yes-book-20261201",
