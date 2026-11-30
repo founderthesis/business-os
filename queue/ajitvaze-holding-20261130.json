@@ -1,7 +1,9 @@
 {
  "action_key": "41c19a301a7f81c1b089fdc83846a0c3:hold:msg-INBOX:1541",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81c69ccbfeffe67fa7b8",
+  "at": "2026-11-30T09:01:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707); ask on Akshay's list on the row",
@@ -46,6 +48,11 @@
    "evidence": null,
    "provider_id": "msgid:7358676f-2330-4c37-9fc8-cc3790e9a19f",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81c69ccbfeffe67fa7b8",
+   "at": "2026-11-30T09:01:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "ajitvaze-holding-20261130",
