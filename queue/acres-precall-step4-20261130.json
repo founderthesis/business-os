@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f8121bb4be2da97182c40:followup:seq-2-4:2026-11-30T00:00:00+09:00",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f819d8241e8f66bb982aa",
+  "at": "2026-11-30T06:49:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall chase step 4 (routine 2, Cadences precall ask Tier 1.5/2; Rules for Zoya section 5); SLOW draft Activity 42819a301a7f81fda96eeff2c7dc2e7a",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "msg:0a91d9d1-baab-4d41-b1dd-ecccb41aaf3a",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f819d8241e8f66bb982aa",
+   "at": "2026-11-30T06:49:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "acres-precall-step4-20261130",
