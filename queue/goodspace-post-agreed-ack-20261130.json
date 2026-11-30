@@ -1,0 +1,40 @@
+{
+ "action_key": "41c19a301a7f817498c0d347eb73c1bd:reply:uid-zoya-INBOX-1565",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Acknowledgement (decision 200) of the feature trade yes (decision 706, Mail 8a answered)",
+  "evidence_ref": "zoya-inbox:INBOX:1565"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Manaswi,</p><p>thanks for confirming. we&#x27;ll share the link with you once Vinay&#x27;s feature is live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 10:53 UTC, Manaswi Vats wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Yes, good to go.</blockquote></div>",
+  "subject": "Re: Guest pitch for Founder Thesis: Vinay Pasricha, Founder & CEO, GoodSpace AI",
+  "text": "hi Manaswi,\n\nthanks for confirming. we'll share the link with you once Vinay's feature is live.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41c19a301a7f817498c0d347eb73c1bd",
+ "expires": "2026-11-30T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T12:42:18+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "goodspace-post-agreed-ack-20261130",
+ "mode": "live",
+ "not_before": "2026-11-30T13:00:00+00:00",
+ "recipient_note": "Manaswi To Zoya only (Akshay dropped): To Manaswi, Akshay added back in Cc (rule 9).",
+ "rule_version": "rules-gate wake 30 Nov 21:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1565",
+ "to_refs": [
+  "people:41c19a301a7f81b5a332ef423b059bb1"
+ ],
+ "voice": "zoya"
+}
