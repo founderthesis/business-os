@@ -7,11 +7,23 @@
   "authority": "Acknowledgement (decision 200) and reply to his post-account note; feature trade already agreed (decision 706): a post from his new profile meets it. Recomposed after thelo-newaccount-ack-20261130 was blocked as superseded",
   "evidence_ref": "zoya-inbox:INBOX:1572"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-30T14:51:35+00:00",
+   "attempt": "att-nmbgwqwgar",
+   "owner": "zoya-sender-1851",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-11-30T14:51:35+00:00",
+  "attempt": "att-nmbgwqwgar",
+  "owner": "zoya-sender-1851"
+ },
  "content": {
   "html": "<p>hi Pratham,</p><p>thanks for this, and for the note on your LinkedIn account. a post from your new account is fine, as long as it tags Akshay and links the article.</p><p>see you on the call tomorrow, 2:00 pm IST.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 12:47 UTC, Pratt Shankar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya and Akshay,<br><br>Ahead of tomorrow\u2019s conversation, here\u2019s one number you can check without taking my word for it. On November 30 Thelo was sixth in Bhutan\u2019s free iPhone Health &amp; Fitness chart. That\u2019s a single-country snapshot. The bigger story I\u2019d love to get into is how we reached people in the first place, building the AI fitness creators as well as the app they promote.<br><br>If there\u2019s a particular part of the product or distribution you\u2019d like to see, let me know and I can focus on that.<br><br>See you tomorrow,<br>Pratham</blockquote></div>",
   "subject": "Re: A Founder Thesis episode on building distribution from scratch",
@@ -23,6 +35,12 @@
   {
    "at": "2026-11-30T14:39:49+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-30T14:51:35+00:00",
+   "attempt": "att-nmbgwqwgar",
+   "event": "claimed",
+   "owner": "zoya-sender-1851"
   }
  ],
  "id": "thelo-ack-r2-20261130",
@@ -31,7 +49,7 @@
  "recipient_note": "Pratham To Zoya, Cc ad@: To Pratham, Cc Akshay.",
  "rule_version": "rules-gate wake 30 Nov 23:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1572",
  "to_refs": [
   "people:42519a301a7f814f838dc54885426dfa"
