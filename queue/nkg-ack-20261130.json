@@ -1,0 +1,40 @@
+{
+ "action_key": "3f019a301a7f8187b754f7032dc59208:ack:2026-11-30",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement of a no-ask update (decision 404), once per thread per 7 days",
+  "evidence_ref": "zoya-inbox:INBOX:1539"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Siddhi Narang, Mon, 30 Nov 2026 at 05:31 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Yes, that works for us. We will share the post on our Director\u2019s LinkedIn profile once the feature is published.</p></blockquote></div>",
+  "subject": "Re: What if product-market fit stops at the border?",
+  "text": "\ud83d\udc4d"
+ },
+ "engagement_ref": "3f019a301a7f8187b754f7032dc59208",
+ "expires": "2026-11-30T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T06:41:31+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "nkg-ack-20261130",
+ "mode": "live",
+ "not_before": "2026-11-30T06:50:00+00:00",
+ "recipient_note": "Reply on Siddhi's 30 Nov 05:31Z (INBOX:1539, To Zoya only): To Siddhi, Cc Akshay. No signature.",
+ "rule_version": "rules-gate wake 30 Nov 15:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1539",
+ "to_refs": [
+  "people:3ee19a301a7f818da862f0c74785810f"
+ ],
+ "voice": "zoya"
+}
