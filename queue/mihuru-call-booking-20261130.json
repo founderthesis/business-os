@@ -1,0 +1,47 @@
+{
+ "action_key": "42419a301a7f8147a806ccf6691a307d:reply:msg-INBOX:1540",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature trade (decision 706): post agreed; feature call booked via podm.in/30min, founder only (decision 636)",
+  "evidence_ref": "zoya-inbox:INBOX:1540"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Maurya, great!</p><p>Shruti can pick a time that suits her: you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a>. it&#x27;s one-on-one, so just Shruti and Akshay on the call, and the invite comes with its own Meet link.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Maurya Kumbkarni, Mon, 30 Nov 2026 at 05:46 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya, that works for us. Please let us know when a call can be scheduled.</p></blockquote></div>",
+  "subject": "Re: Founder Thesis guest pitch: Shruti Mehrotra, Mihuru",
+  "text": "thanks Maurya, great!\n\nShruti can pick a time that suits her: you can book a 30-minute planning call with Akshay here: podm.in/30min. it's one-on-one, so just Shruti and Akshay on the call, and the invite comes with its own Meet link.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42419a301a7f8147a806ccf6691a307d",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "42419a301a7f8147a806ccf6691a307d",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-11-30T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T06:41:25+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mihuru-call-booking-20261130",
+ "mode": "live",
+ "not_before": "2026-11-30T06:50:00+00:00",
+ "recipient_note": "Reply on Maurya's 30 Nov 05:46Z mail (INBOX:1540, To Zoya only): To Maurya, Cc Akshay. Shruti was dropped by their side (decision 702), not added back.",
+ "rule_version": "rules-gate wake 30 Nov 15:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1540",
+ "to_refs": [
+  "people:42419a301a7f812c9ae9c7cb2d6d1a65"
+ ],
+ "voice": "zoya"
+}
