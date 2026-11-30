@@ -1,0 +1,38 @@
+{
+ "action_key": "42419a301a7f8199a597edb465333891:feature-ranjita:2026-11-30",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free written feature step 3 (decisions 636, 641, 645; routines/zoya-day.md): Zoya WhatsApps Ranjita after the feature call; post agreed (decision 706)",
+  "evidence_ref": "notion:42819a301a7f8141a11dcfccf782549f"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 new feature for founderthesis.com: Unni Koroth (Othor AI), call notes: https://docs.google.com/document/d/1zMv4c9Zy9epUoqcHfZQy8YwydWOJEhssAGYW4hdkbEA . Unni asks that othor.ai be the source of truth (the product changed with the second launch) and notes his co-founder and CTO has left; he now leads business and engineering. LinkedIn post agreed."
+   }
+  ]
+ },
+ "engagement_ref": "42419a301a7f8199a597edb465333891",
+ "expires": "2026-11-30T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-11-30T09:01:35+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "othor-feature-ranjita-20261130",
+ "mode": "live",
+ "not_before": "2026-11-30T09:50:00+00:00",
+ "rule_version": "rules-gate wake 30 Nov 17:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
