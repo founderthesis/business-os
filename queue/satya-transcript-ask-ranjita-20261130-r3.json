@@ -1,7 +1,7 @@
 {
  "action_key": "d2b5aa1ecdc7428388655418b0dbe831:transcript-ask:2026-11-30:r3",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md, decision 698): DM Ranjita at the first wake of each recording day",
@@ -12,15 +12,16 @@
    "at": "2026-11-30T06:52:14+00:00",
    "attempt": "att-zaknbregcf",
    "owner": "zoya-sender-20261130-0650Z",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-11-30T06:53:07+00:00",
+     "provider_id": "3EB0F0D4A0F5A3E0803AAF",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-11-30T06:52:14+00:00",
-  "attempt": "att-zaknbregcf",
-  "owner": "zoya-sender-20261130-0650Z"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-zaknbregcf",
    "event": "claimed",
    "owner": "zoya-sender-20261130-0650Z"
+  },
+  {
+   "at": "2026-11-30T06:53:07+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0F0D4A0F5A3E0803AAF",
+   "result": "accepted"
   }
  ],
  "id": "satya-transcript-ask-ranjita-20261130-r3",
@@ -54,7 +62,7 @@
  "not_before": "2026-11-30T06:45:00+00:00",
  "rule_version": "rules-gate wake 30 Nov 15:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
