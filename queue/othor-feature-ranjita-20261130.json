@@ -7,8 +7,20 @@
   "authority": "Free written feature step 3 (decisions 636, 641, 645; routines/zoya-day.md): Zoya WhatsApps Ranjita after the feature call; post agreed (decision 706)",
   "evidence_ref": "notion:42819a301a7f8141a11dcfccf782549f"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-11-30T09:52:15+00:00",
+   "attempt": "att-bgnseshttn",
+   "owner": "zoya-sender-20261130-0950Z",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-11-30T09:52:15+00:00",
+  "attempt": "att-bgnseshttn",
+  "owner": "zoya-sender-20261130-0950Z"
+ },
  "content": {
   "parts": [
    {
@@ -23,6 +35,12 @@
   {
    "at": "2026-11-30T09:01:35+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-11-30T09:52:15+00:00",
+   "attempt": "att-bgnseshttn",
+   "event": "claimed",
+   "owner": "zoya-sender-20261130-0950Z"
   }
  ],
  "id": "othor-feature-ranjita-20261130",
@@ -30,7 +48,7 @@
  "not_before": "2026-11-30T09:50:00+00:00",
  "rule_version": "rules-gate wake 30 Nov 17:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
