@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f8187b754f7032dc59208:ack:2026-11-30",
  "application": {
-  "state": "pending"
+  "activity": "42819a301a7f81efa4d4df4b3ae9b8a5",
+  "at": "2026-11-30T09:01:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of a no-ask update (decision 404), once per thread per 7 days",
@@ -46,6 +48,11 @@
    "evidence": null,
    "provider_id": "msgid:148be7e4-0824-4e67-bb4a-0280c1b421dc",
    "result": "accepted"
+  },
+  {
+   "activity": "42819a301a7f81efa4d4df4b3ae9b8a5",
+   "at": "2026-11-30T09:01:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "nkg-ack-20261130",
