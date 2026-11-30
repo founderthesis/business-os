@@ -1,7 +1,7 @@
 {
  "action_key": "41d19a301a7f81ad88a7d3e4e7fc2882:reply:msg-INBOX:1546",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature trade Mail 2 (decision 706), adapted: post already agreed in INBOX:1546; double booking check (decision 209)",
@@ -11,19 +11,17 @@
   {
    "at": "2026-11-30T08:52:59+00:00",
    "attempt": "att-xmsskafsbb",
+   "evidence": "sent To Anand, Cc Akshay",
    "owner": "zoya-sender-20261130-0851Z",
-   "parts": {}
+   "parts": {},
+   "provider_id": "0d36ca80-1fa7-4f98-a756-fb34c2d3e01f",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-11-30T08:52:59+00:00",
-  "attempt": "att-xmsskafsbb",
-  "owner": "zoya-sender-20261130-0851Z"
- },
  "content": {
   "html": "<p>hi Anand,</p><p>thanks! Sanjay&#x27;s call with Akshay is set for Tue 1 Dec, 3:30 pm IST, on the Meet link in the invite.</p><p>there&#x27;s also a second booking at 4 pm IST the same day. could Sanjay cancel that one from its zcal confirmation mail, so he has just the one call?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Anand Pandey, Mon, 30 Nov 2026 at 07:02 UTC wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Yes, that works for us. Please confirm the final schedule once Sanjay sir picked a slot so I can ask him to be ready.</p><p>Thanks,</p><p>Anand</p></blockquote></div>",
   "subject": "Re: Industry deep-dive idea: oil purification and transformer protection",
@@ -41,6 +39,13 @@
    "attempt": "att-xmsskafsbb",
    "event": "claimed",
    "owner": "zoya-sender-20261130-0851Z"
+  },
+  {
+   "at": "2026-11-30T08:53:19+00:00",
+   "event": "outcome",
+   "evidence": "sent To Anand, Cc Akshay",
+   "provider_id": "0d36ca80-1fa7-4f98-a756-fb34c2d3e01f",
+   "result": "accepted"
   }
  ],
  "id": "cbs-feature-call-booked-20261130",
@@ -49,7 +54,7 @@
  "recipient_note": "To Anand (latest From), Cc Akshay; ad@ was Cc.",
  "rule_version": "rules-gate wake 30 Nov 17:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1546",
  "to_refs": [
   "people:41d19a301a7f811281e9c5fe7bef42f1"
