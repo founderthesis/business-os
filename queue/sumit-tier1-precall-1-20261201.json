@@ -10,7 +10,9 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f811a81eeeef6ea372665",
+  "at": "2026-12-01T09:15:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW Tier 1 precall chase 1 (Cadences precall ask Tier 1, decision 569 interest only, no link; decision 323 follow-up on Akshay's 17 Oct pitch); SLOW draft Activity 42919a301a7f813a9a79d10378fca09a; settled by rules-gate wake 1 Dec 16:00 JST",
@@ -65,6 +67,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x63f64ea519b645d79b3e8f3782fb37b2",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f811a81eeeef6ea372665",
+   "at": "2026-12-01T09:15:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "sumit-tier1-precall-1-20261201",
