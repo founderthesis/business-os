@@ -1,7 +1,7 @@
 {
  "action_key": "3ed19a301a7f81b2aff6eb3a6e93cae8:release-mail2-links:2026-12-01",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release step 4 (decisions 601, 628): -1 day Mail 2 needs the posts doc and the episode short link; ask Ranjita in Zoya <> Team",
@@ -12,15 +12,16 @@
    "at": "2026-12-01T04:51:22+00:00",
    "attempt": "att-tghbwswptf",
    "owner": "sender-019pwcV4-0451",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-01T04:51:55+00:00",
+     "provider_id": "3EB0F9D94E9471E6FD9EEC",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-01T04:51:22+00:00",
-  "attempt": "att-tghbwswptf",
-  "owner": "sender-019pwcV4-0451"
- },
  "content": {
   "parts": [
    {
@@ -48,6 +49,13 @@
    "attempt": "att-tghbwswptf",
    "event": "claimed",
    "owner": "sender-019pwcV4-0451"
+  },
+  {
+   "at": "2026-12-01T04:51:55+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0F9D94E9471E6FD9EEC",
+   "result": "accepted"
   }
  ],
  "id": "shailesh-release-links-ranjita-20261201",
@@ -55,7 +63,7 @@
  "not_before": "2026-12-01T04:30:00+00:00",
  "rule_version": "rules-gate wake 1 Dec 07:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
