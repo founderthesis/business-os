@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81ebaec2d808e04cef4b:followup:seq-2-3:2026-11-30T00:00:00+09:00:r2",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8195a4e4cb131736d44e",
+  "at": "2026-12-01T07:01:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall chase step 3 (routine 2, Tier 1 schedule); SLOW draft Activity 42819a301a7f8140bd5cc524e45efbad; settled by wake 1 Dec 09:38 JST (carry 1)",
@@ -54,6 +56,11 @@
    "evidence": "MCP Emails sent 05:53:45Z, To chinmay, Cc fatema, ad@",
    "provider_id": "743a21da-a8dc-496d-93f6-b2207b524705",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8195a4e4cb131736d44e",
+   "at": "2026-12-01T07:01:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "nikhil-precall-step3-20261201-r2",
