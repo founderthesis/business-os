@@ -1,0 +1,46 @@
+{
+ "action_key": "41a19a301a7f81608140e7ec3ee900af:whatsapp:ranjita-publish-ok:2026-12-01",
+ "after_send": "Row 41a19a301a7f81608140e7ec3ee900af: Activity 'Zoya sent: WhatsApp to Ranjita (Richa publish ok)'; Claude note line. Row 3f219a301a7f815e8d20d3583af31ee2: Claude note line 'published before post consent; Ranjita told 1 Dec'.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Team WhatsApp, Zoya voice (Rules for Zoya section 6): Ranjita's publish step unblocked by the post agreement (decision 706)",
+  "evidence_ref": "zoya:INBOX:1604"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Richa Jaggi (Awshad): Ananya confirmed Richa's LinkedIn post today, so her founderthesis.com feature can go live now. the draft is on her Engagement page."
+   },
+   {
+    "seq": 2,
+    "text": "also, Vivek Desai's feature (HOSMAC) went live today before Hasti agreed to the post. I've sent them the link with the post ask. for the next ones, please wait for the post yes on the row before publishing (decision 706) \ud83d\ude4f"
+   }
+  ]
+ },
+ "engagement_ref": "41a19a301a7f81608140e7ec3ee900af",
+ "expect": [],
+ "expires": "2026-12-01T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T09:03:13+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-richa-publish-vivek-gate-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T09:05:00+00:00",
+ "recipient_note": "Ranjita's own WhatsApp chat (team).",
+ "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
