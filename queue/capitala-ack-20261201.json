@@ -2,7 +2,9 @@
  "action_key": "3f319a301a7f8174be9eed8eef11ebad:reply:msg-zoya-INBOX-1625",
  "after_send": "Row 3f319a301a7f8174be9eed8eef11ebad: Activity 'Zoya sent: thumbs-up to Ishita (Ankit travelling, she will update)'; Next action segment 'Ishita: update when Ankit is back from travel to schedule the recording (1 Dec)'; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81a282f3ec0fa9221d3b",
+  "at": "2026-12-01T14:52:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of a no-ask update (decision 404); last one on this thread 16 Nov, over 7 days",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-2f76fb30-02ca-44c9-90f7-df206320a94a",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81a282f3ec0fa9221d3b",
+   "at": "2026-12-01T14:52:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "capitala-ack-20261201",
