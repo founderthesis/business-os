@@ -1,0 +1,43 @@
+{
+ "action_key": "41b19a301a7f8161910fd2e5e11666e0:reply:msg-zoya-INBOX-1630",
+ "after_send": "Row 41b19a301a7f8161910fd2e5e11666e0: Activity 'Zoya sent: free feature next steps and LinkedIn post ask to Amit for Prithvi Raj Agrawal'; Next action 'Amit (360Labs): confirm Prithvi's LinkedIn post (feature trade, asked 1 Dec)'; Waiting on Guest or PR; add People 42919a301a7f81858d5deaaa9100f729 to Stakeholders; Claude note line '2026-12-01: 360Labs chose the free feature and asked to review it first; told no pre-publish review (decision 636), post trade asked; no writing step until they agree (decision 706)'.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn post trade, Mail 1 adapted for a call already held (decision 706); review request answered with decision 636 item 5/",
+  "evidence_ref": "zoya:INBOX:1630"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:41b19a301a7f8119b263e56db9c7e748",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>great, thanks Amit! here&#x27;s how it goes:</p><p>1/ we write Prithvi&#x27;s feature from his 27 Nov conversation with Akshay, so no new call is needed.<br>2/ on seeing it first: we don&#x27;t take editing inputs before publishing. we&#x27;ll share the article once it&#x27;s live, and if a number or fact in it turns out to be inaccurate, we&#x27;re happy to correct it.<br>3/ the feature is free, and in return we ask for one thing: a LinkedIn post from Prithvi&#x27;s own profile tagging Akshay, with the link to the article. something like: &quot;had an interesting chat with Akshay Datt on the journey of building 360Labs. check it out here: &lt;link&gt;&quot;</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:18 UTC, Partnerships Team wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Thank you for the options. We would like to go with the free written feature on founderthesis.com.</p><p>If it is possible, we would be grateful to see the piece before it is published. We would like to check the facts and the details about 360 Labs. No pressure at all if this is not your usual process.</p><p>Could you please also let us know the next steps?</p><p>Thanks,</p><p>Amit</p></blockquote></div>",
+  "subject": "Re: Guest idea for Founder Thesis: building a private-AI company",
+  "text": "great, thanks Amit! here's how it goes:\n\n1/ we write Prithvi's feature from his 27 Nov conversation with Akshay, so no new call is needed.\n2/ on seeing it first: we don't take editing inputs before publishing. we'll share the article once it's live, and if a number or fact in it turns out to be inaccurate, we're happy to correct it.\n3/ the feature is free, and in return we ask for one thing: a LinkedIn post from Prithvi's own profile tagging Akshay, with the link to the article. something like: \"had an interesting chat with Akshay Datt on the journey of building 360Labs. check it out here: <link>\"\n\ndoes that work?\n\nbest,\nZoya \u2728\n\nOn Tue, 1 Dec 2026 at 11:18 UTC, Partnerships Team wrote:\n> Hi Zoya,\n> Thank you for the options. We would like to go with the free written feature on founderthesis.com.\n> If it is possible, we would be grateful to see the piece before it is published. We would like to check the facts and the details about 360 Labs. No pressure at all if this is not your usual process.\n> Could you please also let us know the next steps?\n> Thanks,\n> Amit"
+ },
+ "engagement_ref": "41b19a301a7f8161910fd2e5e11666e0",
+ "expect": [],
+ "expires": "2026-12-02T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T12:53:25+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "360labs-feature-mail1-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T13:00:00+00:00",
+ "recipient_note": "Amit 11:18Z: From partnerships@, To Zoya, Cc Prithvi, ad@. To Amit, Cc Prithvi, Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1630",
+ "to_refs": [
+  "people:42919a301a7f81858d5deaaa9100f729"
+ ],
+ "voice": "zoya"
+}
