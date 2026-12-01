@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f81a19ecedeb3d54332d8:reply:emoji-ack:2026-12-01",
  "after_send": "Row 42819a301a7f81a19ecedeb3d54332d8: Activity 'Zoya sent: \ud83d\udc4d ack to Dakshita'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81e68cf0d8556e24c216",
+  "at": "2026-12-01T10:49:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Dakshita will come back with a slot, nothing asked",
@@ -51,6 +53,11 @@
    "evidence": "sent 09:52Z, To/Cc verified on draft",
    "provider_id": "zoya:[Gmail]/Sent Mail:1966",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81e68cf0d8556e24c216",
+   "at": "2026-12-01T10:49:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "minimines-dakshita-ack-20261201",
