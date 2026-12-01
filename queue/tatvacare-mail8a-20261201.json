@@ -2,7 +2,7 @@
  "action_key": "3f019a301a7f81598b3dc1190a6c4a5e:reply:feature-8a:2026-12-01",
  "after_send": "Row 3f019a301a7f81598b3dc1190a6c4a5e: Activity 'Zoya sent: Mail 8a (post consent) to Chandrayee for Manoj'; Status Interested; Waiting on Guest or PR (Akshay off); Next action 'Chandrayee: confirm Manoj's LinkedIn post (asked 1 Dec) | Ranjita: publish Manoj's feature once the post is agreed'; Zoya date 2026-12-08; Claude note line '2026-12-01: Akshay: go ahead (publish after post consent); Mail 8a sent'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Your call 'go ahead' on his 1 Dec ask (publish Manoj's feature after Mail 8a post consent, decision 706); Mail 8a wording",
@@ -12,8 +12,11 @@
   {
    "at": "2026-12-01T08:54:18+00:00",
    "attempt": "att-qcbbacxzat",
+   "evidence": "draft send accepted 08:56Z",
    "owner": "zsender-run-abc",
-   "parts": {}
+   "parts": {},
+   "provider_id": "draft2216",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -21,11 +24,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:54:18+00:00",
-  "attempt": "att-qcbbacxzat",
-  "owner": "zsender-run-abc"
- },
  "content": {
   "html": "<p>hi Chandrayee,</p><p>on the timeline: Manoj's feature on founderthesis.com is nearly ready. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay Datt with the link, something like:</p><p>\"had an interesting chat with Akshay Datt on the journey of building TatvaCare. check it out here: (article link)\"</p><p>could you confirm Manoj is ready to do that? we'll publish as soon as we hear back.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 05:32 UTC, Chandrayee Mukherjee wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Please let me know if there is any tentative timeline for publishing the story.</p></blockquote></div>",
   "subject": "Re: Request for podcast feature_Manoj Balaji, CEO, TatvaCare",
@@ -44,6 +42,13 @@
    "attempt": "att-qcbbacxzat",
    "event": "claimed",
    "owner": "zsender-run-abc"
+  },
+  {
+   "at": "2026-12-01T08:57:05+00:00",
+   "event": "outcome",
+   "evidence": "draft send accepted 08:56Z",
+   "provider_id": "draft2216",
+   "result": "accepted"
   }
  ],
  "id": "tatvacare-mail8a-20261201",
@@ -52,7 +57,7 @@
  "recipient_note": "Reply on our 08:00Z holding reply (Sent 1930), newest on the thread: To Chandrayee, Cc Poorva (on her 05:32Z mail), Akshay.",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1930",
  "to_refs": [
   "people:3ee19a301a7f8101aa56f7ae076ed3e6"
