@@ -2,7 +2,7 @@
  "action_key": "41c19a301a7f81b0b153f3dc8acfbd0e:reply:msg-zoya-INBOX-1627",
  "after_send": "Row 41c19a301a7f81b0b153f3dc8acfbd0e: Activity 'Zoya sent: feature call booked (4 Dec 17:00 JST) and LinkedIn post ask to Himanshu for Akshay Munjal'; Call type Precall; Next date 2026-12-04; Next action 'Himanshu: confirm Mr. Munjal's LinkedIn post (feature trade) before the 4 Dec 17:00 JST feature call'; Waiting on Guest or PR; Claude note line '2026-12-01: feature call booked for 4 Dec 17:00 JST (13:30 IST), Akshay Munjal and two Adfactors people on the invite'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 2 (the feature call is booked) adapted: post not yet agreed, so the reconfirm asks for it (decision 706)",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T13:53:47+00:00",
    "attempt": "att-vfsnwyqcuz",
+   "evidence": null,
    "owner": "zsender-hourly-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails-2e788226-9f91-4704-8926-aab9282599f3",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T13:53:47+00:00",
-  "attempt": "att-vfsnwyqcuz",
-  "owner": "zsender-hourly-a"
- },
  "content": {
   "html": "<p>thanks Himanshu! Mr. Munjal&#x27;s call with Akshay is set for Fri 4 Dec, 1:30 pm IST, and the preliminary discussion option is fine for it.</p><p>the feature is free, and in return we ask for one LinkedIn post from Mr. Munjal tagging Akshay with the link, something like: &quot;had an interesting chat with Akshay Datt on the journey of building Hero Education. check it out here: &lt;link&gt;&quot;. could you confirm that works for him before the call?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:00 UTC, Himanshu Gonsola wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>We have blocked Mr. Munjal&#x27;s calendar for 4th December at 1:30 PM IST.</p><p>Just to keep you informed, I have selected the preliminary discussion option as there was no relevant option coming. This 30 minute discussion will lead to a written feature story as we discussed.</p></blockquote></div>",
   "subject": "Re: Exploring podcast for Akshay Munjal, Founder, Hero Education and Pro-Chancellor, BML Munjal University (BMU).",
@@ -43,6 +41,13 @@
    "attempt": "att-vfsnwyqcuz",
    "event": "claimed",
    "owner": "zsender-hourly-a"
+  },
+  {
+   "at": "2026-12-01T13:57:19+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails-2e788226-9f91-4704-8926-aab9282599f3",
+   "result": "accepted"
   }
  ],
  "id": "hero-call-booked-20261201",
@@ -51,7 +56,7 @@
  "recipient_note": "Himanshu 11:00Z: From Himanshu, To Zoya, Cc ad@. To Himanshu, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1627",
  "to_refs": [
   "people:3ed19a301a7f8105a3f8f6203a0f9b76"
