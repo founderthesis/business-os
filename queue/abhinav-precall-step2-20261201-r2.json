@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f813a99e8e2d14db13458:followup:seq-2-2:2026-11-30T00:00:00+09:00:r2",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8194953ff1cfbe75f823",
+  "at": "2026-12-01T07:01:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall chase step 2 (routine 2; lead quiet over 60 days, decision 569: keen ask only, no link); SLOW draft Activity 42819a301a7f81458f00fe552f167db3; settled by wake 1 Dec 09:38 JST (carry 1)",
@@ -53,6 +55,11 @@
    "evidence": "MCP Emails sent 05:52:43Z, To shruti.firstpartners, Cc ad@, read back before send",
    "provider_id": "1f4c3964-605d-4091-818a-55e9d2abcaac",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8194953ff1cfbe75f823",
+   "at": "2026-12-01T07:01:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "abhinav-precall-step2-20261201-r2",
