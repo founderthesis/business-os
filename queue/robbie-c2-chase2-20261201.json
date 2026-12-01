@@ -10,7 +10,7 @@
   "Claude note line '2026-12-01: Zoya sent C2 for un# chase 2 to Grace on the BlackRock <> un# Podcast thread (Zoya SLOW draft, sent via Outbox)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 7 C2 for un# chase 2 (Cadences: 7 to 9 days apart, 8 days since chase 1; Akshay's 'yes chase' 22 Nov); SLOW draft Activity 42819a301a7f81089e60ef39087d96b0",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-01T08:04:32+00:00",
    "attempt": "att-cgxsnhdada",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:xb86bfbf0aa0c45e69ade6be29a868728",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -29,11 +32,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:04:32+00:00",
-  "attempt": "att-cgxsnhdada",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hi Grace,</p><p>we'd still love to bring Robbie's story to the un# audience. let me know how we can make that happen.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 22 Nov 2026 at 11:41, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Grace,</p><p>checking in on Robbie for un# in case my last note got buried. if it's easier, I'm happy to find a slot with someone on your team.</p><p>best,<br>Zoya \u2728</p></blockquote></div>",
   "subject": "Re: BlackRock <> un# Podcast",
@@ -58,6 +56,13 @@
    "attempt": "att-cgxsnhdada",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:06:07+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:xb86bfbf0aa0c45e69ade6be29a868728",
+   "result": "accepted"
   }
  ],
  "id": "robbie-c2-chase2-20261201",
@@ -66,7 +71,7 @@
  "recipient_note": "Reply on Zoya's 22 Nov fresh-subject mail (latest; nothing from BlackRock since). To Grace, Cc Claire McCall and Akshay, same as that mail. Sri not on the thread, never added.",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1561",
  "to_refs": [
   "people:42919a301a7f813380e2c661092b9f56"
