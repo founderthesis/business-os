@@ -10,7 +10,9 @@
   "Claude note line '2026-12-01: Zoya sent C2 for un# chase 2 to Grace on the BlackRock <> un# Podcast thread (Zoya SLOW draft, sent via Outbox)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81939e0fd4e6962e961f",
+  "at": "2026-12-01T09:15:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 7 C2 for un# chase 2 (Cadences: 7 to 9 days apart, 8 days since chase 1; Akshay's 'yes chase' 22 Nov); SLOW draft Activity 42819a301a7f81089e60ef39087d96b0",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xb86bfbf0aa0c45e69ade6be29a868728",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81939e0fd4e6962e961f",
+   "at": "2026-12-01T09:15:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "robbie-c2-chase2-20261201",
