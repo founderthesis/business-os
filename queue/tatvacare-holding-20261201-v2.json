@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81598b3dc1190a6c4a5e:hold:feature-timing:2026-12-01:v2",
  "after_send": "Row 3f019a301a7f81598b3dc1190a6c4a5e: Activity 'Zoya sent: holding reply to Chandrayee (feature timing)'; Stakeholders add Poorva 42919a301a7f8137a371fd9dfbefe63f; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81e297d0f1bccedad983",
+  "at": "2026-12-01T09:15:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): row They declined and Mail 8a withheld by the CTO 30 Nov, so whether Manoj's feature is published is Akshay's call; his ask goes on the list the same wake",
@@ -49,6 +51,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xe2e1e5516d744b79955aab4a7dc1fd07",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81e297d0f1bccedad983",
+   "at": "2026-12-01T09:15:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "tatvacare-holding-20261201-v2",
