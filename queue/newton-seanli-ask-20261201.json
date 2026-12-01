@@ -8,11 +8,23 @@
   "authority": "Akshay, Your call 'Ask if Sean Li would be interested to come instead' (decision 313: Zoya sends his un# decision mail); show check against the un# sheet: name un# only",
   "evidence_ref": "notion:page:42819a301a7f81c2a7d5f4fbdf68517d Your call"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T07:55:07+00:00",
+   "attempt": "att-ahwekrwudz",
+   "owner": "zs-1201-1",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T07:55:07+00:00",
+  "attempt": "att-ahwekrwudz",
+  "owner": "zs-1201-1"
+ },
  "content": {
   "html": "<p>hi Sofia,</p><p>thanks for proposing Dennis for un#.</p><p>would Sean Li be interested in coming on instead? if so, could you share a bit more on him and we'll take it from there.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 12:47 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>thanks Sofia, adding Zoya to coordinate</p><p>On Mon, 30 Nov 2026 11:48, Sofia Krusmark wrote: Dennis Won, Co-Founder and CTO of Newton Labs, which builds infrastructure for digital asset ownership, can discuss why private-market access could be one of crypto's biggest opportunities.</p></blockquote></div>",
   "subject": "Re: Guest: From Anthropic to SpaceX, Crypto's Private-Market Play",
@@ -25,6 +37,12 @@
   {
    "at": "2026-12-01T06:41:51+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T07:55:07+00:00",
+   "attempt": "att-ahwekrwudz",
+   "event": "claimed",
+   "owner": "zs-1201-1"
   }
  ],
  "id": "newton-seanli-ask-20261201",
@@ -33,7 +51,7 @@
  "recipient_note": "Reply on Akshay's loop-in (INBOX 1574, latest; To Sofia, Cc Zoya): To Sofia, Cc Akshay. Mamatha off (long break); Sri not on the thread, not added.",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1574",
  "to_refs": [
   "people:42819a301a7f81e4a43ac67e18ddb560"
