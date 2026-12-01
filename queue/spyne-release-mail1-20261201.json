@@ -2,7 +2,9 @@
  "action_key": "3ed19a301a7f81b68d05c102ba22adda:release-mail1:2026-12-07",
  "after_send": "Task 42819a301a7f8102a391cbf715b170a4: Task state Done, Waiting on empty, Next action empty, Claude note line 'YYYY-MM-DD: release Mail 1 sent from ad@ (Outbox spyne-release-mail1-20261201)'. Spyne Engagement 3ed19a301a7f81b68d05c102ba22adda: Activity 'Akshay sent: release Mail 1 to Sanjay Varnwal' with the Gmail message id; Next action 'Zoya: release Mail 2 on Sun 6 Dec once Ranjita posts the posts doc and short link'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81c3a82febd49bc6e736",
+  "at": "2026-12-01T09:15:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "gmail:1a230a5869d585a7",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81c3a82febd49bc6e736",
+   "at": "2026-12-01T09:15:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "spyne-release-mail1-20261201",
