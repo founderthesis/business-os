@@ -10,7 +10,7 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 5 (Cadences precall ask Tier 2, decision 569 interest only, no link); SLOW draft Activity 42919a301a7f81a7907fe5a5d656b690; settled by rules-gate wake 1 Dec 16:00 JST",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-01T07:58:38+00:00",
    "attempt": "att-bbrxwrguqc",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:x4dad7cdab50a4a96b971a0978e0bf8db",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T07:58:38+00:00",
-  "attempt": "att-bbrxwrguqc",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hi Suhani,</p><p>checking once more: is Aayush still open to coming on Founder Thesis? if now isn't a good time, tell us a month and we'll write again then.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 16 Nov 2026 07:11:27 +0000, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Suhani,<br><br>is Aayush still keen to come on Founder Thesis?<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Podcast Opportunity: Scaling India's Largest Homegrown Footwear Brand with CEO Aayush Jindal",
@@ -57,6 +55,13 @@
    "attempt": "att-bbrxwrguqc",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:00:35+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:x4dad7cdab50a4a96b971a0978e0bf8db",
+   "result": "accepted"
   }
  ],
  "id": "aayush-precall-5-20261201",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on our own 16 Nov step 4, the latest on the thread (no mail from Suhani at any time since our 5 Oct ask). To Suhani, Cc Akshay: exactly the latest message.",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1328",
  "to_refs": [
   "people:3f019a301a7f81348b42c98813b87880"
