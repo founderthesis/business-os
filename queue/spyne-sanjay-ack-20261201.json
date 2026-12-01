@@ -2,7 +2,9 @@
  "action_key": "3ed19a301a7f81b68d05c102ba22adda:reply:msg-INBOX-1614",
  "after_send": "Row 3ed19a301a7f81b68d05c102ba22adda: Activity 'Zoya sent: ack to Sanjay, welcome Amandeep (Spyne release thread)'; Claude note line '2026-12-01: Sanjay added Amandeep Singh (Brand Manager) to the release thread; Amandeep added to Stakeholders and to Mail 2's Cc'. Next action unchanged.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8145b695f4acf6c79c12",
+  "at": "2026-12-01T10:58:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200); FT Release v2: their side replies, Zoya answers first (decision 601)",
@@ -51,6 +53,11 @@
    "evidence": "sent 10:55Z",
    "provider_id": "zoya-sent-1973",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8145b695f4acf6c79c12",
+   "at": "2026-12-01T10:58:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "spyne-sanjay-ack-20261201",
