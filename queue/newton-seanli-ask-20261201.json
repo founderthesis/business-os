@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f81c2a7d5f4fbdf68517d:decision:ask-alt-guest:2026-12-01",
  "after_send": "Row 42819a301a7f81c2a7d5f4fbdf68517d: Waiting on Guest or PR (Sri off), Next action 'Sofia: is Sean Li interested instead of Dennis? (asked 1 Dec)', Activity 'Zoya sent: alternative guest ask (Sean Li) for Dennis Won', Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f814c8c3ec9506a060c18",
+  "at": "2026-12-01T09:11:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 'Ask if Sean Li would be interested to come instead' (decision 313: Zoya sends his un# decision mail); show check against the un# sheet: name un# only",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:4aa327c7-b876-466d-bb3c-cc25a6ef50e8",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f814c8c3ec9506a060c18",
+   "at": "2026-12-01T09:11:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "newton-seanli-ask-20261201",
