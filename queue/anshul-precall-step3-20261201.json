@@ -10,7 +10,9 @@
   "Claude note line '2026-12-01: Zoya sent precall step 3 (who listens, podm.in/note) to Srishti (Zoya SLOW draft, sent via Outbox)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f817397afe24c9fa922a7",
+  "at": "2026-12-01T09:10:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 precall step 3 (chain 2 mail 3, who listens; Cadences precall ask Tier 1.5 and 2); SLOW draft Activity 42819a301a7f81b98d7cc32888fa2b2e",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xd245c3b544c2426f8466425baa239969",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f817397afe24c9fa922a7",
+   "at": "2026-12-01T09:10:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "anshul-precall-step3-20261201",
