@@ -10,7 +10,7 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 5 (routine 2, Tier 1 chain day 35 to 90 interest-only, old lead, decision 569); SLOW draft Activity 42919a301a7f81aca3d7c59e55433672; rules gate wake 1 Dec",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-01T08:02:33+00:00",
    "attempt": "att-cedwgtpxqm",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:x5043997a83694fcf82ee2b1fab76afb9",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:02:33+00:00",
-  "attempt": "att-cedwgtpxqm",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hey Himanshu,</p><p>checking once more: is Narendra still open to coming on Founder Thesis? if now isn't a good time, tell us a month and we'll write again then.</p><p>best,<br />Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 16 Nov 2026 07:12:24 +0000, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Himanshu,<br><br><br><br>is Narendra still keen to come on Founder Thesis?<br><br><br><br>best,<br><br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Founder Thesis | Narendra Sen, RackBank and NeevCloud",
@@ -57,6 +55,13 @@
    "attempt": "att-cedwgtpxqm",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:04:27+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:x5043997a83694fcf82ee2b1fab76afb9",
+   "result": "accepted"
   }
  ],
  "id": "narendra-precall-step5-20261201",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 16 Nov step 4 (Sent Mail 1329, latest; Himanshu has not written on this thread): To Himanshu, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1329",
  "to_refs": [
   "people:3ed19a301a7f8105a3f8f6203a0f9b76"
