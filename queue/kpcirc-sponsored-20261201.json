@@ -1,0 +1,42 @@
+{
+ "action_key": "42819a301a7f810d8913effc04746275:decision:sponsored:2026-12-01",
+ "after_send": "Row 42819a301a7f810d8913effc04746275: Status Sponsored offered, Waiting on Guest or PR, Next action 'Guest or PR: reply to the sponsored offer (sent 1 Dec)', Activity 'Zoya sent: Sponsored: founder wrote directly for Bharat Kwatra (decision Your call 1 Dec, no free feature)', Claude note line.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, Your call 'sponsored, no free feature' (decision 235: Zoya sends his decision mail); wording 'Sponsored: founder wrote directly' with option 1 dropped on his call",
+  "evidence_ref": "notion:page:42819a301a7f810d8913effc04746275 Your call"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Bharat,</p><p>thanks again for writing in. Akshay loves what you're building at KPCIRC, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but we can feature you through a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 10:21 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Bharat,</p><p>one thing i missed: if it isn't a fit for a video episode, we can still do a free written feature on you on founderthesis.com (300k+ Google search impressions a month), built from the same call.</p><p>you can pick any slot available on this link: podm.in/30min</p></blockquote></div>",
+  "subject": "Re: Guest idea: building a precision-oncology company in Delhi, with services first and software second",
+  "text": "hey Bharat,\n\nthanks again for writing in. Akshay loves what you're building at KPCIRC, and we'd love to support it.\n\nunfortunately this story does not meet our bar for a video episode right now, but we can feature you through a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.\n\ninterested?\n\nbest,\nZoya \u2728\n\nOn Mon, 30 Nov 2026 at 10:21 UTC, Zoya wrote:\n> hi Bharat,\n> one thing i missed: if it isn't a fit for a video episode, we can still do a free written feature on you on founderthesis.com (300k+ Google search impressions a month), built from the same call.\n> you can pick any slot available on this link: podm.in/30min"
+ },
+ "engagement_ref": "42819a301a7f810d8913effc04746275",
+ "expect": [],
+ "expires": "2026-12-02T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T06:41:46+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "kpcirc-sponsored-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T06:55:00+00:00",
+ "recipient_note": "Reply on Zoya's latest (Sent 1887, nothing from Bharat since): To Bharat, Cc Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1887",
+ "to_refs": [
+  "people:42819a301a7f812ea46df16a4576dbd0"
+ ],
+ "voice": "zoya"
+}
