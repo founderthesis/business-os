@@ -2,7 +2,9 @@
  "action_key": "3f919a301a7f813387a0c2b152f3f058:reply:msg-zoya-INBOX-1632",
  "after_send": "Row 3f919a301a7f813387a0c2b152f3f058: Activity 'Zoya sent: thumbs-up to Suhasha (Feb slot, they reconnect end of January)'; Next action 'Suhasha: reconnect end of January to schedule the February recording (said 1 Dec) | Ishan: yes to the community invite (sent 19 Nov)'; Zoya date 2027-02-01 (check in if they haven't written); Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f816fbc1ed1506bef1af8",
+  "at": "2026-12-01T14:52:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of a no-ask update (decision 404)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-ecbf2591-0555-4671-9a21-dd8d07079e12",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f816fbc1ed1506bef1af8",
+   "at": "2026-12-01T14:52:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "cloudpe-feb-ack-20261201",
