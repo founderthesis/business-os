@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f815bb929f178460ec282:reply:msg-ad-INBOX-51555",
  "after_send": "Row 42819a301a7f815bb929f178460ec282: Activity 'Zoya sent: sponsored close note with free feature offer to Rishav for Adam Petty'; Status They declined unless he says yes to the feature; Next action 'Rishav: free written feature for Adam? (offered 1 Dec)'; Waiting on Guest or PR; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8160a4dae86d4365faab",
+  "at": "2026-12-01T10:58:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored turned down: close note with the influencer line (decisions 196, 379); free feature offered fresh (never offered on this thread)",
@@ -48,6 +50,11 @@
    "evidence": "sent 10:53Z; Sent copy To rishav, Cc ad@ matches",
    "provider_id": "zoya-sent-1967",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8160a4dae86d4365faab",
+   "at": "2026-12-01T10:58:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "flowjam-close-20261201",
