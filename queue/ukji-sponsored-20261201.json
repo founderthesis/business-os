@@ -8,11 +8,23 @@
   "authority": "Akshay, Your call 'sponsored, no free feature' (decision 235); wording 'Sponsored: no organic slot (via PR)' with option 1 dropped on his call",
   "evidence_ref": "notion:page:42819a301a7f817991fdf16f50adb1d9 Your call"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T07:56:49+00:00",
+   "attempt": "att-jscbubsqjc",
+   "owner": "zs-1201-1",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T07:56:49+00:00",
+  "attempt": "att-jscbubsqjc",
+  "owner": "zs-1201-1"
+ },
  "content": {
   "html": "<p>hey Yashashvi!</p><p>thanks for proposing Vardaan for Founder Thesis. Akshay loves what Vardaan is building at UK Jobs Insider, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but we can feature Vardaan through a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 12:47 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>thanks Yashashvi, adding Zoya to coordinate</p><p>On Mon, 30 Nov 2026 17:43, Yashashvi Purohit wrote: I'd love to introduce Vardaan Shekhawat, Founder and Executive Director of UK Jobs Insider, as a potential guest for an upcoming episode.</p></blockquote></div>",
   "subject": "Re: Podcast Guest Suggestion: Vardaan Shekhawat | UK Jobs Insider",
@@ -25,6 +37,12 @@
   {
    "at": "2026-12-01T06:41:55+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T07:56:49+00:00",
+   "attempt": "att-jscbubsqjc",
+   "event": "claimed",
+   "owner": "zs-1201-1"
   }
  ],
  "id": "ukji-sponsored-20261201",
@@ -33,7 +51,7 @@
  "recipient_note": "Reply on Akshay's loop-in (INBOX 1573, latest; To Yashashvi, Cc Zoya): To Yashashvi, Cc Akshay. Akshay's other alias dropped.",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1573",
  "to_refs": [
   "people:42819a301a7f8151baa2dd0757dceb78"
