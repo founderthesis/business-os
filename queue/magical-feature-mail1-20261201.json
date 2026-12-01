@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81249148d12f4439ede4:reply:msg-zoya-INBOX-1631",
  "after_send": "Row 3f019a301a7f81249148d12f4439ede4: Activity 'Zoya sent: free feature Mail 1 (founder on the call, LinkedIn post trade) to Ester for Aman Arora'; Next action 'Ester: add Aman to the 2 Dec 22:00 JST feature call and confirm the LinkedIn post (asked 1 Dec)'; Waiting on Guest or PR; Next date 2026-12-02; Claude note line '2026-12-01: Ester booked the feature call for 2 Dec 22:00 JST (18:30 IST) with only herself on the invite; Mail 1 sent asking for Aman on the call and the post trade (decision 706)'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8156b67df7f0e71135cf",
+  "at": "2026-12-01T14:52:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 1 (decision 706), adapted for a booking with only their PR on it (decisions 636, 645: the feature call is Akshay and the founder only)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-2240ed87-35ad-46d1-bddb-52b5c115a8b6",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8156b67df7f0e71135cf",
+   "at": "2026-12-01T14:52:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "magical-feature-mail1-20261201",
