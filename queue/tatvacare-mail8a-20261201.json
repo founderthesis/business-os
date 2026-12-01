@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81598b3dc1190a6c4a5e:reply:feature-8a:2026-12-01",
  "after_send": "Row 3f019a301a7f81598b3dc1190a6c4a5e: Activity 'Zoya sent: Mail 8a (post consent) to Chandrayee for Manoj'; Status Interested; Waiting on Guest or PR (Akshay off); Next action 'Chandrayee: confirm Manoj's LinkedIn post (asked 1 Dec) | Ranjita: publish Manoj's feature once the post is agreed'; Zoya date 2026-12-08; Claude note line '2026-12-01: Akshay: go ahead (publish after post consent); Mail 8a sent'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81cb9720c29f53e6b115",
+  "at": "2026-12-01T09:15:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'go ahead' on his 1 Dec ask (publish Manoj's feature after Mail 8a post consent, decision 706); Mail 8a wording",
@@ -49,6 +51,11 @@
    "evidence": "draft send accepted 08:56Z",
    "provider_id": "draft2216",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81cb9720c29f53e6b115",
+   "at": "2026-12-01T09:15:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "tatvacare-mail8a-20261201",
