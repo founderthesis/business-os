@@ -10,7 +10,9 @@
   "Claude note line '2026-12-01: Zoya sent precall step 1 to Upasana (Tier 1 inbound, 3 working days)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81f4aa92cc65c158d0a1",
+  "at": "2026-12-01T09:15:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 1 (routine 2 chain 1, Tier 1 inbound 3 working days after the 25 Nov ask, decision 375, Cadences); draft Activity 42919a301a7f815c908bc0670385389c; wake 1 Dec 16:00 JST read thread, no reply since",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x3d079038bad24ef2b0095a90be3698d4",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81f4aa92cc65c158d0a1",
+   "at": "2026-12-01T09:15:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "upasana-precall-step1-20261201",
