@@ -2,7 +2,7 @@
  "action_key": "42819a301a7f812d803cf7a1d839e196:reply:editorial-or-commercial:2026-12-01",
  "after_send": "Rows 42819a301a7f812d803cf7a1d839e196 and 42819a301a7f8196be98f39504b853bd: Activity 'Zoya sent: Editorial or commercial? to Tanvi'; Claude note line; Next action keeps 'Tanvi: set up separate calls for Dipanjan and Adarsh'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Fixed answer 'Editorial or commercial?' (decision 434, reworded 634): FT, precall requested; never an Akshay ask",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T08:54:24+00:00",
    "attempt": "att-dyhnfsmzzv",
+   "evidence": "draft send accepted 08:56Z",
    "owner": "zsender-run-abc",
-   "parts": {}
+   "parts": {},
+   "provider_id": "draft2211",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:54:24+00:00",
-  "attempt": "att-dyhnfsmzzv",
-  "owner": "zsender-run-abc"
- },
  "content": {
   "html": "<p>hey Tanvi,</p><p>the planning call helps Akshay decide whether we can offer an organic video appearance on the pod.</p><p>either way, we're happy to publish a feature on founderthesis.com, which gets ~300k impressions a month, and possibly a LinkedIn newsletter piece too. so the call is worth their time whatever the outcome.</p><p>if we can't offer a video appearance right now, a sponsored appearance is still an option, but that's entirely up to you.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 06:50 UTC, Tanvi Mokal wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Akshay,</p><p>Thank you for getting back to us.</p><p>Sure, let me check with the team and get back to you. Also, just wanted to confirm if this is an organic opportunity.</p></blockquote></div>",
   "subject": "Re: Podcast Guest Opportunity | Fireside Ventures",
@@ -43,6 +41,13 @@
    "attempt": "att-dyhnfsmzzv",
    "event": "claimed",
    "owner": "zsender-run-abc"
+  },
+  {
+   "at": "2026-12-01T08:57:12+00:00",
+   "event": "outcome",
+   "evidence": "draft send accepted 08:56Z",
+   "provider_id": "draft2211",
+   "result": "accepted"
   }
  ],
  "id": "fireside-organic-answer-20261201",
@@ -51,7 +56,7 @@
  "recipient_note": "Reply on Tanvi's 06:50Z (INBOX 1600; To ad@, Cc Zoya): To Tanvi, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1600",
  "to_refs": [
   "people:3f019a301a7f814a938bdbb254ffa91c"
