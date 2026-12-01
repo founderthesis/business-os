@@ -2,7 +2,9 @@
  "action_key": "41a19a301a7f81608140e7ec3ee900af:reply:post-agreed-ack:2026-12-01",
  "after_send": "Row 41a19a301a7f81608140e7ec3ee900af: Activity 'Zoya sent: thanks to Ananya (post agreed)'; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81f1abd8d3264b9f96c7",
+  "at": "2026-12-01T09:15:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200); post agreed under decision 706",
@@ -48,6 +50,11 @@
    "evidence": "draft send accepted 08:56Z",
    "provider_id": "draft2215",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81f1abd8d3264b9f96c7",
+   "at": "2026-12-01T09:15:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "richa-post-agreed-ack-20261201",
