@@ -1,0 +1,45 @@
+{
+ "action_key": "3ed19a301a7f81b68d05c102ba22adda:reply:msg-INBOX-1614",
+ "after_send": "Row 3ed19a301a7f81b68d05c102ba22adda: Activity 'Zoya sent: ack to Sanjay, welcome Amandeep (Spyne release thread)'; Claude note line '2026-12-01: Sanjay added Amandeep Singh (Brand Manager) to the release thread; Amandeep added to Stakeholders and to Mail 2's Cc'. Next action unchanged.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Acknowledgement (decision 200); FT Release v2: their side replies, Zoya answers first (decision 601)",
+  "evidence_ref": "zoya:INBOX:1614"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f81d0aa5aca6d0251c6c3",
+  "people:3ed19a301a7f811abd5cc43cfa426f3e",
+  "people:42919a301a7f81378ee8e656d6b35885",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Sanjay!</p><p>Amandeep, great to e-meet you. we&#x27;ll send the post options and the episode link on this thread the day before release.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 09:03 UTC, Sanjay Varnwal wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Thanks, Akshay.</p><p>Adding Amandeep Singh from our Marketing &amp; Branding team, who can help amplify it.</p><p>Looking forward to the episode.</p></blockquote></div>",
+  "subject": "Re: Spyne Episode releasing on Mon 7 Dec | Founder Thesis pod",
+  "text": "thanks Sanjay!\n\nAmandeep, great to e-meet you. we'll send the post options and the episode link on this thread the day before release.\n\nbest,\nZoya \u2728\n\nOn Tue, 1 Dec 2026 at 09:03 UTC, Sanjay Varnwal wrote:\n> Thanks, Akshay.\n> \n> Adding Amandeep Singh from our Marketing & Branding team, who can help amplify it.\n> \n> Looking forward to the episode."
+ },
+ "engagement_ref": "3ed19a301a7f81b68d05c102ba22adda",
+ "expect": [],
+ "expires": "2026-12-02T10:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T10:49:53+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "spyne-sanjay-ack-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T10:45:00+00:00",
+ "recipient_note": "Sanjay 09:03Z: To ad@ and Amandeep, Cc Shrasti, Zoya, team@: To Sanjay, Cc Amandeep, Shrasti, team@, Akshay (Zoya's own address dropped).",
+ "rule_version": "rules-gate wake 1 Dec 19:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1614",
+ "to_refs": [
+  "people:3ed19a301a7f81249ed1c8b940c0e76d"
+ ],
+ "voice": "zoya"
+}
