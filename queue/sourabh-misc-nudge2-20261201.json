@@ -10,7 +10,9 @@
   "Claude note line '2026-12-01: Zoya sent misc nudge 2 to Sourabh (pitch form); Akshay's call next (routine 4)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f813991f5e4792f80471c",
+  "at": "2026-12-01T09:15:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW misc nudge 2 (routine 4, Cadences: 2 nudges 5 working days apart, nudge 1 on 24 Nov); draft Activity 42919a301a7f8164aa50edb4725e0390; wake 1 Dec 16:00 JST read thread, no reply since nudge 1",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xfe02530d3f1f4894af292a643b1f2bc2",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f813991f5e4792f80471c",
+   "at": "2026-12-01T09:15:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "sourabh-misc-nudge2-20261201",
