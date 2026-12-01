@@ -10,7 +10,9 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8149a2f4c7baf765bc6f",
+  "at": "2026-12-01T09:14:44+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 4 (routine 2, Tier 1.5 chain, PR cadence 7 days met; decision 570 no verified peers, plain link); SLOW draft Activity 42919a301a7f81988375ec3a29010f4e; rules gate wake 1 Dec",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xa14253f8c9e048e5826bba8976ad1e14",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8149a2f4c7baf765bc6f",
+   "at": "2026-12-01T09:14:44+00:00",
+   "event": "applied"
   }
  ],
  "id": "kartik-precall-step4-20261201",
