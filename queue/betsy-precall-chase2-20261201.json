@@ -10,7 +10,9 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81c1bdccc42bfc60139d",
+  "at": "2026-12-01T09:10:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall chase 2 (routine 2, Tier 1 inbound weekly after month 1, decision 375, Cadences 7-day limit met 24 Nov to 1 Dec); SLOW draft Activity 42919a301a7f817f9a11fa7518a4d061; rules gate wake 1 Dec",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x0fe1a5591f3e43fc8768227c4b1f9e76",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81c1bdccc42bfc60139d",
+   "at": "2026-12-01T09:10:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "betsy-precall-chase2-20261201",
