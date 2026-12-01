@@ -8,9 +8,21 @@
   "authority": "Team WhatsApp, Zoya voice (Rules for Zoya section 6); decision 722: a not-found short link holds the release mail",
   "evidence_ref": "whatsapp:group:Zoya <> Team:3EB07632322431F10B4AF8"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T10:54:51+00:00",
+   "attempt": "att-rjgbvdpcfe",
+   "owner": "sender-live-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-01T10:54:51+00:00",
+  "attempt": "att-rjgbvdpcfe",
+  "owner": "sender-live-run-a"
+ },
  "content": {
   "parts": [
    {
@@ -26,6 +38,12 @@
   {
    "at": "2026-12-01T10:42:46+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T10:54:51+00:00",
+   "attempt": "att-rjgbvdpcfe",
+   "event": "claimed",
+   "owner": "sender-live-run-a"
   }
  ],
  "id": "shailesh-shortlink-broken-20261201",
@@ -34,7 +52,7 @@
  "recipient_note": "Zoya <> Team group, reply to Ranjita's 09:17Z links.",
  "rule_version": "rules-gate wake 1 Dec 19:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
