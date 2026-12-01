@@ -11,7 +11,9 @@
   "Add Jaspreet Kaur (Jajabor) as Stakeholder on this Engagement once her People row exists"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8133a4d7e4056fae2a36",
+  "at": "2026-12-01T09:15:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall check-in (routine 2, Tier 1.5 chain, Kanika's own date 'November or max December' reached 1 Dec; Cadences: their date wins); SLOW draft Activity 42919a301a7f819f859fef5c828376eb",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xad755fe1bdc3438d9a2dc7991dad66a4",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8133a4d7e4056fae2a36",
+   "at": "2026-12-01T09:15:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "saurabh-precall-step3-20261201",
