@@ -10,7 +10,9 @@
   "Waiting on keeps Guest or PR, add Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81ef8f30fe45fc58a0f6",
+  "at": "2026-12-01T09:14:54+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW misc nudge 1 (routine 4, Cadences misc chase: 7 days after Akshay's 23 Nov ask, his 4-working-day pause over); SLOW draft Activity 42919a301a7f810e8ccfea97427ff1dc",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xb5181bc91a964042b6de4c2f64489385",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81ef8f30fe45fc58a0f6",
+   "at": "2026-12-01T09:14:54+00:00",
+   "event": "applied"
   }
  ],
  "id": "namit-misc-nudge1-20261201",
