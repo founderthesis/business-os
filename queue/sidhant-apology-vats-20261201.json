@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81e4b2eae4a1d7baf0d3:apology:misdirect-vats:2026-12-01",
  "after_send": "Row 3f019a301a7f81e4b2eae4a1d7baf0d3: Activity 'Zoya sent: apology to Simran Singh Vats (misdirected step 4)', Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f818fb28dea6a45e5ecd0",
+  "at": "2026-12-01T09:15:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "CTO, 1 Dec 15:47 JST, on Akshay's feedback: one-line apology to Simran Singh Vats for the misdirected step 4; Mail issue 42919a301a7f8139a261ce7ea0285c18",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:d2957932-45b4-47ff-a338-76a407e07752",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f818fb28dea6a45e5ecd0",
+   "at": "2026-12-01T09:15:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "sidhant-apology-vats-20261201",
