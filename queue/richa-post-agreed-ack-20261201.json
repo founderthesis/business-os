@@ -2,7 +2,7 @@
  "action_key": "41a19a301a7f81608140e7ec3ee900af:reply:post-agreed-ack:2026-12-01",
  "after_send": "Row 41a19a301a7f81608140e7ec3ee900af: Activity 'Zoya sent: thanks to Ananya (post agreed)'; Claude note line.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200); post agreed under decision 706",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T08:54:31+00:00",
    "attempt": "att-cthaepqcwk",
+   "evidence": "draft send accepted 08:56Z",
    "owner": "zsender-run-abc",
-   "parts": {}
+   "parts": {},
+   "provider_id": "draft2215",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:54:31+00:00",
-  "attempt": "att-cthaepqcwk",
-  "owner": "zsender-run-abc"
- },
  "content": {
   "html": "<p>thanks Ananya, noted. we'll share the link on this thread as soon as Richa's feature is live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 08:02 UTC, Ananya Anand wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hello Zoya, yes this will be done by Richa. No issues in that. You can proceed ahead.</p></blockquote></div>",
   "subject": "Re: Exploring Podcast Opportunity | Richa Jaggi \u2013 From Personal Loss to Building a Business in India's Medical Cannabis Industry",
@@ -43,6 +41,13 @@
    "attempt": "att-cthaepqcwk",
    "event": "claimed",
    "owner": "zsender-run-abc"
+  },
+  {
+   "at": "2026-12-01T08:57:20+00:00",
+   "event": "outcome",
+   "evidence": "draft send accepted 08:56Z",
+   "provider_id": "draft2215",
+   "result": "accepted"
   }
  ],
  "id": "richa-post-agreed-ack-20261201",
@@ -51,7 +56,7 @@
  "recipient_note": "Reply on Ananya's 08:02Z (INBOX 1604; To Zoya, Cc ad@): To Ananya, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1604",
  "to_refs": [
   "people:3f019a301a7f81b7ba32fbc52296c6f4"
