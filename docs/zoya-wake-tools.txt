@@ -18,3 +18,7 @@ mcp__Google_Calendar__create_event
 mcp__Google_Calendar__update_event
 mcp__ce7cfaa8-d23b-4bf1-8400-cded8b5b13bf__create_event
 mcp__ce7cfaa8-d23b-4bf1-8400-cded8b5b13bf__update_event
+mcp__Gmail__create_draft
+mcp__Gmail__list_drafts
+mcp__de4695d2-3512-40da-a893-2d93c4a3d68f__create_draft
+mcp__de4695d2-3512-40da-a893-2d93c4a3d68f__list_drafts
