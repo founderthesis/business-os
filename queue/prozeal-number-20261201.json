@@ -2,7 +2,9 @@
  "action_key": "3fa19a301a7f81508e24e25202d1e571:reply:msg-zoya-INBOX-1626",
  "after_send": "Row 3fa19a301a7f81508e24e25202d1e571: Activity 'Zoya sent: Akshay's WhatsApp number to Vaibhav (Prozeal)'; Next action 'Waiting on Vaibhav (Prozeal): book the prelim call with Manan and Shobit at podm.in/30min, or WhatsApp Akshay (1 Dec)'; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8154b58cf88b350a9b6d",
+  "at": "2026-12-01T14:52:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer: someone needs a call or a number (Rules for Zoya section 4; decision 613; Akshay, 28 Nov)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-cc7782a4-528e-4698-92f3-bab7019483e6",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8154b58cf88b350a9b6d",
+   "at": "2026-12-01T14:52:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "prozeal-number-20261201",
