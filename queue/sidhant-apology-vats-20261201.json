@@ -2,7 +2,7 @@
  "action_key": "3f019a301a7f81e4b2eae4a1d7baf0d3:apology:misdirect-vats:2026-12-01",
  "after_send": "Row 3f019a301a7f81e4b2eae4a1d7baf0d3: Activity 'Zoya sent: apology to Simran Singh Vats (misdirected step 4)', Claude note line.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "CTO, 1 Dec 15:47 JST, on Akshay's feedback: one-line apology to Simran Singh Vats for the misdirected step 4; Mail issue 42919a301a7f8139a261ce7ea0285c18",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T07:55:09+00:00",
    "attempt": "att-ehebaqqrdq",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:d2957932-45b4-47ff-a338-76a407e07752",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T07:55:09+00:00",
-  "attempt": "att-ehebaqqrdq",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>sorry Simran, my mistake, please ignore the earlier note.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 05:20 UTC, Simran singh vats wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hello Zoya</p><p>I have not pitched you libas. I think you have asked the wrong person.</p></blockquote></div>",
   "subject": "Re: Re: Exploring Podcast Opportunity || Sidhant Keshwani, Founder & CEO, Libas",
@@ -43,6 +41,13 @@
    "attempt": "att-ehebaqqrdq",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T07:56:44+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:d2957932-45b4-47ff-a338-76a407e07752",
+   "result": "accepted"
   }
  ],
  "id": "sidhant-apology-vats-20261201",
@@ -51,7 +56,7 @@
  "recipient_note": "Reply on her 05:20Z (INBOX 1588, To Zoya only): To Simran Singh Vats only, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1588",
  "to_refs": [
   "people:3ee19a301a7f8100875ddec26dcd481c"
