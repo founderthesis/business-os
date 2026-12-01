@@ -10,7 +10,7 @@
   "Claude note line '2026-12-01: Zoya sent precall step 1 to Upasana (Tier 1 inbound, 3 working days)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 1 (routine 2 chain 1, Tier 1 inbound 3 working days after the 25 Nov ask, decision 375, Cadences); draft Activity 42919a301a7f815c908bc0670385389c; wake 1 Dec 16:00 JST read thread, no reply since",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-01T08:06:23+00:00",
    "attempt": "att-pdtgqwjews",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:x3d079038bad24ef2b0095a90be3698d4",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:06:23+00:00",
-  "attempt": "att-pdtgqwjews",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hi Upasana,</p><p>any update on a pre-recording planning call with Mohit? it's 30 minutes with Akshay to shape the conversation before we record, and you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 22:45 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Upasana!<br><br>thanks for sending Mohit's profile our way.<br><br>We'd love to have Mohit on Founder Thesis, and we'd like to kick this off with an informal 30 min call with Mohit. It helps us lock the talking points and get audio and video sorted at Mohit's end.<br><br>Could you grab a slot here? podm.in/30min<br><br>just add Mohit's email when you book, and everyone gets a calendar invite with a Meet link.<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Founder Thesis guest idea: Building world-class technology from India, before anyone believed it could be done",
@@ -57,6 +55,13 @@
    "attempt": "att-pdtgqwjews",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:07:36+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:x3d079038bad24ef2b0095a90be3698d4",
+   "result": "accepted"
   }
  ],
  "id": "upasana-precall-step1-20261201",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 25 Nov precall invite (Sent Mail 1721, latest in both inboxes; nothing from Upasana since her 25 Nov pitch): To Upasana, Cc Akshay. Koushik was Cc on her pitch only, dropped from the latest message, not added back (decision 702).",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1721",
  "to_refs": [
   "people:42319a301a7f8113b0cee0a7a7e3a99d"
