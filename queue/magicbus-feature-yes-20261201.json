@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81bd9ed6c7020bf96f3d:reply:feature-yes-trade:2026-12-01",
  "after_send": "Row 3f019a301a7f81bd9ed6c7020bf96f3d: Activity 'Zoya sent: feature yes and post trade to Chandrayee for Matthew'; Waiting on Guest or PR (Akshay off); Next action 'Chandrayee: confirm Matthew's LinkedIn post (asked 1 Dec)'; Zoya date 2026-12-08; Claude note line '2026-12-01: Akshay: yes to a feature instead of a second recording; trade asked. Source check: Matthew's 20 Oct track was unrecoverable; Ranjita to find the precall notes or transcript; none: a 30-minute call (decision 667)'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f812089d5fe93f33bdf47",
+  "at": "2026-12-01T09:14:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'yes' on his 1 Dec ask (feature on Matthew instead of a second recording, after post consent, decision 706); wording Mail 7 adapted",
@@ -50,6 +52,11 @@
    "evidence": "draft send accepted 08:56Z",
    "provider_id": "draft2207",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f812089d5fe93f33bdf47",
+   "at": "2026-12-01T09:14:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "magicbus-feature-yes-20261201",
