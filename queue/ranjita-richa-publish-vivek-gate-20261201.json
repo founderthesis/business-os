@@ -8,9 +8,21 @@
   "authority": "Team WhatsApp, Zoya voice (Rules for Zoya section 6): Ranjita's publish step unblocked by the post agreement (decision 706)",
   "evidence_ref": "zoya:INBOX:1604"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T09:53:02+00:00",
+   "attempt": "att-qbcuvdeejf",
+   "owner": "senderrunhourly",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-01T09:53:02+00:00",
+  "attempt": "att-qbcuvdeejf",
+  "owner": "senderrunhourly"
+ },
  "content": {
   "parts": [
    {
@@ -30,6 +42,12 @@
   {
    "at": "2026-12-01T09:03:13+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T09:53:02+00:00",
+   "attempt": "att-qbcuvdeejf",
+   "event": "claimed",
+   "owner": "senderrunhourly"
   }
  ],
  "id": "ranjita-richa-publish-vivek-gate-20261201",
@@ -38,7 +56,7 @@
  "recipient_note": "Ranjita's own WhatsApp chat (team).",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
