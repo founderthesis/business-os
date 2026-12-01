@@ -2,7 +2,7 @@
  "action_key": "3f019a301a7f81398033d155d0bbb727:reply:msg-zoya-INBOX-1633",
  "after_send": "Row 3f019a301a7f81398033d155d0bbb727: Activity 'Zoya sent: post agreed, no pre-publish review, call link to Pritha for Ashissh Raichura'; Next action 'Pritha: Ashissh to book the 30-min feature call at podm.in/30min (post agreed 1 Dec)'; Claude note line '2026-12-01: post agreed: \"He is also happy to share the article on LinkedIn and tag Akshay once the piece is published\"'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature trade agreed (decision 706); review request answered with decision 636 item 5/",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T13:53:56+00:00",
    "attempt": "att-tgknbfbddg",
+   "evidence": null,
    "owner": "zsender-hourly-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails-0904209d-57bb-4892-919c-914d36ef8e3b",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T13:53:56+00:00",
-  "attempt": "att-tgknbfbddg",
-  "owner": "zsender-hourly-a"
- },
  "content": {
   "html": "<p>thanks Pritha, great to hear!</p><p>on the review: we don&#x27;t take editing inputs before publishing. we&#x27;ll share the article once it&#x27;s live, and if a number or fact in it turns out to be inaccurate, we&#x27;re happy to correct it. that way Ashissh can share it once anything he flags is fixed.</p><p>whenever he&#x27;s ready, Ashissh can pick a slot for the call with Akshay here: podm.in/30min</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:37 UTC, Pritha Panda wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Thanks for clarifying. Ashissh is happy to go ahead with the written profile. He is also happy to share the article on LinkedIn and tag Akshay once the piece is published and he has reviewed it. In case of any factual inaccuracies, he would appreciate having them corrected before sharing.</p><p>Hope that works. He&#x27;ll pick up a slot accordingly.</p></blockquote></div>",
   "subject": "Re: Ashissh Raichura, Founder & CEO, Scanbo | Building the clinical intelligence layer for AI-led healthcare",
@@ -43,6 +41,13 @@
    "attempt": "att-tgknbfbddg",
    "event": "claimed",
    "owner": "zsender-hourly-a"
+  },
+  {
+   "at": "2026-12-01T13:57:29+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails-0904209d-57bb-4892-919c-914d36ef8e3b",
+   "result": "accepted"
   }
  ],
  "id": "scanbo-post-agreed-20261201",
@@ -51,7 +56,7 @@
  "recipient_note": "Pritha 11:37Z: From Pritha, To Zoya, Cc ad@. To Pritha, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1633",
  "to_refs": [
   "people:3ee19a301a7f81a39089c9ba0338a894"
