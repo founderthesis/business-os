@@ -560,3 +560,4 @@ A celebrity is the one exception. People click because they already want to hear
 ## Lessons
 
 - 2026-11-28: Eval layout: business description up top with the verdict, the pitch mail word for word, industry context standalone; LinkedIn via Reach, retrying the email display-name variant (Akshay approved the Thelo eval, CTO chat, 28 Nov).
+- 1 Dec 2026, Akshay in the CTO chat: "at un# we don't repeat companies". One guest per company. Proposing a company's founder or CEO for a guest already in the pipeline means replacing that guest, never a second episode; say so in any ask to the PR.
