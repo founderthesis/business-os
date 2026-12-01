@@ -10,7 +10,9 @@
   "Claude note line '2026-12-01: Zoya sent sponsored follow-up 1 to Akbar (both paid options, 5c)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8136b46ce996cd4582ed",
+  "at": "2026-12-01T09:10:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW sponsored follow-up 1 (routine 1, Rules for Zoya: follow-ups 5c, decision 664 and Akshay's 24 Nov paid steer; 7 days after our 24 Nov answer); draft Activity 42919a301a7f8147b5fadf294b6c4691; wake 1 Dec 16:00 JST read thread, no reply since",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x813d367f73b64c3e9a8cb29f1ec836a2",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8136b46ce996cd4582ed",
+   "at": "2026-12-01T09:10:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "akbar-sponsored-followup1-20261201",
