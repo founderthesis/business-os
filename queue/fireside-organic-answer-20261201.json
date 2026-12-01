@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f812d803cf7a1d839e196:reply:editorial-or-commercial:2026-12-01",
  "after_send": "Rows 42819a301a7f812d803cf7a1d839e196 and 42819a301a7f8196be98f39504b853bd: Activity 'Zoya sent: Editorial or commercial? to Tanvi'; Claude note line; Next action keeps 'Tanvi: set up separate calls for Dipanjan and Adarsh'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f819bb981fa0e0125cd38",
+  "at": "2026-12-01T09:11:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer 'Editorial or commercial?' (decision 434, reworded 634): FT, precall requested; never an Akshay ask",
@@ -48,6 +50,11 @@
    "evidence": "draft send accepted 08:56Z",
    "provider_id": "draft2211",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f819bb981fa0e0125cd38",
+   "at": "2026-12-01T09:11:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "fireside-organic-answer-20261201",
