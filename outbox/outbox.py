@@ -253,8 +253,19 @@ class Queue:
             if cur is not None:
                 raise ValueError(f"{rec['id']} already exists (status {cur['status']}): same action_key, no second copy")
             for other in self.all():
-                if other["action_key"] == rec["action_key"] and other["status"] not in ("cancelled", "expired"):
-                    raise ValueError(f"action_key {rec['action_key']} already open as {other['id']}")
+                if other["action_key"] != rec["action_key"]:
+                    continue
+                if other["status"] in ("cancelled", "expired"):
+                    continue
+                # A blocked record that never reached a provider is closed: its action may be recomposed
+                # under the same key (no ':r2' suffixes). One that reached a provider stays guarded.
+                reached = any(a.get("provider_id") or a.get("result") in ("accepted", "unknown")
+                              or any(v.get("provider_id") or v.get("result") in ("accepted", "unknown")
+                                     for v in a.get("parts", {}).values())
+                              for a in other.get("attempts", []))
+                if other["status"] == "blocked" and not reached:
+                    continue
+                raise ValueError(f"action_key {rec['action_key']} already open as {other['id']}")
             new = dict(rec, status="queued", attempts=[], application={"state": "not_applicable_yet"})
             self.event(new, "queued")
             return new
@@ -371,7 +382,14 @@ class Queue:
         def m(rec):
             if rec["status"] not in ("unknown", "claimed") and not rec.get("needs_reconcile"):
                 raise ValueError(f"nothing to reconcile ({rec['status']})")
-            rec["status"] = "accepted" if result == "accepted" else self._retry_or_block(rec)
+            # A human or wake reconcile states the final truth: accepted, blocked and cancelled stick.
+            # Only failed_retryable goes back to the queue (and blocks after MAX_ATTEMPTS).
+            if result in ("accepted", "blocked", "cancelled"):
+                rec["status"] = result
+            elif result == "failed_retryable":
+                rec["status"] = self._retry_or_block(rec)
+            else:
+                raise ValueError(f"reconcile result must be accepted, blocked, cancelled or failed_retryable, not {result}")
             rec.pop("claim", None)
             rec.pop("needs_reconcile", None)
             if rec["status"] == "accepted":

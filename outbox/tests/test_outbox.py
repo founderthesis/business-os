@@ -174,6 +174,36 @@ class T(unittest.TestCase):
         day = outbox.jst_day(c1["claim"]["at"])
         self.assertEqual(self.qb.ledger(day)["people:abc"], 2)
 
+    def test_reconcile_blocked_stays_blocked(self):
+        # Vobiz 30 Nov: a wake reconciled a record "blocked" and the next sender run claimed it again.
+        self.qa.create(rec("m1"))
+        c = self.qa.claim("m1", "A")
+        self.qa.outcome("m1", "B", "att-stale", "blocked")  # a stale owner flags needs_reconcile
+        r = self.qa.reconcile("m1", "wake", "blocked", "superseded by m1-r2")
+        self.assertEqual(r["status"], "blocked")
+        self.assertEqual([x["id"] for x in self.qa.due()], [])
+
+    def test_reconcile_failed_retryable_requeues(self):
+        self.qa.create(rec("m1"))
+        c = self.qa.claim("m1", "A")
+        r = self.qa.reconcile("m1", "wake", "failed_retryable", "provider 503")
+        self.assertEqual(r["status"], "queued")
+
+    def test_blocked_unsent_action_key_reusable(self):
+        self.qa.create(rec("m1", action_key="eng-x:reply:k"))
+        c = self.qa.claim("m1", "A")
+        self.qa.outcome("m1", "A", c["claim"]["attempt"], "blocked", evidence="wording")
+        self.qa.create(rec("m2", action_key="eng-x:reply:k"))  # recomposed, same key
+        self.assertEqual(self.qa.read("m2")["status"], "queued")
+
+    def test_blocked_after_provider_contact_key_guarded(self):
+        self.qa.create(rec("m1", action_key="eng-x:reply:k"))
+        c = self.qa.claim("m1", "A")
+        self.qa.outcome("m1", "A", c["claim"]["attempt"], "unknown", provider_id="p1")
+        self.qa.reconcile("m1", "wake", "blocked", "unclear")
+        with self.assertRaises(ValueError):
+            self.qa.create(rec("m2", action_key="eng-x:reply:k"))
+
     def test_application_pending_until_applied(self):
         self.qa.create(rec("m1"))
         c = self.qa.claim("m1", "A")
