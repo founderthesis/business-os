@@ -1,7 +1,7 @@
 {
  "action_key": "42119a301a7f816db56cf4e966636c11:reply:uid-zoya-INBOX-1585",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Rules for Zoya, Emoji acknowledgement (decision 404): an update asking nothing (will rebook) gets one bare thumbs up, once per thread per 7 days",
@@ -11,8 +11,11 @@
   {
    "at": "2026-12-01T02:51:14+00:00",
    "attempt": "att-cxjcprewvz",
+   "evidence": "sent 02:51:46Z; draft To/Cc read back matched",
    "owner": "sender-019pwcV2",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:1911:79aa96fe-77c2-4fd0-8afe-60dc03ee62af",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -20,11 +23,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T02:51:14+00:00",
-  "attempt": "att-cxjcprewvz",
-  "owner": "sender-019pwcV2"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 07:38, Srinath Ravichandran wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya - I was in a flight that got delayed and hence missed this.<br>Will rebook.<br>Apologies for the miss.</blockquote></div>",
   "subject": "Re: Guest idea : Srinath Ravichandran on turning a rocket factory into a space infrastructure business",
@@ -49,6 +47,13 @@
    "attempt": "att-cxjcprewvz",
    "event": "claimed",
    "owner": "sender-019pwcV2"
+  },
+  {
+   "at": "2026-12-01T02:51:59+00:00",
+   "event": "outcome",
+   "evidence": "sent 02:51:46Z; draft To/Cc read back matched",
+   "provider_id": "sent:1911:79aa96fe-77c2-4fd0-8afe-60dc03ee62af",
+   "result": "accepted"
   }
  ],
  "id": "srinath-emoji-ack-20261201",
@@ -57,7 +62,7 @@
  "recipient_note": "Reply on Srinath's 1 Dec 02:08Z mail (INBOX:1585, latest on thread): To Srinath, Cc Vishnupriya (Madchatter) and Akshay, as on his message. Bare emoji, no signature (decision 404).",
  "rule_version": "rules-gate wake 1 Dec 11:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1585",
  "to_refs": [
   "people:3ed19a301a7f81228d20f009cb1174e3"
