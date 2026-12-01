@@ -2,7 +2,9 @@
  "action_key": "3ed19a301a7f81b2aff6eb3a6e93cae8:team:shortlink-fix:2026-12-01",
  "after_send": "Row 3ed19a301a7f81b2aff6eb3a6e93cae8: Activity 'Zoya sent: WhatsApp to Ranjita in Zoya <> Team (podm.in/decimalpt not set up)'; Claude note line '2026-12-01: posts doc in (LI Posts: Shailesh/ Decimal Point, opens logged out); podm.in/decimalpt broken, Ranjita asked'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f810eb97cfa13e4a59411",
+  "at": "2026-12-01T10:58:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Team WhatsApp, Zoya voice (Rules for Zoya section 6); decision 722: a not-found short link holds the release mail",
@@ -52,6 +54,11 @@
    "part": 1,
    "provider_id": "wa-3EB050E4A23DFAB289E572",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f810eb97cfa13e4a59411",
+   "at": "2026-12-01T10:58:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "shailesh-shortlink-broken-20261201",
