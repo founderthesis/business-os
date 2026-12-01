@@ -8,11 +8,23 @@
   "authority": "Emoji acknowledgement of a no-ask update (decision 404)",
   "evidence_ref": "zoya:INBOX:1632"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T13:53:45+00:00",
+   "attempt": "att-ggdzwvmmtd",
+   "owner": "zsender-hourly-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T13:53:45+00:00",
+  "attempt": "att-ggdzwvmmtd",
+  "owner": "zsender-hourly-a"
+ },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:20 UTC, Suhasha Teamwork wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Dear Zoya,</p><p>Thank you for the update.</p><p>We are currently exploring the organic route for the episode, so we would be happy to take up the available slots in the second half of February. We will reconnect with you towards the end of January to discuss the scheduling.</p></blockquote></div>",
   "subject": "Re: Seeking Podcast Opportunity || From Web Hosting to Cloud Infrastructure \u2013 CloudPe\u2019s Growth Journey",
@@ -25,6 +37,12 @@
   {
    "at": "2026-12-01T12:53:29+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T13:53:45+00:00",
+   "attempt": "att-ggdzwvmmtd",
+   "event": "claimed",
+   "owner": "zsender-hourly-a"
   }
  ],
  "id": "cloudpe-feb-ack-20261201",
@@ -33,7 +51,7 @@
  "recipient_note": "Suhasha 11:20Z: From Suhasha, To Zoya, Cc ad@. To Suhasha, Cc Akshay. No signature.",
  "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1632",
  "to_refs": [
   "people:3f019a301a7f81e78d80db4e1c429991"
