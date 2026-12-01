@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81d88f11e41f19abe30a:reply:msg-INBOX-1618",
  "after_send": "Row 3f019a301a7f81d88f11e41f19abe30a: Activity 'Zoya sent: ack to Himanshu (Adfactors no longer represents RackBank)'. Row changes applied by the wake separately.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8189a30cc41752ea404f",
+  "at": "2026-12-01T10:58:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200): PR handover notice; Tier 1 gets a direct route (Rules for Zoya: PR no longer represents)",
@@ -48,6 +50,11 @@
    "evidence": "sent 10:54Z",
    "provider_id": "zoya-sent-1971",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8189a30cc41752ea404f",
+   "at": "2026-12-01T10:58:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "rackbank-adfactors-ack-20261201",
