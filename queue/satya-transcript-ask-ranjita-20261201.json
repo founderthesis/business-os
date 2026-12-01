@@ -11,16 +11,14 @@
   {
    "at": "2026-12-01T04:51:21+00:00",
    "attempt": "att-gfvpwbnysa",
+   "evidence": "superseded by newer message: Ranjita sent satish-satya.txt in her DM at 2026-12-01T02:10Z, after the ask",
    "owner": "sender-019pwcV4-0451",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-01T04:51:21+00:00",
-  "attempt": "att-gfvpwbnysa",
-  "owner": "sender-019pwcV4-0451"
- },
  "content": {
   "parts": [
    {
@@ -48,6 +46,13 @@
    "attempt": "att-gfvpwbnysa",
    "event": "claimed",
    "owner": "sender-019pwcV4-0451"
+  },
+  {
+   "at": "2026-12-01T04:51:42+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita sent satish-satya.txt in her DM at 2026-12-01T02:10Z, after the ask",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "satya-transcript-ask-ranjita-20261201",
@@ -55,7 +60,7 @@
  "not_before": "2026-12-01T04:30:00+00:00",
  "rule_version": "rules-gate wake 1 Dec 07:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
