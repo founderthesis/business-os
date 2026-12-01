@@ -8,11 +8,23 @@
   "authority": "A different guest is proposed (decision 372): the fixed reply only; decision to Akshay",
   "evidence_ref": "zoya:INBOX:1606"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T08:54:20+00:00",
+   "attempt": "att-susbmmjntg",
+   "owner": "zsender-run-abc",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T08:54:20+00:00",
+  "attempt": "att-susbmmjntg",
+  "owner": "zsender-run-abc"
+ },
  "content": {
   "html": "<p>thanks Tushita, noted. will come back to you shortly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 08:37 UTC, Tushita Sahni wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Further to our last conversation, we learnt that Milind is traveling and won't be able to join the podcast. He has suggested that you consider Yogesh Sharma, Group Managing Director, BDO India.</p><p>Do let me know if this works; we can take this forward and get the slot for the introduction call.</p></blockquote></div>",
   "subject": "Re: Podcast Guest Suggestion: Milind Kothari, Chairman & Group CEO, BDO India | The Business of Building and Scaling a Professional Services Firm",
@@ -25,6 +37,12 @@
   {
    "at": "2026-12-01T08:44:31+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T08:54:20+00:00",
+   "attempt": "att-susbmmjntg",
+   "event": "claimed",
+   "owner": "zsender-run-abc"
   }
  ],
  "id": "bdo-yogesh-noted-20261201",
@@ -33,7 +51,7 @@
  "recipient_note": "Reply on Tushita's 08:37Z (INBOX 1606; To Zoya, Cc ad@): To Tushita, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1606",
  "to_refs": [
   "people:3ed19a301a7f815cab1fca72c28a17e7"
