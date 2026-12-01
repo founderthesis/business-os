@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81e4b2eae4a1d7baf0d3:followup:seq-2-4:2026-11-30T00:00:00+09:00:resend-value360",
  "after_send": "Row 3f019a301a7f81e4b2eae4a1d7baf0d3: Activity 'Zoya sent: precall step 4 to Simran Singh (Value360), resend after misdirect'; Next action keeps 'Waiting on Simran (Value360)'; Claude note line. Then, with sidhant-apology-vats-20261201 also accepted, Mail issue 42919a301a7f8139a261ce7ea0285c18 Status 'Fixed and live'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81a59103eeddd23d50c4",
+  "at": "2026-12-01T09:15:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "CTO, 1 Dec 15:47 JST, on Akshay's feedback: step 4 went to the wrong Simran (shared People row, now fixed); resend to Simran Singh (Value360) on Zoya's 19 Nov message; Mail issue 42919a301a7f8139a261ce7ea0285c18",
@@ -54,6 +56,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xa5454280c5b94814abd6773e6a94b190",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81a59103eeddd23d50c4",
+   "at": "2026-12-01T09:15:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "sidhant-precall-step4-20261201-value360",
