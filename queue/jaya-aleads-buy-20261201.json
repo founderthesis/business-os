@@ -12,16 +12,14 @@
   {
    "at": "2026-12-01T08:08:13+00:00",
    "attempt": "att-qddvvzvkgf",
+   "evidence": "superseded by newer message: Jaya and Akshay already talking about the AppSumo purchase in the chat (7:05 to 7:22 UTC)",
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-01T08:08:13+00:00",
-  "attempt": "att-qddvvzvkgf",
-  "owner": "zs-1201-1"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +45,13 @@
    "attempt": "att-qddvvzvkgf",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:08:25+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Jaya and Akshay already talking about the AppSumo purchase in the chat (7:05 to 7:22 UTC)",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "jaya-aleads-buy-20261201",
@@ -54,7 +59,7 @@
  "not_before": "2026-12-01T06:55:00+00:00",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f219a301a7f81e9b73bd96ddcc60514"
  ],
