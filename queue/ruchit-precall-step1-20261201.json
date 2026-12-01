@@ -10,7 +10,9 @@
   "Waiting on keeps Guest or PR and Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f810ca080df7264c7983a",
+  "at": "2026-12-01T09:15:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall chase step 1 (routine 2, Tier 2 chain, Cadences precall rows; 7-day rule met 1 Dec); SLOW draft Activity 42919a301a7f817bae2fec735708b241",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x525d414f93d146518dcebcffd94f1bb0",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f810ca080df7264c7983a",
+   "at": "2026-12-01T09:15:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "ruchit-precall-step1-20261201",
