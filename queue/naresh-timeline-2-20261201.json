@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f8143ad15c89c1bcd4418:reply:msg-zoya-INBOX-1629",
  "after_send": "Row 3f019a301a7f8143ad15c89c1bcd4418: Activity 'Zoya sent: feature timeline answer to Ruchika for Naresh Kumar Kumawat (no date yet)'; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8181af1ec813549a99c7",
+  "at": "2026-12-01T14:52:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Answer to a timeline question; no deadline from our side (decision 418)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-faa671a6-5b8f-4dfc-a20d-b2b21de47122",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8181af1ec813549a99c7",
+   "at": "2026-12-01T14:52:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "naresh-timeline-2-20261201",
