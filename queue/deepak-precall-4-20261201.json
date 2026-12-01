@@ -9,7 +9,9 @@
   "Waiting on keeps Zoya and Guest or PR; Next date unchanged"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8103a47ddaad5fefc2a7",
+  "at": "2026-12-01T09:10:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 4, the one warm check-in (routine 2, PR cadence, decision 625 hold of 30 days passed; park proposal if silent, decision 656); SLOW draft Activity 42819a301a7f81f3bd36f334b1f7c78f; settled by wake 1 Dec 16:00 JST",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xd4a0608d08ba497ab15dae53be00e41c",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8103a47ddaad5fefc2a7",
+   "at": "2026-12-01T09:10:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "deepak-precall-4-20261201",
