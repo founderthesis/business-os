@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f8143ad15c89c1bcd4418:reply:msg-INBOX-1621",
  "after_send": "Row 3f019a301a7f8143ad15c89c1bcd4418: Activity 'Zoya sent: feature timeline reply to Ruchika for Naresh Kumar Kumawat'; Claude note line '2026-12-01: Ruchika asked when the feature goes live; told link comes on the thread once live'. Next action unchanged.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81ea8367fcc8e46da2cb",
+  "at": "2026-12-01T10:58:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply owed (Rules for Zoya: written features are ours, decision 667; no deadlines from our side, decision 418)",
@@ -48,6 +50,11 @@
    "evidence": "sent 10:53Z",
    "provider_id": "zoya-sent-1968",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81ea8367fcc8e46da2cb",
+   "at": "2026-12-01T10:58:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "naresh-feature-timeline-20261201",
