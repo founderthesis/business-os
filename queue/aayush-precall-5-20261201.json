@@ -1,0 +1,56 @@
+{
+ "action_key": "3f019a301a7f81bd92dcd5fcfcc17a98:followup:seq-2-5:2026-12-01T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 5 to Suhani (Aayush Jindal)' (Kind Email out, Source Gmail, Engagement linked)",
+  "Chase step = 5",
+  "Zoya date = 2026-12-21",
+  "Next action segment 'Zoya [followup seq-2-6 2026-12-21T00:00:00+09:00]: precall step 6 on 21 Dec' (only this routine's ' | ' segment replaced)",
+  "Last activity = '1 Dec, Zoya to Suhani: is Aayush still open'",
+  "Claude note line '2026-12-01: Zoya sent precall step 5 to Suhani (interest only, old lead, decision 569)'",
+  "Waiting on keeps Zoya"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW precall step 5 (Cadences precall ask Tier 2, decision 569 interest only, no link); SLOW draft Activity 42919a301a7f81a7907fe5a5d656b690; settled by rules-gate wake 1 Dec 16:00 JST",
+  "evidence_ref": "notion:activity:42919a301a7f81a7907fe5a5d656b690"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Suhani,</p><p>checking once more: is Aayush still open to coming on Founder Thesis? if now isn't a good time, tell us a month and we'll write again then.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 16 Nov 2026 07:11:27 +0000, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Suhani,<br><br>is Aayush still keen to come on Founder Thesis?<br><br>best,<br>Zoya \u2728</blockquote></div>",
+  "subject": "Re: Podcast Opportunity: Scaling India's Largest Homegrown Footwear Brand with CEO Aayush Jindal",
+  "text": "hi Suhani,\n\nchecking once more: is Aayush still open to coming on Founder Thesis? if now isn't a good time, tell us a month and we'll write again then.\n\nbest,\nZoya \u2728\n\nOn Mon, 16 Nov 2026 07:11:27 +0000, Zoya wrote:\n> hi Suhani,\n>\n> is Aayush still keen to come on Founder Thesis?\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81bd92dcd5fcfcc17a98",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81bd92dcd5fcfcc17a98",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-01T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T07:02:41+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "aayush-precall-5-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T07:50:00+00:00",
+ "recipient_note": "Reply on our own 16 Nov step 4, the latest on the thread (no mail from Suhani at any time since our 5 Oct ask). To Suhani, Cc Akshay: exactly the latest message.",
+ "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1328",
+ "to_refs": [
+  "people:3f019a301a7f81348b42c98813b87880"
+ ],
+ "voice": "zoya"
+}
