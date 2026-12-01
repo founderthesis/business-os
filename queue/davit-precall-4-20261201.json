@@ -9,7 +9,7 @@
   "Waiting on keeps Zoya and Guest or PR; Next date unchanged"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 4, the one warm check-in (routine 2, PR cadence, decision 625 hold of 30 days passed; park proposal if silent, decision 656); SLOW draft Activity 42819a301a7f81419f45ecfa250ba77f; settled by wake 1 Dec 16:00 JST",
@@ -19,19 +19,17 @@
   {
    "at": "2026-12-01T08:00:42+00:00",
    "attempt": "att-brnndushuq",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:xa37142c41eac4adcb3d5894dd487c383",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:00:42+00:00",
-  "attempt": "att-brnndushuq",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hi Vanika,</p><p>hope you're well. checking in on Davit: would some time in December suit him for the prelim call?</p><p>you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 12 Nov 2026 at 08:18, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Vanika,</p><p>any update on a slot for Davit's prelim call? it's 30 minutes with Akshay, and you can pick any slot available on this link: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p></blockquote></div>",
   "subject": "Re: Conversation with Davit Baghdasaryan, CEO and Co-founder at Krisp, leading Voice AI infrastructure company",
@@ -56,6 +54,13 @@
    "attempt": "att-brnndushuq",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:02:23+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:xa37142c41eac4adcb3d5894dd487c383",
+   "result": "accepted"
   }
  ],
  "id": "davit-precall-4-20261201",
@@ -64,7 +69,7 @@
  "recipient_note": "Reply on Zoya's own 12 Nov mail (latest on the chain; Vanika last wrote 29 Oct, Akshay's loop-in 21 Oct): To Vanika (PR, 80 db), Cc Akshay. Nobody else on the thread.",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1185",
  "to_refs": [
   "people:3ed19a301a7f8188928fc6190c6aa606"
