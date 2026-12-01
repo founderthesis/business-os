@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f81a19ecedeb3d54332d8:decision:precall:2026-12-01",
  "after_send": "Row 42819a301a7f81a19ecedeb3d54332d8: Status Precall requested, Waiting on Guest or PR, Next action 'Aashi: book the precall with the MiniMines founders at podm.in/30min (asked 1 Dec)', Activity 'Zoya sent: FT precall invite to PR for MiniMines', Claude note line; the new thread is the row's primary thread.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81d5b95ed10dea8540a0",
+  "at": "2026-12-01T09:11:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 'ask for precall - start a new mail chain' (decisions 235, 654); wording 'FT precall invite to PR', Tier 2 line",
@@ -50,6 +52,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x0eb99bffc99643688935bdef8653a4d0",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81d5b95ed10dea8540a0",
+   "at": "2026-12-01T09:11:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "minimines-precall-invite-20261201",
