@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81558469c5656555b14a:reply:msg-zoya-INBOX-1634",
  "after_send": "Row 3f019a301a7f81558469c5656555b14a: Activity 'Zoya sent: holding reply to Paritosh for Adrija Agarwal'; Claude note line '2026-12-01: holding reply sent to Paritosh (Communicate India); Akshay ask on the row (decision 707)'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f811a8854f9d793cd9d36",
+  "at": "2026-12-01T14:52:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply to a pitch sent straight to Zoya (decisions 188, 571); the decision goes on Akshay's list the same wake (decision 707)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-2d60e0df-1660-4f76-805f-29e1d10c9383",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f811a8854f9d793cd9d36",
+   "at": "2026-12-01T14:52:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "sattva-holding-20261201",
