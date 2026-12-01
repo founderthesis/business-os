@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f813c835bc9f5d618661b:nurture:seq-7-1:2026-10-28T00:00:00+09:00:r2",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8133a58ce5eef3444f5c",
+  "at": "2026-12-01T07:01:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW nurture 1 (routine 7, Cadences nurture); SLOW draft Activity 42819a301a7f81e8b6a2cafce1df2452; settled by wake 1 Dec 09:38 JST (carry 1)",
@@ -53,6 +55,11 @@
    "evidence": "MCP Emails sent 05:53:18Z, To vertika, Cc ad@",
    "provider_id": "a23e0320-e59c-404b-a9c3-f3ad61b28980",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8133a58ce5eef3444f5c",
+   "at": "2026-12-01T07:01:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "madhav-nurture1-20261201-r2",
