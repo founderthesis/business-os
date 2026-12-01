@@ -8,13 +8,25 @@
   "authority": "Akshay's Your call 'yes' on his 1 Dec ask (feature on Matthew instead of a second recording, after post consent, decision 706); wording Mail 7 adapted",
   "evidence_ref": "notion:engagement:3f019a301a7f81bd9ed6c7020bf96f3d:your-call"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T08:54:16+00:00",
+   "attempt": "att-gxscweksst",
+   "owner": "zsender-run-abc",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40019a301a7f81119672e45fd3572067",
   "people:40019a301a7f81f78bcbf0f72a84e3b1",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T08:54:16+00:00",
+  "attempt": "att-gxscweksst",
+  "owner": "zsender-run-abc"
+ },
  "content": {
   "html": "<p>hi Chandrayee,</p><p>yes, we'd be happy to publish a free written feature on Matthew on founderthesis.com (~300k monthly search impressions), built from his conversation with Akshay. we write it from the conversation itself, so no material is needed from your side.</p><p>in return, we'd ask for one LinkedIn post from Matthew tagging Akshay Datt with the link, something like:</p><p>\"had an interesting chat with Akshay Datt on the journey of building Magic Bus. check it out here: (article link)\"</p><p>ok to go ahead on that basis?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 05:35 UTC, Chandrayee Mukherjee wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Akshay Sir,</p><p>Since it's almost year-end, getting another time slot from Matthew would be highly challenging for us. In case you would be able to offer us a feature story about Matthew on your web platform, based on your pre-call discussion (any material you need, we can provide), it would be great.</p><p>Please let us know if it's possible.</p></blockquote></div>",
   "subject": "Re: Next Steps | Matthew Spacie @ Magic Bus India Foundation <> Founder Thesis",
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-01T08:41:06+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T08:54:16+00:00",
+   "attempt": "att-gxscweksst",
+   "event": "claimed",
+   "owner": "zsender-run-abc"
   }
  ],
  "id": "magicbus-feature-yes-20261201",
@@ -35,7 +53,7 @@
  "recipient_note": "Reply on Chandrayee's 05:35Z (INBOX 1591; To ad@, Cc Zoya, Yugesh, Archana): To Chandrayee, Cc Yugesh, Archana, Akshay. Matthew's side not on her latest: not added (decision 702).",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1591",
  "to_refs": [
   "people:3ee19a301a7f8101aa56f7ae076ed3e6"
