@@ -1,0 +1,56 @@
+{
+ "action_key": "41719a301a7f81cf97b6f16073520713:followup:seq-1-1:2026-12-01T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored follow-up 1 to Akbar (Priya Goutham)' (Kind Email out, Source Gmail, Engagement linked)",
+  "Chase step = 1",
+  "Zoya date = 2026-12-08",
+  "Next action: replace 'Zoya: no reply by 1 Dec: one follow-up on the thread' with 'Zoya [followup seq-1-2 2026-12-08T00:00:00+09:00]: sponsored follow-up 2 (last) to Akbar on 8 Dec'",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '1 Dec, Zoya to Akbar: which paid option suits Priya'",
+  "Claude note line '2026-12-01: Zoya sent sponsored follow-up 1 to Akbar (both paid options, 5c)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW sponsored follow-up 1 (routine 1, Rules for Zoya: follow-ups 5c, decision 664 and Akshay's 24 Nov paid steer; 7 days after our 24 Nov answer); draft Activity 42919a301a7f8147b5fadf294b6c4691; wake 1 Dec 16:00 JST read thread, no reply since",
+  "evidence_ref": "notion:activity:42919a301a7f8147b5fadf294b6c4691"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Akbar,</p><p>checking in on Priya: would a sponsored appearance on Founder Thesis or on The Spotlight Podcast suit her? happy to answer any questions.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 24 Nov 2026 at 12:45 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Akbar!<br><br>as discussed with Akshay, here are both options for Priya, with links and costs.<br><br>1/ a sponsored appearance on Founder Thesis: INR 1,00,000 + GST (or USD 1,200 for dollar invoicing). The easiest way to think about it is B2B influencer spend. Instead of paying for impressions, Priya gets an hour of attention from the people Bunjy Digital sells to, hires from and raises from: 50k+ director level and above folks follow us on LinkedIn (280k+ followers in all), and guest profiles on founderthesis.com get 300k+ Google search impressions a month. Details: podm.in/sponsored<br><br>2/ The Spotlight Podcast, our second channel, at INR 30,000 + GST, fully payable upfront. Compared with a sponsored Founder Thesis feature:<br><br>\u2022 YouTube reach and engagement will be lower: the channel has fewer followers<br>\u2022 web presence, SEO and AI-engine discovery stay the same: Priya gets an article on founderthesis.com<br>\u2022 LinkedIn engagement is a little lower: one promotional post, no LinkedIn newsletter<br>\u2022 you get the video files and full reuse rights, to publish on your own channel or cut your own clips; we don't make clips for Spotlight<br><br>the Founder Thesis feature details are here: podm.in/why-sponsor<br><br>let me know which one suits Priya!<br><br>best,<br>Zoya \u2728</blockquote></div>",
+  "subject": "Re: A gentle reminder- How a digital marketing agency makes money when AI does half the work: an episode idea with Priya Goutham",
+  "text": "hey Akbar,\n\nchecking in on Priya: would a sponsored appearance on Founder Thesis or on The Spotlight Podcast suit her? happy to answer any questions.\n\nbest,\nZoya \u2728\n\nOn Tue, 24 Nov 2026 at 12:45 UTC, Zoya wrote:\n> hey Akbar!\n>\n> as discussed with Akshay, here are both options for Priya, with links and costs.\n>\n> 1/ a sponsored appearance on Founder Thesis: INR 1,00,000 + GST (or USD 1,200 for dollar invoicing). The easiest way to think about it is B2B influencer spend. Instead of paying for impressions, Priya gets an hour of attention from the people Bunjy Digital sells to, hires from and raises from: 50k+ director level and above folks follow us on LinkedIn (280k+ followers in all), and guest profiles on founderthesis.com get 300k+ Google search impressions a month. Details: podm.in/sponsored\n>\n> 2/ The Spotlight Podcast, our second channel, at INR 30,000 + GST, fully payable upfront. Compared with a sponsored Founder Thesis feature:\n>\n> \u2022 YouTube reach and engagement will be lower: the channel has fewer followers\n> \u2022 web presence, SEO and AI-engine discovery stay the same: Priya gets an article on founderthesis.com\n> \u2022 LinkedIn engagement is a little lower: one promotional post, no LinkedIn newsletter\n> \u2022 you get the video files and full reuse rights, to publish on your own channel or cut your own clips; we don't make clips for Spotlight\n>\n> the Founder Thesis feature details are here: podm.in/why-sponsor\n>\n> let me know which one suits Priya!\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "41719a301a7f81cf97b6f16073520713",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "41719a301a7f81cf97b6f16073520713",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-01T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T07:02:44+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "akbar-sponsored-followup1-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T07:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 24 Nov both-options mail (Sent Mail 1668, latest in both inboxes; nothing from Akbar since 18 Nov): To Akbar (PR), Cc Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1668",
+ "to_refs": [
+  "people:41719a301a7f81378cf8c98b8fbd32e5"
+ ],
+ "voice": "zoya"
+}
