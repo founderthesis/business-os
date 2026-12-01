@@ -1,0 +1,43 @@
+{
+ "action_key": "40219a301a7f81cf9331c31d14f879c0:reply:msg-zoya-INBOX-1623",
+ "after_send": "Row 40219a301a7f81cf9331c31d14f879c0: Activity 'Zoya sent: sponsored commercials to Melissa for Pritika Singh'; Next action 'Waiting on Melissa (Alphabet Media): reply to the sponsored commercials (sent 1 Dec)'; drop the Zoya seq-1-2 step (answered with the commercials); Zoya date 2026-12-08 (sponsored follow-up 1, 7 days after our answer); Claude note line.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Sponsored commercials (FT), sent only when they ask for the price (decisions 197, 227, 332)",
+  "evidence_ref": "zoya:INBOX:1623"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40219a301a7f81bca91fc1579973a85b",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Melissa!</p><p>the fee for Pritika&#x27;s sponsored appearance on Founder Thesis is INR 1,00,000 + GST (or USD 1,200 for dollar invoicing).</p><p>the easiest way to think about it is B2B influencer spend. instead of paying for impressions, Pritika gets an hour of attention from the people MOHH sells to, hires from and raises from.</p><p>a few hints on who that is:<br>- 50k+ director level and above folks follow us on LinkedIn (285k+ followers in all)<br>- 55% of our audio listens are on an iPhone, and 43% of YouTube watch time is on laptops and TVs, so mostly people watching at work<br>- guest profiles on founderthesis.com get 300k+ Google search impressions a month<br>- every sponsored guest also joins our highly curated community of past guests: 500+ founders and VCs, with a combined net worth of over $10bn</p><p>and it keeps paying back. recent guests have told us about investor pings, inbound demos and candidates bringing up the episode in interviews.</p><p>more on the feature: podm.in/sponsored</p><p>let me know if Pritika is interested and I&#x27;ll share what&#x27;s included and how it happens!</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 10:42 UTC, Melissa Vaz wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Could you please share the cost for the podcast? I&#x27;m unable to find the pricing details in the link shared. We will share it with the team for reference.</p></blockquote></div>",
+  "subject": "Re: Podcast Guest Opportunity | Pritika Singh, Founder, MOHH",
+  "text": "hey Melissa!\n\nthe fee for Pritika's sponsored appearance on Founder Thesis is INR 1,00,000 + GST (or USD 1,200 for dollar invoicing).\n\nthe easiest way to think about it is B2B influencer spend. instead of paying for impressions, Pritika gets an hour of attention from the people MOHH sells to, hires from and raises from.\n\na few hints on who that is:\n- 50k+ director level and above folks follow us on LinkedIn (285k+ followers in all)\n- 55% of our audio listens are on an iPhone, and 43% of YouTube watch time is on laptops and TVs, so mostly people watching at work\n- guest profiles on founderthesis.com get 300k+ Google search impressions a month\n- every sponsored guest also joins our highly curated community of past guests: 500+ founders and VCs, with a combined net worth of over $10bn\n\nand it keeps paying back. recent guests have told us about investor pings, inbound demos and candidates bringing up the episode in interviews.\n\nmore on the feature: podm.in/sponsored\n\nlet me know if Pritika is interested and I'll share what's included and how it happens!\n\nbest,\nZoya \u2728\n\nOn Tue, 1 Dec 2026 at 10:42 UTC, Melissa Vaz wrote:\n> Hi Zoya,\n> Could you please share the cost for the podcast? I'm unable to find the pricing details in the link shared. We will share it with the team for reference."
+ },
+ "engagement_ref": "40219a301a7f81cf9331c31d14f879c0",
+ "expect": [],
+ "expires": "2026-12-02T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T12:54:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mohh-commercials-r-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T13:00:00+00:00",
+ "recipient_note": "Melissa 10:42Z: From Melissa, To Zoya, Cc ad@, Shweta. Reply To Melissa, Cc Shweta and Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1623",
+ "to_refs": [
+  "people:40019a301a7f81728548e3b07a2d5e86"
+ ],
+ "voice": "zoya"
+}
