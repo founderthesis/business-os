@@ -2,7 +2,9 @@
  "action_key": "3f919a301a7f813387a0c2b152f3f058:decision:recording-timing:2026-12-01",
  "after_send": "Row 3f919a301a7f813387a0c2b152f3f058: Waiting on Guest or PR, Next action 'Suhasha: Feb slot or priority release (cover production costs)? (asked 1 Dec)' keeping Ishan's community segment, Activity 'Zoya sent: recording timing (Feb) and priority release option for CloudPe', Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81f5a2a5f8acc324cd7a",
+  "at": "2026-12-01T09:10:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call on 1 Dec: 'slots open in 2nd half of Feb as we have episodes queued for release till end of April. And in case they want to be feature ASAP, they can opt to cover our production costs and we can offer a priority release.' (sent as Zoya, his words, no price)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:81d3a89c-83ff-4419-aefe-9d43c9d4bf2f",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81f5a2a5f8acc324cd7a",
+   "at": "2026-12-01T09:10:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "cloudpe-slots-feb-20261201",
