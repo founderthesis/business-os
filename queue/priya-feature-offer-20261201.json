@@ -7,11 +7,23 @@
   "authority": "Zoya SLOW free feature offer, silent sponsored lead (decisions 660, 661; wording page template); SLOW draft Activity 42819a301a7f81fdbb62d66b5ecba811; settled by wake 1 Dec 09:38 JST (carry 1)",
   "evidence_ref": "notion:activity:42819a301a7f81fdbb62d66b5ecba811"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T01:52:06+00:00",
+   "attempt": "att-xpbbafbwxn",
+   "owner": "sender-0150utc-1201",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T01:52:06+00:00",
+  "attempt": "att-xpbbafbwxn",
+  "owner": "sender-0150utc-1201"
+ },
  "content": {
   "html": "<p>hi Sanchita,</p><p>no worries if a sponsored appearance isn't the right fit for Priya right now. we've started publishing written features on <a href=\"https://founderthesis.com\">founderthesis.com</a>, and guest profiles there get 300k+ impressions a month from Google search alone. we would be happy to write one on Priya, free, built from a 30-minute call with Akshay. interested?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 29 Oct 2026 at 01:47, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hey Sanchita,</p><p>has Priya had a chance to look at our offer of a sponsored appearance on the pod? the details are here:</p><p><a href=\"https://podm.in/sponsored\">podm.in/sponsored</a></p><p>best,<br>Zoya \u2728</p></blockquote></div>",
   "subject": "Re: Good catching up!",
@@ -30,6 +42,12 @@
   {
    "at": "2026-12-01T00:44:39+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T01:52:06+00:00",
+   "attempt": "att-xpbbafbwxn",
+   "event": "claimed",
+   "owner": "sender-0150utc-1201"
   }
  ],
  "id": "priya-feature-offer-20261201",
@@ -38,7 +56,7 @@
  "recipient_note": "Reply on Zoya's 29 Oct sponsored step 1 (Sent 745, latest; nothing from Sanchita since): To Sanchita, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 09:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:745",
  "to_refs": [
   "people:3f019a301a7f8182ba35ca12163dfc23"
