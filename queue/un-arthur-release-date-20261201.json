@@ -2,7 +2,9 @@
  "action_key": "41619a301a7f8117911dd9df41847463:reply:msg-zoya-INBOX-1628",
  "after_send": "Row 41619a301a7f8117911dd9df41847463: Activity 'Zoya sent: next steps and release date answer to Maelstrom PR for Arthur Hayes'; Claude note line '2026-12-01: Maelstrom PR asked the YouTube release date; standard answer sent (no Planned release on the Episode yet)'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8125b7aff05dbaccd111",
+  "at": "2026-12-01T14:52:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Next steps and release date (decision 427; un# before a confirmed date: Rules for Zoya release-date table); show check passed (no other show's words)",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "mcpemails-68964ac4-8485-43b8-96f8-fa6acece43b5",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8125b7aff05dbaccd111",
+   "at": "2026-12-01T14:52:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "un-arthur-release-date-20261201",
