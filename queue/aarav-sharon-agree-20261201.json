@@ -2,7 +2,9 @@
  "action_key": "41c19a301a7f81c1b089fdc83846a0c3:reply:pr-only-ask:2026-12-01",
  "after_send": "Row 41c19a301a7f81c1b089fdc83846a0c3: Activity 'Zoya sent: agreed to Sharon's PR-only ask'; Akshay off Waiting on; Next action 'Precall Wed 2 Dec 16:00 JST (12:30 IST). After it: no-fit or sponsored goes to Sharon only, never Ajit (Akshay agreed 1 Dec)'; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f811fa604f25de330b5b5",
+  "at": "2026-12-01T09:09:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'agree' on Sharon's ask (1 Dec); answers our 30 Nov holding reply (decision 707)",
@@ -48,6 +50,11 @@
    "evidence": "draft send accepted 08:52Z, Sent Mail 1954",
    "provider_id": "sent:1954",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f811fa604f25de330b5b5",
+   "at": "2026-12-01T09:09:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "aarav-sharon-agree-20261201",
