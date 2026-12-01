@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f819c9730ccc8067f0927:ack:handover:2026-12-01",
  "after_send": "Row 3f019a301a7f819c9730ccc8067f0927: Activity 'Zoya sent: ack to Riya (Anuj left)'; Via Riya Jain; Next action 'Riya: checking the free feature with Sanjiv (1 Dec)'; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81b4bb4aca630c1bafe6",
+  "at": "2026-12-01T09:10:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200): a handover and 'will revert'; Riya replaces Anuj (Recipients 8)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:94c58caa-39be-42a1-b742-72540114dd2e",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81b4bb4aca630c1bafe6",
+   "at": "2026-12-01T09:10:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "bajaj-riya-ack-20261201",
