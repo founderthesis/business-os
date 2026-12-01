@@ -11,8 +11,11 @@
   {
    "at": "2026-12-01T01:52:04+00:00",
    "attempt": "att-bjqcpajybc",
+   "evidence": "recipient unresolved: People row Chinmay Ubale has no Email (Cc Fatema resolves)",
    "owner": "sender-0150utc-1201",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
@@ -20,11 +23,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T01:52:04+00:00",
-  "attempt": "att-bjqcpajybc",
-  "owner": "sender-0150utc-1201"
- },
  "content": {
   "html": "<p>hey Chinmay,</p><p>if the next few months are packed for Nikhil, just tell us a month that suits and we'll come back then.</p><p>or you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 19 Nov 2026 at 02:41, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Chinmay,</p><p>Akshay would really like to have Nikhil on the show. whenever Nikhil has 30 minutes, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p></blockquote></div>",
   "subject": "Re: Podcast Idea | Hydrogen Pipelines & the Future of Global Energy Infrastructure",
@@ -49,6 +47,13 @@
    "attempt": "att-bjqcpajybc",
    "event": "claimed",
    "owner": "sender-0150utc-1201"
+  },
+  {
+   "at": "2026-12-01T01:52:16+00:00",
+   "event": "outcome",
+   "evidence": "recipient unresolved: People row Chinmay Ubale has no Email (Cc Fatema resolves)",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "nikhil-precall-step3-20261201",
@@ -57,7 +62,7 @@
  "recipient_note": "Reply on Zoya's 19 Nov step 2 (Sent 1471, latest; nothing from Chinmay since): To Chinmay, Cc Fatema and Akshay, as on the thread.",
  "rule_version": "rules-gate wake 1 Dec 09:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:[Gmail]/Sent Mail:1471",
  "to_refs": [
   "people:3f019a301a7f81a28597cd4a5afe3325"
