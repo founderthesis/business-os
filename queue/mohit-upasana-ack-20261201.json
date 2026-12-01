@@ -2,7 +2,7 @@
  "action_key": "42319a301a7f81318452c7481f94d993:reply:emoji-ack:2026-12-01",
  "after_send": "Activity 'Zoya sent: \ud83d\udc4d ack' linked to 42319a301a7f81318452c7481f94d993",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): update that asks nothing; once per thread per 7 days",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T08:54:28+00:00",
    "attempt": "att-zwnsxdtxgr",
+   "evidence": "draft send accepted 08:56Z",
    "owner": "zsender-run-abc",
-   "parts": {}
+   "parts": {},
+   "provider_id": "draft2213",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:54:28+00:00",
-  "attempt": "att-zwnsxdtxgr",
-  "owner": "zsender-run-abc"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "include_signature": false,
@@ -44,6 +42,13 @@
    "attempt": "att-zwnsxdtxgr",
    "event": "claimed",
    "owner": "zsender-run-abc"
+  },
+  {
+   "at": "2026-12-01T08:57:16+00:00",
+   "event": "outcome",
+   "evidence": "draft send accepted 08:56Z",
+   "provider_id": "draft2213",
+   "result": "accepted"
   }
  ],
  "id": "mohit-upasana-ack-20261201",
@@ -52,7 +57,7 @@
  "recipient_note": "Upasana 08:39Z: To Zoya, Cc ad@: To Upasana, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1607",
  "to_refs": [
   "people:42319a301a7f8113b0cee0a7a7e3a99d"
