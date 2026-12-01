@@ -10,7 +10,9 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f813e877eefc9f32b9e95",
+  "at": "2026-12-01T09:15:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 5 (chain 2, Cadences precall ask Tier 1.5 and PR team coordinating; decision 569 interest plus approved link); SLOW draft Activity 42919a301a7f8186ba8aecae73d45e85; settled by rules-gate wake 1 Dec 16:00 JST",
@@ -65,6 +67,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x57e2a74897614bc58cbc75b4dca93115",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f813e877eefc9f32b9e95",
+   "at": "2026-12-01T09:15:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "shekar-srinivasan-precall-5-20261201",
