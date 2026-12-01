@@ -2,7 +2,7 @@
  "action_key": "42819a301a7f815bb929f178460ec282:reply:msg-ad-INBOX-51555",
  "after_send": "Row 42819a301a7f815bb929f178460ec282: Activity 'Zoya sent: sponsored close note with free feature offer to Rishav for Adam Petty'; Status They declined unless he says yes to the feature; Next action 'Rishav: free written feature for Adam? (offered 1 Dec)'; Waiting on Guest or PR; Claude note line.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Sponsored turned down: close note with the influencer line (decisions 196, 379); free feature offered fresh (never offered on this thread)",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T10:52:21+00:00",
    "attempt": "att-tcksvdbnkr",
+   "evidence": "sent 10:53Z; Sent copy To rishav, Cc ad@ matches",
    "owner": "sender-live-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "zoya-sent-1967",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T10:52:21+00:00",
-  "attempt": "att-tcksvdbnkr",
-  "owner": "sender-live-run-a"
- },
  "content": {
   "html": "<p>hi Rishav,</p><p>sorry to hear that, and thanks for letting us know.</p><p>while we can&#x27;t offer a video episode organically, we&#x27;d be happy to publish a free written feature on Adam on <a href=\"https://founderthesis.com\">founderthesis.com</a> (300k+ Google search impressions a month), built from a 30-minute call with Akshay. interested?</p><p>think of Akshay as a B2B influencer: a sponsored appearance on the pod is like influencer marketing: it puts Adam in front of founders, CXOs and investors. it&#x27;s also what lets us keep doing the work we love, sustainably.</p><p>if plans change, do get in touch.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 09:29 UTC, Rishav Kumar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Thanks for letting me know, and please thank Akshay for the kind words. We only do unpaid guest appearances, so we&#x27;ll pass on the sponsored episode. If the story fits your bar down the line, Adam would love to join.</p></blockquote></div>",
   "subject": "Re: guest idea for founder thesis",
@@ -43,6 +41,13 @@
    "attempt": "att-tcksvdbnkr",
    "event": "claimed",
    "owner": "sender-live-run-a"
+  },
+  {
+   "at": "2026-12-01T10:53:14+00:00",
+   "event": "outcome",
+   "evidence": "sent 10:53Z; Sent copy To rishav, Cc ad@ matches",
+   "provider_id": "zoya-sent-1967",
+   "result": "accepted"
   }
  ],
  "id": "flowjam-close-20261201",
@@ -51,7 +56,7 @@
  "recipient_note": "Rishav 09:29Z replied to ad@ only (Zoya dropped by their mail client; team member re-added per decision 702). Reply on Zoya's own last message (Sent 1920) in her copy of the thread: To Rishav, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 19:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1920",
  "to_refs": [
   "people:42819a301a7f81e6a465c019ab25fd1e"
