@@ -10,7 +10,9 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81548156e3975089c9de",
+  "at": "2026-12-01T09:10:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 5 (Cadences precall ask Tier 2, decision 569 interest only, no link); SLOW draft Activity 42919a301a7f81a7907fe5a5d656b690; settled by rules-gate wake 1 Dec 16:00 JST",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x4dad7cdab50a4a96b971a0978e0bf8db",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81548156e3975089c9de",
+   "at": "2026-12-01T09:10:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "aayush-precall-5-20261201",
