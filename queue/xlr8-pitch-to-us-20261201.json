@@ -1,7 +1,9 @@
 {
  "action_key": "42919a301a7f81f08a9cca107505aa6a:reply:msg-INBOX-1584",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81818863e412121e0431",
+  "at": "2026-12-01T07:01:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording 'Vendor or service pitch redirect' (decisions 225, 235); Rules for Zoya section 3.3; vendor call asks get the form, never a number",
@@ -50,6 +52,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent 1913 at 04:53:09Z, To Ishgun, pitch-to-us redirect; claim left open by sender-019pwcV4-0451",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81818863e412121e0431",
+   "at": "2026-12-01T07:01:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "xlr8-pitch-to-us-20261201",
