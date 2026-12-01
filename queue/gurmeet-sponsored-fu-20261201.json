@@ -1,7 +1,7 @@
 {
  "action_key": "3f019a301a7f81d79709e4b14ae5cd22:followup:seq-1-1:2026-11-30T00:00:00+09:00",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW sponsored follow-up (Cadences: sponsored offer FT, at most 2; free feature offer, decision 661); SLOW draft Activity 42819a301a7f81b2bdc6c4b8af54f88c; settled by wake 1 Dec 09:38 JST (carry 1)",
@@ -11,19 +11,17 @@
   {
    "at": "2026-12-01T01:52:19+00:00",
    "attempt": "att-jgrfdajeef",
+   "evidence": null,
    "owner": "sender-0150utc-1201",
-   "parts": {}
+   "parts": {},
+   "provider_id": "zoya-sent:1906",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T01:52:19+00:00",
-  "attempt": "att-jgrfdajeef",
-  "owner": "sender-0150utc-1201"
- },
  "content": {
   "html": "<p>hey Palak,</p><p>just following up one last time on Gurmeet. if a sponsored appearance on the pod isn't the right fit for Gurmeet right now, we could also do a free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a> (guest profiles there get 300k+ Google search impressions a month): just reply and we'll set up the 30-minute call with Akshay.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 23 Nov 2026 at 04:57, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Palak,</p><p>checking in on the introductory call with Gurmeet that you'd planned for the third week of November.</p><p>whenever it suits Gurmeet, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p></blockquote></div>",
   "subject": "Re: The Making of Ubalance Naturals: A Brand Born From the Need for Smarter, Holistic Wellness Solutions",
@@ -48,6 +46,13 @@
    "attempt": "att-jgrfdajeef",
    "event": "claimed",
    "owner": "sender-0150utc-1201"
+  },
+  {
+   "at": "2026-12-01T01:53:26+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "zoya-sent:1906",
+   "result": "accepted"
   }
  ],
  "id": "gurmeet-sponsored-fu-20261201",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on Zoya's 23 Nov mail (Sent 1573, latest; nothing from Palak since): To Palak, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 09:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1573",
  "to_refs": [
   "people:3f019a301a7f815ea147d4d17398d30e"
