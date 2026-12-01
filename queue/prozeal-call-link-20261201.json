@@ -2,7 +2,9 @@
  "action_key": "3fa19a301a7f81508e24e25202d1e571:reply:msg-INBOX-1611",
  "after_send": "Row 3fa19a301a7f81508e24e25202d1e571: Activity 'Zoya sent: prelim call link to Vaibhav (Prozeal)'; Status Precall requested; Next action 'Waiting on Vaibhav (Prozeal): book the prelim call with Manan and Shobit at podm.in/30min (sent 1 Dec)', drop the 18 Dec check-in segment; Waiting on Guest or PR; Claude note line. Row 3fa19a301a7f81a89ed8c55698372ec0: Claude note line 'covered by Manan's row: call link sent 1 Dec'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81bba24ce9eebc044768",
+  "at": "2026-12-01T10:58:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Slot asks are self-service (decision 425); a request for a call date is routine (Akshay, 23 Nov)",
@@ -48,6 +50,11 @@
    "evidence": "sent 10:54Z",
    "provider_id": "zoya-sent-1970",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81bba24ce9eebc044768",
+   "at": "2026-12-01T10:58:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "prozeal-call-link-20261201",
