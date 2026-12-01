@@ -10,7 +10,9 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81b3abc6eedffc0dd5e3",
+  "at": "2026-12-01T09:15:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW recording step 1 (routine 3, Tier 1 at Booking; their December date reached, Pranav said 17 Nov he would review December slots and get back, nothing since); SLOW draft Activity 42919a301a7f81beaf30c9142de0653d; rules gate wake 1 Dec",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x27d663d637284b2c9fd2726857e461e7",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81b3abc6eedffc0dd5e3",
+   "at": "2026-12-01T09:15:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "pranav-recording-step1-20261201",
