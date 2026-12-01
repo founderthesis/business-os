@@ -8,11 +8,23 @@
   "authority": "Free feature: the LinkedIn post trade, Mail 1 (decision 706), adapted for a booking with only their PR on it (decisions 636, 645: the feature call is Akshay and the founder only)",
   "evidence_ref": "zoya:INBOX:1631"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T13:53:01+00:00",
+   "attempt": "att-ufrdwzcbbg",
+   "owner": "zsender-hourly-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T13:53:01+00:00",
+  "attempt": "att-ufrdwzcbbg",
+  "owner": "zsender-hourly-a"
+ },
  "content": {
   "html": "<p>hi Ester,</p><p>great, thanks for booking the call! two things before tomorrow:</p><p>1/ we write every feature from a 30-minute conversation between Akshay and the founder, so it&#x27;s one-on-one, just Aman and Akshay. could you add Aman to the invite for Wed 2 Dec, 6:30 pm IST?</p><p>2/ the feature is free, and in return we ask for one thing: a LinkedIn post from Aman&#x27;s own profile tagging Akshay, with the link to the article. something like: &quot;had an interesting chat with Akshay Datt on the journey of building Magical Theatre. check it out here: &lt;link&gt;&quot;</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:20 UTC, Ester Pariyar (Omnicom) wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Thank you for this offer. I have reserved a slot for 6:30pm tomorrow.</p></blockquote></div>",
   "subject": "Re: Podcast Guest Recommendations || Aman Arora, Founder at Magical Theatre",
@@ -25,6 +37,12 @@
   {
    "at": "2026-12-01T12:48:40+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T13:53:01+00:00",
+   "attempt": "att-ufrdwzcbbg",
+   "event": "claimed",
+   "owner": "zsender-hourly-a"
   }
  ],
  "id": "magical-feature-mail1-20261201",
@@ -33,7 +51,7 @@
  "recipient_note": "Ester's 11:20Z mail: From Ester, To Zoya, Cc ad@. Reply To Ester, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1631",
  "to_refs": [
   "people:3ee19a301a7f81bdb3faf90943e414a4"
