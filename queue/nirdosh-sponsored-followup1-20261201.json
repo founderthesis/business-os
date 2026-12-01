@@ -10,7 +10,9 @@
   "Claude note line '2026-12-01: Zoya sent sponsored follow-up 1 to Nirdosh (sponsored only, podm.in/why-sponsor)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81af9d88cd8e62906226",
+  "at": "2026-12-01T09:15:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW sponsored follow-up 1 (routine 1, Rules for Zoya: follow-ups 5c, decision 715 sponsored only per Akshay's 24 Nov call 'don't offer article'; 7 days after our 24 Nov answer, interest shown 23 Nov); draft Activity 42919a301a7f810aac59d1519f2f88f2; wake 1 Dec 16:00 JST read thread, no reply since",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x16651412bcf8438f8453f14c67f6cde9",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81af9d88cd8e62906226",
+   "at": "2026-12-01T09:15:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "nirdosh-sponsored-followup1-20261201",
