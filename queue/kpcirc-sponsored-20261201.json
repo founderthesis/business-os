@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f810d8913effc04746275:decision:sponsored:2026-12-01",
  "after_send": "Row 42819a301a7f810d8913effc04746275: Status Sponsored offered, Waiting on Guest or PR, Next action 'Guest or PR: reply to the sponsored offer (sent 1 Dec)', Activity 'Zoya sent: Sponsored: founder wrote directly for Bharat Kwatra (decision Your call 1 Dec, no free feature)', Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f818b8a4de367d141aa74",
+  "at": "2026-12-01T09:11:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 'sponsored, no free feature' (decision 235: Zoya sends his decision mail); wording 'Sponsored: founder wrote directly' with option 1 dropped on his call",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:4431e0e1-f139-4d79-9926-11d9c3eb76ad",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f818b8a4de367d141aa74",
+   "at": "2026-12-01T09:11:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "kpcirc-sponsored-20261201",
