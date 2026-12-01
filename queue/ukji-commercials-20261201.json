@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f817991fdf16f50adb1d9:reply:msg-INBOX-1609",
  "after_send": "Row 42819a301a7f817991fdf16f50adb1d9: Activity 'Zoya sent: Sponsored commercials (FT) plus free feature option to Yashashvi for Vardaan'; Status Interested; Next action 'Yashashvi: sponsored or free feature for Vardaan (commercials sent 1 Dec)'; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81bf864ee58daf03d84c",
+  "at": "2026-12-01T10:58:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored commercials (FT) on a price ask (decision 227, 332); free written feature from the approved 'Sponsored: no organic slot (via PR)' wording (decision 636)",
@@ -48,6 +50,11 @@
    "evidence": "sent 10:55Z",
    "provider_id": "zoya-sent-1974",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81bf864ee58daf03d84c",
+   "at": "2026-12-01T10:58:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "ukji-commercials-20261201",
