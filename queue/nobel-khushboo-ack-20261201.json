@@ -2,7 +2,9 @@
  "action_key": "40519a301a7f819085c9d6c191904ade:reply:emoji-ack:2026-12-01",
  "after_send": "Row 40519a301a7f819085c9d6c191904ade: Activity 'Zoya sent: \ud83d\udc4d ack to Khushboo'; Next action Khushboo segment 'Waiting on Khushboo (Nucleus PR): Kartik books the prelim call when free (busy a few weeks, 1 Dec)'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81069ddbc34eadc6cdd9",
+  "at": "2026-12-01T10:58:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Kartik busy for a few weeks, will book; nothing asked",
@@ -49,6 +51,11 @@
    "evidence": "sent 10:54Z; idempotency key was record id not action_key",
    "provider_id": "zoya-sent-1969",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81069ddbc34eadc6cdd9",
+   "at": "2026-12-01T10:58:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "nobel-khushboo-ack-20261201",
