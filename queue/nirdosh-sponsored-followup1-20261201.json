@@ -10,7 +10,7 @@
   "Claude note line '2026-12-01: Zoya sent sponsored follow-up 1 to Nirdosh (sponsored only, podm.in/why-sponsor)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW sponsored follow-up 1 (routine 1, Rules for Zoya: follow-ups 5c, decision 715 sponsored only per Akshay's 24 Nov call 'don't offer article'; 7 days after our 24 Nov answer, interest shown 23 Nov); draft Activity 42919a301a7f810aac59d1519f2f88f2; wake 1 Dec 16:00 JST read thread, no reply since",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-01T08:02:35+00:00",
    "attempt": "att-wcsqjpzwbh",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:x16651412bcf8438f8453f14c67f6cde9",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:02:35+00:00",
-  "attempt": "att-wcsqjpzwbh",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hi Nirdosh,</p><p>have you had a chance to look at the sponsored appearance on the pod? happy to answer any questions, and the full details are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 24 Nov 2026 at 00:49 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Nirdosh!<br><br>The fee for your sponsored appearance on Founder Thesis is USD 1,200 (or INR 1,00,000 + GST for India invoicing).<br><br>The easiest way to think about it is B2B influencer spend. Instead of paying for impressions, you get an hour of attention from the people GRQ Biotech Advisors sells to, hires from and raises from.<br><br>a few hints on who that is:<br><br>- 50k+ director level and above folks follow us on LinkedIn (280k+ followers in all)<br>- 55% of our audio listens are on an iPhone, and 43% of YouTube watch time is on laptops and TVs, so mostly people watching at work<br>- Guest profiles on founderthesis.com get 300k+ Google search impressions a month<br>- Every sponsored guest also joins our highly curated community of past guests: 500+ founders and VCs, with a combined net worth of over $10bn<br><br>And it keeps paying back. Recent guests have told us about investor pings, inbound demos and candidates bringing up the episode in interviews.<br><br>More on the feature, including the full episode, clips, channels and reuse rights: https://podm.in/sponsored<br><br>let me know if you're interested and I'll share what's included and how it happens!<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: One biotech experiment left to fund. Which would you choose?",
@@ -57,6 +55,13 @@
    "attempt": "att-wcsqjpzwbh",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:04:29+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:x16651412bcf8438f8453f14c67f6cde9",
+   "result": "accepted"
   }
  ],
  "id": "nirdosh-sponsored-followup1-20261201",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 24 Nov commercials mail (Sent Mail 1633, latest in both inboxes; nothing from Nirdosh since 23 Nov): To Nirdosh, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1633",
  "to_refs": [
   "people:42019a301a7f81a4a890de403162ee11"
