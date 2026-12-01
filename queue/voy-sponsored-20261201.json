@@ -2,7 +2,7 @@
  "action_key": "42819a301a7f81188ca9d7e008495cc7:decision:sponsored:2026-12-01",
  "after_send": "Row 42819a301a7f81188ca9d7e008495cc7: Status Sponsored offered, Waiting on Guest or PR, Next action 'Permeit: reply to the sponsored or free feature offer (sent 1 Dec)', Activity 'Zoya sent: Sponsored: no organic slot (via PR) for Saloni Paliwal', Claude note line.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, Your call 'sponsored' (decision 235); wording 'Sponsored: no organic slot (via PR)'",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T07:56:50+00:00",
    "attempt": "att-pjvxxjxdtn",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:3e385a49-9dc6-464d-a470-ad549387d06d",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T07:56:50+00:00",
-  "attempt": "att-pjvxxjxdtn",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hey Permeit!</p><p>thanks for proposing Saloni for Founder Thesis. Akshay loves what Saloni is building at Voy India, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but there are two ways we can feature Saloni:</p><p>1/ a free written feature on founderthesis.com (~300k monthly search impressions).<br>2/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested in either?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 04:21 UTC, Permeit Kaur wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi Zoya,</p><p>Sure. Looking forward to hearing from you.</p></blockquote></div>",
   "subject": "Re: Exploring Podcast Feature Opportunity | Building India\u2019s Next Obesity-Care Platform | Saloni Paliwal, Co-Founder, Voy India",
@@ -43,6 +41,13 @@
    "attempt": "att-pjvxxjxdtn",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T07:58:27+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:3e385a49-9dc6-464d-a470-ad549387d06d",
+   "result": "accepted"
   }
  ],
  "id": "voy-sponsored-20261201",
@@ -51,7 +56,7 @@
  "recipient_note": "Reply on Permeit's 04:21Z (INBOX 1586, latest; To Zoya, Cc ad@): To Permeit, Cc Akshay. People Email added from that mail.",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1586",
  "to_refs": [
   "people:3f019a301a7f8134b9ffff4330aed58d"
