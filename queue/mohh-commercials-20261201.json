@@ -26,6 +26,12 @@
   {
    "at": "2026-12-01T12:53:33+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T12:54:39+00:00",
+   "by": "zoya-day-21:38",
+   "event": "cancelled",
+   "reason": "wrong engagement_ref; requeued as mohh-commercials-r-20261201"
   }
  ],
  "id": "mohh-commercials-20261201",
@@ -34,7 +40,7 @@
  "recipient_note": "Melissa 10:42Z: From Melissa, To Zoya, Cc ad@, Shweta. Reply To Melissa, Cc Shweta and Akshay.",
  "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1623",
  "to_refs": [
   "people:40019a301a7f81728548e3b07a2d5e86"
