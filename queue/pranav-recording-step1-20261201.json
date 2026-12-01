@@ -16,11 +16,23 @@
   "authority": "Zoya SLOW recording step 1 (routine 3, Tier 1 at Booking; their December date reached, Pranav said 17 Nov he would review December slots and get back, nothing since); SLOW draft Activity 42919a301a7f81beaf30c9142de0653d; rules gate wake 1 Dec",
   "evidence_ref": "notion:activity:42919a301a7f81beaf30c9142de0653d"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T08:02:37+00:00",
+   "attempt": "att-ptwmvebykt",
+   "owner": "zs-1201-1",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T08:02:37+00:00",
+  "attempt": "att-ptwmvebykt",
+  "owner": "zs-1201-1"
+ },
  "content": {
   "html": "<p>hi Pranav,</p><p>any update on Rohit's recording? it's a 2-hour slot, and you can pick any December slot available on this link: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>best,<br />Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 17 Nov 2026 10:06:37 +0000, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Sorry I got confused with another Rohit I am speaking to today.<br><br><br><br>Thanks &amp; Regards,<br><br>Akshay Datt</blockquote></div>",
   "subject": "Re: Exploring Podcast| Acceldata | The Founder\u2019s Thesis",
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-01T07:03:03+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T08:02:37+00:00",
+   "attempt": "att-ptwmvebykt",
+   "event": "claimed",
+   "owner": "zs-1201-1"
   }
  ],
  "id": "pranav-recording-step1-20261201",
@@ -47,7 +65,7 @@
  "recipient_note": "Reply on the thread's newest message (Akshay's 17 Nov 10:06 UTC, Zoya's inbox INBOX:1118: To Pranav, Cc Zoya): To Pranav, Cc Akshay. Pranav's 09:25 reply (INBOX:1115) said he would check December slots, so the draft's 'nothing since' was wrong but the chase still fits.",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1118",
  "to_refs": [
   "people:40e19a301a7f81399373d833321f3d62"
