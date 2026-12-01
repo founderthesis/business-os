@@ -1,0 +1,45 @@
+{
+ "action_key": "41619a301a7f8117911dd9df41847463:reply:msg-zoya-INBOX-1628",
+ "after_send": "Row 41619a301a7f8117911dd9df41847463: Activity 'Zoya sent: next steps and release date answer to Maelstrom PR for Arthur Hayes'; Claude note line '2026-12-01: Maelstrom PR asked the YouTube release date; standard answer sent (no Planned release on the Episode yet)'.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Next steps and release date (decision 427; un# before a confirmed date: Rules for Zoya release-date table); show check passed (no other show's words)",
+  "evidence_ref": "zoya:INBOX:1628"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f81ee872ff7cac9cc215a",
+  "people:3ed19a301a7f81ef87e6fd27266ba298",
+  "people:42919a301a7f81378ee8e656d6b35885",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi team,</p><p>we&#x27;ll share the release date as soon as our publishing calendar is finalised.</p><p>looking forward to your support in making the episode go viral when it&#x27;s out!</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:05 UTC, Press &amp; Comms - Maelstrom wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi,</p><p>What date will the interview be released on youtube?</p><p>Thanks</p></blockquote></div>",
+  "subject": "Re: un# >> thank You Arthur!",
+  "text": "hi team,\n\nwe'll share the release date as soon as our publishing calendar is finalised.\n\nlooking forward to your support in making the episode go viral when it's out!\n\nbest,\nZoya \u2728\n\nOn Tue, 1 Dec 2026 at 11:05 UTC, Press & Comms - Maelstrom wrote:\n> Hi,\n> What date will the interview be released on youtube?\n> Thanks"
+ },
+ "engagement_ref": "41619a301a7f8117911dd9df41847463",
+ "expect": [],
+ "expires": "2026-12-02T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T12:53:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "un-arthur-release-date-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T13:00:00+00:00",
+ "recipient_note": "Maelstrom PR 11:05Z: From pr@, To ad@, Cc Sasha, Sri, Zoya, team@. To Maelstrom PR, Cc Sasha, Sri, team@, Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1628",
+ "to_refs": [
+  "people:41619a301a7f813d9ab6ef0c55277c6b"
+ ],
+ "voice": "zoya"
+}
