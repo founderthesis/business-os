@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81d58d13d77b14779a28:reply:feature-8a:2026-12-01",
  "after_send": "Row 3f019a301a7f81d58d13d77b14779a28: Activity 'Zoya sent: Mail 8a (post consent) to Priya for Eshaan'; Ranjita's publish step held until the post is agreed (decision 706); Next action 'Priya: confirm Eshaan's LinkedIn post (asked 1 Dec) | Ranjita: publish once agreed'; Stakeholders add Priya Saini 42919a301a7f81c79fc2f9ad070c1fb4; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81fe9c70efcb1e338d5e",
+  "at": "2026-12-01T09:10:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FAST reply: feature rule 5/ (no review before publishing, decision 667) plus 'Free feature: the LinkedIn post trade' Mail 8a (decision 706: consent before publishing, call done)",
@@ -50,6 +52,11 @@
    "evidence": null,
    "provider_id": "mcpemails:4cb511e4-d5a3-436a-a7bd-512e2232f90a",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81fe9c70efcb1e338d5e",
+   "at": "2026-12-01T09:10:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "eshaan-feature-consent-20261201",
