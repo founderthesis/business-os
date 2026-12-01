@@ -10,7 +10,7 @@
   "Claude note line '2026-12-01: Zoya sent form chaser 1 (team version) to Siddharth, Hitarth in Cc (Zoya SLOW draft, sent via Outbox)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 form chaser 1, team wording (Cadences: form after recording, 7 days after the thank-you); SLOW draft Activity 42819a301a7f815fa9f9e1c5ea07c6bb",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-01T08:00:48+00:00",
    "attempt": "att-rbxezdcbpq",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:xea33b81eda3e4ed0b196ee7d6b599c53",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -31,11 +34,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:00:48+00:00",
-  "attempt": "att-rbxezdcbpq",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hi Siddharth,</p><p>a quick nudge on the key info and assets for Hitarth's episode: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>it helps us ensure a smooth, glitch-free release.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 20 Nov 2026 at 23:43, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Hitarth,</p><p>as promised, here's the transcript of your conversation with Akshay, attached. it's auto-generated, so a few speaker labels may be off.</p><p>the edit team will take care of the obvious cuts, and may also trim the episode further if they think it is needed.</p><p>best,<br>Zoya \u2728</p><div>On Fri, 20 Nov 2026 at 15:19, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Dear Hitarth!</p><p>Thank you so much for recording with me. I loved the conversation!</p><p>Episodes that are jointly promoted get 5x more views and engagement. Here's how you can help the episode do well when it's out:</p><p>1/ Publish a personal post on LinkedIn/ X plugging the episode<br>2/ Publish posts from NOFILTR.Group's pages (we'll share the copy)<br>3/ Ask your team to watch, like and comment<br>4/ Repost my posts about the episode</p><p>One more thing, no pressure at all: Founder Thesis earns very little from ads. Some guests become patrons and cover their episode's production cost. Patron episodes go live in 3 to 4 weeks instead of the usual 3-4 months. Let me know if interested.</p><p>Dear Siddharth, thank you for your support. Please help us with some key info and assets we need for the release via <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a> - let us know once done!</p><p>We will share the episode transcript for your review shortly.</p><p>Regards,<br>Akshay</p></blockquote></div></blockquote></div>",
   "subject": "Re: Gratitude! | Hitarth @ NOFILTR.Group <> Founder Thesis",
@@ -60,6 +58,13 @@
    "attempt": "att-rbxezdcbpq",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:02:28+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:xea33b81eda3e4ed0b196ee7d6b599c53",
+   "result": "accepted"
   }
  ],
  "id": "hitarth-formchaser1-20261201",
@@ -68,7 +73,7 @@
  "recipient_note": "Reply on Zoya's 20 Nov transcript mail (latest, nothing from their side since). To Siddharth (PR whose move it is), Cc everyone else on that message less Zoya: Hitarth, Shweta, team inbox, Akshay.",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1548",
  "to_refs": [
   "people:3fa19a301a7f81d0ba1ce6a02381c019"
