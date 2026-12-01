@@ -1,0 +1,44 @@
+{
+ "action_key": "3f019a301a7f81d99ed6d962255e41f3:close:parked:2026-12-01",
+ "after_send": "Row 3f019a301a7f81d99ed6d962255e41f3: Status Parked, Waiting on empty, Next action empty, Activity 'Zoya sent: park close to Aashi (decision 705)', Claude note line.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, Your call 'park'; decision 705 (close the loop when a row we told 'will come back to you' is parked)",
+  "evidence_ref": "notion:page:3f019a301a7f81d99ed6d962255e41f3 Your call"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f818a9607c18c256acad9",
+  "people:42819a301a7f8101bbeae6b2cbbb866d",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Aashi,</p><p>thanks for letting us know, and no worries at all. we'll close Medusa on our side for now, and if Avneet's team has time later, just write in.</p><p>I'll write to you separately about MiniMines.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 09:54 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>thanks Aashi, noted. will come back to you shortly.</p></blockquote></div>",
+  "subject": "Re: Re: Medusa Beverages Profile | Podcast Feature Opportunity",
+  "text": "hi Aashi,\n\nthanks for letting us know, and no worries at all. we'll close Medusa on our side for now, and if Avneet's team has time later, just write in.\n\nI'll write to you separately about MiniMines.\n\nbest,\nZoya \u2728\n\nOn Mon, 30 Nov 2026 at 09:54 UTC, Zoya wrote:\n> thanks Aashi, noted. will come back to you shortly."
+ },
+ "engagement_ref": "3f019a301a7f81d99ed6d962255e41f3",
+ "expect": [],
+ "expires": "2026-12-02T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T06:41:48+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "medusa-park-close-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T06:55:00+00:00",
+ "recipient_note": "Reply on Zoya's 09:54Z (Sent 1882, latest). Recipients from Aashi's 08:15Z (INBOX 1550): To Aashi, Cc Dakshita, the One Source Medusa inbox, Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1882",
+ "to_refs": [
+  "people:3ed19a301a7f8119aeedd26bf6a40e7d"
+ ],
+ "voice": "zoya"
+}
