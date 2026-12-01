@@ -2,7 +2,7 @@
  "action_key": "42819a301a7f81a19ecedeb3d54332d8:decision:precall:2026-12-01",
  "after_send": "Row 42819a301a7f81a19ecedeb3d54332d8: Status Precall requested, Waiting on Guest or PR, Next action 'Aashi: book the precall with the MiniMines founders at podm.in/30min (asked 1 Dec)', Activity 'Zoya sent: FT precall invite to PR for MiniMines', Claude note line; the new thread is the row's primary thread.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, Your call 'ask for precall - start a new mail chain' (decisions 235, 654); wording 'FT precall invite to PR', Tier 2 line",
@@ -12,8 +12,11 @@
   {
    "at": "2026-12-01T08:07:44+00:00",
    "attempt": "att-vyhebwuhmt",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:x0eb99bffc99643688935bdef8653a4d0",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -21,11 +24,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:07:44+00:00",
-  "attempt": "att-vyhebwuhmt",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hey Aashi!</p><p>thanks for sending MiniMines our way.</p><p>we'd love to kick this off with an informal 30 min call with the MiniMines founders. it's how we start with every guest: it helps us understand their journey and venture and find the angle our audience will enjoy most.</p><p>could you grab a slot here? podm.in/30min</p><p>just add the founders' emails when you book, and everyone gets a calendar invite with a Meet link.</p><p>A bit about us, for the team there:</p><ul><li>600+ founders interviewed so far (podm.in/guest-list), including Manish Sabharwal, Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods), Dinesh Agarwal (IndiaMART), Bhavin Turakhia (Zeta) and Rajendra S. Pawar (NIIT)</li><li>285k+ followers on LinkedIn, 50k+ of them director level and above</li><li>1.25mn views on YouTube, and 250k+ downloads across 20+ audio apps</li><li>55% of our mobile listeners are on an iPhone</li><li>300k+ Google search impressions a month for guest profiles on founderthesis.com</li></ul><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -45,6 +43,13 @@
    "attempt": "att-vyhebwuhmt",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:08:09+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:x0eb99bffc99643688935bdef8653a4d0",
+   "result": "accepted"
   }
  ],
  "id": "minimines-precall-invite-20261201",
@@ -53,7 +58,7 @@
  "recipient_note": "New mail per Akshay: To Aashi, Cc Dakshita (One Source) and Akshay. The Medusa team inbox left off (another client).",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3ed19a301a7f8119aeedd26bf6a40e7d"
  ],
