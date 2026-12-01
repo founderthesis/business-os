@@ -2,7 +2,9 @@
  "action_key": "cent-srishti:reply:emoji-ack:2026-12-01",
  "after_send": "Activity 'Zoya sent: \ud83d\udc4d ack' linked to the thread row",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81d8bbd0f66d971f8d5d",
+  "at": "2026-12-01T09:10:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): update that asks nothing; once per thread per 7 days",
@@ -49,6 +51,11 @@
    "evidence": "draft send accepted 08:56Z",
    "provider_id": "draft2210",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81d8bbd0f66d971f8d5d",
+   "at": "2026-12-01T09:10:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "cent-srishti-ack-20261201",
