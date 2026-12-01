@@ -2,7 +2,7 @@
  "action_key": "3f219a301a7f815e8d20d3583af31ee2:reply:feature-mail4:2026-12-01",
  "after_send": "Row 3f219a301a7f815e8d20d3583af31ee2: Activity 'Zoya sent: feature live (Mail 4) to Hasti for Vivek'; People 3f219a301a7f814eb3b1d691de1031bb Substack article = the link; Next action 'Hasti: Vivek's LinkedIn post (Mail 4 sent 1 Dec) | Zoya: LinkedIn check 4 Dec, Mail 5 if no post | Zoya: add Vivek to the FT Community WhatsApp group'; Zoya date 2026-12-04; Claude note line.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature trade Mail 4 (decision 706; 'as agreed' dropped: no reply to Mail 8a yet); Ranjita in Cc on Mail 4; feature found on the founderthesis.com feed 1 Dec",
@@ -12,8 +12,11 @@
   {
    "at": "2026-12-01T09:51:34+00:00",
    "attempt": "att-ayvhgndnyf",
+   "evidence": "sent 09:52Z, To/Cc verified on draft; chain present in html",
    "owner": "senderrunhourly",
-   "parts": {}
+   "parts": {},
+   "provider_id": "zoya:[Gmail]/Sent Mail:1965",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -22,11 +25,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T09:51:34+00:00",
-  "attempt": "att-ayvhgndnyf",
-  "owner": "senderrunhourly"
- },
  "content": {
   "html": "<p>hi Hasti,</p><p>Vivek's feature is live: <a href=\"https://www.founderthesis.com/p/vivek-desais-hosmac-the-doctor-who\">founderthesis.com/p/vivek-desais-hosmac-the-doctor-who</a></p><p>here's a line Vivek can post on LinkedIn as is (please tag Akshay Datt so he can reshare):</p><p>\"had an interesting chat with Akshay Datt on the journey of building HOSMAC. check it out here: https://www.founderthesis.com/p/vivek-desais-hosmac-the-doctor-who\"</p><p>if you spot a factual error in the article, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 04:00 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Hasti,</p><p>Vivek's feature on founderthesis.com is nearly ready. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link.</p></blockquote></div>",
   "subject": "Re: Re: Podcast Guest Opportunity | Dr. Vivek Desai, Founder & Managing Director, HOSMAC",
@@ -45,6 +43,13 @@
    "attempt": "att-ayvhgndnyf",
    "event": "claimed",
    "owner": "senderrunhourly"
+  },
+  {
+   "at": "2026-12-01T09:52:31+00:00",
+   "event": "outcome",
+   "evidence": "sent 09:52Z, To/Cc verified on draft; chain present in html",
+   "provider_id": "zoya:[Gmail]/Sent Mail:1965",
+   "result": "accepted"
   }
  ],
  "id": "vivek-feature-live-mail4-20261201",
@@ -53,7 +58,7 @@
  "recipient_note": "Reply on our 30 Nov Mail 8a (Sent 1866, no reply since): To Hasti, Cc Vivek, Akshay (both on it), Ranjita (Mail 4 rule).",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1866",
  "to_refs": [
   "people:3f219a301a7f81b98b60ff67e6805566"
