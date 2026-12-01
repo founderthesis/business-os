@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f817991fdf16f50adb1d9:decision:sponsored:2026-12-01",
  "after_send": "Row 42819a301a7f817991fdf16f50adb1d9: Status Sponsored offered, Waiting on Guest or PR, Next action 'Yashashvi: reply to the sponsored offer (sent 1 Dec)', Activity 'Zoya sent: Sponsored: no organic slot (via PR) for Vardaan Shekhawat', Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8180b526cc0c3c424a06",
+  "at": "2026-12-01T09:11:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 'sponsored, no free feature' (decision 235); wording 'Sponsored: no organic slot (via PR)' with option 1 dropped on his call",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:97938269486443daba8ebc64db5daf3",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8180b526cc0c3c424a06",
+   "at": "2026-12-01T09:11:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "ukji-sponsored-20261201",
