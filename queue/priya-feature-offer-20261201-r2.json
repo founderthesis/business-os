@@ -1,7 +1,9 @@
 {
  "action_key": "3f019a301a7f81b498c2ec93a4c40b42:nurture:seq-7-1:2026-11-28T00:00:00+09:00:r2",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81f5a357c99f175b3e17",
+  "at": "2026-12-01T07:01:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW free feature offer, silent sponsored lead (decisions 660, 661; wording page template); SLOW draft Activity 42819a301a7f81fdbb62d66b5ecba811; settled by wake 1 Dec 09:38 JST (carry 1)",
@@ -53,6 +55,11 @@
    "evidence": "MCP Emails sent 05:54:13Z, To sanchita, Cc ad@",
    "provider_id": "33baf262-65cf-4a57-a912-e99155fc7be3",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81f5a357c99f175b3e17",
+   "at": "2026-12-01T07:01:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "priya-feature-offer-20261201-r2",
