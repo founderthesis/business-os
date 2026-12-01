@@ -10,7 +10,9 @@
   "Waiting on keeps Zoya"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81a08805e4aca07059b7",
+  "at": "2026-12-01T09:14:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW precall step 5 (routine 2, Tier 1 chain day 35 to 90 interest-only, old lead, decision 569); SLOW draft Activity 42919a301a7f81aca3d7c59e55433672; rules gate wake 1 Dec",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x5043997a83694fcf82ee2b1fab76afb9",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81a08805e4aca07059b7",
+   "at": "2026-12-01T09:14:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "narendra-precall-step5-20261201",
