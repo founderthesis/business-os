@@ -1,0 +1,47 @@
+{
+ "action_key": "3f019a301a7f813c835bc9f5d618661b:nurture:seq-7-1:2026-10-28T00:00:00+09:00",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW nurture 1 (routine 7, Cadences nurture); SLOW draft Activity 42819a301a7f81e8b6a2cafce1df2452; settled by wake 1 Dec 09:38 JST (carry 1)",
+  "evidence_ref": "notion:activity:42819a301a7f81e8b6a2cafce1df2452"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Vertika,</p><p>checking back in on Madhav. since we last wrote, Founder Thesis has crossed 1.25mn views on YouTube.</p><p>we'd still love to have Madhav on. whenever the timing works, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 17:45, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>adding &#64;Zoya to coordinate further</p></blockquote></div>",
+  "subject": "Re: Podcast Pitch: Madhav Sheth, CEO, Ai+ Smartphone & Founder, NxtQuantum Shift Technologies",
+  "text": "hey Vertika,\n\nchecking back in on Madhav. since we last wrote, Founder Thesis has crossed 1.25mn views on YouTube.\n\nwe'd still love to have Madhav on. whenever the timing works, you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f813c835bc9f5d618661b",
+ "expect": [
+  {
+   "equals": "LT chase",
+   "page": "3f019a301a7f813c835bc9f5d618661b",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-01T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T00:44:32+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "madhav-nurture1-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T00:55:00+00:00",
+ "recipient_note": "Reply on Akshay's 27 Nov loop-in (INBOX 1495, latest; nothing from Vertika since): To Vertika, Cc Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 09:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1495",
+ "to_refs": [
+  "people:3f019a301a7f815f8234e3047130c13b"
+ ],
+ "voice": "zoya"
+}
