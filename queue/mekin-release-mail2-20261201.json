@@ -1,0 +1,54 @@
+{
+ "action_key": "40119a301a7f812b8fb3f593ee961296:release:mail2:2026-12-01",
+ "after_send": "Row 40119a301a7f812b8fb3f593ee961296: Activity 'Zoya sent: release Mail 2 to Mekin'; Next action 'Zoya: release Mail 3 on Wed 2 Dec 12:00 IST, once Satish's post is up | Chaandini: transcript of the offline recording (Task row, 13 Nov)'; Episode 41719a301a7f8164b296e93273cbace0 Short link built2share.in/mekin; Claude note line.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release v3 Mail 2 (decisions 638, 719: Built to Share Mails 2 to 5 from 1 Dec; short link built2share.in/<guest>); posts doc approved in release mails (decision 666); show check passed on the Built to Share sheet",
+  "evidence_ref": "notion:episode:41719a301a7f8164b296e93273cbace0"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:41619a301a7f814aa456e3a05e8f7f70",
+  "people:3ed19a301a7f81c59b10d48cb642a3bf",
+  "people:3f119a301a7f81a289bae0b432b5a5d3",
+  "people:3ee19a301a7f818a989af9ecb090d680",
+  "people:3f119a301a7f81e5a8c8d907e62035d2",
+  "people:3f119a301a7f81d0bba2cc99680ce306",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Mekin,</p><p>as Akshay shared, your episode goes live tomorrow, Wednesday, 2 Dec, at 12:00 pm IST.</p><p>here's the episode link you can share on your handles: <a href=\"https://built2share.in/mekin\">built2share.in/mekin</a> (it goes live once the episode is published, so you can schedule your posts in advance).</p><p>a post in the first hour helps most, so here are some post options: <a href=\"https://docs.google.com/document/d/1EmuUP3S4ucNGv1aglZqXoicIk6259-nVGf60NIOl_4Q/edit\">post options doc</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 06:45 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Mekin, adding Zoya to coordinate the release</p></blockquote></div>",
+  "subject": "Re: Episode releasing on Wednesday \ud83c\udf89 | Built 2 Share podcast | Mekin @ Udhyam",
+  "text": "hey Mekin,\n\nas Akshay shared, your episode goes live tomorrow, Wednesday, 2 Dec, at 12:00 pm IST.\n\nhere's the episode link you can share on your handles: built2share.in/mekin (it goes live once the episode is published, so you can schedule your posts in advance).\n\na post in the first hour helps most, so here are some post options: https://docs.google.com/document/d/1EmuUP3S4ucNGv1aglZqXoicIk6259-nVGf60NIOl_4Q/edit\n\nbest,\nZoya \u2728\n\nOn Tue, 1 Dec 2026 at 06:45 UTC, Akshay Datt wrote:\n> hi Mekin, adding Zoya to coordinate the release"
+ },
+ "engagement_ref": "40119a301a7f812b8fb3f593ee961296",
+ "expect": [
+  {
+   "equals": "Work started",
+   "page": "41719a301a7f8164b296e93273cbace0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-01T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T08:45:30+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mekin-release-mail2-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T08:45:00+00:00",
+ "recipient_note": "Reply on Akshay's 06:45Z loop-in (INBOX 1598), everyone on it: To Mekin, Cc Tina, Satish, Benet, Sarika, Ranjita, Chaandini, Akshay. built2share.in/mekin checked live 08:5xZ (302 to the video).",
+ "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1598",
+ "to_refs": [
+  "people:3ee19a301a7f81b5b79eddf3e66118df"
+ ],
+ "voice": "zoya"
+}
