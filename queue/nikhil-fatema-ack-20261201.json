@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81ebaec2d808e04cef4b:reply:emoji-ack:2026-12-01",
  "after_send": "Activity 'Zoya sent: \ud83d\udc4d ack' linked to 3f019a301a7f81ebaec2d808e04cef4b",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81ce919fd7fc3ece609c",
+  "at": "2026-12-01T09:14:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): update that asks nothing; once per thread per 7 days",
@@ -50,6 +52,11 @@
    "evidence": "draft send accepted 08:56Z",
    "provider_id": "draft2214",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81ce919fd7fc3ece609c",
+   "at": "2026-12-01T09:14:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "nikhil-fatema-ack-20261201",
