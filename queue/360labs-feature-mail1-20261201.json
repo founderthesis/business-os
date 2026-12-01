@@ -2,7 +2,9 @@
  "action_key": "41b19a301a7f8161910fd2e5e11666e0:reply:msg-zoya-INBOX-1630",
  "after_send": "Row 41b19a301a7f8161910fd2e5e11666e0: Activity 'Zoya sent: free feature next steps and LinkedIn post ask to Amit for Prithvi Raj Agrawal'; Next action 'Amit (360Labs): confirm Prithvi's LinkedIn post (feature trade, asked 1 Dec)'; Waiting on Guest or PR; add People 42919a301a7f81858d5deaaa9100f729 to Stakeholders; Claude note line '2026-12-01: 360Labs chose the free feature and asked to review it first; told no pre-publish review (decision 636), post trade asked; no writing step until they agree (decision 706)'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81ecabf9e7ac63ae2f08",
+  "at": "2026-12-01T14:51:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 1 adapted for a call already held (decision 706); review request answered with decision 636 item 5/",
@@ -49,6 +51,11 @@
    "evidence": null,
    "provider_id": "mcpemails-985b6737-f265-4401-b235-4f14ec97af71",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81ecabf9e7ac63ae2f08",
+   "at": "2026-12-01T14:51:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "360labs-feature-mail1-20261201",
