@@ -9,7 +9,7 @@
   "Waiting on keeps Zoya and Guest or PR; Next date unchanged"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW sponsored follow-up 1 of 2, both options (routine 1, Rules for Zoya follow-ups 5c, decision 664; interest shown by the 23 Nov commercials ask; decision 517 reply on Saurabh's forwarded pitch chain); SLOW draft Activity 42819a301a7f81b99902e09f6438e2b2; settled by wake 1 Dec 16:00 JST",
@@ -19,8 +19,11 @@
   {
    "at": "2026-12-01T08:00:46+00:00",
    "attempt": "att-gnysufskqp",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:x994e107a32274c858dff552d09214d4f",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -28,11 +31,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:00:46+00:00",
-  "attempt": "att-gnysufskqp",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hi Anuradha,</p><p>has Saquib had a chance to look at the sponsored appearance on the pod? the details are here: <a href=\"https://podm.in/sponsored\">podm.in/sponsored</a></p><p>if that isn't the right fit right now, we could also do a free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a>, built from a 30-minute call with Akshay. either works for us.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 23 Nov 2026 at 04:56 UTC, Anuradha Agarwal wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Hi,</p><p>Do share your commercials.</p></blockquote></div>",
   "subject": "Re:   Founder Thesis | Guest Pitch \u2013 Saquib Ali, Founder of Docpharma",
@@ -57,6 +55,13 @@
    "attempt": "att-gnysufskqp",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:02:26+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:x994e107a32274c858dff552d09214d4f",
+   "result": "accepted"
   }
  ],
  "id": "docpharma-sponsored-fu1-20261201",
@@ -65,7 +70,7 @@
  "recipient_note": "Decision 517: pitch came forwarded by Saurabh Garg (13 Nov). Reply on that chain: To Anuradha (Ecru PR, her own address), Cc Saurabh and Akshay, exactly the Cc set of her latest 23 Nov mail less Zoya. Quote is her own 23 Nov message only, not Saurabh's note or the loop-in.",
  "rule_version": "rules-gate wake 1 Dec 16:00 JST (Rules for Zoya, wording, Cadences read in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1589",
  "to_refs": [
   "people:3ed19a301a7f81ffa08bcc624da073c3"
