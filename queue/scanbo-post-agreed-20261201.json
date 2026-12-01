@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81398033d155d0bbb727:reply:msg-zoya-INBOX-1633",
  "after_send": "Row 3f019a301a7f81398033d155d0bbb727: Activity 'Zoya sent: post agreed, no pre-publish review, call link to Pritha for Ashissh Raichura'; Next action 'Pritha: Ashissh to book the 30-min feature call at podm.in/30min (post agreed 1 Dec)'; Claude note line '2026-12-01: post agreed: \"He is also happy to share the article on LinkedIn and tag Akshay once the piece is published\"'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81889032c3ab0d9cafb3",
+  "at": "2026-12-01T14:52:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature trade agreed (decision 706); review request answered with decision 636 item 5/",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-0904209d-57bb-4892-919c-914d36ef8e3b",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81889032c3ab0d9cafb3",
+   "at": "2026-12-01T14:52:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "scanbo-post-agreed-20261201",
