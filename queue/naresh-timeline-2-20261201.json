@@ -8,11 +8,23 @@
   "authority": "Answer to a timeline question; no deadline from our side (decision 418)",
   "evidence_ref": "zoya:INBOX:1629"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T13:53:51+00:00",
+   "attempt": "att-xeyczbngmj",
+   "owner": "zsender-hourly-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T13:53:51+00:00",
+  "attempt": "att-xeyczbngmj",
+  "owner": "zsender-hourly-a"
+ },
  "content": {
   "html": "<p>hi Ruchika,</p><p>we don&#x27;t have a fixed date for it yet, since the writing is still in progress. you&#x27;ll have the link on this thread the day it goes live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:16 UTC, Ruchika Sharma wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Thanks for getting back to me Zoya, if you could tell me a timeline, it would be great and helpful of you.</p></blockquote></div>",
   "subject": "Re: Exploring Podcast Guest Opportunity | Shri Naresh Kumar Kumawat \u2013 The Internationally Acclaimed Master Sculptor Bringing India's Spiritual Heritage to Life",
@@ -25,6 +37,12 @@
   {
    "at": "2026-12-01T12:53:35+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T13:53:51+00:00",
+   "attempt": "att-xeyczbngmj",
+   "event": "claimed",
+   "owner": "zsender-hourly-a"
   }
  ],
  "id": "naresh-timeline-2-20261201",
@@ -33,7 +51,7 @@
  "recipient_note": "Ruchika 11:16Z: From Ruchika, To Zoya, Cc ad@. To Ruchika, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 21:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1629",
  "to_refs": [
   "people:41719a301a7f81af9d9cfdae8fb8b1ce"
