@@ -2,7 +2,7 @@
  "action_key": "3ed19a301a7f81b68d05c102ba22adda:release-mail1:2026-12-07",
  "after_send": "Task 42819a301a7f8102a391cbf715b170a4: Task state Done, Waiting on empty, Next action empty, Claude note line 'YYYY-MM-DD: release Mail 1 sent from ad@ (Outbox spyne-release-mail1-20261201)'. Spyne Engagement 3ed19a301a7f81b68d05c102ba22adda: Activity 'Akshay sent: release Mail 1 to Sanjay Varnwal' with the Gmail message id; Next action 'Zoya: release Mail 2 on Sun 6 Dec once Ranjita posts the posts doc and short link'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay",
@@ -13,8 +13,11 @@
   {
    "at": "2026-12-01T08:07:46+00:00",
    "attempt": "att-fjhebvsnfj",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "gmail:1a230a5869d585a7",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -23,11 +26,6 @@
   "role:team-inbox"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:07:46+00:00",
-  "attempt": "att-fjhebvsnfj",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>Hi Sanjay,</p><p>Your Founder Thesis episode goes live on Monday, 7 Dec \ud83c\udf89 Dates can shift a little, so we'll confirm the day before.</p><p>The first 48 hours decide how far YouTube and LinkedIn push an episode. Four things that help most: (backed by data!)</p><p>1/ your own post on your socials on release day (we will share ready post options)<br>2/ a post from Spyne's page<br>3/ a repost of my post when it's live<br>4/ tell your employees to check it out</p><p>Loop in whoever handles your social media; we will send them post copy options and assets.</p><p>Regards,</p><p>Akshay</p>",
   "new_thread": true,
@@ -47,6 +45,13 @@
    "attempt": "att-fjhebvsnfj",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T08:08:11+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "gmail:1a230a5869d585a7",
+   "result": "accepted"
   }
  ],
  "id": "spyne-release-mail1-20261201",
@@ -55,7 +60,7 @@
  "recipient_note": "FT Release v2 Mail 1 (decisions 601, 628, 700): fresh mail from ad@, To Sanjay, Cc Shrasti (MyComms), Zoya, team inbox, as Revision r1.",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3ed19a301a7f81249ed1c8b940c0e76d"
  ],
