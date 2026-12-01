@@ -22,3 +22,5 @@ mcp__Gmail__create_draft
 mcp__Gmail__list_drafts
 mcp__de4695d2-3512-40da-a893-2d93c4a3d68f__create_draft
 mcp__de4695d2-3512-40da-a893-2d93c4a3d68f__list_drafts
+mcp__Gmail__delete_draft
+mcp__de4695d2-3512-40da-a893-2d93c4a3d68f__delete_draft
