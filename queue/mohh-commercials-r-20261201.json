@@ -2,7 +2,9 @@
  "action_key": "40219a301a7f81cf9331c31d14f879c0:reply:msg-zoya-INBOX-1623",
  "after_send": "Row 40219a301a7f81cf9331c31d14f879c0: Activity 'Zoya sent: sponsored commercials to Melissa for Pritika Singh'; Next action 'Waiting on Melissa (Alphabet Media): reply to the sponsored commercials (sent 1 Dec)'; drop the Zoya seq-1-2 step (answered with the commercials); Zoya date 2026-12-08 (sponsored follow-up 1, 7 days after our answer); Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81028ce8d8839bb2b4b0",
+  "at": "2026-12-01T14:52:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored commercials (FT), sent only when they ask for the price (decisions 197, 227, 332)",
@@ -49,6 +51,11 @@
    "evidence": null,
    "provider_id": "mcpemails-2daedb58-f728-4b2d-bbe8-e3141ed117b5",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81028ce8d8839bb2b4b0",
+   "at": "2026-12-01T14:52:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohh-commercials-r-20261201",
