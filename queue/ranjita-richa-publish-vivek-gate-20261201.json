@@ -2,7 +2,9 @@
  "action_key": "41a19a301a7f81608140e7ec3ee900af:whatsapp:ranjita-publish-ok:2026-12-01",
  "after_send": "Row 41a19a301a7f81608140e7ec3ee900af: Activity 'Zoya sent: WhatsApp to Ranjita (Richa publish ok)'; Claude note line. Row 3f219a301a7f815e8d20d3583af31ee2: Claude note line 'published before post consent; Ranjita told 1 Dec'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f818a8b9cf39ca1239bbe",
+  "at": "2026-12-01T10:49:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Team WhatsApp, Zoya voice (Rules for Zoya section 6): Ranjita's publish step unblocked by the post agreement (decision 706)",
@@ -68,6 +70,11 @@
    "part": 2,
    "provider_id": "3EB04CEB75A38E491C8C8A",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f818a8b9cf39ca1239bbe",
+   "at": "2026-12-01T10:49:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-richa-publish-vivek-gate-20261201",
