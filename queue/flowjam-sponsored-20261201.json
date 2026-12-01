@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f81149660cc53a8ea31b3:decision:sponsored:2026-12-01",
  "after_send": "Row 42819a301a7f81149660cc53a8ea31b3: Status Sponsored offered, Tier Sponsored, Waiting on Guest or PR, Next action 'Rishav: reply to the sponsored offer (sent 1 Dec)', Activity 'Zoya sent: Sponsored: no organic slot (via PR) for Adam Petty', Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f813092dccd34b5b9889d",
+  "at": "2026-12-01T09:14:40+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 'sponsored, no free feature' (decision 235); wording 'Sponsored: no organic slot (via PR)' with option 1 dropped on his call",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:f5b5db94-6cc0-4031-b9a9-780c5ba312da",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f813092dccd34b5b9889d",
+   "at": "2026-12-01T09:14:40+00:00",
+   "event": "applied"
   }
  ],
  "id": "flowjam-sponsored-20261201",
