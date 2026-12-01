@@ -1,0 +1,42 @@
+{
+ "action_key": "3f019a301a7f81d88f11e41f19abe30a:reply:msg-INBOX-1618",
+ "after_send": "Row 3f019a301a7f81d88f11e41f19abe30a: Activity 'Zoya sent: ack to Himanshu (Adfactors no longer represents RackBank)'. Row changes applied by the wake separately.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Acknowledgement (decision 200): PR handover notice; Tier 1 gets a direct route (Rules for Zoya: PR no longer represents)",
+  "evidence_ref": "zoya:INBOX:1618"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Himanshu, noted.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 09:27 UTC, Himanshu Gonsola wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>We don&#x27;t work with RackBank anymore.</p></blockquote></div>",
+  "subject": "Re: Founder Thesis | Narendra Sen, RackBank and NeevCloud",
+  "text": "thanks Himanshu, noted.\n\nbest,\nZoya \u2728\n\nOn Tue, 1 Dec 2026 at 09:27 UTC, Himanshu Gonsola wrote:\n> We don't work with RackBank anymore."
+ },
+ "engagement_ref": "3f019a301a7f81d88f11e41f19abe30a",
+ "expect": [],
+ "expires": "2026-12-02T10:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-01T10:41:34+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "rackbank-adfactors-ack-20261201",
+ "mode": "live",
+ "not_before": "2026-12-01T10:45:00+00:00",
+ "recipient_note": "Himanshu 09:27Z: To Zoya, Cc ad@: To Himanshu, Cc Akshay.",
+ "rule_version": "rules-gate wake 1 Dec 19:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1618",
+ "to_refs": [
+  "people:3ed19a301a7f8105a3f8f6203a0f9b76"
+ ],
+ "voice": "zoya"
+}
