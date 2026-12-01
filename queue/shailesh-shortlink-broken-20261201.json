@@ -2,7 +2,7 @@
  "action_key": "3ed19a301a7f81b2aff6eb3a6e93cae8:team:shortlink-fix:2026-12-01",
  "after_send": "Row 3ed19a301a7f81b2aff6eb3a6e93cae8: Activity 'Zoya sent: WhatsApp to Ranjita in Zoya <> Team (podm.in/decimalpt not set up)'; Claude note line '2026-12-01: posts doc in (LI Posts: Shailesh/ Decimal Point, opens logged out); podm.in/decimalpt broken, Ranjita asked'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Team WhatsApp, Zoya voice (Rules for Zoya section 6); decision 722: a not-found short link holds the release mail",
@@ -13,16 +13,17 @@
    "at": "2026-12-01T10:54:51+00:00",
    "attempt": "att-rjgbvdpcfe",
    "owner": "sender-live-run-a",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-01T10:55:03+00:00",
+     "provider_id": "wa-3EB050E4A23DFAB289E572",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-01T10:54:51+00:00",
-  "attempt": "att-rjgbvdpcfe",
-  "owner": "sender-live-run-a"
- },
  "content": {
   "parts": [
    {
@@ -44,6 +45,13 @@
    "attempt": "att-rjgbvdpcfe",
    "event": "claimed",
    "owner": "sender-live-run-a"
+  },
+  {
+   "at": "2026-12-01T10:55:03+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "wa-3EB050E4A23DFAB289E572",
+   "result": "accepted"
   }
  ],
  "id": "shailesh-shortlink-broken-20261201",
@@ -52,7 +60,7 @@
  "recipient_note": "Zoya <> Team group, reply to Ranjita's 09:17Z links.",
  "rule_version": "rules-gate wake 1 Dec 19:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
