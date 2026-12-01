@@ -2,7 +2,9 @@
  "action_key": "3f219a301a7f815e8d20d3583af31ee2:reply:feature-mail4:2026-12-01",
  "after_send": "Row 3f219a301a7f815e8d20d3583af31ee2: Activity 'Zoya sent: feature live (Mail 4) to Hasti for Vivek'; People 3f219a301a7f814eb3b1d691de1031bb Substack article = the link; Next action 'Hasti: Vivek's LinkedIn post (Mail 4 sent 1 Dec) | Zoya: LinkedIn check 4 Dec, Mail 5 if no post | Zoya: add Vivek to the FT Community WhatsApp group'; Zoya date 2026-12-04; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8174a616f3099d6ac5d5",
+  "at": "2026-12-01T10:49:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature trade Mail 4 (decision 706; 'as agreed' dropped: no reply to Mail 8a yet); Ranjita in Cc on Mail 4; feature found on the founderthesis.com feed 1 Dec",
@@ -50,6 +52,11 @@
    "evidence": "sent 09:52Z, To/Cc verified on draft; chain present in html",
    "provider_id": "zoya:[Gmail]/Sent Mail:1965",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8174a616f3099d6ac5d5",
+   "at": "2026-12-01T10:49:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "vivek-feature-live-mail4-20261201",
