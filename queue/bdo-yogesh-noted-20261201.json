@@ -2,7 +2,9 @@
  "action_key": "41d19a301a7f81948f20f10940de5a84:reply:alt-guest-noted:2026-12-01",
  "after_send": "Row 41d19a301a7f81948f20f10940de5a84: Activity 'Zoya sent: noted reply to Tushita (Yogesh Sharma proposed)'; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8117b71bd67baddd4634",
+  "at": "2026-12-01T09:10:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "A different guest is proposed (decision 372): the fixed reply only; decision to Akshay",
@@ -48,6 +50,11 @@
    "evidence": "draft send accepted 08:56Z",
    "provider_id": "draft2209",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8117b71bd67baddd4634",
+   "at": "2026-12-01T09:10:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "bdo-yogesh-noted-20261201",
