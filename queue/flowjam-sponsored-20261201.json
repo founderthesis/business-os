@@ -2,7 +2,7 @@
  "action_key": "42819a301a7f81149660cc53a8ea31b3:decision:sponsored:2026-12-01",
  "after_send": "Row 42819a301a7f81149660cc53a8ea31b3: Status Sponsored offered, Tier Sponsored, Waiting on Guest or PR, Next action 'Rishav: reply to the sponsored offer (sent 1 Dec)', Activity 'Zoya sent: Sponsored: no organic slot (via PR) for Adam Petty', Claude note line.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, Your call 'sponsored, no free feature' (decision 235); wording 'Sponsored: no organic slot (via PR)' with option 1 dropped on his call",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T07:55:02+00:00",
    "attempt": "att-fzxkzwccbv",
+   "evidence": null,
    "owner": "zs-1201-1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:f5b5db94-6cc0-4031-b9a9-780c5ba312da",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T07:55:02+00:00",
-  "attempt": "att-fzxkzwccbv",
-  "owner": "zs-1201-1"
- },
  "content": {
   "html": "<p>hey Rishav!</p><p>thanks for proposing Adam for Founder Thesis, and for the patience. Akshay loves what Adam is building at Flowjam, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but we can feature Adam through a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 12:00 UTC, Rishav Kumar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>Thanks Zoya, sounds good. Whenever you have a few times that work, send them over and I'll confirm one with Adam.</p><p>Best,<br>Rishav</p></blockquote></div>",
   "subject": "Re: guest idea for founder thesis",
@@ -43,6 +41,13 @@
    "attempt": "att-fzxkzwccbv",
    "event": "claimed",
    "owner": "zs-1201-1"
+  },
+  {
+   "at": "2026-12-01T07:56:37+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:f5b5db94-6cc0-4031-b9a9-780c5ba312da",
+   "result": "accepted"
   }
  ],
  "id": "flowjam-sponsored-20261201",
@@ -51,7 +56,7 @@
  "recipient_note": "Reply on Rishav's 12:00Z (INBOX 1569, latest, To Zoya only): To Rishav, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1569",
  "to_refs": [
   "people:42819a301a7f81e6a465c019ab25fd1e"
