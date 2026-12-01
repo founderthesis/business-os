@@ -13,7 +13,13 @@
    "at": "2026-12-01T09:53:02+00:00",
    "attempt": "att-qbcuvdeejf",
    "owner": "senderrunhourly",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-01T09:53:26+00:00",
+     "provider_id": "3EB0F80E26C0178A3238B3",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -48,6 +54,13 @@
    "attempt": "att-qbcuvdeejf",
    "event": "claimed",
    "owner": "senderrunhourly"
+  },
+  {
+   "at": "2026-12-01T09:53:26+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0F80E26C0178A3238B3",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-richa-publish-vivek-gate-20261201",
