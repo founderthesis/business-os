@@ -2,7 +2,7 @@
  "action_key": "40519a301a7f819085c9d6c191904ade:reply:emoji-ack:2026-12-01",
  "after_send": "Row 40519a301a7f819085c9d6c191904ade: Activity 'Zoya sent: \ud83d\udc4d ack to Khushboo'; Next action Khushboo segment 'Waiting on Khushboo (Nucleus PR): Kartik books the prelim call when free (busy a few weeks, 1 Dec)'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Kartik busy for a few weeks, will book; nothing asked",
@@ -12,19 +12,17 @@
   {
    "at": "2026-12-01T10:53:46+00:00",
    "attempt": "att-gjhbkhtjhu",
+   "evidence": "sent 10:54Z; idempotency key was record id not action_key",
    "owner": "sender-live-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "zoya-sent-1969",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T10:53:46+00:00",
-  "attempt": "att-gjhbkhtjhu",
-  "owner": "sender-live-run-a"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "include_signature": false,
@@ -44,6 +42,13 @@
    "attempt": "att-gjhbkhtjhu",
    "event": "claimed",
    "owner": "sender-live-run-a"
+  },
+  {
+   "at": "2026-12-01T10:54:06+00:00",
+   "event": "outcome",
+   "evidence": "sent 10:54Z; idempotency key was record id not action_key",
+   "provider_id": "zoya-sent-1969",
+   "result": "accepted"
   }
  ],
  "id": "nobel-khushboo-ack-20261201",
@@ -52,7 +57,7 @@
  "recipient_note": "Khushboo 09:26Z: To Zoya, Cc ad@: To Khushboo, Cc Akshay.",
  "rule_version": "rules-gate wake 1 Dec 19:38 JST (Rules for Zoya 74032/74032, wording 92119/92119, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1617",
  "to_refs": [
   "people:40219a301a7f81bc8738e3f86cb73a5e"
