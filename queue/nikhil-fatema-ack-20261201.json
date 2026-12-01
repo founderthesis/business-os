@@ -2,7 +2,7 @@
  "action_key": "3f019a301a7f81ebaec2d808e04cef4b:reply:emoji-ack:2026-12-01",
  "after_send": "Activity 'Zoya sent: \ud83d\udc4d ack' linked to 3f019a301a7f81ebaec2d808e04cef4b",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): update that asks nothing; once per thread per 7 days",
@@ -12,8 +12,11 @@
   {
    "at": "2026-12-01T08:54:30+00:00",
    "attempt": "att-gxvjsanhbz",
+   "evidence": "draft send accepted 08:56Z",
    "owner": "zsender-run-abc",
-   "parts": {}
+   "parts": {},
+   "provider_id": "draft2214",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -21,11 +24,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T08:54:30+00:00",
-  "attempt": "att-gxvjsanhbz",
-  "owner": "zsender-run-abc"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "include_signature": false,
@@ -45,6 +43,13 @@
    "attempt": "att-gxvjsanhbz",
    "event": "claimed",
    "owner": "zsender-run-abc"
+  },
+  {
+   "at": "2026-12-01T08:57:18+00:00",
+   "event": "outcome",
+   "evidence": "draft send accepted 08:56Z",
+   "provider_id": "draft2214",
+   "result": "accepted"
   }
  ],
  "id": "nikhil-fatema-ack-20261201",
@@ -53,7 +58,7 @@
  "recipient_note": "Fatema 07:12Z: To Zoya, Cc Chinmay, ad@: To Fatema, Cc Chinmay, Akshay.",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1601",
  "to_refs": [
   "people:3f119a301a7f8165b46aed31bae929ab"
