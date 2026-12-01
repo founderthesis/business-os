@@ -1,7 +1,9 @@
 {
  "action_key": "3f119a301a7f816fa863ed28c9273c9f:reply:call-recording-link-r04oqq7f1tg78k2p97fmbf1tic:2026-12-11T10:00:00+05:30",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f812086b5d805c08b6d5d",
+  "at": "2026-12-01T07:01:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya FAST STEP 0r recording link (decision 445); wording page 'Recording link' toggle; room link on the row from Ranjita",
@@ -52,6 +54,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent 1912 at 04:53:05Z, To Suraj, recording link mail; claim left open by sender-019pwcV4-0451",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f812086b5d805c08b6d5d",
+   "at": "2026-12-01T07:01:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-recording-link-20261201",
