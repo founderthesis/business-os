@@ -7,8 +7,20 @@
   "authority": "After the call, any show: transcript ask to Ranjita by DM (decisions 644, 698); CTO session relayed the recording as done, 1 Dec",
   "evidence_ref": "routines/zoya-day.md 'After the call' step 1; CTO message 22:56Z 30 Nov"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T04:51:21+00:00",
+   "attempt": "att-gfvpwbnysa",
+   "owner": "sender-019pwcV4-0451",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-01T04:51:21+00:00",
+  "attempt": "att-gfvpwbnysa",
+  "owner": "sender-019pwcV4-0451"
+ },
  "content": {
   "parts": [
    {
@@ -30,6 +42,12 @@
   {
    "at": "2026-11-30T22:58:21+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T04:51:21+00:00",
+   "attempt": "att-gfvpwbnysa",
+   "event": "claimed",
+   "owner": "sender-019pwcV4-0451"
   }
  ],
  "id": "satya-transcript-ask-ranjita-20261201",
@@ -37,7 +55,7 @@
  "not_before": "2026-12-01T04:30:00+00:00",
  "rule_version": "rules-gate wake 1 Dec 07:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
