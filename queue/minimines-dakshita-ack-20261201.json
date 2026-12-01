@@ -2,7 +2,7 @@
  "action_key": "42819a301a7f81a19ecedeb3d54332d8:reply:emoji-ack:2026-12-01",
  "after_send": "Row 42819a301a7f81a19ecedeb3d54332d8: Activity 'Zoya sent: \ud83d\udc4d ack to Dakshita'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Dakshita will come back with a slot, nothing asked",
@@ -12,8 +12,11 @@
   {
    "at": "2026-12-01T09:52:33+00:00",
    "attempt": "att-eyahqtahzv",
+   "evidence": "sent 09:52Z, To/Cc verified on draft",
    "owner": "senderrunhourly",
-   "parts": {}
+   "parts": {},
+   "provider_id": "zoya:[Gmail]/Sent Mail:1966",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -22,11 +25,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-01T09:52:33+00:00",
-  "attempt": "att-eyahqtahzv",
-  "owner": "senderrunhourly"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "include_signature": false,
@@ -46,6 +44,13 @@
    "attempt": "att-eyahqtahzv",
    "event": "claimed",
    "owner": "senderrunhourly"
+  },
+  {
+   "at": "2026-12-01T09:53:15+00:00",
+   "event": "outcome",
+   "evidence": "sent 09:52Z, To/Cc verified on draft",
+   "provider_id": "zoya:[Gmail]/Sent Mail:1966",
+   "result": "accepted"
   }
  ],
  "id": "minimines-dakshita-ack-20261201",
@@ -54,7 +59,7 @@
  "recipient_note": "Dakshita 08:39Z: To Zoya, Cc Aashi, ad@, MiniMines team inbox: To Dakshita, Cc Aashi, team inbox (People row created this wake), Akshay.",
  "rule_version": "rules-gate wake 1 Dec 17:38 JST (Rules for Zoya 74005/74005, wording 91952/91952, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1608",
  "to_refs": [
   "people:3ee19a301a7f818a9607c18c256acad9"
