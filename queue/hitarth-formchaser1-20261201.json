@@ -10,7 +10,9 @@
   "Claude note line '2026-12-01: Zoya sent form chaser 1 (team version) to Siddharth, Hitarth in Cc (Zoya SLOW draft, sent via Outbox)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81f68e54f89c7331cae8",
+  "at": "2026-12-01T09:14:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 form chaser 1, team wording (Cadences: form after recording, 7 days after the thank-you); SLOW draft Activity 42819a301a7f815fa9f9e1c5ea07c6bb",
@@ -65,6 +67,11 @@
    "evidence": null,
    "provider_id": "mcpemails:xea33b81eda3e4ed0b196ee7d6b599c53",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81f68e54f89c7331cae8",
+   "at": "2026-12-01T09:14:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "hitarth-formchaser1-20261201",
