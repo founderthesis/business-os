@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f81d99ed6d962255e41f3:close:parked:2026-12-01",
  "after_send": "Row 3f019a301a7f81d99ed6d962255e41f3: Status Parked, Waiting on empty, Next action empty, Activity 'Zoya sent: park close to Aashi (decision 705)', Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81bcbdd3de6e299beca2",
+  "at": "2026-12-01T09:14:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 'park'; decision 705 (close the loop when a row we told 'will come back to you' is parked)",
@@ -50,6 +52,11 @@
    "evidence": null,
    "provider_id": "mcpemails:f64649e9-13e7-4462-b964-1dd145fe2af4",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81bcbdd3de6e299beca2",
+   "at": "2026-12-01T09:14:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "medusa-park-close-20261201",
