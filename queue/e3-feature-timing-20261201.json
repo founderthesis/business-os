@@ -2,7 +2,9 @@
  "action_key": "3f019a301a7f819288bad283da0e4e60:reply:feature-timing:2026-12-01",
  "after_send": "Row 3f019a301a7f819288bad283da0e4e60: Activity 'Zoya sent: feature timing reply to Vanshika'; Next action unchanged (Ranjita publish, then Mail 4); Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8160a1a8d16b3ca2c1ab",
+  "at": "2026-12-01T09:10:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FAST reply: decision 418 (no dates from our side), feature rule 4/ (link sent once live); post already agreed 30 Nov",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:152ad454-b497-425a-b4d7-0e422da1fe67",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8160a1a8d16b3ca2c1ab",
+   "at": "2026-12-01T09:10:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "e3-feature-timing-20261201",
