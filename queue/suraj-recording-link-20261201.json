@@ -7,13 +7,25 @@
   "authority": "Zoya FAST STEP 0r recording link (decision 445); wording page 'Recording link' toggle; room link on the row from Ranjita",
   "evidence_ref": "notion:page:3fa19a301a7f81b6a807d0f01847dae7"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-01T04:51:24+00:00",
+   "attempt": "att-dvbchqcsyt",
+   "owner": "sender-019pwcV4-0451",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f019a301a7f81a88f34c99a8a6b8b9b",
   "people:40c19a301a7f8164aadfef5db6a59ce2",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-01T04:51:24+00:00",
+  "attempt": "att-dvbchqcsyt",
+  "owner": "sender-019pwcV4-0451"
+ },
  "content": {
   "html": "<p>hey Suraj,</p><p>here's the recording link for your conversation with Akshay on Fri 11 Dec at 10:00 am IST: <a href=\"https://zencastr.com/record/akshaydatt/suraj-vashi-integrated-solutions\">zencastr.com/record/akshaydatt/suraj-vashi-integrated-solutions</a></p><p>1/ open it in chrome on a laptop</p><p>2/ headphones on, in a quiet room</p><p>3/ use a background that isn't a plain white wall</p><p>4/ raise the laptop so the webcam is level with your forehead</p><p>see you then</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 13:54 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Vibhuti,<br><br>as promised, here are the broad themes Akshay would like to explore with Suraj on Fri 11 Dec:<br><br>1/ How Vashi started<br><br>2/ How industrial goods reach a factory<br><br>3/ Taking a Mumbai business national<br><br>4/ Leading a family business as the next generation<br><br>5/ How distribution makes money<br><br>6/ What's next for Vashi and the industry<br><br>it's a free-flowing conversation, not a fixed question list, so Suraj doesn't need to prepare answers. Akshay may ask him to explain things in plain words for listeners new to the industry.<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Invitation: Suraj Dodeja and Akshay Datt (podm.in/ad) @ Fri Nov 13, 2026 5:30pm - 6pm (IST)",
@@ -32,6 +44,12 @@
   {
    "at": "2026-12-01T04:45:14+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T04:51:24+00:00",
+   "attempt": "att-dvbchqcsyt",
+   "event": "claimed",
+   "owner": "sender-019pwcV4-0451"
   }
  ],
  "id": "suraj-recording-link-20261201",
@@ -40,7 +58,7 @@
  "recipient_note": "Reply on Zoya's themes mail [Gmail]/Sent Mail:1897 (30 Nov 13:54Z, the thread's latest; To Vibhuti, Cc Shweta and Akshay). Guest-facing (decision 373): To Suraj (guest, on the recording invite), Cc Vibhuti and Shweta (Pitchfork) and Akshay.",
  "rule_version": "rules-gate wake 1 Dec 13:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1897",
  "to_refs": [
   "people:40f19a301a7f81cc8677c8eff8897321"
