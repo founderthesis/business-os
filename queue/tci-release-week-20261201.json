@@ -2,7 +2,9 @@
  "action_key": "3ed19a301a7f81ad9d12dff4c0145076:reply:release-week:2026-12-01",
  "after_send": "Row 3ed19a301a7f81ad9d12dff4c0145076: Activity 'Zoya sent: release week (last week of Dec) to Urbashree'; Next action 'Waiting on Urbashree: nothing owed; release Mail 1 at -7 (21 Dec) once Sarika confirms 28 Dec'; Stakeholders add Sumana 42919a301a7f81dba250e2e45b4c814e; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81d19e87fe4c693b0d7d",
+  "at": "2026-12-01T09:15:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FAST reply: wording 'Release date (post-recording)' (decision 575): Episode Planned release Mon 28 Dec, unconfirmed, so the tentative week only",
@@ -50,6 +52,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x5c173a45a5be4371a662043775643b44",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81d19e87fe4c693b0d7d",
+   "at": "2026-12-01T09:15:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "tci-release-week-20261201",
