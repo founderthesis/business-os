@@ -9,7 +9,9 @@
   "Waiting on keeps Zoya and Guest or PR; Next date unchanged"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8144acdae808926b316b",
+  "at": "2026-12-01T09:10:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW sponsored follow-up 1 of 2, both options (routine 1, Rules for Zoya follow-ups 5c, decision 664; interest shown by the 23 Nov commercials ask; decision 517 reply on Saurabh's forwarded pitch chain); SLOW draft Activity 42819a301a7f81b99902e09f6438e2b2; settled by wake 1 Dec 16:00 JST",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:x994e107a32274c858dff552d09214d4f",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8144acdae808926b316b",
+   "at": "2026-12-01T09:10:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "docpharma-sponsored-fu1-20261201",
