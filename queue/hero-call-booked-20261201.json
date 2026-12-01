@@ -2,7 +2,9 @@
  "action_key": "41c19a301a7f81b0b153f3dc8acfbd0e:reply:msg-zoya-INBOX-1627",
  "after_send": "Row 41c19a301a7f81b0b153f3dc8acfbd0e: Activity 'Zoya sent: feature call booked (4 Dec 17:00 JST) and LinkedIn post ask to Himanshu for Akshay Munjal'; Call type Precall; Next date 2026-12-04; Next action 'Himanshu: confirm Mr. Munjal's LinkedIn post (feature trade) before the 4 Dec 17:00 JST feature call'; Waiting on Guest or PR; Claude note line '2026-12-01: feature call booked for 4 Dec 17:00 JST (13:30 IST), Akshay Munjal and two Adfactors people on the invite'.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f815aa291c4599dc4a978",
+  "at": "2026-12-01T14:52:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 2 (the feature call is booked) adapted: post not yet agreed, so the reconfirm asks for it (decision 706)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails-2e788226-9f91-4704-8926-aab9282599f3",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f815aa291c4599dc4a978",
+   "at": "2026-12-01T14:52:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "hero-call-booked-20261201",
