@@ -26,6 +26,12 @@
   {
    "at": "2026-12-01T06:51:33+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-01T06:51:46+00:00",
+   "by": "zoya-wake cse_019pwcUzdzGoypb4nce2upPW",
+   "event": "cancelled",
+   "reason": "holding reply must be the one line only (decision 571); requeued without sign-off"
   }
  ],
  "id": "tatvacare-holding-20261201",
@@ -34,7 +40,7 @@
  "recipient_note": "Reply on Chandrayee's 05:32Z (INBOX 1590; To Zoya, Cc Poorva, ad@): To Chandrayee, Cc Poorva, Akshay. Poorva's People row created this wake.",
  "rule_version": "rules-gate wake 1 Dec 15:38 JST (Rules for Zoya 74005/74005, wording 91788/91788, Cadences, Client show mails in full)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1590",
  "to_refs": [
   "people:3ee19a301a7f8101aa56f7ae076ed3e6"
