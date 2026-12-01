@@ -1,7 +1,9 @@
 {
  "action_key": "42119a301a7f816db56cf4e966636c11:reply:uid-zoya-INBOX-1585",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f8184b90ee15aec984cbe",
+  "at": "2026-12-01T04:49:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya, Emoji acknowledgement (decision 404): an update asking nothing (will rebook) gets one bare thumbs up, once per thread per 7 days",
@@ -54,6 +56,11 @@
    "evidence": "sent 02:51:46Z; draft To/Cc read back matched",
    "provider_id": "sent:1911:79aa96fe-77c2-4fd0-8afe-60dc03ee62af",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f8184b90ee15aec984cbe",
+   "at": "2026-12-01T04:49:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "srinath-emoji-ack-20261201",
