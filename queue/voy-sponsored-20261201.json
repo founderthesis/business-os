@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f81188ca9d7e008495cc7:decision:sponsored:2026-12-01",
  "after_send": "Row 42819a301a7f81188ca9d7e008495cc7: Status Sponsored offered, Waiting on Guest or PR, Next action 'Permeit: reply to the sponsored or free feature offer (sent 1 Dec)', Activity 'Zoya sent: Sponsored: no organic slot (via PR) for Saloni Paliwal', Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42919a301a7f81b1a5e1c158c519953f",
+  "at": "2026-12-01T09:11:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, Your call 'sponsored' (decision 235); wording 'Sponsored: no organic slot (via PR)'",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails:3e385a49-9dc6-464d-a470-ad549387d06d",
    "result": "accepted"
+  },
+  {
+   "activity": "42919a301a7f81b1a5e1c158c519953f",
+   "at": "2026-12-01T09:11:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "voy-sponsored-20261201",
