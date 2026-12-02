@@ -60,10 +60,19 @@
    "attempt": "att-pdbsrewtuv",
    "event": "claimed",
    "owner": "session_019pwcV3CoHey9mYpAGES2q9"
+  },
+  {
+   "at": "2026-12-02T00:52:26+00:00",
+   "attempt": "1",
+   "event": "late_outcome_from_stale_owner",
+   "owner": "session_019pwcV3CoHey9mYpAGES2q9",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "shailesh-release-mail2-20261202",
  "mode": "live",
+ "needs_reconcile": true,
  "not_before": "2026-12-02T00:45:00+00:00",
  "recipient_note": "Reply on INBOX:1513 (Shripad's, latest): To Shailesh (guest, per row; he forwarded Mail 1 to Shripad, not dropped by their side); Cc Shripad, Kshitija, Tanmay, Palak, Garima, Liji (One2en), Akshay, team@. Release time omitted: no confirmed time on record.",
  "rule_version": "rules-gate wake 2 Dec 09:38 JST",
