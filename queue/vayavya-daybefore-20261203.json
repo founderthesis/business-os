@@ -13,7 +13,14 @@
   "authority": "Recording tomorrow: looking forward, prep note (decisions 126, 235); themes on request (decision 453), booking form asked for the questions",
   "evidence_ref": "calendar:uvh190qa7du1j13igl87r2jrb0"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-02T00:52:18+00:00",
+   "attempt": "att-jqeewxbazy",
+   "owner": "session_019pwcV3CoHey9mYpAGES2q9",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40519a301a7f81288273f02e67766fec",
   "people:3f019a301a7f8114bca6da62f84bfb15",
@@ -21,6 +28,11 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-02T00:52:18+00:00",
+  "attempt": "att-jqeewxbazy",
+  "owner": "session_019pwcV3CoHey9mYpAGES2q9"
+ },
  "content": {
   "html": "<p>hey RK!</p><p>Akshay's looking forward to the conversation tomorrow, Thu 3 Dec at 3:00 pm IST, on Founder Thesis.</p><p>the recording link is the same as in the calendar invite: <a href=\"https://zencastr.com/record/akshaydatt/chat-on-111226-100731-am\">zencastr.com/record/akshaydatt/chat-on-111226-100731-am</a></p><p>here's a short note to help you prepare. Sparshy had asked for the questions in advance: there's no fixed list, it's a free-flowing conversation, but these are the broad themes Akshay would like to explore:</p><p>1/ your journey to building tech companies</p><p>2/ what embedded software is, in plain words</p><p>3/ how Vayavya started and grew</p><p>4/ how software is changing cars and chips</p><p>5/ what's next for India in semiconductors</p><p>the audience includes founders, investors and people new to the field, so Akshay will often ask you to explain things in plain words. that's on purpose.</p><p>a few practical things: raise the laptop so the camera is at eye level or a little above; there's no background blur, so pick a background that looks good on camera and avoid a plain white wall; AirPods or any decent earphones are fine; a quiet room and a stable connection make the biggest difference.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 04:56 UTC, Marylou Dsouza wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thank you for sharing.<br><br>Regards,   Marylou</blockquote></div>",
   "subject": "Re: Re: Seeking Interaction Opportunity || Vayavya Labs: Driving India\u2019s shift to Software-Defined Vehicles & Semiconductors",
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-02T00:40:45+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-02T00:52:18+00:00",
+   "attempt": "att-jqeewxbazy",
+   "event": "claimed",
+   "owner": "session_019pwcV3CoHey9mYpAGES2q9"
   }
  ],
  "id": "vayavya-daybefore-20261203",
@@ -47,7 +65,7 @@
  "recipient_note": "Reply on INBOX:1538 (latest): its To/Cc are Zoya, RK, Sparshy, Harsh Oza, Akshay, from Marylou. To RK; Cc Marylou, Sparshy, Harsh Oza, Akshay.",
  "rule_version": "rules-gate wake 2 Dec 09:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1538",
  "to_refs": [
   "people:3f019a301a7f811fb6b4c486bb540ce2"
