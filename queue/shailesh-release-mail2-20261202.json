@@ -16,8 +16,11 @@
   {
    "at": "2026-12-02T00:52:16+00:00",
    "attempt": "att-pdbsrewtuv",
+   "evidence": "recipient rule 9: Shailesh (guest, their side) not on latest message INBOX:1513 (Shripad replied to Akshay only after Shailesh forwarded); on earlier mail 1511 so not added back. Wake chat recomposes To/Cc",
    "owner": "session_019pwcV3CoHey9mYpAGES2q9",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
@@ -31,11 +34,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-02T00:52:16+00:00",
-  "attempt": "att-pdbsrewtuv",
-  "owner": "session_019pwcV3CoHey9mYpAGES2q9"
- },
  "content": {
   "html": "<p>hey Shailesh,</p><p>as Akshay shared, your episode goes live tomorrow, Thursday, 3 Dec.</p><p>here's the episode link you can share on your handles: <a href=\"https://podm.in/decimalpt\">podm.in/decimalpt</a> (it goes live once the episode is published, so you can schedule your posts in advance).</p><p>a post in the first hour helps most, so here are some post options for you and Decimal Point: <a href=\"https://docs.google.com/document/d/1OY2nClNZr3aSGHbDZL2ydeM8_kudG34UIwY89mmKRjA/edit?tab=t.0\">post options</a></p><p>Kshitija and Tanmay, great to e-meet you, thanks for helping with this one.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 28 Nov 2026 at 17:23 UTC, Shripad Nagarnaik wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay,<br><br>Happy to collaborate on this with you. Please loop in Kshitija Dewoolkar and Tanmay Worlikar for the same.<br><br>Regards,<br>Shripad</blockquote></div>",
   "subject": "Re: Decimal Point Episode releasing Thursday, 3 Dec | Founder Thesis pod",
@@ -68,6 +66,13 @@
    "owner": "session_019pwcV3CoHey9mYpAGES2q9",
    "provider_id": null,
    "result": "blocked"
+  },
+  {
+   "at": "2026-12-02T00:52:43+00:00",
+   "event": "outcome",
+   "evidence": "recipient rule 9: Shailesh (guest, their side) not on latest message INBOX:1513 (Shripad replied to Akshay only after Shailesh forwarded); on earlier mail 1511 so not added back. Wake chat recomposes To/Cc",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "shailesh-release-mail2-20261202",
@@ -77,7 +82,7 @@
  "recipient_note": "Reply on INBOX:1513 (Shripad's, latest): To Shailesh (guest, per row; he forwarded Mail 1 to Shripad, not dropped by their side); Cc Shripad, Kshitija, Tanmay, Palak, Garima, Liji (One2en), Akshay, team@. Release time omitted: no confirmed time on record.",
  "rule_version": "rules-gate wake 2 Dec 09:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:1513",
  "to_refs": [
   "people:3ed19a301a7f8123ae8dd5f79506248d"
