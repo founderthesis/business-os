@@ -24,3 +24,13 @@ mcp__de4695d2-3512-40da-a893-2d93c4a3d68f__create_draft
 mcp__de4695d2-3512-40da-a893-2d93c4a3d68f__list_drafts
 mcp__Gmail__delete_draft
 mcp__de4695d2-3512-40da-a893-2d93c4a3d68f__delete_draft
+mcp__Notion__notion-fetch
+mcp__Notion__notion-search
+mcp__Notion__notion-query-data-sources
+mcp__Notion__notion-create-pages
+mcp__Notion__notion-update-page
+mcp__dfc04500-7761-4202-8607-df3e4c76c79e__notion-fetch
+mcp__dfc04500-7761-4202-8607-df3e4c76c79e__notion-search
+mcp__dfc04500-7761-4202-8607-df3e4c76c79e__notion-query-data-sources
+mcp__dfc04500-7761-4202-8607-df3e4c76c79e__notion-create-pages
+mcp__dfc04500-7761-4202-8607-df3e4c76c79e__notion-update-page
