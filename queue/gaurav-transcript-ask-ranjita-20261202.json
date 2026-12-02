@@ -1,7 +1,7 @@
 {
  "action_key": "41b19a301a7f81019d86d67675ca59af:transcript-ask:2026-12-02",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md, decision 698): DM Ranjita on the recording day; scheduled ahead (Akshay, 28 Nov)",
@@ -12,15 +12,16 @@
    "at": "2026-12-02T03:52:01+00:00",
    "attempt": "att-czwbqdfudd",
    "owner": "sender-019pwcV4",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-02T03:52:30+00:00",
+     "provider_id": "3EB08BF95F6C48BA021DFD",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-02T03:52:01+00:00",
-  "attempt": "att-czwbqdfudd",
-  "owner": "sender-019pwcV4"
- },
  "content": {
   "parts": [
    {
@@ -53,6 +54,13 @@
    "attempt": "att-czwbqdfudd",
    "event": "claimed",
    "owner": "sender-019pwcV4"
+  },
+  {
+   "at": "2026-12-02T03:52:30+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB08BF95F6C48BA021DFD",
+   "result": "accepted"
   }
  ],
  "id": "gaurav-transcript-ask-ranjita-20261202",
@@ -60,7 +68,7 @@
  "not_before": "2026-12-02T03:30:00+00:00",
  "rule_version": "rules-gate wake 30 Nov 09:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
