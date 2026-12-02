@@ -7,7 +7,7 @@
   "Status: Feature interest if that option exists, else leave; Waiting on Guest or PR"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 1 (decision 706); Rishav accepted the free feature offer and is booking the call",
@@ -17,19 +17,17 @@
   {
    "at": "2026-12-02T00:52:15+00:00",
    "attempt": "att-yvmrzspcfk",
+   "evidence": null,
    "owner": "session_019pwcV3CoHey9mYpAGES2q9",
-   "parts": {}
+   "parts": {},
+   "provider_id": "ffe74ba7-a6bf-4f88-afee-26d38cda07c6",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-02T00:52:15+00:00",
-  "attempt": "att-yvmrzspcfk",
-  "owner": "session_019pwcV3CoHey9mYpAGES2q9"
- },
  "content": {
   "html": "<p>hi Rishav,</p><p>great, thanks! two things before we start:</p><p>1/ we write every feature from a 30-minute conversation between Akshay and the founder, not from written answers, so the call comes first. Adam can pick a slot here: <a href=\"https://podm.in/30min\">podm.in/30min</a>. it's one-on-one, just Adam and Akshay.</p><p>2/ the feature is free, and in return we ask for one thing: a LinkedIn post from Adam's own profile tagging Akshay, with the link to the article. something like: \"had an interesting chat with Akshay Datt on the journey of building Flowjam. check it out here: &lt;link&gt;\"</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 17:00 UTC, Rishav Kumar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thanks, that&#x27;s a kind offer. I&#x27;m checking Adam&#x27;s availability for the<br>30-minute call with Akshay and will come back to you shortly.<br><br>Best,<br>Rishav</blockquote></div>",
   "subject": "Re: guest idea for founder thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-yvmrzspcfk",
    "event": "claimed",
    "owner": "session_019pwcV3CoHey9mYpAGES2q9"
+  },
+  {
+   "at": "2026-12-02T00:53:50+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "ffe74ba7-a6bf-4f88-afee-26d38cda07c6",
+   "result": "accepted"
   }
  ],
  "id": "flowjam-feature-mail1-20261202",
@@ -62,7 +67,7 @@
  "recipient_note": "Rishav wrote to Zoya only; Akshay added in Cc per RECIPIENTS 2.",
  "rule_version": "rules-gate wake 2 Dec 09:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1639",
  "to_refs": [
   "people:42819a301a7f81e6a465c019ab25fd1e"
