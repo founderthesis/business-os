@@ -7,8 +7,20 @@
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md, decision 698): DM Ranjita on the recording day; scheduled ahead (Akshay, 28 Nov)",
   "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-02T03:52:01+00:00",
+   "attempt": "att-czwbqdfudd",
+   "owner": "sender-019pwcV4",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-02T03:52:01+00:00",
+  "attempt": "att-czwbqdfudd",
+  "owner": "sender-019pwcV4"
+ },
  "content": {
   "parts": [
    {
@@ -35,6 +47,12 @@
   {
    "at": "2026-11-30T00:46:07+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-02T03:52:01+00:00",
+   "attempt": "att-czwbqdfudd",
+   "event": "claimed",
+   "owner": "sender-019pwcV4"
   }
  ],
  "id": "gaurav-transcript-ask-ranjita-20261202",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-02T03:30:00+00:00",
  "rule_version": "rules-gate wake 30 Nov 09:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
