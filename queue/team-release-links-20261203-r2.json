@@ -1,0 +1,45 @@
+{
+ "action_key": "group:zoya-team:release-links:2026-12-03:r2",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release v3 step 4 and FT Release v2 Mail 3 (decisions 601, 638, 719): ask Ranjita in Zoya <> Team for the host's post link; Release step 2 (decision 628): Sarika confirms the date, team asks chased every 2 working days (Rules for Zoya, Asks of the team)",
+  "evidence_ref": "routines/zoya-day.md Release steps 2 and 5; Chaandini in Zoya <> Team 2 Dec 06:02Z"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 2 quick asks for releases:\n1/ Ranjita: Akshay's LinkedIn post link for Shailesh Dhuri's (Decimal Point) episode, once it's live today. Mail 3 goes as soon as I have it\n2/ Sarika: Hari Kiran Chereddi's (HRV Pharma) episode is pencilled for Thu 10 Dec, ok to confirm? Akshay's Mail 1 is due today"
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f81b2aff6eb3a6e93cae8",
+ "expect": [
+  {
+   "equals": "2026-12-10",
+   "page": "3ed19a301a7f81518bf6db99d52267ba",
+   "property": "Planned release"
+  }
+ ],
+ "expires": "2026-12-03T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:14:43+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-release-links-20261203-r2",
+ "mode": "live",
+ "not_before": "2026-12-03T03:20:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
