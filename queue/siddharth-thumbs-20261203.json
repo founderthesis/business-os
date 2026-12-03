@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Divyanshi: Siddharth getting married this week, slots next week; acknowledged'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8171bfc4da911a208ac5",
+  "at": "2026-12-03T06:45:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -58,6 +60,11 @@
    "evidence": "sent 04:51:52Z, Sent Mail 2028, To and Cc read back match",
    "provider_id": "01910368-2d87-460b-8c62-d7e025aea20b",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8171bfc4da911a208ac5",
+   "at": "2026-12-03T06:45:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "siddharth-thumbs-20261203",
