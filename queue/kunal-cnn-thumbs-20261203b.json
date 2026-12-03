@@ -6,7 +6,9 @@
   "Claude note line '2026-12-03: Arielle: Alkimyx still represents Kunal; year-end closures, back in the new year; acknowledged'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81b7ad0ace75bfe65d02",
+  "at": "2026-12-03T06:58:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -60,6 +62,11 @@
    "evidence": "MCP Emails draft send accepted; To and Cc set from resolved refs",
    "provider_id": "f425e3b0-50c3-4fab-965b-652fcb174315",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81b7ad0ace75bfe65d02",
+   "at": "2026-12-03T06:58:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "kunal-cnn-thumbs-20261203b",
