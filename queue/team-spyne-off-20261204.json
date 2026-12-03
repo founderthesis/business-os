@@ -10,9 +10,21 @@
   "authority": "Akshay's instruction in Zoya <> Video Team, 3 Dec 15:57Z ('Kill the episode') and 16:03Z; release dates are Sarika's (decision 514), so she is told in Zoya <> Team",
   "evidence_ref": "wa:AC6288FB2BE1910CA5218406210C695C"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T23:53:26+00:00",
+   "attempt": "att-kjhnatptad",
+   "owner": "cse_019pwcV4pSBpvcSktVubBfMx",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-03T23:53:26+00:00",
+  "attempt": "att-kjhnatptad",
+  "owner": "cse_019pwcV4pSBpvcSktVubBfMx"
+ },
  "content": {
   "parts": [
    {
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-03T22:53:04+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T23:53:26+00:00",
+   "attempt": "att-kjhnatptad",
+   "event": "claimed",
+   "owner": "cse_019pwcV4pSBpvcSktVubBfMx"
   }
  ],
  "id": "team-spyne-off-20261204",
@@ -41,7 +59,7 @@
  "not_before": "2026-12-03T23:00:00+00:00",
  "rule_version": "rules-gate wake 4 Dec 07:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
