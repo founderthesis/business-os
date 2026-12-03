@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Simran asked whether we're going ahead (2 Dec); holding reply sent; Akshay's verdict ask stands'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f811e8a0de2602a8149d4",
+  "at": "2026-12-03T04:44:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply when someone chases a row waiting on Akshay (decisions 390, 418, 571); row already on his list (decision 707)",
@@ -51,6 +53,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-e7a9d8a1-6792-48b0-b388-bc1fba17b507",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f811e8a0de2602a8149d4",
+   "at": "2026-12-03T04:44:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "readyassist-holding-20261203",
