@@ -1,0 +1,52 @@
+{
+ "action_key": "3fa19a301a7f81508e24e25202d1e571:reply:uid-zoya-INBOX-1678",
+ "after_send": [
+  "Activity Email out 'Zoya sent: reply to Vaibhav: Sat 12 Dec 11:00 IST free, asked for Manan and Shobit's emails' linked to the row",
+  "Next action: replace the 'Waiting on Vaibhav (Prozeal): 2 or 3 Saturday windows...' segment with 'Vaibhav: share Manan and Shobit's emails for the Sat 12 Dec 11:00 IST precall invite (asked 3 Dec) | Zoya: create the invite once the emails arrive'; Waiting on Guest or PR, Zoya; Next date 2026-12-12",
+  "Claude note line '2026-12-03: Vaibhav proposed Sat 12 Dec 11:00 to 13:00 IST; Akshay free 14:30 to 15:30 JST; Zoya confirmed 11:00 to 11:30 IST and asked for emails (decisions 406, 407)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Rules for Zoya: proposed slots checked against Akshay's calendar, free means confirm (decisions 406, 407, 425); missing addresses asked once (decision 400)",
+  "evidence_ref": "zoya-inbox:INBOX:1678"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Vaibhav,</p><p>Sat 12 Dec at 11 am IST is free on Akshay's side, so let's do 11:00 to 11:30 am IST for the call with Manan and Shobit.</p><p>could you share Manan's and Shobit's email ids? we'll send the calendar invite as soon as we have them.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 05:02 UTC, Vaibhav Shah wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Can you please check for 12th December between 11.00am to 1.00pm for half and let me know.<br><br>Warm Regards<br>Vaibhav</blockquote></div>",
+  "subject": "RE: Podcast Opportunity: Sharing Prozeal Green Energy\u2019s Story & the Future of Renewables",
+  "text": "hi Vaibhav,\n\nSat 12 Dec at 11 am IST is free on Akshay's side, so let's do 11:00 to 11:30 am IST for the call with Manan and Shobit.\n\ncould you share Manan's and Shobit's email ids? we'll send the calendar invite as soon as we have them.\n\nbest,\nZoya \u2728\n\nOn Thu, 3 Dec 2026 at 05:02 UTC, Vaibhav Shah wrote:\n> Can you please check for 12th December between 11.00am to 1.00pm for half and let me know.\n> \n> Warm Regards\n> Vaibhav"
+ },
+ "engagement_ref": "3fa19a301a7f81508e24e25202d1e571",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3fa19a301a7f81508e24e25202d1e571",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T06:42:09+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "prozeal-saturday-slot-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T06:55:00+00:00",
+ "recipient_note": "Reply on Vaibhav's 3 Dec mail: To Vaibhav, Cc Akshay.",
+ "rule_version": "zoya-day wake 3 Dec 15:38 JST, FAST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1678",
+ "to_refs": [
+  "people:3fa19a301a7f81e59ab7f1604d930b68"
+ ],
+ "voice": "zoya"
+}
