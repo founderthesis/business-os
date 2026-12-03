@@ -6,7 +6,7 @@
   "Claude note: '2026-12-03: live on YouTube 3 Dec; release Mail 3 sent with podm.in/decimalpt and Akshay's LinkedIn post'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "FT Release v2 Mail 3 (decisions 601, 628, 722); Ranjita posted the live short link and Akshay's LinkedIn post in Zoya <> Team 3 Dec 08:38Z; YouTube release confirmed by release watch",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-03T08:52:04+00:00",
    "attempt": "att-nmhwvmdrfw",
+   "evidence": null,
    "owner": "session_019pwcV3NpYBr13CdpZVnHQb",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:03d4b48e-0822-42ec-bea1-d44b74ac5098",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -29,11 +32,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T08:52:04+00:00",
-  "attempt": "att-nmhwvmdrfw",
-  "owner": "session_019pwcV3NpYBr13CdpZVnHQb"
- },
  "content": {
   "html": "<p>hey Kshitija and Tanmay,</p><p>it's live! <a href=\"https://podm.in/decimalpt\">podm.in/decimalpt</a></p><p>Akshay's post: <a href=\"https://lnkd.in/p/gJF-KF_U\">lnkd.in/p/gJF-KF_U</a></p><p>1/ a repost now makes the biggest difference, the first few hours count most<br>2/ a post from the founder and from Decimal Point tomorrow, post options here: <a href=\"https://docs.google.com/document/d/1OY2nClNZr3aSGHbDZL2ydeM8_kudG34UIwY89mmKRjA/edit?tab=t.0\">post options</a><br>3/ if your team can engage with it, even better</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 28 Nov 2026 at 17:23 UTC, Shripad Nagarnaik wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay,<br><br>Happy to collaborate on this with you. Please loop in Kshitija Dewoolkar and Tanmay Worlikar for the same.<br><br>Regards,<br>Shripad</blockquote></div>",
   "subject": "Re: Decimal Point Episode releasing Thursday, 3 Dec | Founder Thesis pod",
@@ -58,6 +56,13 @@
    "attempt": "att-nmhwvmdrfw",
    "event": "claimed",
    "owner": "session_019pwcV3NpYBr13CdpZVnHQb"
+  },
+  {
+   "at": "2026-12-03T08:53:37+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:03d4b48e-0822-42ec-bea1-d44b74ac5098",
+   "result": "accepted"
   }
  ],
  "id": "shailesh-release-mail3-20261203",
@@ -66,7 +71,7 @@
  "recipient_note": "Same chain and recipients as Mail 2 (shailesh-release-mail2-20261202-b): reply on INBOX:1513 (latest inbound, no reply since). To Kshitija and Tanmay; Cc Shripad, Palak, Garima, Liji, Akshay, team@. Shailesh stays off (decision 702); the body names the founder and Decimal Point.",
  "rule_version": "rules-gate wake 3 Dec 17:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1513",
  "to_refs": [
   "people:42619a301a7f81399aaecbfebd1efd5e",
