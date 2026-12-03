@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 1 (chain 2 mail 1; next after the 7-day gap)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8125a703f0a500dfdeec",
+  "at": "2026-12-03T04:46:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 1 (Tier 2, day 3 after the 25 Nov invite, Cadences); no reply since",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-fc06bcc9-ca11-479f-8404-05e195f0dccb",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8125a703f0a500dfdeec",
+   "at": "2026-12-03T04:46:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "prince-precall-step1-20261203",
