@@ -11,13 +11,25 @@
   "authority": "Guest side can't make a booked call (decision 398): reply with podm.in/30min, the old invite is removed by the calendar pass",
   "evidence_ref": "zoya-inbox:INBOX:1693"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T12:53:00+00:00",
+   "attempt": "att-rneajqsbkb",
+   "owner": "cse_019pwcV3XWBNfJpF1JaajeXy",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:41e19a301a7f8128a087ee69ea8ddc1e",
   "people:41e19a301a7f8177a1b0c41d92027a70",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T12:53:00+00:00",
+  "attempt": "att-rneajqsbkb",
+  "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
+ },
  "content": {
   "html": "<p>hi Riya,</p><p>no problem, thanks for letting us know, and hope all is ok at Ruchit's end. we've taken today's call off the calendar.</p><p>whenever it suits Ruchit, you can book a new 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 10:45 UTC, Riya MD Office wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">We need to reschedule today&#x27;s 5:30pm meeting, as Ruchit needs to head out<br>for an urgent unavoidable situation</blockquote></div>",
   "subject": "Re: Founder Thesis: what changes when the customer is a smallholder farmer?",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-03T10:48:09+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T12:53:00+00:00",
+   "attempt": "att-rneajqsbkb",
+   "event": "claimed",
+   "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
   }
  ],
  "id": "hfn-precall-resched-20261203",
@@ -43,7 +61,7 @@
  "not_before": "2026-12-03T11:00:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1693",
  "to_refs": [
   "people:41e19a301a7f8176a865ffd8c0acbdc2"
