@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 3 (PR coordination check-in)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8147b58fc5c61bd2e164",
+  "at": "2026-12-03T04:46:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 3 under PR coordination (Jaspreet wrote 26 Nov: back with dates after a few days' travel; 5 working days on, no dates or booking)",
@@ -63,6 +65,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-e45f4ac7-4597-4499-816b-e451a20a34f4",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8147b58fc5c61bd2e164",
+   "at": "2026-12-03T04:46:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "renita-precall-step3-20261203",
