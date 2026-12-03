@@ -6,7 +6,9 @@
   "Claude note: '2026-12-02: release Mail 2 sent to Kshitija and Tanmay (Shailesh off their latest message, decision 702); short link podm.in/decimalpt, posts doc from Ranjita'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8182-8b23-e7c2e709524d",
+  "at": "2026-12-03T03:26:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 Mail 2 (decisions 601, 628, 722); Ranjita confirmed in Zoya <> Team 1 Dec that the short link goes live on release day and Mail 2 can go 2 Dec; posts doc from Ranjita opens logged out",
@@ -63,6 +65,11 @@
    "evidence": "sent 03:52:55Z; Sent Mail:1990, To and Cc match",
    "provider_id": "8c4a0f28-9893-4e9e-9219-1785bc6469bf",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8182-8b23-e7c2e709524d",
+   "at": "2026-12-03T03:26:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "shailesh-release-mail2-20261202-b",
