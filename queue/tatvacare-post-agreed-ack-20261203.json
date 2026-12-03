@@ -7,7 +7,9 @@
   "WhatsApp to Ranjita (Zoya \u2728): Manoj Balaji (TatvaCare) feature: post agreed, ok to publish"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81cdb30adfb84f0c0fb0",
+  "at": "2026-12-03T04:44:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200); post agreed unlocks the publish step (decision 706)",
@@ -53,6 +55,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-23c6319f-8d1a-487b-a957-31088e0d5745",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81cdb30adfb84f0c0fb0",
+   "at": "2026-12-03T04:44:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "tatvacare-post-agreed-ack-20261203",
