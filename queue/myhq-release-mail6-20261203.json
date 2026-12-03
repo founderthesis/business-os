@@ -7,7 +7,7 @@
   "Claude note: '2026-12-03: release Mail 6 (patron ask) sent; release sequence done'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "FT Release v2 Mail 6, patron ask at +7 days, only if they shared (decision 601); skips checked: not sponsored, not a patron, no patron no, no open complaint; Guest shared = Posted",
@@ -64,6 +64,13 @@
    "evidence": "draft send via MCP Emails (draft Drafts:2257) returned an imap error, may or may not have been delivered; not in Sent at 03:55Z, draft still in Drafts. Do not resend; reconcile from Sent",
    "provider_id": null,
    "result": "unknown"
+  },
+  {
+   "at": "2026-12-03T08:43:54+00:00",
+   "by": "cse_019pwcV1oucAgQuHiM2jRGSo",
+   "event": "reconciled",
+   "evidence": "Found in Zoya Sent: [Gmail]/Sent Mail:1993 at 2026-12-03T03:53:01Z, subject 'Re: myHQ Episode releasing this Thursday | Founder Thesis pod', the patron ask to Utkarsh; checked by the 17:38 wake",
+   "result": "accepted"
   }
  ],
  "id": "myhq-release-mail6-20261203",
@@ -72,7 +79,7 @@
  "recipient_note": "Reply on Utkarsh's latest message INBOX:1531 (29 Nov 15:11Z): To Utkarsh; Cc everyone on it (Disha and Aayushi at Communicate India, team@, Suha, Kuldeep) plus Akshay. Nobody dropped by their side.",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "unknown",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1531",
  "to_refs": [
   "people:3ed19a301a7f8106a6d1d2d3bf9fa0bd"
