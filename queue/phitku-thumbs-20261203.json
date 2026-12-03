@@ -1,0 +1,52 @@
+{
+ "action_key": "42619a301a7f8133886de008488d3c85:reply:uid-zoya-INBOX-1679",
+ "after_send": [
+  "Activity Email out 'Zoya sent: thumbs-up to Diya (Sumit Marda)' linked to the row",
+  "Next action: replace 'Diya: book Sumit's 30-min precall...' with 'Diya: book Sumit's precall after the team's offsite, week after next (said 3 Dec)'; keep Zoya's seq-2-2 step on 10 Dec",
+  "Claude note line '2026-12-03: Diya: team on offsite, call with Sumit the week after they are back; acknowledged'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
+  "evidence_ref": "zoya-inbox:INBOX:1679"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 05:11 UTC, Diya Mavi wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>The whole team is currently on an offsite leave. Once they are back to work, we can schedule a call the following week with Sumit.<br><br>Thank you so much for the opportunity. Will be aligning the call asap.<br><br>Warm Regards,<br>Diya Mavi</blockquote></div>",
+  "subject": "Re: Exploring Interview Opportunity | Building a \u20b9500 Cr+ Consumer Business | Sumit Marda, Co-founder & CEO, Phitku",
+  "text": "\ud83d\udc4d\n\nOn Thu, 3 Dec 2026 at 05:11 UTC, Diya Mavi wrote:\n> Hi Zoya,\n> \n> The whole team is currently on an offsite leave. Once they are back to work, we can schedule a call the following week with Sumit.\n> \n> Thank you so much for the opportunity. Will be aligning the call asap.\n> \n> Warm Regards,\n> Diya Mavi"
+ },
+ "engagement_ref": "42619a301a7f8133886de008488d3c85",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "42619a301a7f8133886de008488d3c85",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T06:42:07+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "phitku-thumbs-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T06:55:00+00:00",
+ "recipient_note": "Reply on Diya's 3 Dec mail: To Diya, Cc Akshay.",
+ "rule_version": "zoya-day wake 3 Dec 15:38 JST, FAST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1679",
+ "to_refs": [
+  "people:42619a301a7f81679c45c6d79eb2199a"
+ ],
+ "voice": "zoya"
+}
