@@ -1,0 +1,56 @@
+{
+ "action_key": "42119a301a7f8139af61f0a6da59e353:followup:seq-2-1:2026-11-28T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 1 to Akshay Chandra (Prince Khanna)' (Kind Email out, Source Gmail, Engagement linked)",
+  "Next action: replace segment 'Zoya [followup seq-2-1 2026-11-28T00:00:00+09:00]: precall step 1 to Akshay Chandra on 2 Dec' with 'Zoya [followup seq-2-2 2026-12-10T00:00:00+09:00]: precall step 2 to Akshay Chandra on 10 Dec' (other segments stay)",
+  "Zoya date = 2026-12-10",
+  "Chase step = 1",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '3 Dec, Zoya to Akshay Chandra (Prince Khanna): precall step 1'",
+  "Claude note line '2026-12-03: Zoya sent precall step 1 (chain 2 mail 1; next after the 7-day gap)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 2 step 1 (Tier 2, day 3 after the 25 Nov invite, Cadences); no reply since",
+  "evidence_ref": "notion:engagement:42119a301a7f8139af61f0a6da59e353"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Akshay,</p><p>any update on a prelim call with Prince? it's 30 minutes with Akshay Datt, and you can book a 30-minute planning call with him here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 14:41 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Akshay!<br><br>thanks for sending Prince&#x27;s profile our way.<br><br>We&#x27;d love to kick this off with an informal 30 min call with Prince. It&#x27;s how we start with every guest: it helps us understand his journey and venture and find the angle our audience will enjoy most.<br><br>Could you grab a slot here? podm.in/30min<br><br>just add Prince&#x27;s email when you book, and everyone gets a calendar invite with a Meet link.<br><br>best,<br>Zoya \u2728</blockquote></div>",
+  "subject": "Re: Guest Pitch for Founder Thesis | Prince Khanna, CEO of OptOps",
+  "text": "hi Akshay,\n\nany update on a prelim call with Prince? it's 30 minutes with Akshay Datt, and you can book a 30-minute planning call with him here: podm.in/30min\n\nbest,\nZoya \u2728\n\nOn Wed, 25 Nov 2026 at 14:41 UTC, Zoya wrote:\n> hey Akshay!\n>\n> thanks for sending Prince's profile our way.\n>\n> We'd love to kick this off with an informal 30 min call with Prince. It's how we start with every guest: it helps us understand his journey and venture and find the angle our audience will enjoy most.\n>\n> Could you grab a slot here? podm.in/30min\n>\n> just add Prince's email when you book, and everyone gets a calendar invite with a Meet link.\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "42119a301a7f8139af61f0a6da59e353",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "42119a301a7f8139af61f0a6da59e353",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:38:09+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "prince-precall-step1-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 25 Nov invite (latest): To Akshay Chandra (OptOps), Cc Akshay. Contact shares Akshay's first name, so the body says 'Akshay Datt' once.",
+ "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1716",
+ "to_refs": [
+  "people:42119a301a7f81459c04f5b1047822a3"
+ ],
+ "voice": "zoya"
+}
