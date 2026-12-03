@@ -6,7 +6,7 @@
   "Next action: replace 'Chandrayee: confirm Matthew's LinkedIn post (asked 1 Dec)' with 'Ranjita: write and publish the founderthesis.com feature for Matthew Spacie (Magic Bus) from the precall notes, or set up a 30-minute call if none (post agreed 2 Dec)'; Waiting on: Ranjita in place of Guest or PR"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature rule 5/ (decisions 636, 641, 645, 667): a request to review a feature before it's live gets the fixed answer; post agreed (decision 706)",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-03T03:56:32+00:00",
    "attempt": "att-afujacjxew",
+   "evidence": "sent via draft send",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe-b4d4a4d7-ec4c-4115-b67b-2c4e31ec3133",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:40019a301a7f817abfc8e49f4e0e6d8c"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T03:56:32+00:00",
-  "attempt": "att-afujacjxew",
-  "owner": "sndr-run-a"
- },
  "content": {
   "html": "<p>hi Chandrayee,</p><p>thanks for confirming, and please thank the Magic Bus team for us.</p><p>on the preview: we don&#x27;t take editing inputs before publishing. we&#x27;ll share the article once it&#x27;s live, and if a number or fact in it turns out to be inaccurate, we&#x27;re happy to correct it.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 05:46 UTC, Chandrayee Mukherjee wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Magic Bus team has confirmed that they would go ahead with the LinkedIn post from Matthew&#x27;s handle as you requested.<br><br>Please go ahead. It would be better if you could give us a preview of the story before publishing since in this case, we did not have any recording with us which we can go back to.<br><br>Let us know if that&#x27;s possible.</blockquote></div>",
   "subject": "Re: Next Steps | Matthew Spacie @ Magic Bus India Foundation <> Founder Thesis",
@@ -49,6 +47,13 @@
    "attempt": "att-afujacjxew",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:00:28+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send",
+   "provider_id": "mcpe-b4d4a4d7-ec4c-4115-b67b-2c4e31ec3133",
+   "result": "accepted"
   }
  ],
  "id": "magicbus-preview-answer-20261203",
@@ -56,7 +61,7 @@
  "not_before": "2026-12-03T03:25:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1655",
  "to_refs": [
   "people:3ee19a301a7f8101aa56f7ae076ed3e6"
