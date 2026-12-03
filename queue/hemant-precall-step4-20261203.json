@@ -10,7 +10,7 @@
   "Claude note line '2026-12-03: Zoya sent precall step 4 to Chirag (timing angle; chain 2 day 40 next, 18 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 4 (Tier 2); peers angle has no verified sector fit, so mail 5's timing angle; Chirag's last mail on this thread 4 Nov, nothing since our 26 Nov step 3; Chirag's PR weekly limit has room (one mail to him since 26 Nov, 27 Nov on the Neuron Energy thread)",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-03T09:55:31+00:00",
    "attempt": "att-bvsgmkzynf",
+   "evidence": null,
    "owner": "zsender-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "9d3fe13d-e3c9-4991-9f73-f5f7ab193e88",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -29,11 +32,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T09:55:31+00:00",
-  "attempt": "att-bvsgmkzynf",
-  "owner": "zsender-a"
- },
  "content": {
   "html": "<p>hi Chirag,</p><p>if now isn't a good time for Hemant to do the prelim call, just tell us when suits better and we'll check back then. or you can book a 30-minute planning call with Akshay now: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 26 Nov 2026 at 03:02 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Chirag,<br><br>in case it helps Hemant decide, here's more on who watches Founder Thesis: podm.in/note. we'd love to set up the prelim call, and you can book a 30-minute planning call with Akshay here: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Podcast Guest Opportunity | Hemant Sood, Founder & MD, Findoc",
@@ -63,6 +61,13 @@
    "attempt": "att-bvsgmkzynf",
    "event": "claimed",
    "owner": "zsender-a"
+  },
+  {
+   "at": "2026-12-03T09:58:15+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "9d3fe13d-e3c9-4991-9f73-f5f7ab193e88",
+   "result": "accepted"
   }
  ],
  "id": "hemant-precall-step4-20261203",
@@ -71,7 +76,7 @@
  "recipient_note": "Reply on Zoya's 26 Nov step 3 (latest on the thread): To Chirag (Benedict PR), Cc Hemant and Akshay, as on the latest message.",
  "rule_version": "zoya-slow composer 3 Dec 17:54 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1756",
  "to_refs": [
   "people:3f819a301a7f81fabfd6ecacf8b07762"
