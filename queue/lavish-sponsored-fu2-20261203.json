@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent sponsored step 2, the last (free feature named; no reply by 10 Dec: They declined, decision 664)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-819c-98f9-d61550e58d51",
+  "at": "2026-12-03T12:03:28+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1 sponsored follow-up 2, the last (Rules for Zoya: follow-ups 5c, decision 664): interest shown 19 Nov (Smita asked for the proposal), commercials sent 19 Nov, follow-up 1 on 26 Nov, no reply since; mail 2 wording from the routine 1 page",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "7aadda6d-6b6c-4f1b-b510-977a07ad1d10",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-819c-98f9-d61550e58d51",
+   "at": "2026-12-03T12:03:28+00:00",
+   "event": "applied"
   }
  ],
  "id": "lavish-sponsored-fu2-20261203",
