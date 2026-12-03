@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Anchal: Rohan out of India, she'll revert when he's back; acknowledged'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81d4bf56e9966bdeba88",
+  "at": "2026-12-03T04:44:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -51,6 +53,11 @@
    "evidence": "sent 03:54Z, in Sent as 1994. Idempotency key used was not the action_key (reported)",
    "provider_id": "Sent Mail:1994",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81d4bf56e9966bdeba88",
+   "at": "2026-12-03T04:44:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "acres-thumbs-20261203",
