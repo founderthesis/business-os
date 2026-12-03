@@ -10,7 +10,7 @@
   "Claude note line '2026-12-03: Zoya sent precall step 5 (bypass wording)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 5, using mail 6's bypass wording (timing was step 4; Alkimyx is a PR firm); nothing from their side since",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-03T04:03:21+00:00",
    "attempt": "att-ppqfqcnang",
+   "evidence": "sent via draft send; To set explicitly and read back",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe-2d97e9a9-a938-4b6e-bc7a-41206f6931f1",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T04:03:21+00:00",
-  "attempt": "att-ppqfqcnang",
-  "owner": "sndr-run-a"
- },
  "content": {
   "html": "<p>hi Arielle,</p><p>do you still represent Kunal Sehgal? if not, happy to coordinate with Kunal directly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 18 Nov 2026 at 04:40 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Arielle,<br><br>if now isn&#x27;t a good time for Kunal to do the prelim call, just tell us when suits better and we&#x27;ll check back then. or you can book a 30-minute planning call with Akshay now: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Interaction request: the man who picks which South Asia stories CNN runs",
@@ -59,6 +57,13 @@
    "attempt": "att-ppqfqcnang",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:09:29+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send; To set explicitly and read back",
+   "provider_id": "mcpe-2d97e9a9-a938-4b6e-bc7a-41206f6931f1",
+   "result": "accepted"
   }
  ],
  "id": "kunal-precall-step5-20261203",
@@ -67,7 +72,7 @@
  "recipient_note": "Reply on Zoya's 18 Nov step 4 (latest): To Arielle, Cc Chandni, Shubham (Alkimyx, on the latest) and Akshay.",
  "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1402",
  "to_refs": [
   "people:3f119a301a7f818fbde4cca10d9d8311"
