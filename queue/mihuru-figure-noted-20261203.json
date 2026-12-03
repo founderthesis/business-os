@@ -7,7 +7,9 @@
   "WhatsApp to Ranjita (Zoya \u2728) with the feature step and the sensitivity note, as the feature rule says"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81d48687f96fa02285a0",
+  "at": "2026-12-03T04:44:33+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200); sensitive material is Ranjita's keep or cut call, never Akshay's (free feature rule 3/, decision 667)",
@@ -52,6 +54,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-51f72add-4786-48a9-bf96-991cf8629b7e",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81d48687f96fa02285a0",
+   "at": "2026-12-03T04:44:33+00:00",
+   "event": "applied"
   }
  ],
  "id": "mihuru-figure-noted-20261203",
