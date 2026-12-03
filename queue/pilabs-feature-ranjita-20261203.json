@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent: WhatsApp to Ranjita: new feature Ankush Tiwari (pi-labs)' linked to the row"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature step 3/ (routines/zoya-day.md duties, decisions 636, 706): after the post is agreed Zoya WhatsApps Ranjita the feature",
@@ -15,15 +15,16 @@
    "at": "2026-12-03T12:57:24+00:00",
    "attempt": "att-zcrumsthcy",
    "owner": "cse_019pwcV3XWBNfJpF1JaajeXy",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-03T12:57:39+00:00",
+     "provider_id": "3EB04E0576DE32F9748C66",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-03T12:57:24+00:00",
-  "attempt": "att-zcrumsthcy",
-  "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
- },
  "content": {
   "parts": [
    {
@@ -51,6 +52,13 @@
    "attempt": "att-zcrumsthcy",
    "event": "claimed",
    "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
+  },
+  {
+   "at": "2026-12-03T12:57:39+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB04E0576DE32F9748C66",
+   "result": "accepted"
   }
  ],
  "id": "pilabs-feature-ranjita-20261203",
@@ -58,7 +66,7 @@
  "not_before": "2026-12-03T12:30:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
