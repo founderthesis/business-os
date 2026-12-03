@@ -30,6 +30,12 @@
   {
    "at": "2026-12-03T03:13:17+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T03:14:41+00:00",
+   "by": "zoya-day 3 Dec 12:38",
+   "event": "cancelled",
+   "reason": "item 1 stale: Mekin Mail 3 already sent 2 Dec 06:42Z with Satish's post link"
   }
  ],
  "id": "team-release-links-20261203",
@@ -37,7 +43,7 @@
  "not_before": "2026-12-03T03:20:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "group:Zoya <> Team"
  ],
