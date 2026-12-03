@@ -1,7 +1,7 @@
 {
  "action_key": "ranjita-dm:features:2026-12-03",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature rule 3/ (decisions 636, 641, 645, 706): after the call and the post agreement, Zoya puts it on Ranjita's list and WhatsApps her; sensitive material is her keep or cut call",
@@ -12,15 +12,16 @@
    "at": "2026-12-03T04:01:49+00:00",
    "attempt": "att-yzasjfdpdr",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-03T04:02:26+00:00",
+     "provider_id": "3EB0CC3BE3BDA7D726E50B",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-03T04:01:49+00:00",
-  "attempt": "att-yzasjfdpdr",
-  "owner": "sndr-run-a"
- },
  "content": {
   "parts": [
    {
@@ -41,6 +42,13 @@
    "attempt": "att-yzasjfdpdr",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:02:26+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0CC3BE3BDA7D726E50B",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-features-20261203",
@@ -48,7 +56,7 @@
  "not_before": "2026-12-03T03:40:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
