@@ -2,7 +2,7 @@
  "action_key": "3ed19a301a7f81b68d05c102ba22adda:decision:call-wa-AC6288FB2BE1910CA5218406210C695C:2026-12-04T01:03:47+09:00",
  "after_send": "Row 3ed19a301a7f81b68d05c102ba22adda: Activity 'Zoya sent: re-record notice to Sanjay (Spyne): technical issues, Mon 7 Dec release off, re-recording' (Kind Email out, Engagement linked); Next action unchanged (Akshay's re-record segment stays); Claude note line '2026-12-04: Zoya told Sanjay and the Spyne team the 23 Jul recording has technical issues, 7 Dec release off, re-record to come (Akshay, WhatsApp 3 Dec)'.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's instruction to Zoya, Zoya <> Video Team WhatsApp, 3 Dec 16:03Z: 'tell spyne team that there are technical issues with the recording because of which we will need to record again'",
@@ -12,8 +12,11 @@
   {
    "at": "2026-12-03T23:52:35+00:00",
    "attempt": "att-ckdcbsprfj",
+   "evidence": null,
    "owner": "cse_019pwcV4pSBpvcSktVubBfMx",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails b70da42c-2e44-47f3-97e5-4593a5ba78a5",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T23:52:35+00:00",
-  "attempt": "att-ckdcbsprfj",
-  "owner": "cse_019pwcV4pSBpvcSktVubBfMx"
- },
  "content": {
   "html": "<p>hey Sanjay,</p><p>an update on the episode: we ran into technical issues with the recording, so we won&#x27;t be able to release it on Mon 7 Dec.</p><p>we&#x27;ll need to record the conversation again. we&#x27;ll come back to you shortly on a time for that, and sorry for the trouble.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 09:37 UTC, Amandeep Singh wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Sure Sanjay.<br><br><br>Thanks &amp; regards<br><br><br>*Amandeep Singh Brand Manager *<br><br><br>*LinkedIn &lt;https://www.linkedin.com/in/amandeepsinghji/&gt; | Instagram<br>&lt;https://www.instagram.com/career_with_sardarji/&gt;*</blockquote></div>",
   "subject": "Re: Spyne Episode releasing on Mon 7 Dec | Founder Thesis pod",
@@ -49,6 +47,13 @@
    "attempt": "att-ckdcbsprfj",
    "event": "claimed",
    "owner": "cse_019pwcV4pSBpvcSktVubBfMx"
+  },
+  {
+   "at": "2026-12-03T23:53:22+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails b70da42c-2e44-47f3-97e5-4593a5ba78a5",
+   "result": "accepted"
   }
  ],
  "id": "spyne-rerecord-notice-20261204",
@@ -57,7 +62,7 @@
  "recipient_note": "Amandeep 1 Dec 09:37Z (latest): To Sanjay; Cc Akshay, Shrasti, Zoya, team@, Nilesh, Deepti, Himanshu: To Sanjay, Cc Amandeep, Shrasti, Nilesh, Deepti, Himanshu, team@, Akshay (Zoya's own address dropped).",
  "rule_version": "rules-gate wake 4 Dec 07:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1620",
  "to_refs": [
   "people:3ed19a301a7f81249ed1c8b940c0e76d"
