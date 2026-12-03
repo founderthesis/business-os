@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 4 (timing angle, chain 2 day 40 next)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f815a9197db4e364329e8",
+  "at": "2026-12-03T04:46:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 4 (Tier 1.5; peers angle has no verified sector fit, so mail 5's timing angle per the routine page); Udit's last word 11 Nov 'will keep you updated', nothing since our 17 Nov step 3",
@@ -65,6 +67,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-a59292e2-ae15-44e2-9616-cf0182540480",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f815a9197db4e364329e8",
+   "at": "2026-12-03T04:46:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "hari-precall-step4-20261203",
