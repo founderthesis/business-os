@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Rishav passed the feature call and LinkedIn post terms to Adam; Adam books directly if it suits; acknowledged'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81f0-8726-e114a0527afd",
+  "at": "2026-12-03T08:54:44+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:50c5ec68-d751-4e26-a175-8e1cb4cd261d",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81f0-8726-e114a0527afd",
+   "at": "2026-12-03T08:54:44+00:00",
+   "event": "applied"
   }
  ],
  "id": "flowjam-thumbs-20261203",
