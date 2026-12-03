@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 4 to Betsy (timing angle; chain 2 day 40 next, 18 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8183-8530-e20fcfcaf0e8",
+  "at": "2026-12-03T13:01:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 4 (row Tier Sponsored, editorial precall chase per 13 Oct note, so chain 2); peers angle has no verified sector fit, so mail 5's timing angle per the routine page; Betsy's last word 27 Oct 'he keeps travelling, will revert', nothing since our 23 Nov step 3",
@@ -67,6 +69,11 @@
    "evidence": "draft send accepted 12:56Z",
    "provider_id": "sent:2061",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8183-8530-e20fcfcaf0e8",
+   "at": "2026-12-03T13:01:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "joseph-precall-step4-20261203-b",
