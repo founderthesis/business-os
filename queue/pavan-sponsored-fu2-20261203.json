@@ -10,7 +10,7 @@
   "Claude note line '2026-12-03: Zoya sent sponsored step 2 (last follow-up, decision 664)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1 sponsored mail 2, the last follow-up (5c, decision 664); interest shown 18 Nov, follow-up 1 sent 25 Nov, no reply; Akshay's 29 Nov line is a loop-in, not a hand-written ask",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-03T04:03:29+00:00",
    "attempt": "att-cratvrarbt",
+   "evidence": "sent via draft send; To set explicitly and read back",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe-c14a1468-ed2c-4028-94b1-94c63344b216",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T04:03:29+00:00",
-  "attempt": "att-cratvrarbt",
-  "owner": "sndr-run-a"
- },
  "content": {
   "html": "<p>hi Nidhi,</p><p>just following up one last time. if a sponsored appearance on the pod isn't the right fit for Pavan right now, the free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a> still stands (guest profiles there get 300k+ Google search impressions a month): just reply and we'll set up the 30-minute call with Akshay.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026 at 03:12 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Adding Zoya to coordinate<br><br>Regards,<br>Akshay Datt</blockquote></div>",
   "subject": "Re: Podcast Guest Suggestion - Pavan Panchamukhi, Founder & CEO of RDEP",
@@ -57,6 +55,13 @@
    "attempt": "att-cratvrarbt",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:09:36+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send; To set explicitly and read back",
+   "provider_id": "mcpe-c14a1468-ed2c-4028-94b1-94c63344b216",
+   "result": "accepted"
   }
  ],
  "id": "pavan-sponsored-fu2-20261203",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on the thread's latest message, Akshay's 29 Nov loop-in sent from his personal address: To Nidhi, Cc Akshay (ad@ only; his other alias dropped per RECIPIENTS 1).",
  "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1518",
  "to_refs": [
   "people:41619a301a7f81d4adb6efa73f58c2b1"
