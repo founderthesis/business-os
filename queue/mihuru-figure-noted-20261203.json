@@ -1,0 +1,45 @@
+{
+ "action_key": "42419a301a7f8147a806ccf6691a307d:reply:uid-zoya-INBOX-1660",
+ "after_send": [
+  "Activity Email out 'Zoya sent: noted on the sensitive figure to Maurya for Shruti Mehrotra (Mihuru)' linked to the row",
+  "Next action: replace the 'Booked: feature call' segment with 'Ranjita: write and publish the founderthesis.com feature for Shruti Mehrotra (Mihuru) from the 2 Dec call (Gemini notes in ad@). Leave out the disbursement figure and anything tied to it, per Maurya 2 Dec'; drop the 4 Dec feature check-in (call held); Waiting on: Ranjita in place of Guest or PR and Zoya",
+  "Claude note: '2026-12-03: feature call held 2 Dec; Maurya asked (2 Dec) to keep the disbursement figure out of the article, headline, quotes, captions and posts (commercially sensitive, funding talks); passed to Ranjita'",
+  "WhatsApp to Ranjita (Zoya \u2728) with the feature step and the sensitivity note, as the feature rule says"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Acknowledgement (decision 200); sensitive material is Ranjita's keep or cut call, never Akshay's (free feature rule 3/, decision 667)",
+  "evidence_ref": "zoya-inbox:INBOX:1660"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Maurya,</p><p>thanks, so glad Shruti enjoyed the conversation. noted on the disbursement figure, I&#x27;ve passed it on to the team writing the piece.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 10:08 UTC, Maurya Kumbkarni wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thank you to you and Akshay for taking the time to interview Shruti for the Founder Thesis article. It was a great conversation.<br>One request. During the interview, Shruti mentioned the figure we have disbursed over the past three years. Please leave this figure out of the article and anything linked to it: headline, quotes, captions and social posts. We are in active funding conversations, and this number is commercially sensitive.</blockquote></div>",
+  "subject": "Re: Founder Thesis guest pitch: Shruti Mehrotra, Mihuru",
+  "text": "hi Maurya,\n\nthanks, so glad Shruti enjoyed the conversation. noted on the disbursement figure, I've passed it on to the team writing the piece.\n\nbest,\nZoya \u2728\n\nOn Wed, 2 Dec 2026 at 10:08 UTC, Maurya Kumbkarni wrote:\n> Thank you to you and Akshay for taking the time to interview Shruti for the Founder Thesis article. It was a great conversation.\n> One request. During the interview, Shruti mentioned the figure we have disbursed over the past three years. Please leave this figure out of the article and anything linked to it: headline, quotes, captions and social posts. We are in active funding conversations, and this number is commercially sensitive."
+ },
+ "engagement_ref": "42419a301a7f8147a806ccf6691a307d",
+ "expires": "2026-12-03T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:17:51+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mihuru-figure-noted-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:25:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1660",
+ "to_refs": [
+  "people:42419a301a7f812c9ae9c7cb2d6d1a65"
+ ],
+ "voice": "zoya"
+}
