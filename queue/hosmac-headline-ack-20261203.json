@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Hasti confirmed the rest, asks only that the revenue figure leave the headline (13:56Z); Zoya confirmed; already in Ranjita's correction step'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8173-812f-d137522d9a09",
+  "at": "2026-12-03T14:54:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature (decisions 636, 667): post-publish correction already on Ranjita's step (headline too); Zoya confirms on the thread",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:60f8e0ef-858d-4941-8eab-6eb0d7356c59",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8173-812f-d137522d9a09",
+   "at": "2026-12-03T14:54:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "hosmac-headline-ack-20261203",
