@@ -1,0 +1,51 @@
+{
+ "action_key": "42419a301a7f8147a806ccf6691a307d:reply:uid-zoya-INBOX-1700",
+ "after_send": [
+  "Activity Email out 'Zoya sent: reply to Maurya: feature corrections noted (0.4% of partners' sales, no co-founder line)' linked to the row",
+  "Claude note: '2026-12-03: Maurya flagged two facts in Shruti's live feature (0.4% not 4% of partners' sales; drop the co-founder line, he left in year one); Zoya confirmed; Ranjita's correction step added'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature (decisions 636, 667): a factual error flagged after publishing is corrected by Ranjita; Zoya confirms on the thread",
+  "evidence_ref": "zoya-inbox:INBOX:1700"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Maurya,</p><p>thanks, so glad the team likes it. noted both corrections:</p><p>1/ the share of partners&#x27; sales will read 0.4%</p><p>2/ the Fast facts line will read Shruti Mehrotra, Founder &amp; CEO, Mihuru, with no co-founder mention</p><p>we&#x27;ll let you know once the changes are live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 13:32 UTC, Maurya Kumbkarni wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br>Thank you for publishing the piece. It reads really well, and the team has been sharing it around. Thank you also for leaving out the disbursement figure as we asked.<br>Two small corrections, please:<br><br>  1.  Share of partners&#x27; sales: the article says Mihuru would cover about 4% of its partners&#x27; sales. The correct figure is 0.4%.<br>  2.  Fast facts: please remove the line that Shruti co-founded Mihuru with Jonathan Nunez Gonzalez. He left the company within its first year, so it should read: Shruti Mehrotra, Founder &amp; CEO, Mihuru.<br><br>Could you let us know once these are updated? Thanks again to you and Akshay.<br>Best regards,<br>Chander Maurya Kumbkarni<br>Founder&#x27;s Office, Mihuru</blockquote></div>",
+  "subject": "Re: Founder Thesis guest pitch: Shruti Mehrotra, Mihuru",
+  "text": "hi Maurya,\n\nthanks, so glad the team likes it. noted both corrections:\n\n1/ the share of partners' sales will read 0.4%\n\n2/ the Fast facts line will read Shruti Mehrotra, Founder & CEO, Mihuru, with no co-founder mention\n\nwe'll let you know once the changes are live.\n\nbest,\nZoya \u2728\n\nOn Thu, 3 Dec 2026 at 13:32 UTC, Maurya Kumbkarni wrote:\n> Hi Zoya,\n> Thank you for publishing the piece. It reads really well, and the team has been sharing it around. Thank you also for leaving out the disbursement figure as we asked.\n> Two small corrections, please:\n> \n>   1.  Share of partners' sales: the article says Mihuru would cover about 4% of its partners' sales. The correct figure is 0.4%.\n>   2.  Fast facts: please remove the line that Shruti co-founded Mihuru with Jonathan Nunez Gonzalez. He left the company within its first year, so it should read: Shruti Mehrotra, Founder & CEO, Mihuru.\n> \n> Could you let us know once these are updated? Thanks again to you and Akshay.\n> Best regards,\n> Chander Maurya Kumbkarni\n> Founder's Office, Mihuru"
+ },
+ "engagement_ref": "42419a301a7f8147a806ccf6691a307d",
+ "expect": [
+  {
+   "equals": "https://www.founderthesis.com/p/shruti-mehrotras-mihuru-bets-on-indias",
+   "page": "42419a301a7f8147a806ccf6691a307d",
+   "property": "Published feature"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T14:42:15+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mihuru-feature-corrections-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T14:45:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 23:38 JST (session_019pwcV2W1c2ejrm6RRcnC3g), release 1816f62, four rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1700",
+ "to_refs": [
+  "people:42419a301a7f812c9ae9c7cb2d6d1a65"
+ ],
+ "voice": "zoya"
+}
