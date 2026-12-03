@@ -7,8 +7,20 @@
   "authority": "Release step 1 (decision 698): Sarika told of the release date Zoya set; one reply per team ask (Zoya <> Team rule, routines/zoya-day.md)",
   "evidence_ref": "routines/zoya-day.md Release step 1; Ranjita in Zoya <> Team 3 Dec 08:38Z"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T09:52:34+00:00",
+   "attempt": "att-kkyahazkgr",
+   "owner": "zsender-a",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-03T09:52:34+00:00",
+  "attempt": "att-kkyahazkgr",
+  "owner": "zsender-a"
+ },
  "content": {
   "parts": [
    {
@@ -30,6 +42,12 @@
   {
    "at": "2026-12-03T08:53:40+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T09:52:34+00:00",
+   "attempt": "att-kkyahazkgr",
+   "event": "claimed",
+   "owner": "zsender-a"
   }
  ],
  "id": "team-gaurav-date-shailesh-20261203",
@@ -37,7 +55,7 @@
  "not_before": "2026-12-03T08:58:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 17:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
