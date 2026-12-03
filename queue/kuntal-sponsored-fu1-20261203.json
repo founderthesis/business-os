@@ -17,12 +17,24 @@
   "authority": "Zoya SLOW routine 1 sponsored follow-up 1, sponsored only (decision 715: Akshay said no free article on this row); interest shown 25 Nov ('Share proposal'), 7 days after our answer; only an auto-reply since",
   "evidence_ref": "notion:engagement:42219a301a7f81298e69fa379c661d18"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T04:03:23+00:00",
+   "attempt": "att-kdrmfuxqts",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42b19a301a7f81f682bbfd57b310babb",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T04:03:23+00:00",
+  "attempt": "att-kdrmfuxqts",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "html": "<p>hi Kuntal,</p><p>have you had a chance to look at the sponsored appearance on the pod? the details are here: <a href=\"https://podm.in/sponsored\">podm.in/sponsored</a>. happy to answer any questions.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 22:55 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Kuntal!<br><br>The fee for your sponsored appearance on Founder Thesis is INR 1,00,000 + GST (or USD 1,200 for dollar invoicing).<br><br>More on the feature: podm.in/sponsored<br><br>let me know if you&#x27;re interested and I&#x27;ll share what&#x27;s included and how it happens!<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re:",
@@ -41,6 +53,12 @@
   {
    "at": "2026-12-03T03:38:07+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T04:03:23+00:00",
+   "attempt": "att-kdrmfuxqts",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "kuntal-sponsored-fu1-20261203",
@@ -49,7 +67,7 @@
  "recipient_note": "Reply on Zoya's 25 Nov commercials (latest; Kuntal's 25 Nov 22:55 mail is an auto-reply): To Kuntal, Cc Levanshi Group info inbox (he asked for the proposal there; on the latest message; new People row) and Akshay.",
  "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1730",
  "to_refs": [
   "people:42219a301a7f8184b251d414d74021f2"
