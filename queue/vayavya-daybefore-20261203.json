@@ -7,7 +7,9 @@
   "Claude note: '2026-12-02: day-before note with the broad themes sent for the 3 Dec recording (answers the booking form's questions ask, decision 453)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81db-82f7-feb43a25a53e",
+  "at": "2026-12-03T03:26:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording tomorrow: looking forward, prep note (decisions 126, 235); themes on request (decision 453), booking form asked for the questions",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "c061b31e-0443-4c18-bcfc-b6b112b80e86",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81db-82f7-feb43a25a53e",
+   "at": "2026-12-03T03:26:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "vayavya-daybefore-20261203",
