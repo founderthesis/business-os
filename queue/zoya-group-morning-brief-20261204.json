@@ -5,7 +5,7 @@
   "Activity WhatsApp 'Zoya posted: done' Source ID 'done:AC6288FB2BE1910CA5218406210C695C' (Spyne)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp routine STEP 0c a (morning brief, first run at or after 08:00 JST) and 0a ack and done report (decisions 304, 315, 330)",
@@ -16,16 +16,17 @@
    "at": "2026-12-03T23:53:28+00:00",
    "attempt": "att-sxspkvgwdt",
    "owner": "cse_019pwcV4pSBpvcSktVubBfMx",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-03T23:54:10+00:00",
+     "provider_id": "wa 3EB0F7BB19B8C4CBFBCAAE",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-03T23:53:28+00:00",
-  "attempt": "att-sxspkvgwdt",
-  "owner": "cse_019pwcV4pSBpvcSktVubBfMx"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-sxspkvgwdt",
    "event": "claimed",
    "owner": "cse_019pwcV4pSBpvcSktVubBfMx"
+  },
+  {
+   "at": "2026-12-03T23:54:10+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "wa 3EB0F7BB19B8C4CBFBCAAE",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-morning-brief-20261204",
@@ -54,7 +62,7 @@
  "not_before": "2026-12-03T23:00:00+00:00",
  "rule_version": "rules-gate wake 4 Dec 07:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
