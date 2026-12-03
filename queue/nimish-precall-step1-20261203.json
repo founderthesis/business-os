@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 1 (chain 2 mail 1)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8107a66fdf5bf5a21f02",
+  "at": "2026-12-03T04:46:36+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 1 (Tier 2, day 3 after the 26 Nov JST invite); no reply since",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-8970fcd5-1701-4cef-b1db-3fde75669097",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8107a66fdf5bf5a21f02",
+   "at": "2026-12-03T04:46:36+00:00",
+   "event": "applied"
   }
  ],
  "id": "nimish-precall-step1-20261203",
