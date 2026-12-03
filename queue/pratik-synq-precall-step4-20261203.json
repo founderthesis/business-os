@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 4 (timing angle, chain 2 day 40 next)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8157a623e71dee0f7bd5",
+  "at": "2026-12-03T04:46:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 4 (Tier 2; peers angle without a verified sector fit, so the timing angle); nothing from Ester since our 26 Nov step 3; Ester's other guest (Aman Arora) got one mail 1 Dec, within her 2-a-week PR limit",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-ea73c98e-e314-422e-afe1-b15b61a4f97e",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8157a623e71dee0f7bd5",
+   "at": "2026-12-03T04:46:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "pratik-synq-precall-step4-20261203",
