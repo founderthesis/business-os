@@ -6,7 +6,7 @@
   "Claude note: '2026-12-03: Zoya sent feature Mail 4 to Manaswi, Ranjita in Cc; LinkedIn check 6 Dec'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 4 (decision 706); Published feature set from the founderthesis.com feed (routines/zoya-day.md duties 4/); Ranjita in Cc (Akshay, 26 Nov item 5)",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-03T12:55:28+00:00",
    "attempt": "att-kaqsfxjzyn",
+   "evidence": "draft send accepted 12:55Z",
    "owner": "cse_019pwcV3XWBNfJpF1JaajeXy",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2060",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T12:55:28+00:00",
-  "attempt": "att-kaqsfxjzyn",
-  "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
- },
  "content": {
   "html": "<p>hi Manaswi,</p><p>Vinay's feature is live: <a href=\"https://www.founderthesis.com/p/vinay-pasricha-shut-a-40-campus-college\">founderthesis.com/p/vinay-pasricha-shut-a-40-campus-college</a></p><p>as agreed, here's a line Vinay can post on LinkedIn as is (please tag Akshay so he can reshare):</p><p>\"had an interesting chat with Akshay Datt on the journey of building GoodSpace AI. check it out here: founderthesis.com/p/vinay-pasricha-shut-a-40-campus-college\"</p><p>if you spot a factual error in the article, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 13:54 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Manaswi,<br><br>thanks for confirming. we&#x27;ll share the link with you once Vinay&#x27;s feature is live.<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Guest pitch for Founder Thesis: Vinay Pasricha, Founder & CEO, GoodSpace AI",
@@ -54,6 +52,13 @@
    "attempt": "att-kaqsfxjzyn",
    "event": "claimed",
    "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
+  },
+  {
+   "at": "2026-12-03T12:55:57+00:00",
+   "event": "outcome",
+   "evidence": "draft send accepted 12:55Z",
+   "provider_id": "sent:2060",
+   "result": "accepted"
   }
  ],
  "id": "goodspace-feature-mail4-20261203",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-03T12:30:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1895",
  "to_refs": [
   "people:41c19a301a7f81b5a332ef423b059bb1"
