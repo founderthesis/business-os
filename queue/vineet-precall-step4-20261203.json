@@ -1,0 +1,63 @@
+{
+ "action_key": "40d19a301a7f81e3870ee6bdbeb01854:followup:seq-2-4:2026-12-03T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 4 to Pooja R (Vineet Sharma)' (Kind Email out, Source Gmail, Engagement 40d19a301a7f81e3870ee6bdbeb01854 linked)",
+  "Next action: replace segment 'Zoya [followup seq-2-4 2026-12-03T00:00:00+09:00]: precall step 4 to Pooja R (Pando) on 3 Dec' with 'Zoya [followup seq-2-5 2026-12-18T00:00:00+09:00]: precall step 5 to Pooja R (Pando) on 18 Dec' (other segments stay)",
+  "Zoya date = 2026-12-18",
+  "Chase step = 4",
+  "Waiting on: Zoya stays (Guest or PR stays)",
+  "Last activity = '3 Dec, Zoya sent precall step 4 to Pooja'",
+  "Claude note line '2026-12-03: Zoya sent precall step 4 to Pooja (timing angle; chain 2 day 40 next, 18 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 2 step 4 (Tier 2); peers angle has no verified sector fit, so mail 5's timing angle; Pooja's fee question of 19 Nov was answered the same day and Akshay's 20 Nov note's pause ended 26 Nov; nothing from their side since",
+  "evidence_ref": "notion:engagement:40d19a301a7f81e3870ee6bdbeb01854"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40d19a301a7f8105ab9ddda4e9df7128",
+  "people:40d19a301a7f8155952fc111f43fafde",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Pooja,</p><p>if now isn't a good time for Vineet to do the prelim call, just tell us when suits better and we'll check back then. or you can book a 30-minute planning call with Akshay now: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 26 Nov 2026 at 03:02 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Pooja,<br><br>in case it helps Vineet decide, here's more on who watches Founder Thesis: podm.in/note. we'd love to set up the prelim call, and you can book a 30-minute planning call with Akshay here: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
+  "subject": "Re: Vineet Sharma (fleetx) for Founder Thesis",
+  "text": "hey Pooja,\n\nif now isn't a good time for Vineet to do the prelim call, just tell us when suits better and we'll check back then. or you can book a 30-minute planning call with Akshay now: podm.in/30min\n\nbest,\nZoya \u2728\n\nOn Thu, 26 Nov 2026 at 03:02 UTC, Zoya wrote:\n> hey Pooja,\n>\n> in case it helps Vineet decide, here's more on who watches Founder Thesis: podm.in/note. we'd love to set up the prelim call, and you can book a 30-minute planning call with Akshay here: podm.in/30min\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "40d19a301a7f81e3870ee6bdbeb01854",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "40d19a301a7f81e3870ee6bdbeb01854",
+   "property": "Status"
+  },
+  {
+   "equals": 3,
+   "page": "40d19a301a7f81e3870ee6bdbeb01854",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T09:04:47+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "vineet-precall-step4-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T09:06:46+00:00",
+ "recipient_note": "Reply on Zoya's 26 Nov step 3 (latest on the thread): To Pooja, Cc Honeydeep, Deepika (Pando) and Akshay, as on the latest message.",
+ "rule_version": "zoya-slow composer 3 Dec 17:54 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1757",
+ "to_refs": [
+  "people:40d19a301a7f81dca5adc4f734314b92"
+ ],
+ "voice": "zoya"
+}
