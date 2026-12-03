@@ -1,7 +1,9 @@
 {
  "action_key": "group:zoya-team:gaurav-release-date+shailesh-mail3:2026-12-03",
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81c6-9929-fcb85a45b408",
+  "at": "2026-12-03T12:03:40+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 1 (decision 698): Sarika told of the release date Zoya set; one reply per team ask (Zoya <> Team rule, routines/zoya-day.md)",
@@ -56,6 +58,11 @@
    "part": 1,
    "provider_id": "3EB0B445E725E9DBE8355C",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81c6-9929-fcb85a45b408",
+   "at": "2026-12-03T12:03:40+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-gaurav-date-shailesh-20261203",
