@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Deepa welcomed Zoya after the loop-in (2 Dec); holding reply sent; Akshay's call stands'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81e39e28fb0f1c04ab70",
+  "at": "2026-12-03T04:44:47+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "No emoji after a loop-in (decision 437): pitch has no verdict yet, holding reply (decision 571 wording); row already on Akshay's list (decision 707)",
@@ -50,6 +52,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-555a2844-78eb-4c8a-bef4-0ef267e6cc58",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81e39e28fb0f1c04ab70",
+   "at": "2026-12-03T04:44:47+00:00",
+   "event": "applied"
   }
  ],
  "id": "smartworks-holding-20261203",
