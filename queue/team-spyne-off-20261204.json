@@ -1,0 +1,49 @@
+{
+ "action_key": "3ed19a301a7f81b68d05c102ba22adda:team:spyne-release-off-sarika:2026-12-04",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: Spyne 7 Dec release off, note to Sarika' linked to the row"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's instruction in Zoya <> Video Team, 3 Dec 15:57Z ('Kill the episode') and 16:03Z; release dates are Sarika's (decision 514), so she is told in Zoya <> Team",
+  "evidence_ref": "wa:AC6288FB2BE1910CA5218406210C695C"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Sarika: Sanjay Varnwal @ Spyne is off for Mon 7 Dec. Akshay says the recording can't be published and will be re-recorded, so the Episode is set to Not releasing and the 7 Dec slot is open. Spyne has been told by mail."
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f81b68d05c102ba22adda",
+ "expect": [
+  {
+   "equals": "Not releasing",
+   "page": "3ed19a301a7f811ab9b1d2826f6408d8",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-04T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T22:53:04+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-spyne-off-20261204",
+ "mode": "live",
+ "not_before": "2026-12-03T23:00:00+00:00",
+ "rule_version": "rules-gate wake 4 Dec 07:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
