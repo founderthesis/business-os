@@ -1,0 +1,44 @@
+{
+ "action_key": "3f019a301a7f81d79709e4b14ae5cd22:reply:uid-zoya-INBOX-1662",
+ "after_send": [
+  "Activity Email out 'Zoya sent: Akshay's WhatsApp to Palak for Gurmeet Kaur (Ubalance)' linked to the row",
+  "Next action: replace the first segment's wait with 'Waiting on Palak (Confiance): WhatsApp Akshay for a quick call on Gurmeet (3 Dec)'; keep the 8 Dec decision 664 step",
+  "Claude note: '2026-12-03: Palak asked for a quick call and a number (2 Dec); Zoya shared Akshay's WhatsApp'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Fixed answer 'Someone needs a call or a number' (Rules for Zoya section 4; Akshay 27 Oct, 28 Oct, 28 Nov; decision 613: share with PR contacts)",
+  "evidence_ref": "zoya-inbox:INBOX:1662"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Palak,</p><p>Akshay is outside India, so it&#x27;s whatsapp only: {akshay_whatsapp}. could you also share your whatsapp number?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 11:38 UTC, Palak Chopra wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Request you to please let us know if we can connect on quick call. Can you pls share your contact number</blockquote></div>",
+  "subject": "Re: The Making of Ubalance Naturals: A Brand Born From the Need for Smarter, Holistic Wellness Solutions",
+  "text": "hi Palak,\n\nAkshay is outside India, so it's whatsapp only: {akshay_whatsapp}. could you also share your whatsapp number?\n\nbest,\nZoya \u2728\n\nOn Wed, 2 Dec 2026 at 11:38 UTC, Palak Chopra wrote:\n> Request you to please let us know if we can connect on quick call. Can you pls share your contact number"
+ },
+ "engagement_ref": "3f019a301a7f81d79709e4b14ae5cd22",
+ "expires": "2026-12-03T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:18:05+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ubalance-number-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:25:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1662",
+ "to_refs": [
+  "people:3f019a301a7f815ea147d4d17398d30e"
+ ],
+ "voice": "zoya"
+}
