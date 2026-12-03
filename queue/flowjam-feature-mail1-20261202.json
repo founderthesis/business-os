@@ -7,7 +7,9 @@
   "Status: Feature interest if that option exists, else leave; Waiting on Guest or PR"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-815f-8d99-cbddcdbeb051",
+  "at": "2026-12-03T03:26:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 1 (decision 706); Rishav accepted the free feature offer and is booking the call",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "ffe74ba7-a6bf-4f88-afee-26d38cda07c6",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-815f-8d99-cbddcdbeb051",
+   "at": "2026-12-03T03:26:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "flowjam-feature-mail1-20261202",
