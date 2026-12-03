@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent form chaser 2 (team version)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f814ea747e9c5f497bb06",
+  "at": "2026-12-03T04:46:54+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 mail 2, team version (decision 523; Cadences day 14); no form and no reply since the 25 Nov chaser 1",
@@ -64,6 +66,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-1082cb63-1de6-4d2b-9b3e-8ed4b91d2805",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f814ea747e9c5f497bb06",
+   "at": "2026-12-03T04:46:54+00:00",
+   "event": "applied"
   }
  ],
  "id": "sameet-form-chaser2-20261203",
