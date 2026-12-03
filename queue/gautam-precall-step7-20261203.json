@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 7 (who's-been-on angle)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8182aa39ec0e5cda10dd",
+  "at": "2026-12-03T04:46:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 step 7 (Tier 1; milestone angle needs a sales-page milestone, so mail 8's who's-been-on angle with names from the approved show credentials list); Debanjali confirmed 18 Nov PR Pundit still represents Gautam; nothing since our 25 Nov step 6",
@@ -63,6 +65,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-5797af72-59d8-492c-bd12-6b0127fa6a31",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8182aa39ec0e5cda10dd",
+   "at": "2026-12-03T04:46:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "gautam-precall-step7-20261203",
