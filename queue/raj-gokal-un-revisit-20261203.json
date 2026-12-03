@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent nurture 1 to Hugh (client angle, after Breakpoint, topics list in place of a precall; next 1 Feb 2027 on the nurture schedule)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8155-af8e-f2d08e95cca3",
+  "at": "2026-12-03T12:03:36+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 7, client-show long-term check-in (decision 678) on the row's dated revisit 'revisit Raj via Hugh on 3 Dec, after Breakpoint, with the topics list in place of a precall' (decision 381); un# facts from the un# pitch sheet only (show check, decision 306); no link and no time (client shows)",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "19ec26f2-49a8-4040-ab21-2d4de222f163",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8155-af8e-f2d08e95cca3",
+   "at": "2026-12-03T12:03:36+00:00",
+   "event": "applied"
   }
  ],
  "id": "raj-gokal-un-revisit-20261203",
