@@ -7,8 +7,20 @@
   "authority": "Release v3 step 4 and FT Release v2 Mail 3 (decisions 601, 638, 719): ask Ranjita in Zoya <> Team for the host's post link; Release step 2 (decision 628): Sarika confirms the date, team asks chased every 2 working days (Rules for Zoya, Asks of the team)",
   "evidence_ref": "routines/zoya-day.md Release steps 2 and 5; Chaandini in Zoya <> Team 2 Dec 06:02Z"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T04:01:46+00:00",
+   "attempt": "att-xxmvtrbkag",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-03T04:01:46+00:00",
+  "attempt": "att-xxmvtrbkag",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "parts": [
    {
@@ -30,6 +42,12 @@
   {
    "at": "2026-12-03T03:14:43+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T04:01:46+00:00",
+   "attempt": "att-xxmvtrbkag",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "team-release-links-20261203-r2",
@@ -37,7 +55,7 @@
  "not_before": "2026-12-03T03:20:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
