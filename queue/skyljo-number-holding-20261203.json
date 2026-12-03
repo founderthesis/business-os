@@ -11,11 +11,23 @@
   "authority": "Fixed answer: someone needs a number (Rules for Zoya section 4, Akshay 28 Nov; decision 613 for PR contacts) plus the holding line for the Skyljo re-pitch, which is on Akshay's list (decisions 571, 621, 707)",
   "evidence_ref": "zoya-inbox:INBOX:1689"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T12:54:31+00:00",
+   "attempt": "att-anpkmqfhvy",
+   "owner": "cse_019pwcV3XWBNfJpF1JaajeXy",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T12:54:31+00:00",
+  "attempt": "att-anpkmqfhvy",
+  "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
+ },
  "content": {
   "html": "<p>hi Palak,</p><p>I don't have a number to share, but you can WhatsApp Akshay directly on {akshay_whatsapp}. he's outside India, so it's whatsapp only. could you also share your whatsapp number?</p><p>on Skyljo, will get back to you on this.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 10:27 UTC, Palak Gupta wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Can I please get you contact number.<br><br>Also can you take up Skyljo in your podcast please.<br>https://skyljo.in/</blockquote></div>",
   "subject": "Re: Decimal Point Episode releasing Thursday, 3 Dec | Founder Thesis pod",
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-03T10:48:17+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T12:54:31+00:00",
+   "attempt": "att-anpkmqfhvy",
+   "event": "claimed",
+   "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
   }
  ],
  "id": "skyljo-number-holding-20261203",
@@ -41,7 +59,7 @@
  "not_before": "2026-12-03T11:00:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1689",
  "to_refs": [
   "people:3ed19a301a7f818da691f5edfb9ef2c1"
