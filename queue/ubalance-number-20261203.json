@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Palak asked for a quick call and a number (2 Dec); Zoya shared Akshay's WhatsApp'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81d58a64f2f38d9d3b43",
+  "at": "2026-12-03T04:44:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer 'Someone needs a call or a number' (Rules for Zoya section 4; Akshay 27 Oct, 28 Oct, 28 Nov; decision 613: share with PR contacts)",
@@ -51,6 +53,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-3887e037-5cb1-4497-8e3e-828c55907547",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81d58a64f2f38d9d3b43",
+   "at": "2026-12-03T04:44:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "ubalance-number-20261203",
