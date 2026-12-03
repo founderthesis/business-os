@@ -449,9 +449,12 @@ def main(argv=None):
     for name in ("create", "validate"):
         s = sub.add_parser(name); s.add_argument("file")
     s = sub.add_parser("due"); s.add_argument("--now")
-    s = sub.add_parser("claim"); s.add_argument("id"); s.add_argument("--owner", required=True)
-    s = sub.add_parser("check"); s.add_argument("id"); s.add_argument("--owner", required=True); s.add_argument("--attempt", required=True)
-    s = sub.add_parser("outcome"); s.add_argument("id"); s.add_argument("--owner", required=True)
+    # --owner defaults to this chat's own session id, so a sender never invents one
+    # (3 Dec 20:50 JST: an invented owner tripped the phone scan, the next was refused).
+    own = os.environ.get("CLAUDE_CODE_REMOTE_SESSION_ID") or None
+    s = sub.add_parser("claim"); s.add_argument("id"); s.add_argument("--owner", default=own, required=own is None)
+    s = sub.add_parser("check"); s.add_argument("id"); s.add_argument("--owner", default=own, required=own is None); s.add_argument("--attempt", required=True)
+    s = sub.add_parser("outcome"); s.add_argument("id"); s.add_argument("--owner", default=own, required=own is None)
     s.add_argument("--attempt", required=True); s.add_argument("--result", required=True)
     s.add_argument("--part", type=int); s.add_argument("--provider-id"); s.add_argument("--evidence")
     s = sub.add_parser("withdraw"); s.add_argument("id"); s.add_argument("--by", required=True); s.add_argument("--reason", required=True)
