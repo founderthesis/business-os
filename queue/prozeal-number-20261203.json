@@ -7,7 +7,9 @@
   "Claude note: '2026-12-03: Vaibhav couldn't find Saturday slots on podm.in/30min and asked for a call; Zoya shared Akshay's WhatsApp and asked for windows'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81a1ab89ee20d0f3ee34",
+  "at": "2026-12-03T04:44:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer 'Someone needs a call or a number' (Rules for Zoya section 4, Akshay 27 Oct and 28 Nov: share Akshay's WhatsApp, WhatsApp only); slot asks self-service, no time on the link fits: ask 3 or 4 windows (decision 425)",
@@ -52,6 +54,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-5a40690f-aaae-4c02-91fa-7ec86b5bf656",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81a1ab89ee20d0f3ee34",
+   "at": "2026-12-03T04:44:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "prozeal-number-20261203",
