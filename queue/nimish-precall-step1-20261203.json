@@ -16,11 +16,23 @@
   "authority": "Zoya SLOW routine 2 chain 2 step 1 (Tier 2, day 3 after the 26 Nov JST invite); no reply since",
   "evidence_ref": "notion:engagement:41d19a301a7f81b4b6bfe223693cb2af"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T04:03:27+00:00",
+   "attempt": "att-xagaaaesev",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T04:03:27+00:00",
+  "attempt": "att-xagaaaesev",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "html": "<p>hi Sourav,</p><p>any update on a prelim call with Nimish? it's 30 minutes with Akshay, and you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 22:45 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Sourav!<br><br>thanks for sending Nimish&#x27;s profile our way.<br><br>We&#x27;d love to kick this off with an informal 30 min call with Nimish. It&#x27;s how we start with every guest: it helps us understand Nimish&#x27;s journey and venture and find the angle our audience will enjoy most.<br><br>Could you grab a slot here? podm.in/30min<br><br>just add Nimish&#x27;s email when you book, and everyone gets a calendar invite with a Meet link.<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Nimish Goel of TrueFan AI for Founder Thesis",
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-03T03:38:13+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T04:03:27+00:00",
+   "attempt": "att-xagaaaesev",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "nimish-precall-step1-20261203",
@@ -47,7 +65,7 @@
  "recipient_note": "Reply on Zoya's 25 Nov invite (latest): To Sourav (People row 41d19a301a7f81378f4fe6e088bd3229, Email filled 3 Dec from the thread), Cc Akshay.",
  "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1723",
  "to_refs": [
   "people:41d19a301a7f81378f4fe6e088bd3229"
