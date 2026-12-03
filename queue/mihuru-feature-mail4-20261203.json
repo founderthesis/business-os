@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Zoya sent feature Mail 4 to Maurya, Ranjita in Cc; LinkedIn check 6 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81c5-beda-cc5697a03b23",
+  "at": "2026-12-03T13:01:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 4 (decision 706); Published feature set from the founderthesis.com feed (routines/zoya-day.md duties 4/); Ranjita in Cc (Akshay, 26 Nov item 5)",
@@ -59,6 +61,11 @@
    "evidence": "draft send accepted 12:57Z",
    "provider_id": "sent:2062",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81c5-beda-cc5697a03b23",
+   "at": "2026-12-03T13:01:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "mihuru-feature-mail4-20261203",
