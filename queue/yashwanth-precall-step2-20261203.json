@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 2 (chain 2 mail 2)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f816cad1edcd439ecb87b",
+  "at": "2026-12-03T04:47:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 2 (Tier 1.5); nothing from Sanah since the 18 Nov invite",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-b7ade70f-c777-420d-8723-fc1c025a224b",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f816cad1edcd439ecb87b",
+   "at": "2026-12-03T04:47:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "yashwanth-precall-step2-20261203",
