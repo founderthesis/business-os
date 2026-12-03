@@ -11,7 +11,9 @@
   "Stakeholders: add the new People row SK Minerals IT inbox (42b19a301a7f81898fa6cb5749bf530e), created 3 Dec from the thread's Cc"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8115a6bdd5f88aef5906",
+  "at": "2026-12-03T04:46:33+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1 sponsored follow-up 1 (Rules for Zoya: follow-ups 5c, decision 664: interest shown 25 Nov, 7 days after our last answer, both options named); no reply since 25 Nov",
@@ -64,6 +66,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-6c637a5b-c6f5-42d9-b943-0acf8a807077",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8115a6bdd5f88aef5906",
+   "at": "2026-12-03T04:46:33+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohit-sponsored-fu1-20261203",
