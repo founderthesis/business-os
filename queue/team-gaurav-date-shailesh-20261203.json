@@ -1,0 +1,45 @@
+{
+ "action_key": "group:zoya-team:gaurav-release-date+shailesh-mail3:2026-12-03",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release step 1 (decision 698): Sarika told of the release date Zoya set; one reply per team ask (Zoya <> Team rule, routines/zoya-day.md)",
+  "evidence_ref": "routines/zoya-day.md Release step 1; Ranjita in Zoya <> Team 3 Dec 08:38Z"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 thanks Ranjita, Shailesh's Mail 3 to the Decimal Point team is on its way with podm.in/decimalpt and Akshay's post\nSarika: new episode Gaurav Seth @ PierSight (recorded 2 Dec), given release date Thu 22 Apr. Change it on the Episode if needed"
+   }
+  ]
+ },
+ "engagement_ref": "41b19a301a7f81019d86d67675ca59af",
+ "expect": [
+  {
+   "equals": "2027-04-22",
+   "page": "42b19a301a7f816498afebb94d11dec4",
+   "property": "Planned release"
+  }
+ ],
+ "expires": "2026-12-03T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T08:53:40+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-gaurav-date-shailesh-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T08:58:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 17:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
