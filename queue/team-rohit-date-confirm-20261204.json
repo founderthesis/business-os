@@ -11,9 +11,21 @@
   "authority": "Release step 2 (decisions 628, 638): 10 days before Planned release, Zoya asks Sarika in Zoya <> Team to confirm that exact date",
   "evidence_ref": "episode:3ed19a301a7f81c09fcbeb5d8be8e6a0"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T23:53:24+00:00",
+   "attempt": "att-swzrzvuagx",
+   "owner": "cse_019pwcV4pSBpvcSktVubBfMx",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-03T23:53:24+00:00",
+  "attempt": "att-swzrzvuagx",
+  "owner": "cse_019pwcV4pSBpvcSktVubBfMx"
+ },
  "content": {
   "parts": [
    {
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-03T22:54:36+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T23:53:24+00:00",
+   "attempt": "att-swzrzvuagx",
+   "event": "claimed",
+   "owner": "cse_019pwcV4pSBpvcSktVubBfMx"
   }
  ],
  "id": "team-rohit-date-confirm-20261204",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-03T23:00:00+00:00",
  "rule_version": "rules-gate wake 4 Dec 07:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
