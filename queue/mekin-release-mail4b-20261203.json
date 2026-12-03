@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Release check +24h: Mekin posted 2 Dec 15:18Z (own post) and reposted Satish; Guest shared Posted; Mail 4b sent'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-817f-8ae5-e87ffd982612",
+  "at": "2026-12-03T08:55:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release v3 Mail 4b (decisions 601, 638, 719: Built to Share Mails 2 to 5 from 1 Dec); +24h check found Mekin's own post of 2 Dec 15:18Z (Reach list_user_posts, read only)",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "mcpemails:a8039a3b-af34-4be8-aaf8-97452a962da9",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-817f-8ae5-e87ffd982612",
+   "at": "2026-12-03T08:55:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "mekin-release-mail4b-20261203",
