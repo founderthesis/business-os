@@ -4,7 +4,9 @@
   "Activity Email out 'Zoya sent: holding reply to Nirdosh' linked to the row"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8157-9929-d8555b01345d",
+  "at": "2026-12-03T14:48:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): a question with no standard answer goes on Akshay's list",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "mcpemails:ef9b6d0b-ffba-4339-86cd-5ad6450448e1",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8157-9929-d8555b01345d",
+   "at": "2026-12-03T14:48:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "nirdosh-sponsored-tag-holding-20261203",
