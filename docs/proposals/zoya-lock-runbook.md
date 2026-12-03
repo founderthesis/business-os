@@ -30,7 +30,8 @@ Work in this order, and stop wherever a step can't be completed.
 
 2. **Get positive evidence that the holder has terminated and can't resume.**
    - Read the holder session's events with `list_events` (Claude Code Remote MCP). You need its run result event with a `terminal_reason`.
-   - Only that counts. None of these is evidence: silence, the time elapsed, an idle status, a failed or empty lookup, or a missing session.
+   - Or: the CTO archived the holder under decision 724 (a chat stuck on a tool approval after a permissions reset). An archived session's container is released and it can't resume unless someone unarchives it, so the archive result (SESSION_STATUS_ARCHIVED) counts as the evidence.
+   - Only those count. None of these is evidence: silence, the time elapsed, an idle status, a failed or empty lookup, or a missing session.
    - If the holder's id is synthetic ("syn-..."), find its session through the trigger's runs (`get_trigger` last_run, `list_sessions`), and match it by start time and the run record. Then read its events the same way.
    - **Termination uncertain: stop here. The lock stays held.** Tell Akshay that Zoya is paused, and why.
 
