@@ -5,7 +5,9 @@
   "Claude note on the Scalar row: '2026-12-03: Chirag chased again on the Findoc thread; holding reply sent; ask stays on Akshay's list'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8136-9312-dc8a4c8bf56d",
+  "at": "2026-12-03T13:01:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply when someone chases a row waiting on Akshay (decisions 390, 571); the Scalar ask is on Akshay's list (decision 707)",
@@ -57,6 +59,11 @@
    "evidence": "draft send accepted 12:54Z",
    "provider_id": "sent:2057",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8136-9312-dc8a4c8bf56d",
+   "at": "2026-12-03T13:01:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "scalar-holding-chirag-20261203",
