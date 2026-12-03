@@ -5,7 +5,7 @@
   "Claude note: '2026-12-03: Anavit asked if December dates are open; Zoya: not yet, will write when the calendar opens'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Routine reply on the thread (Rules for Zoya section 4): restates our 19 Nov answer, Akshay not recording now (row note, told 19 Nov); no date promised (decision 418)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-03T12:55:03+00:00",
    "attempt": "att-teyhmjvpqx",
+   "evidence": "draft send accepted 12:55Z",
    "owner": "cse_019pwcV3XWBNfJpF1JaajeXy",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2059",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T12:55:03+00:00",
-  "attempt": "att-teyhmjvpqx",
-  "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
- },
  "content": {
   "html": "<p>hi Anavit,</p><p>not yet, the recording calendar isn't open. we'll write to you as soon as it opens, and you can pick a slot with Vishal then.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 09:29 UTC, Anavit Naik wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Are the December dates open for us to pick a slot for Vishal?</blockquote></div>",
   "subject": "Re: Vishal Nigam, Co-Founder & CEO, Witness-The-Fitness (WTF) - Podcast guest recommendation",
@@ -55,6 +53,13 @@
    "attempt": "att-teyhmjvpqx",
    "event": "claimed",
    "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
+  },
+  {
+   "at": "2026-12-03T12:55:26+00:00",
+   "event": "outcome",
+   "evidence": "draft send accepted 12:55Z",
+   "provider_id": "sent:2059",
+   "result": "accepted"
   }
  ],
  "id": "wtf-dec-dates-20261203",
@@ -62,7 +67,7 @@
  "not_before": "2026-12-03T11:00:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1686",
  "to_refs": [
   "people:3ed19a301a7f81f0aca9fbd2dc8bd98c"
