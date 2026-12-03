@@ -13,12 +13,24 @@
   "authority": "Acknowledgement (decision 200); post agreed unlocks the publish step (decision 706)",
   "evidence_ref": "zoya-inbox:INBOX:1658"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T03:56:46+00:00",
+   "attempt": "att-jbvamcbubb",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42919a301a7f8137a371fd9dfbefe63f",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T03:56:46+00:00",
+  "attempt": "att-jbvamcbubb",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "html": "<p>hi Chandrayee,</p><p>thanks for confirming! we&#x27;ll share the link as soon as Manoj&#x27;s feature is live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 09:35 UTC, Chandrayee Mukherjee wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">The TatvaCare team has agreed to do the LinkedIn post. Request you to please go ahead with the story.</blockquote></div>",
   "subject": "Re: Request for podcast feature_Manoj Balaji, CEO, TatvaCare",
@@ -30,6 +42,12 @@
   {
    "at": "2026-12-03T03:18:01+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T03:56:46+00:00",
+   "attempt": "att-jbvamcbubb",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "tatvacare-post-agreed-ack-20261203",
@@ -37,7 +55,7 @@
  "not_before": "2026-12-03T03:25:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1658",
  "to_refs": [
   "people:3ee19a301a7f8101aa56f7ae076ed3e6"
