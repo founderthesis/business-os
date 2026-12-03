@@ -5,7 +5,7 @@
   "Claude note: '2026-12-03: recording booked via zcal for Tue 8 Dec 15:00 IST (18:30 JST); Zoya sent podm.in/studio to Shub and Dhriti'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Recording link (wording page; STEP 0r, decision 445; podm.in/studio from 3 Dec, decision 727): a booked FT recording; guest has no address, so To the company-side invite attendee",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-03T13:52:23+00:00",
    "attempt": "att-tregkbfgew",
+   "evidence": null,
    "owner": "cse_019pwcUztnGPrk6yCygffHao",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:7c8b97ae-89c4-486f-84b3-f04d9464e05f",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T13:52:23+00:00",
-  "attempt": "att-tregkbfgew",
-  "owner": "cse_019pwcUztnGPrk6yCygffHao"
- },
  "content": {
   "html": "<p>hi Dhriti and Shub,</p><p>thanks, the booking came through. here's the recording link for Krsnaa's conversation with Akshay on Tue 8 Dec at 3:00 pm IST: podm.in/studio</p><p>1/ open it in chrome on a laptop</p><p>2/ headphones on, in a quiet room</p><p>3/ use a background that isn't a plain white wall</p><p>4/ raise the laptop so the webcam is level with your forehead</p><p>see you then</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 11:35 UTC, Dhriti Gulati wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Hope you are doing well.<br><br>We have blocked 8th December from 3PM \u2013 5PM for the podcast shoot. Please do let me know on the next steps.<br><br>Thank you</blockquote></div>",
   "subject": "RE: Exploring Podcast Opportunity with Krsnaa Mehta, Senior Vice President \u2013 Executive Director, India Circus (A Godrej Enterprises Group brand) | Founder Thesis",
@@ -53,6 +51,13 @@
    "attempt": "att-tregkbfgew",
    "event": "claimed",
    "owner": "cse_019pwcUztnGPrk6yCygffHao"
+  },
+  {
+   "at": "2026-12-03T13:53:17+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:7c8b97ae-89c4-486f-84b3-f04d9464e05f",
+   "result": "accepted"
   }
  ],
  "id": "krsnaa-recording-link-20261203",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-03T13:20:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 21:38 JST (session_019pwcV4juaDMGJfvmYQJk8K), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1697",
  "to_refs": [
   "people:42b19a301a7f8158b512e1153004cb90"
