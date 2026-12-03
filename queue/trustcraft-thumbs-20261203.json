@@ -1,0 +1,43 @@
+{
+ "action_key": "40e19a301a7f81569371de5bab128c6e:reply:uid-zoya-INBOX-1653",
+ "after_send": [
+  "Activity Email out 'Zoya sent: thumbs-up to Dhanesh for Rohit Jagasia' linked to the row",
+  "Claude note: '2026-12-03: Dhanesh will reconnect after 15 Dec (Rohit on Bigg Boss 20 family week, 2 Dec); acknowledged'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
+  "evidence_ref": "zoya-inbox:INBOX:1653"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 05:26 UTC, Dhanesh Kandhari wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Good morning. I will reconnect with you after 15 December to coordinate a suitable slot for the podcast recording.</blockquote></div>",
+  "subject": "Re: Podcast Guest Suggestion | Rohit Jagasia \u2013 Building a Business in India's Esports Industry",
+  "text": "\ud83d\udc4d\n\nOn Wed, 2 Dec 2026 at 05:26 UTC, Dhanesh Kandhari wrote:\n> Good morning. I will reconnect with you after 15 December to coordinate a suitable slot for the podcast recording."
+ },
+ "engagement_ref": "40e19a301a7f81569371de5bab128c6e",
+ "expires": "2026-12-03T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:18:03+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "trustcraft-thumbs-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:25:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1653",
+ "to_refs": [
+  "people:40e19a301a7f81688d34e19b8d42b294"
+ ],
+ "voice": "zoya"
+}
