@@ -1,0 +1,57 @@
+{
+ "action_key": "3f019a301a7f816bbadbe521996cf527:followup:seq-2-3:2026-12-03T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 3 to Jaspreet (Dr. Renita Rajan)' (Kind Email out, Source Gmail, Engagement linked)",
+  "Next action: replace segment 'Zoya [followup seq-2-3 2026-12-03T00:00:00+09:00]: precall step 3 on 3 Dec' with 'Zoya [followup seq-2-4 2026-12-10T00:00:00+09:00]: precall step 4 on 10 Dec' (other segments stay)",
+  "Zoya date = 2026-12-10",
+  "Chase step = 3",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '3 Dec, Zoya to Jaspreet (Dr. Renita Rajan): precall step 3'",
+  "Claude note line '2026-12-03: Zoya sent precall step 3 (PR coordination check-in)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 2 step 3 under PR coordination (Jaspreet wrote 26 Nov: back with dates after a few days' travel; 5 working days on, no dates or booking)",
+  "evidence_ref": "notion:engagement:3f019a301a7f816bbadbe521996cf527"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f019a301a7f81d5aac6e0b17283d49f",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Jaspreet,</p><p>hope Dr. Renita's travel went well. checking in on her prelim call: whenever she has 30 minutes, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 26 Nov 2026 at 04:46 UTC, Jaspreet Kaur wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hey Zoya<br>Hope you&#x27;re well<br><br>So sorry I missed your email. Dr. Renita is travelling for a few days.<br>Please allow me to get back with her available dates and I&#x27;ll block the<br>slot on the portal.<br><br>Thanks for understanding</blockquote></div>",
+  "subject": "Re: Guest suggestion: Dr. Renita Rajan, Founder, CHOSEN",
+  "text": "hi Jaspreet,\n\nhope Dr. Renita's travel went well. checking in on her prelim call: whenever she has 30 minutes, you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728\n\nOn Thu, 26 Nov 2026 at 04:46 UTC, Jaspreet Kaur wrote:\n> Hey Zoya\n> Hope you're well\n>\n> So sorry I missed your email. Dr. Renita is travelling for a few days.\n> Please allow me to get back with her available dates and I'll block the\n> slot on the portal.\n>\n> Thanks for understanding"
+ },
+ "engagement_ref": "3f019a301a7f816bbadbe521996cf527",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f816bbadbe521996cf527",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:38:38+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "renita-precall-step3-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:50:00+00:00",
+ "recipient_note": "Reply on the thread's latest (Zoya's 26 Nov thanks); quote is Jaspreet's 26 Nov mail (signature and number left out, privacy scan). To Jaspreet, Cc Kanika (Jajabor) and Akshay.",
+ "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1767",
+ "to_refs": [
+  "people:42919a301a7f810fa2cccd7d37f6b21b"
+ ],
+ "voice": "zoya"
+}
