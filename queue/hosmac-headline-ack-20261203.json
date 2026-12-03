@@ -5,7 +5,7 @@
   "Claude note: '2026-12-03: Hasti confirmed the rest, asks only that the revenue figure leave the headline (13:56Z); Zoya confirmed; already in Ranjita's correction step'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature (decisions 636, 667): post-publish correction already on Ranjita's step (headline too); Zoya confirms on the thread",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-03T14:51:50+00:00",
    "attempt": "att-erhvegubev",
+   "evidence": null,
    "owner": "cse_019pwcV349t4J28SKbF4JsFE",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:60f8e0ef-858d-4941-8eab-6eb0d7356c59",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T14:51:50+00:00",
-  "attempt": "att-erhvegubev",
-  "owner": "cse_019pwcV349t4J28SKbF4JsFE"
- },
  "content": {
   "html": "<p>hi Hasti,</p><p>noted, the revenue figure will come out of the headline too. we&#x27;ll let you know once the changes are live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 13:56 UTC, Hasti Bhanushali wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thanks, can you pls remove the revenue bit from the headline atleast?<br><br>rest all works.<br><br>Regards,<br>Hasti</blockquote></div>",
   "subject": "Re: Re: Podcast Guest Opportunity | Dr. Vivek Desai, Founder & Managing Director, HOSMAC",
@@ -53,6 +51,13 @@
    "attempt": "att-erhvegubev",
    "event": "claimed",
    "owner": "cse_019pwcV349t4J28SKbF4JsFE"
+  },
+  {
+   "at": "2026-12-03T14:52:36+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:60f8e0ef-858d-4941-8eab-6eb0d7356c59",
+   "result": "accepted"
   }
  ],
  "id": "hosmac-headline-ack-20261203",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-03T14:45:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 23:38 JST (session_019pwcV2W1c2ejrm6RRcnC3g), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1701",
  "to_refs": [
   "people:3f219a301a7f81b98b60ff67e6805566"
