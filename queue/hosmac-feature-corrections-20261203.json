@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Hasti flagged two facts in the live feature; Zoya confirmed both will be corrected; Ranjita's correction step added'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-816b-a933-ee01c5571af7",
+  "at": "2026-12-03T14:47:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature (decisions 636, 667): a factual error flagged after publishing is corrected by Ranjita; Zoya confirms on the thread",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "mcpemails:6bd3f333-88f3-46e9-878f-c61e82a6ff59",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-816b-a933-ee01c5571af7",
+   "at": "2026-12-03T14:47:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "hosmac-feature-corrections-20261203",
