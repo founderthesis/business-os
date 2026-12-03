@@ -13,11 +13,23 @@
   "authority": "Free feature trade Mail 8a (decision 706): their yes came on the pre-29 Nov offer (Mail 7 old version, 20 Nov), call done (23 Oct precall); post consent before publish",
   "evidence_ref": "zoya-inbox:INBOX:1656"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T03:56:37+00:00",
+   "attempt": "att-qtpajpewem",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T03:56:37+00:00",
+  "attempt": "att-qtpajpewem",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "html": "<p>hi Simran,</p><p>thanks! we&#x27;ll write Ankush&#x27;s feature on founderthesis.com from his October call with Akshay. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building pi-labs. check it out here: &lt;link&gt;&quot;</p><p>could you confirm Ankush is ready to do that? we&#x27;ll publish as soon as we hear back.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 06:52 UTC, Simran singh vats wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Yes, go ahead.</blockquote></div>",
   "subject": "Re: Exploring Podcast | Deepfakes, Synthetic Identities & the New Age of Cyber Threats| pi-labs",
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-03T03:18:13+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T03:56:37+00:00",
+   "attempt": "att-qtpajpewem",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "pilabs-feature-mail8a-20261203",
@@ -36,7 +54,7 @@
  "not_before": "2026-12-03T03:25:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1656",
  "to_refs": [
   "people:3ee19a301a7f8100875ddec26dcd481c"
