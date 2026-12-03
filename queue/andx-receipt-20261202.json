@@ -5,7 +5,9 @@
   "Claude note: '2026-12-02: receipt sent to Roxanne; Akshay's ask stands (eval running)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-810e-b4e9-c1ef32ec83d5",
+  "at": "2026-12-03T03:26:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "New pitch receipt (decisions 584, 632): ad@ not on the inbound's From, To or Cc; row on Akshay's list (decision 707)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "38fe550a-71d8-4685-a006-ab20d09f4220",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-810e-b4e9-c1ef32ec83d5",
+   "at": "2026-12-03T03:26:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "andx-receipt-20261202",
