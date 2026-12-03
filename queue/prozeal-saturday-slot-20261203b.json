@@ -6,7 +6,9 @@
   "Claude note line '2026-12-03: Vaibhav proposed Sat 12 Dec 11:00 to 13:00 IST; Akshay free 14:30 to 15:30 JST; Zoya confirmed 11:00 to 11:30 IST and asked for emails (decisions 406, 407)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81658f7ed6c50f3b4d67",
+  "at": "2026-12-03T06:58:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya: proposed slots checked against Akshay's calendar, free means confirm (decisions 406, 407, 425); missing addresses asked once (decision 400)",
@@ -58,6 +60,11 @@
    "evidence": "MCP Emails draft send accepted; To and Cc set from resolved refs",
    "provider_id": "9026cf81-4190-4e41-9f53-64c9d763cdff",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81658f7ed6c50f3b4d67",
+   "at": "2026-12-03T06:58:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "prozeal-saturday-slot-20261203b",
