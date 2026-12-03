@@ -10,7 +10,7 @@
   "Claude note line '2026-12-03: Zoya sent form chaser 2 (team version)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 mail 2, team version (decision 523; Cadences day 14); no form and no reply since the 25 Nov chaser 1",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-03T04:03:38+00:00",
    "attempt": "att-xgqvfavxmh",
+   "evidence": "sent via draft send; To set explicitly and read back",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe-1082cb63-1de6-4d2b-9b3e-8ed4b91d2805",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T04:03:38+00:00",
-  "attempt": "att-xgqvfavxmh",
-  "owner": "sndr-run-a"
- },
  "content": {
   "html": "<p>hi Dhruv,</p><p>following up on the info and assets for Sameet's Founder Thesis episode: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>the episode gets added to the release pipeline once we have these.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 04:52 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Dhruv,<br><br>a quick nudge on the key info and assets for Sameet&#x27;s episode: podm.in/thank-you<br><br>it helps us ensure a smooth, glitch-free release.<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Next Steps | Sameet Gupte @ EvoluteIQ <> Founder Thesis",
@@ -59,6 +57,13 @@
    "attempt": "att-xgqvfavxmh",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:15:54+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send; To set explicitly and read back",
+   "provider_id": "mcpe-1082cb63-1de6-4d2b-9b3e-8ed4b91d2805",
+   "result": "accepted"
   }
  ],
  "id": "sameet-form-chaser2-20261203",
@@ -67,7 +72,7 @@
  "recipient_note": "Reply on Zoya's 25 Nov chaser 1 (latest): To Dhruv, Cc Himanshu, Sameet and Akshay (all on the latest message).",
  "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1688",
  "to_refs": [
   "people:3ee19a301a7f81c0849bc3273a69a251"
