@@ -15,13 +15,25 @@
   "authority": "Zoya SLOW STEP 1b payment reminder 1 (wording page 'Payment reminder', decision 227; Cadences working days 3, 7, 14 after invoice 21 Nov); no payment confirmed on the thread, no reminder sent since",
   "evidence_ref": "notion:engagement:40519a301a7f817c9709c431a8e46176"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T04:03:16+00:00",
+   "attempt": "att-xyesyhzttu",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51",
   "people:3f219a301a7f81e9b73bd96ddcc60514",
   "people:3ee19a301a7f818a989af9ecb090d680"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T04:03:16+00:00",
+  "attempt": "att-xyesyhzttu",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "html": "<p>hey Nikki!</p><p>hope Dr. Chithra is feeling better. just checking on invoice 1 for Dr. Chithra's Founder Thesis feature, sent 21 Nov. could you share when it's likely to be processed?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 21 Nov 2026 at 06:23 UTC, Jaya Lakshmi wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Nikki,<br><br>Please find attached the Invoice for Podcast Management Fees (70 percent advance) for your reference.<br><br>Should you require any further details or clarification regarding the attached invoice, feel free to reach out.</blockquote></div>",
   "subject": "Re: Dr. Chithra Kannan for Founder Thesis",
@@ -40,6 +52,12 @@
   {
    "at": "2026-12-03T03:32:40+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T04:03:16+00:00",
+   "attempt": "att-xyesyhzttu",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "chithra-payreminder1-20261203",
@@ -48,7 +66,7 @@
  "recipient_note": "Reply on Jaya's 21 Nov invoice mail (latest on the invoice thread): To Nikki, Cc Akshay, Jaya, Sarika (payment reminder wording Cc). Quote trimmed to Jaya's text above her signature (privacy scan). Reminder 1 is late (was due 26 Nov); reminders 2 and 3 follow on Cadences days.",
  "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1299",
  "to_refs": [
   "people:40519a301a7f81a784fcea014496377e"
