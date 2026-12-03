@@ -143,6 +143,7 @@ At the end of each wake, one Activity in collection://290f715d-fd45-4203-ade6-36
 - Fork or spawn subagents that write to Notion or send anything. One writer: you.
 - Touch the zoya-lock except as a prompt's own LOCK and RELEASE say.
 - Re-enable, edit or delete any scheduled task. That is the CTO's.
+- Call delete_event on any event with guests, even one their side cancelled in writing: it stops the wake on an approval nobody sees (decisions 488, 609; the 3 Dec 19:38 wake sat blocked an hour on Ruchit's precall). Do the row part, put the blocked-delete segment on the row and send_message the CTO session; the CTO round deletes it. Prep and cooling-off entries with no guests are yours to delete.
 - Set Waiting on Builder: engineering work goes to the CTO session by send_message and lives on the Build board (decision 655).
 - Use the MCP Emails draft tool on ad@thepodium.in, except for a loop-in whose thread ends in someone else's message (decision 675: draft reply, fix To and Cc, re-read, send). Use that exception only when the MCP Emails draft tool runs without a prompt (CTO confirms in the wake chat); until then those loop-ins wait. A prompt means the permissions were reset (decision 724).
 - Read or write the Credentials page, or anything on a team member's own computer (decision 566).
