@@ -1,0 +1,64 @@
+{
+ "action_key": "3f019a301a7f81aba7e9e79fd5b7dd8a:followup:seq-2-7:2026-12-03T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 7 to Tanvesha (Arun Poddar)' (Kind Email out, Source Gmail, Engagement 3f019a301a7f81aba7e9e79fd5b7dd8a linked)",
+  "Next action: replace segment 'Zoya [followup seq-2-7 2026-12-03T00:00:00+09:00]: precall step 7 on 3 Dec' with 'Zoya [followup seq-2-8 2026-12-10T00:00:00+09:00]: precall step 8 to Tanvesha on 10 Dec' (other segments stay)",
+  "Zoya date = 2026-12-10",
+  "Chase step = 7",
+  "Waiting on: Zoya stays (Guest or PR stays)",
+  "Last activity = '3 Dec, Zoya sent precall step 7 to Tanvesha'",
+  "Claude note line '2026-12-03: Zoya sent precall step 7 to Tanvesha (milestone angle, 1.25mn YouTube views; Tier 1 inbound weekly to month 3, next 10 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 1 step 7 (Tier 1, milestone angle with the approved 1.25mn YouTube views figure); Tier 1 inbound weekly cadence after month 1 (decision 375); Tanvesha's 19 Nov questions were answered on 19 Nov, nothing from their side since our 26 Nov step 6",
+  "evidence_ref": "notion:engagement:3f019a301a7f81aba7e9e79fd5b7dd8a"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f119a301a7f8184a160fbf748731a95",
+  "people:3f119a301a7f816dae25db51257ee9cb",
+  "people:3f119a301a7f81f38c8ceebbfa9acd18",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Tanvesha,</p><p>Founder Thesis has now crossed 1.25mn views on YouTube, and Akshay would still love to have Arun on. the 30-minute planning call is here whenever it suits: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 26 Nov 2026 at 03:02 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Tanvesha,<br><br>following up on Arun's planning call. if the next few months are packed for Arun, just tell us a month that suits and we'll come back then. or you can book a 30-minute planning call with Akshay here: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
+  "subject": "Re: Exploring Podcast Opportunity for Mr. Arun Poddar, CEO Choice International",
+  "text": "hi Tanvesha,\n\nFounder Thesis has now crossed 1.25mn views on YouTube, and Akshay would still love to have Arun on. the 30-minute planning call is here whenever it suits: podm.in/30min\n\nbest,\nZoya \u2728\n\nOn Thu, 26 Nov 2026 at 03:02 UTC, Zoya wrote:\n> hi Tanvesha,\n>\n> following up on Arun's planning call. if the next few months are packed for Arun, just tell us a month that suits and we'll come back then. or you can book a 30-minute planning call with Akshay here: podm.in/30min\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81aba7e9e79fd5b7dd8a",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81aba7e9e79fd5b7dd8a",
+   "property": "Status"
+  },
+  {
+   "equals": 6,
+   "page": "3f019a301a7f81aba7e9e79fd5b7dd8a",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T09:01:58+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "arun-precall-step7-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T09:03:58+00:00",
+ "recipient_note": "Reply on Zoya's 26 Nov step 6 (latest on the thread): To Tanvesha, Cc Ruchika, Noopur, Ranjan (P4C) and Akshay, as on the latest message.",
+ "rule_version": "zoya-slow composer 3 Dec 17:54 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1753",
+ "to_refs": [
+  "people:3f119a301a7f8135975ae6bdd882e996"
+ ],
+ "voice": "zoya"
+}
