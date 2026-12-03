@@ -4,7 +4,9 @@
   "Activity Email out 'Zoya sent: thumbs-up to Simran for Ankush Tiwari' linked to the row"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8195-a1b9-c4f578bd3266",
+  "at": "2026-12-03T13:01:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): consent to Mail 8a, no ask of us",
@@ -56,6 +58,11 @@
    "evidence": "draft send accepted 12:53Z",
    "provider_id": "sent:2056",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8195-a1b9-c4f578bd3266",
+   "at": "2026-12-03T13:01:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "pilabs-consent-thumbs-20261203",
