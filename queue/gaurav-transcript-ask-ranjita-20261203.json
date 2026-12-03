@@ -7,8 +7,20 @@
   "authority": "Transcript ask to Ranjita by DM after every recording (decisions 644, 698; routines/zoya-day.md Duties)",
   "evidence_ref": "routines/zoya-day.md Duties: Every Episode carries its transcript as a file"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T09:51:58+00:00",
+   "attempt": "att-fubecrpdjc",
+   "owner": "zsender-a",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-03T09:51:58+00:00",
+  "attempt": "att-fubecrpdjc",
+  "owner": "zsender-a"
+ },
  "content": {
   "parts": [
    {
@@ -30,6 +42,12 @@
   {
    "at": "2026-12-03T08:53:42+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T09:51:58+00:00",
+   "attempt": "att-fubecrpdjc",
+   "event": "claimed",
+   "owner": "zsender-a"
   }
  ],
  "id": "gaurav-transcript-ask-ranjita-20261203",
@@ -37,7 +55,7 @@
  "not_before": "2026-12-03T08:58:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 17:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
