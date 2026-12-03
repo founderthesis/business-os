@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 4 to Chirag (timing angle; chain 2 day 40 next, 18 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-815d-9b0b-f0b1b3c53161",
+  "at": "2026-12-03T12:03:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 4 (Tier 2); peers angle has no verified sector fit, so mail 5's timing angle; Chirag's last mail on this thread 4 Nov, nothing since our 26 Nov step 3; Chirag's PR weekly limit has room (one mail to him since 26 Nov, 27 Nov on the Neuron Energy thread)",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "9d3fe13d-e3c9-4991-9f73-f5f7ab193e88",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-815d-9b0b-f0b1b3c53161",
+   "at": "2026-12-03T12:03:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "hemant-precall-step4-20261203",
