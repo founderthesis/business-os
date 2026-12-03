@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent sponsored step 2 (last follow-up, decision 664)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8193b67eda0fd8d5f9d7",
+  "at": "2026-12-03T04:46:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1 sponsored mail 2, the last follow-up (5c, decision 664); interest shown 18 Nov, follow-up 1 sent 25 Nov, no reply; Akshay's 29 Nov line is a loop-in, not a hand-written ask",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-c14a1468-ed2c-4028-94b1-94c63344b216",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8193b67eda0fd8d5f9d7",
+   "at": "2026-12-03T04:46:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "pavan-sponsored-fu2-20261203",
