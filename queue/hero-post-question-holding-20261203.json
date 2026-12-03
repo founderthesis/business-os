@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Himanshu asked how Akshay will engage with Munjal's post; holding reply sent; on Akshay's list (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8192a5dad01b2d47446e",
+  "at": "2026-12-03T04:44:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 418, 571); no fixed answer for how Akshay engages with a guest's post; holding reply is an Akshay ask (decision 707)",
@@ -51,6 +53,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-dc4e2721-a846-4261-8e44-ae192d99cdd0",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8192a5dad01b2d47446e",
+   "at": "2026-12-03T04:44:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "hero-post-question-holding-20261203",
