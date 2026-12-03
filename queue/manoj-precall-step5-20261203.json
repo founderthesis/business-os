@@ -1,0 +1,61 @@
+{
+ "action_key": "3f019a301a7f817b9f58dae46eec8b14:followup:seq-2-5:2026-12-03T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 5 to Akhil Menon (Manoj Dobhal)' (Kind Email out, Source Gmail, Engagement 3f019a301a7f817b9f58dae46eec8b14 linked)",
+  "Next action: replace segment 'Zoya [followup seq-2-5 2026-12-03T00:00:00+09:00]: precall step 5 on 3 Dec' with 'Zoya [followup seq-2-6 2026-12-23T00:00:00+09:00]: precall step 6 to Akhil on 23 Dec' (other segments stay)",
+  "Zoya date = 2026-12-23",
+  "Chase step = 5",
+  "Waiting on: Zoya stays (Guest or PR stays)",
+  "Last activity = '3 Dec, Zoya sent precall step 5 to Akhil'",
+  "Claude note line '2026-12-03: Zoya sent precall step 5 to Akhil (still representing Manoj? Tier 2: a no goes on the Park proposals, decisions 366, 656; chain 2 day 60 next, 23 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 2 step 5 (Tier 2), sent as the routine's 'do you still represent them?' mail: Concept PR is a PR firm, the timing angle went as step 4 on 18 Nov, no verified sector peers, and no link because Akhil's last real exchange was 1 Oct, over 60 days ago (decision 569)",
+  "evidence_ref": "notion:engagement:3f019a301a7f817b9f58dae46eec8b14"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Akhil,</p><p>do you still represent Manoj Dobhal? if not, happy to coordinate with Manoj directly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 18 Nov 2026 at 08:52 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Akhil,</p><p>if now isn't a good time for Manoj to do the prelim call, just tell us when suits him better and we'll check back then. or you can book a 30-minute planning call with Akshay now: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p></blockquote></div>",
+  "subject": "Re: Re: Editorial Podcast with Dish TV India",
+  "text": "hi Akhil,\n\ndo you still represent Manoj Dobhal? if not, happy to coordinate with Manoj directly.\n\nbest,\nZoya \u2728\n\nOn Wed, 18 Nov 2026 at 08:52 UTC, Zoya wrote:\n> hi Akhil,\n>\n> if now isn't a good time for Manoj to do the prelim call, just tell us when suits him better and we'll check back then. or you can book a 30-minute planning call with Akshay now: podm.in/30min\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f817b9f58dae46eec8b14",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f817b9f58dae46eec8b14",
+   "property": "Status"
+  },
+  {
+   "equals": 4,
+   "page": "3f019a301a7f817b9f58dae46eec8b14",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T09:00:31+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "manoj-precall-step5-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T09:02:30+00:00",
+ "recipient_note": "Reply on Zoya's 18 Nov step 4 (latest on the thread): To Akhil (Concept PR), Cc Akshay, as on the latest message.",
+ "rule_version": "zoya-slow composer 3 Dec 17:54 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1413",
+ "to_refs": [
+  "people:3ee19a301a7f814ca4f2cafdfaa643bc"
+ ],
+ "voice": "zoya"
+}
