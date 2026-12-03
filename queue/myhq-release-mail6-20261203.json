@@ -1,0 +1,58 @@
+{
+ "action_key": "3ed19a301a7f819aa7e0fbe6245eb664:release-mail6:2026-12-03",
+ "after_send": [
+  "Activity Email out 'Zoya sent: release Mail 6 (patron ask) to Utkarsh Kawatra (myHQ), +7 days' linked to the row and the Episode",
+  "Activity Note 'Release check +7d: myHQ' linked to the Episode (post found earlier, Guest shared Posted)",
+  "Next action: drop 'Zoya: release Mail 6 (patron ask) on Thu 3 Dec, +7 days'; Waiting on: remove Zoya; Zoya date cleared",
+  "Claude note: '2026-12-03: release Mail 6 (patron ask) sent; release sequence done'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "FT Release v2 Mail 6, patron ask at +7 days, only if they shared (decision 601); skips checked: not sponsored, not a patron, no patron no, no open complaint; Guest shared = Posted",
+  "evidence_ref": "routines/zoya-day.md Release step 6; Episode 3ed19a301a7f813b8699fed0435f2f62 Actual release 26 Nov"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ed19a301a7f81fbbbc9cac1707e3aef",
+  "people:3ed19a301a7f8174bb71f9e1853c2ea7",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "role:team-inbox",
+  "thread-cc:Suha Riad Muzavor (myHQ)",
+  "thread-cc:Kuldeep Singh (myHQ)"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Utkarsh,</p><p>thanks again for coming on the Founder Thesis podcast.</p><p>one last thing, and no pressure at all. like most independent podcasts, Founder Thesis earns very little from ads. Akshay keeps going because he loves learning from founders' real stories.</p><p>some guests pay it forward by becoming patrons of the show: they cover the production cost of an episode, which lets us keep featuring other awesome founders. Let us know if you'd like more details (GST invoicing available).</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026 at 15:11 UTC, Utkarsh Kawatra wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thanks Zoya*</blockquote></div>",
+  "subject": "Re: myHQ Episode releasing this Thursday | Founder Thesis pod",
+  "text": "hey Utkarsh,\n\nthanks again for coming on the Founder Thesis podcast.\n\none last thing, and no pressure at all. like most independent podcasts, Founder Thesis earns very little from ads. Akshay keeps going because he loves learning from founders' real stories.\n\nsome guests pay it forward by becoming patrons of the show: they cover the production cost of an episode, which lets us keep featuring other awesome founders. Let us know if you'd like more details (GST invoicing available).\n\nbest,\nZoya \u2728\n\nOn Sun, 29 Nov 2026, Utkarsh Kawatra wrote:\n> Thanks Zoya*"
+ },
+ "engagement_ref": "3ed19a301a7f819aa7e0fbe6245eb664",
+ "expect": [
+  {
+   "equals": "Posted",
+   "page": "3ed19a301a7f813b8699fed0435f2f62",
+   "property": "Guest shared"
+  }
+ ],
+ "expires": "2026-12-03T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:13:52+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "myhq-release-mail6-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:20:00+00:00",
+ "recipient_note": "Reply on Utkarsh's latest message INBOX:1531 (29 Nov 15:11Z): To Utkarsh; Cc everyone on it (Disha and Aayushi at Communicate India, team@, Suha, Kuldeep) plus Akshay. Nobody dropped by their side.",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1531",
+ "to_refs": [
+  "people:3ed19a301a7f8106a6d1d2d3bf9fa0bd"
+ ],
+ "voice": "zoya"
+}
