@@ -10,7 +10,14 @@
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
   "evidence_ref": "zoya-inbox:INBOX:1690"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T12:51:09+00:00",
+   "attempt": "att-zmygzcsmdy",
+   "owner": "cse_019pwcV3XWBNfJpF1JaajeXy",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f119a301a7f8184a160fbf748731a95",
   "people:3f119a301a7f816dae25db51257ee9cb",
@@ -18,6 +25,11 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T12:51:09+00:00",
+  "attempt": "att-zmygzcsmdy",
+  "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
+ },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 10:29 UTC, Tanvesha Chawande wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br>We will be taking this forward. As mentioned, we are coordinating with the team on this. Arun sir will be travelling overseas for the next 1.5 months, so we will take this up once he is back.<br>I will get in touch with you to reinitiate the conversation once we are in a position to take it forward.<br>Best regards,<br>Tanvesha</blockquote></div>",
   "subject": "Re: Exploring Podcast Opportunity for Mr. Arun Poddar, CEO Choice International",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-03T10:48:07+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T12:51:09+00:00",
+   "attempt": "att-zmygzcsmdy",
+   "event": "claimed",
+   "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
   }
  ],
  "id": "arun-thumbs-20261203",
@@ -43,7 +61,7 @@
  "not_before": "2026-12-03T11:00:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1690",
  "to_refs": [
   "people:3f119a301a7f8135975ae6bdd882e996"
