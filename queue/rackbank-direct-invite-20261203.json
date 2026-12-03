@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: direct invite sent to Narendra at his NeevCloud address (decision 633); Rashmeet Kaur not confirmed still at NeevCloud, so not copied'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8115-8583-ca7a5ccec389",
+  "at": "2026-12-03T14:48:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT direct invite when the agency steps away (decision 633): Adfactors no longer represents RackBank (1 Dec); no in-house comms contact could be confirmed at NeevCloud or RackBank (LeadOcean, 3 Dec), so the guest only, Akshay in Cc",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "mcpemails:dcdf2340-c620-42c8-b8b4-b6cacbad5bef",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8115-8583-ca7a5ccec389",
+   "at": "2026-12-03T14:48:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "rackbank-direct-invite-20261203",
