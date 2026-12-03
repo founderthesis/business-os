@@ -16,7 +16,14 @@
   "authority": "Zoya SLOW routine 2 chain 1 step 7 (Tier 1, milestone angle with the approved 1.25mn YouTube views figure); Tier 1 inbound weekly cadence after month 1 (decision 375); Tanvesha's 19 Nov questions were answered on 19 Nov, nothing from their side since our 26 Nov step 6",
   "evidence_ref": "notion:engagement:3f019a301a7f81aba7e9e79fd5b7dd8a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T09:55:25+00:00",
+   "attempt": "att-vbvneuaxnk",
+   "owner": "zsender-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f119a301a7f8184a160fbf748731a95",
   "people:3f119a301a7f816dae25db51257ee9cb",
@@ -24,6 +31,11 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T09:55:25+00:00",
+  "attempt": "att-vbvneuaxnk",
+  "owner": "zsender-a"
+ },
  "content": {
   "html": "<p>hi Tanvesha,</p><p>Founder Thesis has now crossed 1.25mn views on YouTube, and Akshay would still love to have Arun on. the 30-minute planning call is here whenever it suits: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 26 Nov 2026 at 03:02 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Tanvesha,<br><br>following up on Arun's planning call. if the next few months are packed for Arun, just tell us a month that suits and we'll come back then. or you can book a 30-minute planning call with Akshay here: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Exploring Podcast Opportunity for Mr. Arun Poddar, CEO Choice International",
@@ -47,6 +59,12 @@
   {
    "at": "2026-12-03T09:01:58+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T09:55:25+00:00",
+   "attempt": "att-vbvneuaxnk",
+   "event": "claimed",
+   "owner": "zsender-a"
   }
  ],
  "id": "arun-precall-step7-20261203",
@@ -55,7 +73,7 @@
  "recipient_note": "Reply on Zoya's 26 Nov step 6 (latest on the thread): To Tanvesha, Cc Ruchika, Noopur, Ranjan (P4C) and Akshay, as on the latest message.",
  "rule_version": "zoya-slow composer 3 Dec 17:54 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1753",
  "to_refs": [
   "people:3f119a301a7f8135975ae6bdd882e996"
