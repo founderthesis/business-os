@@ -12,11 +12,23 @@
   "authority": "Sponsored: detailed package questions (decision 432): routine, never on Akshay's list; a call with Akshay for anything left",
   "evidence_ref": "zoya-inbox:INBOX:1666"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T03:56:35+00:00",
+   "attempt": "att-ygstwzwvfn",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T03:56:35+00:00",
+  "attempt": "att-ygstwzwvfn",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "html": "<p>hi Nirdosh,</p><p>thanks for the detailed questions. most of them are answered here: podm.in/why-sponsor</p><p>one thing worth knowing: Akshay is more of a B2B voice than a consumer influencer. if you want to reach a business audience, this is the right show for you. it&#x27;s also a strong platform for founder branding.</p><p>you can reuse the episode and clips on your own channels, and we add your accounts as collaborators on our posts.</p><p>if anything is still open after that, happy to set up a quick call with Akshay. you can pick a time at podm.in/30min.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 17:32 UTC, Nirdosh Jagota wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thanks for following up, and for sending the details. Before I decide, could you clarify a few points?<br>Disclosure, examples, topics and review, audience fit, fee and terms, links and usage.<br>Happy to jump on a short call once I have these answers.</blockquote></div>",
   "subject": "Re: One biotech experiment left to fund. Which would you choose?",
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-03T03:17:54+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T03:56:35+00:00",
+   "attempt": "att-ygstwzwvfn",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "nirdosh-package-questions-20261203",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-03T03:25:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1666",
  "to_refs": [
   "people:42019a301a7f81a4a890de403162ee11"
