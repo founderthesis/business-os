@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 5 to Akhil (still representing Manoj? Tier 2: a no goes on the Park proposals, decisions 366, 656; chain 2 day 60 next, 23 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81ef-9e22-dd2d99f318c3",
+  "at": "2026-12-03T12:03:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 5 (Tier 2), sent as the routine's 'do you still represent them?' mail: Concept PR is a PR firm, the timing angle went as step 4 on 18 Nov, no verified sector peers, and no link because Akhil's last real exchange was 1 Oct, over 60 days ago (decision 569)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "e25de65f-42e9-4f99-b2ce-e5b5f978e6cf",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81ef-9e22-dd2d99f318c3",
+   "at": "2026-12-03T12:03:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "manoj-precall-step5-20261203",
