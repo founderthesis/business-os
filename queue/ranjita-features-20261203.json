@@ -7,8 +7,20 @@
   "authority": "Free feature rule 3/ (decisions 636, 641, 645, 706): after the call and the post agreement, Zoya puts it on Ranjita's list and WhatsApps her; sensitive material is her keep or cut call",
   "evidence_ref": "routines/zoya-day.md Duties: Free written feature"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T04:01:49+00:00",
+   "attempt": "att-yzasjfdpdr",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-03T04:01:49+00:00",
+  "attempt": "att-yzasjfdpdr",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "parts": [
    {
@@ -23,6 +35,12 @@
   {
    "at": "2026-12-03T03:27:24+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T04:01:49+00:00",
+   "attempt": "att-yzasjfdpdr",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "ranjita-features-20261203",
@@ -30,7 +48,7 @@
  "not_before": "2026-12-03T03:40:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
