@@ -1,0 +1,54 @@
+{
+ "action_key": "3f019a301a7f815e8a92fd94807b735b:reply:uid-zoya-INBOX-1676",
+ "after_send": [
+  "Activity Email out 'Zoya sent: thumbs-up to Arielle (Kunal Sehgal)' linked to the row",
+  "Next action: replace 'Waiting on Arielle/Chandni (Alkimyx)...' with 'Arielle: back in the new year on Kunal's precall (said 3 Dec)' and the followup segment with 'Zoya [followup seq-2-6 2027-01-06T00:00:00+09:00]: precall step 6 to Arielle for Kunal on 6 Jan (their date)'; Zoya date 2027-01-06",
+  "Claude note line '2026-12-03: Arielle: Alkimyx still represents Kunal; year-end closures, back in the new year; acknowledged'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
+  "evidence_ref": "zoya-inbox:INBOX:1676"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f119a301a7f8195879eeec8aa836f34",
+  "people:3f119a301a7f81dc9f4ee34c48c44229",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 04:46 UTC, Arielle Noronha wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Yes, our team represents CNN.<br><br>We appreciate your patience on this one and understand that this has been continued for some time now.<br><br>However, given year-end closures, we would be better placed to take this conversation forward in the new year.<br><br>We will circle back with more updates.<br><br>Thanks,<br>Arielle</blockquote></div>",
+  "subject": "Re: Interaction request: the man who picks which South Asia stories CNN runs",
+  "text": "\ud83d\udc4d\n\nOn Thu, 3 Dec 2026 at 04:46 UTC, Arielle Noronha wrote:\n> Hi Zoya,\n> \n> Yes, our team represents CNN.\n> \n> We appreciate your patience on this one and understand that this has been continued for some time now.\n> \n> However, given year-end closures, we would be better placed to take this conversation forward in the new year.\n> \n> We will circle back with more updates.\n> \n> Thanks,\n> Arielle"
+ },
+ "engagement_ref": "3f019a301a7f815e8a92fd94807b735b",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f815e8a92fd94807b735b",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T06:42:03+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "kunal-cnn-thumbs-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T06:55:00+00:00",
+ "recipient_note": "Reply on Arielle's 3 Dec mail: To Arielle, Cc Chandni, Shubham and Akshay.",
+ "rule_version": "zoya-day wake 3 Dec 15:38 JST, FAST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1676",
+ "to_refs": [
+  "people:3f119a301a7f818fbde4cca10d9d8311"
+ ],
+ "voice": "zoya"
+}
