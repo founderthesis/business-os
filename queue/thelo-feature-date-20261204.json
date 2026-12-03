@@ -1,0 +1,42 @@
+{
+ "action_key": "42519a301a7f8169a96ed29be960facc:reply:msg-INBOX-1703",
+ "after_send": "Row 42519a301a7f8169a96ed29be960facc: Activity 'Zoya sent: reply to Pratham: feature written from the call, link once live, no date yet (20 Dec noted)' (Kind Email out, Engagement linked); Next action unchanged (Ranjita's segment already carries his 20 Dec hope); Claude note line '2026-12-04: Zoya replied to Pratham (feature date ask): written from the call, link on the thread once live, no date committed, his 20 Dec hope noted for Ranjita'.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Written features are ours to write (decision 667: we write it from the call, share the link once live, correct factual errors after); no deadline from our side (decision 418)",
+  "evidence_ref": "zoya:INBOX:1703"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Pratham,</p><p>glad you enjoyed the conversation.</p><p>we write the feature ourselves from the call, so there&#x27;s nothing you need to send over. we&#x27;ll share the link on this thread as soon as it&#x27;s live, and if a figure or fact in it turns out to be inaccurate, just tell us and we&#x27;ll correct it.</p><p>we can&#x27;t commit to a date yet, but we&#x27;ve noted that you&#x27;re hoping for 20 Dec. and thanks for confirming the LinkedIn post.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 14:50 UTC, Pratt Shankar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay and Zoya,<br><br>Thank you again for Tuesday&#x27;s conversation. I enjoyed getting into the<br>product and the work behind our creator pipeline.<br><br>Do you have an expected publication date for the written feature? If you<br>need any figures checked, product images or a short follow-up<br>demonstration, please send them over and I&#x27;ll get them back to you promptly.<br><br>I&#x27;m hoping to have the public article available by December 20. Would that<br>be feasible with your schedule? I&#x27;ll also share it from my new LinkedIn<br>account and tag Akshay as agreed.<br><br>Best,<br>Pratham</blockquote></div>",
+  "subject": "Re: A Founder Thesis episode on building distribution from scratch",
+  "text": "hi Pratham,\n\nglad you enjoyed the conversation.\n\nwe write the feature ourselves from the call, so there's nothing you need to send over. we'll share the link on this thread as soon as it's live, and if a figure or fact in it turns out to be inaccurate, just tell us and we'll correct it.\n\nwe can't commit to a date yet, but we've noted that you're hoping for 20 Dec. and thanks for confirming the LinkedIn post.\n\nbest,\nZoya \u2728\n\nOn Thu, 3 Dec 2026 at 14:50 UTC, Pratt Shankar wrote:\n> Hi Akshay and Zoya,\n> \n> Thank you again for Tuesday's conversation. I enjoyed getting into the\n> product and the work behind our creator pipeline.\n> \n> Do you have an expected publication date for the written feature? If you\n> need any figures checked, product images or a short follow-up\n> demonstration, please send them over and I'll get them back to you promptly.\n> \n> I'm hoping to have the public article available by December 20. Would that\n> be feasible with your schedule? I'll also share it from my new LinkedIn\n> account and tag Akshay as agreed.\n> \n> Best,\n> Pratham"
+ },
+ "engagement_ref": "42519a301a7f8169a96ed29be960facc",
+ "expect": [],
+ "expires": "2026-12-04T22:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T22:51:11+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "thelo-feature-date-20261204",
+ "mode": "live",
+ "not_before": "2026-12-03T22:50:00+00:00",
+ "recipient_note": "Pratham 14:50Z: From Pratham, To Zoya, Cc ad@: To Pratham, Cc Akshay (Zoya's own address dropped).",
+ "rule_version": "rules-gate wake 4 Dec 07:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1703",
+ "to_refs": [
+  "people:42519a301a7f814f838dc54885426dfa"
+ ],
+ "voice": "zoya"
+}
