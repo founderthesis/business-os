@@ -2,7 +2,7 @@
  "action_key": "42519a301a7f81278a2bd9b943dd52b0:reply:uid-zoya-INBOX-1528",
  "after_send": "Row 42519a301a7f81278a2bd9b943dd52b0: Activity 'Zoya sent: no-show close to Shlok (Invsify), feature call 3 Dec missed, sponsored only'; Next action 'Closed 3 Dec: no-show on the 3 Dec feature call; no free feature, no rebook (Akshay). Sponsored only if he comes back'; Waiting on clear; Claude note line.",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, 3 Dec CTO chat: 'shlok is a no show - I don't want to waste time in another call with him - close it with him politely'. No-show note (from Zoya), sponsored variant, on the wording page",
@@ -20,11 +20,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T07:52:17+00:00",
-  "attempt": "att-enbunkudrr",
-  "owner": "sender-019pwcUzpZ-1650"
- },
  "content": {
   "html": "<p>hey Shlok,</p><p>Akshay was on the call you booked for Thu, 3 Dec, 12:30 IST, but nobody from your side joined.</p><p>Akshay&#x27;s calendar is packed, so we can&#x27;t hold another free slot for you. if you&#x27;d still like to come on Founder Thesis, the sponsored appearance I shared on 29 Nov is still open. let me know if you need more details on that.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026 at 13:20 UTC, Shlok Sobti wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>That works for me. I&#x27;m happy to do the LinkedIn post tagging Akshay with the article link once it&#x27;s live. I&#x27;ll book a slot for the call with Akshay now.<br><br>Thanks for the details on the sponsored episode. I&#x27;ll hold off on that for now and come back to you after the feature is out.<br><br>Shlok Sobti<br><br>Founder | Invsify</blockquote></div>",
   "subject": "Re: Founder Thesis pitch: building a fee-only SEBI RIA at a flat \u20b98,999",
@@ -49,6 +44,13 @@
    "attempt": "att-enbunkudrr",
    "event": "claimed",
    "owner": "sender-019pwcUzpZ-1650"
+  },
+  {
+   "at": "2026-12-03T09:20:48+00:00",
+   "by": "cto-session_015wSc87",
+   "event": "reconciled",
+   "evidence": "Sent from Zoya's inbox 2026-12-03T07:52:46Z, All Mail:5858, To Shlok, Cc 1, body matches the record; the sender claimed it and never wrote the outcome",
+   "result": "accepted"
   }
  ],
  "id": "invsify-noshow-close-20261203",
@@ -57,7 +59,7 @@
  "recipient_note": "Shlok To Zoya, Cc ad@: To Shlok, Cc Akshay.",
  "rule_version": "CTO 3 Dec, decisions 234, 236",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1528",
  "to_refs": [
   "people:42519a301a7f8135abd9d3d3a7975701"
