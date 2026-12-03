@@ -11,7 +11,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 3 to Saahil, Cc Muskaan (timing angle; Tier 1 inbound weekly to month 3, next 10 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-813e-aa7d-c6a3aca42288",
+  "at": "2026-12-03T12:03:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 step 3 (Tier 1, direct to the founder after One Source stepped away, decision 633); peers were already named in the 19 Nov direct invite, so chain 1 mail 6's timing angle; Tier 1 inbound weekly cadence after month 1 (decision 375); nothing from their side since the 19 Nov invite",
@@ -69,6 +71,11 @@
    "evidence": null,
    "provider_id": "414db23c-ec65-4ee7-acc3-7d5839b7a7fb",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-813e-aa7d-c6a3aca42288",
+   "at": "2026-12-03T12:03:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "saahil-precall-step3-20261203",
