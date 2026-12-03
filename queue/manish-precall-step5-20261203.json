@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 5 to Deepa (still representing Manish? Tier 2: a no goes on the Park proposals, decisions 366, 656; chain 2 day 60 next, 23 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81c1-b8ff-ceb7d9d68cac",
+  "at": "2026-12-03T12:03:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 5 (Tier 2), sent as the routine's 'do you still represent them?' mail: Digitalflake is a PR firm, the timing angle went as step 4 on 18 Nov, no verified sector peers; no link, as nothing has come from their side on the thread since before 18 Oct (routine 2 'Old leads: interest first', decision 569)",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "4e710cbf-7827-4f7d-9ef8-a32623e62f3b",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81c1-b8ff-ceb7d9d68cac",
+   "at": "2026-12-03T12:03:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "manish-precall-step5-20261203",
