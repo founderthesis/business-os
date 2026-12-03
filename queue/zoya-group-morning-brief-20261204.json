@@ -1,0 +1,44 @@
+{
+ "action_key": "group:zoya:morning-brief:2026-12-04",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: morning brief' (Source WhatsApp, Captured today)",
+  "Activity WhatsApp 'Zoya posted: done' Source ID 'done:AC6288FB2BE1910CA5218406210C695C' (Spyne)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp routine STEP 0c a (morning brief, first run at or after 08:00 JST) and 0a ack and done report (decisions 304, 315, 330)",
+  "evidence_ref": "wa:AC6288FB2BE1910CA5218406210C695C"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 morning brief\n- on your list: 71 (50 FT, 7 un#, 2 B2S, 12 other), oldest first:\n- Mekin Maheshwari: comment on his LinkedIn post\n- Dale Vaz (PaaS): schedule the Sahi follow-up\n- Ryan Louvar (un#): post copies for WisdomTree compliance and the new date\n- AdaptlyPost: the buy decision\n- Adrian promotion audit (un#): read it and pick the fixes\n- Dennis Won (un#): Sofia offers Dennis with Sean Li, asks when we record\n- new since last night: Todd McDonald (Lauren says stay with Todd, not David), Spyne re-record time, Gaurav Seth (Zencastr tracks not finalised), Divir's Pathfinders guest list\n- done from your Video Team message: Sanjay and the Spyne team told the recording has technical issues and we'll record again (mail goes at 08:50 JST), 7 Dec release off, Sarika told\n- sent since last night: 19 mails by Zoya\n- today: 5 calls from 16:30 JST, back to back to 19:30"
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f81b68d05c102ba22adda",
+ "expect": [],
+ "expires": "2026-12-04T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T22:55:57+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-morning-brief-20261204",
+ "mode": "live",
+ "not_before": "2026-12-03T23:00:00+00:00",
+ "rule_version": "rules-gate wake 4 Dec 07:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
