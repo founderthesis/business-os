@@ -12,7 +12,14 @@
   "authority": "Free feature rule 5/ (decisions 636, 641, 645, 667): a request to review a feature before it's live gets the fixed answer; post agreed (decision 706)",
   "evidence_ref": "zoya-inbox:INBOX:1655"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T03:56:32+00:00",
+   "attempt": "att-afujacjxew",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40019a301a7f81119672e45fd3572067",
   "people:40019a301a7f81f78bcbf0f72a84e3b1",
@@ -20,6 +27,11 @@
   "people:40019a301a7f817abfc8e49f4e0e6d8c"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T03:56:32+00:00",
+  "attempt": "att-afujacjxew",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "html": "<p>hi Chandrayee,</p><p>thanks for confirming, and please thank the Magic Bus team for us.</p><p>on the preview: we don&#x27;t take editing inputs before publishing. we&#x27;ll share the article once it&#x27;s live, and if a number or fact in it turns out to be inaccurate, we&#x27;re happy to correct it.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 05:46 UTC, Chandrayee Mukherjee wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Magic Bus team has confirmed that they would go ahead with the LinkedIn post from Matthew&#x27;s handle as you requested.<br><br>Please go ahead. It would be better if you could give us a preview of the story before publishing since in this case, we did not have any recording with us which we can go back to.<br><br>Let us know if that&#x27;s possible.</blockquote></div>",
   "subject": "Re: Next Steps | Matthew Spacie @ Magic Bus India Foundation <> Founder Thesis",
@@ -31,6 +43,12 @@
   {
    "at": "2026-12-03T03:17:49+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T03:56:32+00:00",
+   "attempt": "att-afujacjxew",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "magicbus-preview-answer-20261203",
@@ -38,7 +56,7 @@
  "not_before": "2026-12-03T03:25:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1655",
  "to_refs": [
   "people:3ee19a301a7f8101aa56f7ae076ed3e6"
