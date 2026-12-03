@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 5 (bypass mail to the PR firm)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f816e8e15c85bce55bcdd",
+  "at": "2026-12-03T04:47:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 step 5 'do you still represent them?' (Tier 1, Adfactors is a PR firm); no reply since our 25 Nov step 4",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-b893036c-fc52-40b2-aaa4-c022c61f01c9",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f816e8e15c85bce55bcdd",
+   "at": "2026-12-03T04:47:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "subrata-precall-step5-20261203",
