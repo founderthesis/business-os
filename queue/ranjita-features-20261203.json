@@ -1,0 +1,38 @@
+{
+ "action_key": "ranjita-dm:features:2026-12-03",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature rule 3/ (decisions 636, 641, 645, 706): after the call and the post agreement, Zoya puts it on Ranjita's list and WhatsApps her; sensitive material is her keep or cut call",
+  "evidence_ref": "routines/zoya-day.md Duties: Free written feature"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, new founderthesis.com features on your list (post trade agreed on each):\n1/ Sanjay K. Agarwal (CBS Technologies), feature call 2 Dec, notes on the Engagement\n2/ Aman Arora (Magical Theatre), feature call 2 Dec, Akshay said within 10 days\n3/ Shruti Mehrotra (Mihuru), feature call 2 Dec. Mihuru asked us to leave out the amount disbursed over 3 years, anywhere in the piece or posts. your call how to handle it\n4/ Manoj Balaji (TatvaCare), ok to publish now\n5/ Matthew Spacie (Magic Bus), no recording to work from: find the precall notes, else tell me and I'll set up a 30-min call with Akshay"
+   }
+  ]
+ },
+ "engagement_ref": "41d19a301a7f81ad88a7d3e4e7fc2882",
+ "expires": "2026-12-03T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:27:24+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-features-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:40:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
