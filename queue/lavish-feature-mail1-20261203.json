@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Smita wants the free written feature, not sponsored; Zoya sent feature Mail 1 (decision 706)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8180-88d7-e02a7936e718",
+  "at": "2026-12-03T14:48:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mail 1 (decision 706): they said yes to the free feature",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:7514889c-fee3-4bce-9a22-3fdede042e93",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8180-88d7-e02a7936e718",
+   "at": "2026-12-03T14:48:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "lavish-feature-mail1-20261203",
