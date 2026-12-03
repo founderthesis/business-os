@@ -9,7 +9,7 @@
   "Claude note line '2026-12-03: Zoya sent payment reminder 1 on invoice 1 (sent 21 Nov), next 7 Dec'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW STEP 1b payment reminder 1 (wording page 'Payment reminder', decision 227; Cadences working days 3, 7, 14 after invoice 21 Nov); no payment confirmed on the thread, no reminder sent since",
@@ -19,8 +19,11 @@
   {
    "at": "2026-12-03T04:03:16+00:00",
    "attempt": "att-xyesyhzttu",
+   "evidence": "sent via draft send; To set explicitly and read back",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe-0e572bd0-829c-4ca0-8961-e418631ca75f",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -29,11 +32,6 @@
   "people:3ee19a301a7f818a989af9ecb090d680"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T04:03:16+00:00",
-  "attempt": "att-xyesyhzttu",
-  "owner": "sndr-run-a"
- },
  "content": {
   "html": "<p>hey Nikki!</p><p>hope Dr. Chithra is feeling better. just checking on invoice 1 for Dr. Chithra's Founder Thesis feature, sent 21 Nov. could you share when it's likely to be processed?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 21 Nov 2026 at 06:23 UTC, Jaya Lakshmi wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Nikki,<br><br>Please find attached the Invoice for Podcast Management Fees (70 percent advance) for your reference.<br><br>Should you require any further details or clarification regarding the attached invoice, feel free to reach out.</blockquote></div>",
   "subject": "Re: Dr. Chithra Kannan for Founder Thesis",
@@ -58,6 +56,13 @@
    "attempt": "att-xyesyhzttu",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:09:23+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send; To set explicitly and read back",
+   "provider_id": "mcpe-0e572bd0-829c-4ca0-8961-e418631ca75f",
+   "result": "accepted"
   }
  ],
  "id": "chithra-payreminder1-20261203",
@@ -66,7 +71,7 @@
  "recipient_note": "Reply on Jaya's 21 Nov invoice mail (latest on the invoice thread): To Nikki, Cc Akshay, Jaya, Sarika (payment reminder wording Cc). Quote trimmed to Jaya's text above her signature (privacy scan). Reminder 1 is late (was due 26 Nov); reminders 2 and 3 follow on Cadences days.",
  "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1299",
  "to_refs": [
   "people:40519a301a7f81a784fcea014496377e"
