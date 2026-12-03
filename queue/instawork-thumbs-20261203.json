@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Pratibha: will book Vaibhav's precall at the earliest; acknowledged'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81a3-b464-c49adfc73643",
+  "at": "2026-12-03T08:54:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:b99d1197-b6da-4eae-9ec1-8666730a3523",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81a3-b464-c49adfc73643",
+   "at": "2026-12-03T08:54:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "instawork-thumbs-20261203",
