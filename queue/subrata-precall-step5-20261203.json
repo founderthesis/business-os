@@ -10,7 +10,7 @@
   "Claude note line '2026-12-03: Zoya sent precall step 5 (bypass mail to the PR firm)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 step 5 'do you still represent them?' (Tier 1, Adfactors is a PR firm); no reply since our 25 Nov step 4",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-03T04:03:42+00:00",
    "attempt": "att-sqpbcrpjce",
+   "evidence": "sent via draft send; To set explicitly and read back",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe-b893036c-fc52-40b2-aaa4-c022c61f01c9",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T04:03:42+00:00",
-  "attempt": "att-sqpbcrpjce",
-  "owner": "sndr-run-a"
- },
  "content": {
   "html": "<p>hi Aniket,</p><p>do you still represent Subrata Mitra? if not, no worries, we'll reach out directly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 09:07 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Aniket,<br><br>Akshay has had Sasha Mirchandani (Kae Capital), Mark Kahn (Omnivore) and Rahul Chowdhri (Stellaris Ventures) on the show, and would love Subrata too. could we get a 30-minute planning call in sometime in the next couple of weeks? you can book it here: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Re: Veteran Investor Subrata Mitra : The Man Who Backed Flipkart at Day Zero, Has a Story Worth Telling",
@@ -57,6 +55,13 @@
    "attempt": "att-sqpbcrpjce",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:15:58+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send; To set explicitly and read back",
+   "provider_id": "mcpe-b893036c-fc52-40b2-aaa4-c022c61f01c9",
+   "result": "accepted"
   }
  ],
  "id": "subrata-precall-step5-20261203",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 25 Nov step 4 (latest): To Aniket, Cc Akshay.",
  "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1705",
  "to_refs": [
   "people:3ed19a301a7f81a0a8a6d78ed308128a"
