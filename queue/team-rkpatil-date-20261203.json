@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: release date note to Sarika for R.K. Patil (Thu 29 Apr)' linked to the row"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81e6-b269-e27a7947866e",
+  "at": "2026-12-03T14:48:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release date, Founder Thesis only (decision 698): Zoya sets the next free slot and tells Sarika in Zoya <> Team",
@@ -60,6 +62,11 @@
    "part": 1,
    "provider_id": "3EB0CFCE82D4C3FA51576E",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81e6-b269-e27a7947866e",
+   "at": "2026-12-03T14:48:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-rkpatil-date-20261203",
