@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Smita: the post trade works for her, checks with Lavish tomorrow and will update (14:12Z); acknowledged'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8107-8a5f-dc828f64f6b8",
+  "at": "2026-12-03T14:54:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:3a647f03-0530-4734-849f-69ae841ffb98",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8107-8a5f-dc828f64f6b8",
+   "at": "2026-12-03T14:54:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "lavish-thumbs-20261203",
