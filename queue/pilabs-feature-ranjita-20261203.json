@@ -10,8 +10,20 @@
   "authority": "Free feature step 3/ (routines/zoya-day.md duties, decisions 636, 706): after the post is agreed Zoya WhatsApps Ranjita the feature",
   "evidence_ref": "notion:engagement:3f019a301a7f812d8f24e8b4b7dbec9a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T12:57:24+00:00",
+   "attempt": "att-zcrumsthcy",
+   "owner": "cse_019pwcV3XWBNfJpF1JaajeXy",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-03T12:57:24+00:00",
+  "attempt": "att-zcrumsthcy",
+  "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
+ },
  "content": {
   "parts": [
    {
@@ -33,6 +45,12 @@
   {
    "at": "2026-12-03T12:05:05+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T12:57:24+00:00",
+   "attempt": "att-zcrumsthcy",
+   "event": "claimed",
+   "owner": "cse_019pwcV3XWBNfJpF1JaajeXy"
   }
  ],
  "id": "pilabs-feature-ranjita-20261203",
@@ -40,7 +58,7 @@
  "not_before": "2026-12-03T12:30:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
