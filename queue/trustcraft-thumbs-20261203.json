@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Dhanesh will reconnect after 15 Dec (Rohit on Bigg Boss 20 family week, 2 Dec); acknowledged'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8131a8fbdba1377502f8",
+  "at": "2026-12-03T04:44:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -50,6 +52,11 @@
    "evidence": "sent 03:55Z",
    "provider_id": "mcpe-ec870baf-d8b8-44f3-ba4f-8250dcc36340",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8131a8fbdba1377502f8",
+   "at": "2026-12-03T04:44:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "trustcraft-thumbs-20261203",
