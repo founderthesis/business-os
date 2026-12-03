@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Sneha asked again for talking points (2 Dec); themes holding line sent; on Akshay's list (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f818a858cece4de988802",
+  "at": "2026-12-03T04:44:41+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Themes on request (Rules for Zoya section 4, widens decision 453): no prep note yet, one holding line; themes from our side need Akshay's yes with no precall notes (decision 413); holding reply is an Akshay ask (decision 707)",
@@ -54,6 +56,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-b097ab62-4b08-428f-8013-3149cc718b93",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f818a858cece4de988802",
+   "at": "2026-12-03T04:44:41+00:00",
+   "event": "applied"
   }
  ],
  "id": "premia-themes-holding-20261203",
