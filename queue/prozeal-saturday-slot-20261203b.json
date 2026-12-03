@@ -6,7 +6,7 @@
   "Claude note line '2026-12-03: Vaibhav proposed Sat 12 Dec 11:00 to 13:00 IST; Akshay free 14:30 to 15:30 JST; Zoya confirmed 11:00 to 11:30 IST and asked for emails (decisions 406, 407)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Rules for Zoya: proposed slots checked against Akshay's calendar, free means confirm (decisions 406, 407, 425); missing addresses asked once (decision 400)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-03T06:54:06+00:00",
    "attempt": "att-mfxkaazqtj",
+   "evidence": "MCP Emails draft send accepted; To and Cc set from resolved refs",
    "owner": "sender-a7k2",
-   "parts": {}
+   "parts": {},
+   "provider_id": "9026cf81-4190-4e41-9f53-64c9d763cdff",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T06:54:06+00:00",
-  "attempt": "att-mfxkaazqtj",
-  "owner": "sender-a7k2"
- },
  "content": {
   "html": "<p>hi Vaibhav,</p><p>Sat 12 Dec at 11 am IST is free on Akshay's side, so let's do 11:00 to 11:30 am IST for the call with Manan and Shobit.</p><p>could you share Manan's and Shobit's email ids? we'll send the calendar invite as soon as we have them.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 05:02 UTC, Vaibhav Shah wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Can you please check for 12th December between 11.00am to 1.00pm for half and let me know.<br><br>Warm Regards<br>Vaibhav</blockquote></div>",
   "subject": "RE: Podcast Opportunity: Sharing Prozeal Green Energy\u2019s Story & the Future of Renewables",
@@ -53,6 +51,13 @@
    "attempt": "att-mfxkaazqtj",
    "event": "claimed",
    "owner": "sender-a7k2"
+  },
+  {
+   "at": "2026-12-03T06:55:41+00:00",
+   "event": "outcome",
+   "evidence": "MCP Emails draft send accepted; To and Cc set from resolved refs",
+   "provider_id": "9026cf81-4190-4e41-9f53-64c9d763cdff",
+   "result": "accepted"
   }
  ],
  "id": "prozeal-saturday-slot-20261203b",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on Vaibhav's 3 Dec mail: To Vaibhav, Cc Akshay.",
  "rule_version": "zoya-day wake 3 Dec 15:38 JST, FAST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1678",
  "to_refs": [
   "people:3fa19a301a7f81e59ab7f1604d930b68"
