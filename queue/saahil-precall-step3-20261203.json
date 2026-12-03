@@ -11,7 +11,7 @@
   "Claude note line '2026-12-03: Zoya sent precall step 3 to Saahil, Cc Muskaan (timing angle; Tier 1 inbound weekly to month 3, next 10 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 step 3 (Tier 1, direct to the founder after One Source stepped away, decision 633); peers were already named in the 19 Nov direct invite, so chain 1 mail 6's timing angle; Tier 1 inbound weekly cadence after month 1 (decision 375); nothing from their side since the 19 Nov invite",
@@ -21,8 +21,11 @@
   {
    "at": "2026-12-03T09:55:13+00:00",
    "attempt": "att-bphhqywgbr",
+   "evidence": null,
    "owner": "zsender-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "414db23c-ec65-4ee7-acc3-7d5839b7a7fb",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T09:55:13+00:00",
-  "attempt": "att-bphhqywgbr",
-  "owner": "zsender-a"
- },
  "content": {
   "html": "<p>hi Saahil,</p><p>if the next few months are packed for you, just tell us a month that suits and we'll come back then. or you can book a 30-minute planning call with Akshay now: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 26 Nov 2026 at 03:02 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Saahil,<br><br>following up on my note from last week. Akshay would really like to do Shiprocket's story on Founder Thesis. whenever you have 30 minutes, you can book a 30-minute planning call with Akshay here: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Saahil Goel <> Founder Thesis",
@@ -64,6 +62,13 @@
    "attempt": "att-bphhqywgbr",
    "event": "claimed",
    "owner": "zsender-a"
+  },
+  {
+   "at": "2026-12-03T09:58:07+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "414db23c-ec65-4ee7-acc3-7d5839b7a7fb",
+   "result": "accepted"
   }
  ],
  "id": "saahil-precall-step3-20261203",
@@ -72,7 +77,7 @@
  "recipient_note": "Reply on Zoya's 26 Nov step 2 (latest on the thread): To Saahil, Cc Muskaan Tandon (Shiprocket, new People row 42b19a301a7f81628145ebfedc9c4afc) and Akshay, as on the latest message.",
  "rule_version": "zoya-slow composer 3 Dec 17:54 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1752",
  "to_refs": [
   "people:3f019a301a7f810bbe73c0a49f4b27b2"
