@@ -1,7 +1,7 @@
 {
  "action_key": "41b19a301a7f81019d86d67675ca59af:transcript-ask:2026-12-03",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Transcript ask to Ranjita by DM after every recording (decisions 644, 698; routines/zoya-day.md Duties)",
@@ -12,15 +12,16 @@
    "at": "2026-12-03T09:51:58+00:00",
    "attempt": "att-fubecrpdjc",
    "owner": "zsender-a",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-03T09:52:32+00:00",
+     "provider_id": "3EB03D3B6CC1B7D9509439",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-03T09:51:58+00:00",
-  "attempt": "att-fubecrpdjc",
-  "owner": "zsender-a"
- },
  "content": {
   "parts": [
    {
@@ -48,6 +49,13 @@
    "attempt": "att-fubecrpdjc",
    "event": "claimed",
    "owner": "zsender-a"
+  },
+  {
+   "at": "2026-12-03T09:52:32+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB03D3B6CC1B7D9509439",
+   "result": "accepted"
   }
  ],
  "id": "gaurav-transcript-ask-ranjita-20261203",
@@ -55,7 +63,7 @@
  "not_before": "2026-12-03T08:58:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 17:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
