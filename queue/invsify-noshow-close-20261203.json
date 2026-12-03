@@ -2,7 +2,9 @@
  "action_key": "42519a301a7f81278a2bd9b943dd52b0:reply:uid-zoya-INBOX-1528",
  "after_send": "Row 42519a301a7f81278a2bd9b943dd52b0: Activity 'Zoya sent: no-show close to Shlok (Invsify), feature call 3 Dec missed, sponsored only'; Next action 'Closed 3 Dec: no-show on the 3 Dec feature call; no free feature, no rebook (Akshay). Sponsored only if he comes back'; Waiting on clear; Claude note line.",
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81a7-84f6-f30cf5a1457e",
+  "at": "2026-12-03T12:03:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, 3 Dec CTO chat: 'shlok is a no show - I don't want to waste time in another call with him - close it with him politely'. No-show note (from Zoya), sponsored variant, on the wording page",
@@ -51,6 +53,11 @@
    "event": "reconciled",
    "evidence": "Sent from Zoya's inbox 2026-12-03T07:52:46Z, All Mail:5858, To Shlok, Cc 1, body matches the record; the sender claimed it and never wrote the outcome",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81a7-84f6-f30cf5a1457e",
+   "at": "2026-12-03T12:03:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "invsify-noshow-close-20261203",
