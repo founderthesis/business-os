@@ -34,6 +34,12 @@
   {
    "at": "2026-12-03T10:48:11+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T12:02:09+00:00",
+   "by": "session_019pwcV1B25CgB8hMJM7HygM",
+   "event": "cancelled",
+   "reason": "duplicate: a thumbs-up to Melissa already went on this thread today (mohh-thumbs-20261203), decision 404 once per 7 days"
   }
  ],
  "id": "mohh-post-thumbs-20261203",
@@ -41,7 +47,7 @@
  "not_before": "2026-12-03T11:00:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1687",
  "to_refs": [
   "people:40019a301a7f81728548e3b07a2d5e86"
