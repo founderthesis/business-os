@@ -10,7 +10,7 @@
   "Claude note line '2026-12-03: Zoya sent sponsored step 2, the last (free feature named; no reply by 10 Dec: They declined, decision 664)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1 sponsored follow-up 2, the last (Rules for Zoya: follow-ups 5c, decision 664): interest shown 19 Nov (Smita asked for the proposal), commercials sent 19 Nov, follow-up 1 on 26 Nov, no reply since; mail 2 wording from the routine 1 page",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-03T09:55:34+00:00",
    "attempt": "att-qhreunpubx",
+   "evidence": null,
    "owner": "zsender-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "7aadda6d-6b6c-4f1b-b510-977a07ad1d10",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T09:55:34+00:00",
-  "attempt": "att-qhreunpubx",
-  "owner": "zsender-a"
- },
  "content": {
   "html": "<p>hi Smita,</p><p>just following up one last time. if a sponsored appearance on the pod isn't the right fit for Lavish right now, the free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a> still stands (guest profiles there get 300k+ Google search impressions a month): just reply and we'll set up the 30-minute call with Akshay.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 26 Nov 2026 at 03:01 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Smita,<br><br>has Lavish had a chance to look at the two options? a sponsored appearance on the pod (the details are here: podm.in/sponsored), or a free written feature on founderthesis.com, built from a 30-minute call with Akshay. either is fine for us.<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Seeking Podcast Opportunity | From Corporate Leadership to Entrepreneurship \u2013 Mr. Lavish Soni",
@@ -62,6 +60,13 @@
    "attempt": "att-qhreunpubx",
    "event": "claimed",
    "owner": "zsender-a"
+  },
+  {
+   "at": "2026-12-03T09:58:18+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "7aadda6d-6b6c-4f1b-b510-977a07ad1d10",
+   "result": "accepted"
   }
  ],
  "id": "lavish-sponsored-fu2-20261203",
@@ -70,7 +75,7 @@
  "recipient_note": "Reply on Zoya's 26 Nov follow-up 1 (latest on the thread): To Smita, Cc Akshay, as on the latest message.",
  "rule_version": "zoya-slow composer 3 Dec 17:54 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1748",
  "to_refs": [
   "people:41a19a301a7f81f89267f22393ce7d93"
