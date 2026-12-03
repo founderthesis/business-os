@@ -5,7 +5,7 @@
   "Next action: add 'Zoya: transcript from Ranjita (asked 3 Dec)'; Ranjita in Waiting on after the recording; Zoya date 5 Dec"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md, decision 698): DM Ranjita on the recording day; scheduled ahead (Akshay, 28 Nov)",
@@ -16,15 +16,16 @@
    "at": "2026-12-03T04:01:48+00:00",
    "attempt": "att-wbdyrwygvt",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-03T04:02:21+00:00",
+     "provider_id": "3EB03C675D7BA681DC0181",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-03T04:01:48+00:00",
-  "attempt": "att-wbdyrwygvt",
-  "owner": "sndr-run-a"
- },
  "content": {
   "parts": [
    {
@@ -52,6 +53,13 @@
    "attempt": "att-wbdyrwygvt",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:02:21+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB03C675D7BA681DC0181",
+   "result": "accepted"
   }
  ],
  "id": "vayavya-transcript-ask-ranjita-20261203",
@@ -59,7 +67,7 @@
  "not_before": "2026-12-03T03:30:00+00:00",
  "rule_version": "rules-gate wake 2 Dec 09:38 JST",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
