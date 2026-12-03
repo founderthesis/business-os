@@ -1,0 +1,50 @@
+{
+ "action_key": "41a19a301a7f811baf2dde788cfff13d:reply:uid-zoya-INBOX-1702",
+ "after_send": [
+  "Activity Email out 'Zoya sent: thumbs-up to Smita for Lavish Soni' linked to the row",
+  "Claude note: '2026-12-03: Smita: the post trade works for her, checks with Lavish tomorrow and will update (14:12Z); acknowledged'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
+  "evidence_ref": "zoya-inbox:INBOX:1702"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 14:12 UTC, smita agarwal wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>That certainly works.<br><br>Let me check with Lavish tomorrow on this and update you.<br><br>Thanks,Smita</blockquote></div>",
+  "subject": "Re: Seeking Podcast Opportunity | From Corporate Leadership to Entrepreneurship \u2013 Mr. Lavish Soni",
+  "text": "\ud83d\udc4d\n\nOn Thu, 3 Dec 2026 at 14:12 UTC, smita agarwal wrote:\n> Hi Zoya,\n> \n> That certainly works.\n> \n> Let me check with Lavish tomorrow on this and update you.\n> \n> Thanks,Smita"
+ },
+ "engagement_ref": "41a19a301a7f811baf2dde788cfff13d",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "41a19a301a7f811baf2dde788cfff13d",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T14:42:13+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "lavish-thumbs-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T14:45:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 23:38 JST (session_019pwcV2W1c2ejrm6RRcnC3g), release 1816f62, four rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1702",
+ "to_refs": [
+  "people:41a19a301a7f81f89267f22393ce7d93"
+ ],
+ "voice": "zoya"
+}
