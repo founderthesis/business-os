@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Anavit asked if December dates are open; Zoya: not yet, will write when the calendar opens'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-815a-a847-eea24050729a",
+  "at": "2026-12-03T13:01:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine reply on the thread (Rules for Zoya section 4): restates our 19 Nov answer, Akshay not recording now (row note, told 19 Nov); no date promised (decision 418)",
@@ -60,6 +62,11 @@
    "evidence": "draft send accepted 12:55Z",
    "provider_id": "sent:2059",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-815a-a847-eea24050729a",
+   "at": "2026-12-03T13:01:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "wtf-dec-dates-20261203",
