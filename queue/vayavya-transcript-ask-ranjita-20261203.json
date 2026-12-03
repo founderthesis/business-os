@@ -5,7 +5,9 @@
   "Next action: add 'Zoya: transcript from Ranjita (asked 3 Dec)'; Ranjita in Waiting on after the recording; Zoya date 5 Dec"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81eb9c96f3be9f6be10e",
+  "at": "2026-12-03T04:44:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md, decision 698): DM Ranjita on the recording day; scheduled ahead (Akshay, 28 Nov)",
@@ -60,6 +62,11 @@
    "part": 1,
    "provider_id": "3EB03C675D7BA681DC0181",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81eb9c96f3be9f6be10e",
+   "at": "2026-12-03T04:44:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "vayavya-transcript-ask-ranjita-20261203",
