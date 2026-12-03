@@ -1,0 +1,45 @@
+{
+ "action_key": "3f019a301a7f812d8f24e8b4b7dbec9a:reply:uid-zoya-INBOX-1656",
+ "after_send": [
+  "Activity Email out 'Zoya sent: free feature Mail 8a (post consent) to Simran for Ankush Tiwari (pi-labs)' linked to the row",
+  "Status: Interested (was They declined, reopened by their yes, decision 621 by analogy: their own yes, no Akshay ask)",
+  "Next action: replace the first segment with 'Simran: confirm Ankush's LinkedIn post tagging Akshay (Mail 8a sent 3 Dec); then Ranjita writes from the 23 Oct precall'; keep the Flock Safety segment",
+  "Claude note: '2026-12-03: Simran said yes to the free feature (2 Dec, INBOX:1656); Mail 8a sent for post consent; writing held until they agree (decision 706)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature trade Mail 8a (decision 706): their yes came on the pre-29 Nov offer (Mail 7 old version, 20 Nov), call done (23 Oct precall); post consent before publish",
+  "evidence_ref": "zoya-inbox:INBOX:1656"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Simran,</p><p>thanks! we&#x27;ll write Ankush&#x27;s feature on founderthesis.com from his October call with Akshay. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link, something like:</p><p>&quot;had an interesting chat with Akshay Datt on the journey of building pi-labs. check it out here: &lt;link&gt;&quot;</p><p>could you confirm Ankush is ready to do that? we&#x27;ll publish as soon as we hear back.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 06:52 UTC, Simran singh vats wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Yes, go ahead.</blockquote></div>",
+  "subject": "Re: Exploring Podcast | Deepfakes, Synthetic Identities & the New Age of Cyber Threats| pi-labs",
+  "text": "hi Simran,\n\nthanks! we'll write Ankush's feature on founderthesis.com from his October call with Akshay. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link, something like:\n\n\"had an interesting chat with Akshay Datt on the journey of building pi-labs. check it out here: <link>\"\n\ncould you confirm Ankush is ready to do that? we'll publish as soon as we hear back.\n\nbest,\nZoya \u2728\n\nOn Wed, 2 Dec 2026 at 06:52 UTC, Simran singh vats wrote:\n> Yes, go ahead."
+ },
+ "engagement_ref": "3f019a301a7f812d8f24e8b4b7dbec9a",
+ "expires": "2026-12-03T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:18:13+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pilabs-feature-mail8a-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:25:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1656",
+ "to_refs": [
+  "people:3ee19a301a7f8100875ddec26dcd481c"
+ ],
+ "voice": "zoya"
+}
