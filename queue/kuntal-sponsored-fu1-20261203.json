@@ -11,7 +11,9 @@
   "Stakeholders: add the new People row Levanshi Group info inbox (42b19a301a7f81f682bbfd57b310babb)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f814db10fc99efe54854b",
+  "at": "2026-12-03T04:46:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1 sponsored follow-up 1, sponsored only (decision 715: Akshay said no free article on this row); interest shown 25 Nov ('Share proposal'), 7 days after our answer; only an auto-reply since",
@@ -64,6 +66,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-6b051bae-6337-4ab1-8034-cb10a6d849dc",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f814db10fc99efe54854b",
+   "at": "2026-12-03T04:46:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "kuntal-sponsored-fu1-20261203",
