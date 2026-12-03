@@ -1,7 +1,9 @@
 {
  "action_key": "group:zoya-team:release-links:2026-12-03:r2",
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81ce93e3ec290f7a1439",
+  "at": "2026-12-03T04:44:55+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release v3 step 4 and FT Release v2 Mail 3 (decisions 601, 638, 719): ask Ranjita in Zoya <> Team for the host's post link; Release step 2 (decision 628): Sarika confirms the date, team asks chased every 2 working days (Rules for Zoya, Asks of the team)",
@@ -56,6 +58,11 @@
    "part": 1,
    "provider_id": "3EB0676E5A51505999F4A5",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81ce93e3ec290f7a1439",
+   "at": "2026-12-03T04:44:55+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-release-links-20261203-r2",
