@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: live on YouTube 3 Dec; release Mail 3 sent with podm.in/decimalpt and Akshay's LinkedIn post'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-8164-88c9-c37fda023192",
+  "at": "2026-12-03T08:54:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 Mail 3 (decisions 601, 628, 722); Ranjita posted the live short link and Akshay's LinkedIn post in Zoya <> Team 3 Dec 08:38Z; YouTube release confirmed by release watch",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "mcpemails:03d4b48e-0822-42ec-bea1-d44b74ac5098",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-8164-88c9-c37fda023192",
+   "at": "2026-12-03T08:54:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "shailesh-release-mail3-20261203",
