@@ -13,11 +13,23 @@
   "authority": "Fixed answer 'Someone needs a call or a number' (Rules for Zoya section 4, Akshay 27 Oct and 28 Nov: share Akshay's WhatsApp, WhatsApp only); slot asks self-service, no time on the link fits: ask 3 or 4 windows (decision 425)",
   "evidence_ref": "zoya-inbox:INBOX:1650 and INBOX:1652"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T03:56:41+00:00",
+   "attempt": "att-ksqkyupbnt",
+   "owner": "sndr-run-a",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-03T03:56:41+00:00",
+  "attempt": "att-ksqkyupbnt",
+  "owner": "sndr-run-a"
+ },
  "content": {
   "html": "<p>hi Vaibhav,</p><p>thanks, noted your number. Akshay is outside India, so it&#x27;s whatsapp only: {akshay_whatsapp}. you can message him there directly.</p><p>for a Saturday call with Manan and Shobit, could you share 2 or 3 windows with the time zone? we&#x27;ll check them with Akshay and send the invite.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 05:25 UTC, Vaibhav Shah wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">In the given link, I couldn&#x27;t book slots for saturday so wanted to discuss with you. Don&#x27;t wish to disturb Akshay for that.<br><br>Please call me .</blockquote></div>",
   "subject": "RE: Podcast Opportunity: Sharing Prozeal Green Energy\u2019s Story & the Future of Renewables",
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-03T03:17:58+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T03:56:41+00:00",
+   "attempt": "att-ksqkyupbnt",
+   "event": "claimed",
+   "owner": "sndr-run-a"
   }
  ],
  "id": "prozeal-number-20261203",
@@ -36,7 +54,7 @@
  "not_before": "2026-12-03T03:25:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1652",
  "to_refs": [
   "people:3fa19a301a7f81e59ab7f1604d930b68"
