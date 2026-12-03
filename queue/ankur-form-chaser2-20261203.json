@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent form chaser 2 (team version)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81b39723e10237ed5e94",
+  "at": "2026-12-03T04:46:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 mail 2, team version (decision 523; Cadences day 14); Melissa said 25 Nov they await Ankur, no form since",
@@ -64,6 +66,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-25ac5c52-6cd0-49fa-93ef-c511b81eeee4",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81b39723e10237ed5e94",
+   "at": "2026-12-03T04:46:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "ankur-form-chaser2-20261203",
