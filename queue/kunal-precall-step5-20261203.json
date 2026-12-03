@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 5 (bypass wording)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8196a596d8698c8a1281",
+  "at": "2026-12-03T04:46:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 5, using mail 6's bypass wording (timing was step 4; Alkimyx is a PR firm); nothing from their side since",
@@ -64,6 +66,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-2d97e9a9-a938-4b6e-bc7a-41206f6931f1",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8196a596d8698c8a1281",
+   "at": "2026-12-03T04:46:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "kunal-precall-step5-20261203",
