@@ -1,7 +1,9 @@
 {
  "action_key": "42b19a301a7f81869a11c4996c8299ef:ftc-invite-mail",
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81f9-99a6-fad15b986917",
+  "at": "2026-12-03T08:54:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay, 3 Dec CTO chat: 'I want to invite Pratt also to the wa group - did he send his no? If not then follow up'; text is the approved FT Community invite by mail, word for word, first name changed",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "gmail:1a23ae3b771fca32",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81f9-99a6-fad15b986917",
+   "at": "2026-12-03T08:54:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "ftc-invite-mail-pratham-20261203",
