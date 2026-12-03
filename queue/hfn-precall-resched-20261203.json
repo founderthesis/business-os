@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Riya asked to reschedule the 3 Dec 21:00 JST precall (Ruchit urgent); Zoya replied with podm.in/30min; invite and prep entries removed (decision 398)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81cc-9dea-ec1335069871",
+  "at": "2026-12-03T13:01:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Guest side can't make a booked call (decision 398): reply with podm.in/30min, the old invite is removed by the calendar pass",
@@ -59,6 +61,11 @@
    "evidence": "draft send accepted 12:53Z",
    "provider_id": "sent:2055",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81cc-9dea-ec1335069871",
+   "at": "2026-12-03T13:01:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "hfn-precall-resched-20261203",
