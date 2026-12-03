@@ -10,9 +10,21 @@
   "authority": "Release date, Founder Thesis only (decision 698): Zoya sets the next free slot and tells Sarika in Zoya <> Team",
   "evidence_ref": "episode:42b19a301a7f8174aeecf1c94b30a240"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-03T13:54:41+00:00",
+   "attempt": "att-hfhmycrhrp",
+   "owner": "cse_019pwcUztnGPrk6yCygffHao",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-03T13:54:41+00:00",
+  "attempt": "att-hfhmycrhrp",
+  "owner": "cse_019pwcUztnGPrk6yCygffHao"
+ },
  "content": {
   "parts": [
    {
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-03T13:02:58+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T13:54:41+00:00",
+   "attempt": "att-hfhmycrhrp",
+   "event": "claimed",
+   "owner": "cse_019pwcUztnGPrk6yCygffHao"
   }
  ],
  "id": "team-rkpatil-date-20261203",
@@ -41,7 +59,7 @@
  "not_before": "2026-12-03T13:20:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 21:38 JST (session_019pwcV4juaDMGJfvmYQJk8K), release 1816f62, four rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
