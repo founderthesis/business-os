@@ -1,0 +1,48 @@
+{
+ "action_key": "3f019a301a7f812d8f24e8b4b7dbec9a:team:feature-ranjita:2026-12-03T20:00:00+09:00",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: WhatsApp to Ranjita: new feature Ankush Tiwari (pi-labs)' linked to the row"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature step 3/ (routines/zoya-day.md duties, decisions 636, 706): after the post is agreed Zoya WhatsApps Ranjita the feature",
+  "evidence_ref": "notion:engagement:3f019a301a7f812d8f24e8b4b7dbec9a"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 new feature for founderthesis.com: Ankush Tiwari (pi-labs), from his 23 Oct precall with Akshay; post agreed 3 Dec. call notes and details on the row: https://app.notion.com/p/3f019a301a7f812d8f24e8b4b7dbec9a"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f812d8f24e8b4b7dbec9a",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "3f019a301a7f812d8f24e8b4b7dbec9a",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T12:05:05+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pilabs-feature-ranjita-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T12:30:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 19:38 JST (session_019pwcV1B25CgB8hMJM7HygM), release 1816f62",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
