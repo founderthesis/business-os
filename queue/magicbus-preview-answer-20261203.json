@@ -6,7 +6,9 @@
   "Next action: replace 'Chandrayee: confirm Matthew's LinkedIn post (asked 1 Dec)' with 'Ranjita: write and publish the founderthesis.com feature for Matthew Spacie (Magic Bus) from the precall notes, or set up a 30-minute call if none (post agreed 2 Dec)'; Waiting on: Ranjita in place of Guest or PR"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f818ba57cfd915114e534",
+  "at": "2026-12-03T04:44:31+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature rule 5/ (decisions 636, 641, 645, 667): a request to review a feature before it's live gets the fixed answer; post agreed (decision 706)",
@@ -54,6 +56,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-b4d4a4d7-ec4c-4115-b67b-2c4e31ec3133",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f818ba57cfd915114e534",
+   "at": "2026-12-03T04:44:31+00:00",
+   "event": "applied"
   }
  ],
  "id": "magicbus-preview-answer-20261203",
