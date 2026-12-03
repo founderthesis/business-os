@@ -1,0 +1,62 @@
+{
+ "action_key": "3f019a301a7f81f8bd99f895864aac42:followup:seq-2-5:2026-12-03T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 5 to Deepa Nair (Manish Chaudhary)' (Kind Email out, Source Gmail, Engagement 3f019a301a7f81f8bd99f895864aac42 linked)",
+  "Next action: replace segment 'Zoya [followup seq-2-5 2026-12-03T00:00:00+09:00]: precall step 5 on 3 Dec' with 'Zoya [followup seq-2-6 2026-12-23T00:00:00+09:00]: precall step 6 to Deepa on 23 Dec' (other segments stay)",
+  "Zoya date = 2026-12-23",
+  "Chase step = 5",
+  "Waiting on: Zoya stays (Guest or PR stays)",
+  "Last activity = '3 Dec, Zoya sent precall step 5 to Deepa'",
+  "Claude note line '2026-12-03: Zoya sent precall step 5 to Deepa (still representing Manish? Tier 2: a no goes on the Park proposals, decisions 366, 656; chain 2 day 60 next, 23 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 2 step 5 (Tier 2), sent as the routine's 'do you still represent them?' mail: Digitalflake is a PR firm, the timing angle went as step 4 on 18 Nov, no verified sector peers; no link, as nothing has come from their side on the thread since before 18 Oct (routine 2 'Old leads: interest first', decision 569)",
+  "evidence_ref": "notion:engagement:3f019a301a7f81f8bd99f895864aac42"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f019a301a7f810989e7ee8fa5b396a7",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Deepa,</p><p>do you still represent Manish Chaudhary? if not, happy to coordinate with Manish directly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 18 Nov 2026 at 08:52 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Deepa,</p><p>if now isn't a good time for Manish to do the prelim call, just tell us when suits him better and we'll check back then. or you can book a 30-minute planning call with Akshay now: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p></blockquote></div>",
+  "subject": "Re: Re: Podcast Suggestion: Enterprise AI Doesn't Scale Without Commercial Infrastructure",
+  "text": "hi Deepa,\n\ndo you still represent Manish Chaudhary? if not, happy to coordinate with Manish directly.\n\nbest,\nZoya \u2728\n\nOn Wed, 18 Nov 2026 at 08:52 UTC, Zoya wrote:\n> hi Deepa,\n>\n> if now isn't a good time for Manish to do the prelim call, just tell us when suits him better and we'll check back then. or you can book a 30-minute planning call with Akshay now: podm.in/30min\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81f8bd99f895864aac42",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81f8bd99f895864aac42",
+   "property": "Status"
+  },
+  {
+   "equals": 4,
+   "page": "3f019a301a7f81f8bd99f895864aac42",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T09:02:55+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "manish-precall-step5-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T09:04:55+00:00",
+ "recipient_note": "Reply on Zoya's 18 Nov step 4 (latest on the thread): To Deepa, Cc Smruti (Digitalflake; her People row's empty Email filled from her own mails this run) and Akshay, as on the latest message.",
+ "rule_version": "zoya-slow composer 3 Dec 17:54 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1412",
+ "to_refs": [
+  "people:3ed19a301a7f815aa995d4618983d727"
+ ],
+ "voice": "zoya"
+}
