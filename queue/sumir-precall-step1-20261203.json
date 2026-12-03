@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 1 (PR coordination, 5 working days after her 26 Nov reply)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8149b6c4f4e18674f1e2",
+  "at": "2026-12-03T04:47:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 1 under PR coordination (Pratibha wrote 26 Nov, 5 working days on); no booking since",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-cf59a66b-18c8-4cba-9ccb-44f2b7b5ac8a",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8149b6c4f4e18674f1e2",
+   "at": "2026-12-03T04:47:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "sumir-precall-step1-20261203",
