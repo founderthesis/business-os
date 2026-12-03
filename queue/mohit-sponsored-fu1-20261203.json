@@ -1,0 +1,58 @@
+{
+ "action_key": "41f19a301a7f81898644c1e54d54851c:followup:seq-1-1:2026-11-23T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored step 1 to Jasvir (Mohit Jindal)' (Kind Email out, Source Gmail, Engagement linked)",
+  "Next action: replace segment 'Zoya [followup seq-1-1 2026-11-23T00:00:00+09:00]: sponsored follow-up 1 to Jasvir (both options) on 2 Dec' with 'Zoya [followup seq-1-2 2026-12-10T00:00:00+09:00]: sponsored follow-up 2 (last) to Jasvir on 10 Dec' (other segments stay)",
+  "Zoya date = 2026-12-10",
+  "Chase step = 1",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '3 Dec, Zoya to Jasvir (Mohit Jindal): sponsored step 1'",
+  "Claude note line '2026-12-03: Zoya sent sponsored step 1 (both options, 7 days after the 25 Nov commercials)'",
+  "Stakeholders: add the new People row SK Minerals IT inbox (42b19a301a7f81898fa6cb5749bf530e), created 3 Dec from the thread's Cc"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 1 sponsored follow-up 1 (Rules for Zoya: follow-ups 5c, decision 664: interest shown 25 Nov, 7 days after our last answer, both options named); no reply since 25 Nov",
+  "evidence_ref": "notion:engagement:41f19a301a7f81898644c1e54d54851c"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42b19a301a7f81898fa6cb5749bf530e",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Jasvir,</p><p>has Mohit had a chance to look at the two options? a sponsored appearance on the pod (the details are here: <a href=\"https://podm.in/sponsored\">podm.in/sponsored</a>), or a free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a>, built from a 30-minute call with Akshay. either is fine for us.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 04:50 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Jasvir!<br><br>here&#x27;s both:<br><br>1/ the written feature on founderthesis.com is free. we write it from a 30-minute conversation between Akshay and Mohit, so if Mohit would like it, he can pick a slot here: podm.in/30min<br><br>2/ the fee for Mohit&#x27;s sponsored video episode on Founder Thesis is INR 1,00,000 + GST (or USD 1,200 for dollar invoicing).<br><br>more on the sponsored episode: podm.in/sponsored<br><br>let me know which one Mohit would like and I&#x27;ll share what&#x27;s included and how it happens!<br><br>best,<br>Zoya \u2728</blockquote></div>",
+  "subject": "Re: Guest Proposal | Mohit Jindal \u2014 Building a Global Manufacturing Business from Punjab",
+  "text": "hi Jasvir,\n\nhas Mohit had a chance to look at the two options? a sponsored appearance on the pod (the details are here: podm.in/sponsored), or a free written feature on founderthesis.com, built from a 30-minute call with Akshay. either is fine for us.\n\nbest,\nZoya \u2728\n\nOn Wed, 25 Nov 2026 at 04:50 UTC, Zoya wrote:\n> hey Jasvir!\n>\n> here's both:\n>\n> 1/ the written feature on founderthesis.com is free. we write it from a 30-minute conversation between Akshay and Mohit, so if Mohit would like it, he can pick a slot here: podm.in/30min\n>\n> 2/ the fee for Mohit's sponsored video episode on Founder Thesis is INR 1,00,000 + GST (or USD 1,200 for dollar invoicing).\n>\n> more on the sponsored episode: podm.in/sponsored\n>\n> let me know which one Mohit would like and I'll share what's included and how it happens!\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "41f19a301a7f81898644c1e54d54851c",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "41f19a301a7f81898644c1e54d54851c",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:38:03+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mohit-sponsored-fu1-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 25 Nov mail (latest on the thread, nothing from their side since): To Jasvir, Cc SK Minerals IT inbox (was Cc on the latest message; new People row 42b19a301a7f81898fa6cb5749bf530e) and Akshay. Quote trimmed to the options lines (privacy scan, length).",
+ "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1684",
+ "to_refs": [
+  "people:41f19a301a7f81dbbce2d9bc21931fea"
+ ],
+ "voice": "zoya"
+}
