@@ -6,7 +6,9 @@
   "Row 41e19a301a7f810aa1e7d8b7fafc7ca5 (Vaibhav): Next action 'Pratibha: book Vaibhav's precall at podm.in/30min (asked 3 Dec) | Zoya [followup seq-2-1 2026-12-06T00:00:00+09:00]: precall step 1 to Pratibha on 6 Dec'; Waiting on Guest or PR, Zoya; Zoya date 2026-12-06; Claude note line '2026-12-03: Sumir unavailable; Veritas back to Vaibhav; precall link sent'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81f6ae0dc38aa92a2768",
+  "at": "2026-12-03T06:58:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Vaibhav Pandey already has Akshay's Tier 2 precall decision (row 41e19a301a7f810aa1e7d8b7fafc7ca5); slot asks are self-service (decision 425)",
@@ -58,6 +60,11 @@
    "evidence": "MCP Emails draft send accepted; Sent copy Sent Mail:2030, To and Cc match",
    "provider_id": "f7ecc952-fc00-4208-9efc-ce99f7119553",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81f6ae0dc38aa92a2768",
+   "at": "2026-12-03T06:58:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "instawork-vaibhav-precall-20261203b",
