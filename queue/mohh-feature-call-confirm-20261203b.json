@@ -7,7 +7,9 @@
   "Claude note line '2026-12-03: Melissa chose the free feature over sponsored; call booked 4 Dec 15:00 IST; Zoya confirmed, gave topics, asked for the LinkedIn post (decision 706)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8141acf7c1783d0e5319",
+  "at": "2026-12-03T06:58:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn post trade, Mails 1 and 2 (decision 706); topics per What the prelim call covers (decision 426); call booked on Akshay's own link",
@@ -60,6 +62,11 @@
    "evidence": "MCP Emails draft send accepted; To and Cc set from resolved refs",
    "provider_id": "d645434e-687d-4cc8-9b2f-9b73cb3bb7ef",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8141acf7c1783d0e5319",
+   "at": "2026-12-03T06:58:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohh-feature-call-confirm-20261203b",
