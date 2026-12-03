@@ -4,7 +4,9 @@
   "Activity Email out 'Zoya sent: thumbs-up to Tanvesha for Arun Poddar' linked to the row"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-814f-a205-dacb88fa1ba9",
+  "at": "2026-12-03T13:01:40+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -59,6 +61,11 @@
    "evidence": "draft send accepted 12:52Z, Sent copy 2054",
    "provider_id": "sent:2054",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-814f-a205-dacb88fa1ba9",
+   "at": "2026-12-03T13:01:40+00:00",
+   "event": "applied"
   }
  ],
  "id": "arun-thumbs-20261203",
