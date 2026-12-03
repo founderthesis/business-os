@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: Melissa sharing the fee with Pritika (2 Dec); acknowledged; follow-up 1 stays 8 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81eeb2b4c2a6db6e4081",
+  "at": "2026-12-03T04:44:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -51,6 +53,11 @@
    "evidence": "sent 03:55Z",
    "provider_id": "mcpe-f125dbe1-33fb-4ac4-91d3-b72792118583",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81eeb2b4c2a6db6e4081",
+   "at": "2026-12-03T04:44:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohh-thumbs-20261203",
