@@ -17,8 +17,11 @@
   {
    "at": "2026-12-03T03:52:00+00:00",
    "attempt": "att-qjtxfgqmcn",
+   "evidence": "draft send via MCP Emails (draft Drafts:2257) returned an imap error, may or may not have been delivered; not in Sent at 03:55Z, draft still in Drafts. Do not resend; reconcile from Sent",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "unknown"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "thread-cc:Kuldeep Singh (myHQ)"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T03:52:00+00:00",
-  "attempt": "att-qjtxfgqmcn",
-  "owner": "sndr-run-a"
- },
  "content": {
   "html": "<p>hey Utkarsh,</p><p>thanks again for coming on the Founder Thesis podcast.</p><p>one last thing, and no pressure at all. like most independent podcasts, Founder Thesis earns very little from ads. Akshay keeps going because he loves learning from founders' real stories.</p><p>some guests pay it forward by becoming patrons of the show: they cover the production cost of an episode, which lets us keep featuring other awesome founders. Let us know if you'd like more details (GST invoicing available).</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026 at 15:11 UTC, Utkarsh Kawatra wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thanks Zoya*</blockquote></div>",
   "subject": "Re: myHQ Episode releasing this Thursday | Founder Thesis pod",
@@ -59,6 +57,13 @@
    "attempt": "att-qjtxfgqmcn",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T03:53:37+00:00",
+   "event": "outcome",
+   "evidence": "draft send via MCP Emails (draft Drafts:2257) returned an imap error, may or may not have been delivered; not in Sent at 03:55Z, draft still in Drafts. Do not resend; reconcile from Sent",
+   "provider_id": null,
+   "result": "unknown"
   }
  ],
  "id": "myhq-release-mail6-20261203",
@@ -67,7 +72,7 @@
  "recipient_note": "Reply on Utkarsh's latest message INBOX:1531 (29 Nov 15:11Z): To Utkarsh; Cc everyone on it (Disha and Aayushi at Communicate India, team@, Suha, Kuldeep) plus Akshay. Nobody dropped by their side.",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "unknown",
  "thread_ref": "msg:INBOX:1531",
  "to_refs": [
   "people:3ed19a301a7f8106a6d1d2d3bf9fa0bd"
