@@ -37,6 +37,12 @@
   {
    "at": "2026-12-03T06:42:05+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-03T06:45:09+00:00",
+   "by": "zoya-day wake 15:38",
+   "event": "cancelled",
+   "reason": "not_before set after the 15:50 sender pass; requeued as mohh-feature-call-confirm-20261203b"
   }
  ],
  "id": "mohh-feature-call-confirm-20261203",
@@ -45,7 +51,7 @@
  "recipient_note": "Reply on Melissa's 3 Dec mail: To Melissa, Cc Shweta and Akshay (everyone on the latest message).",
  "rule_version": "zoya-day wake 3 Dec 15:38 JST, FAST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1680",
  "to_refs": [
   "people:40019a301a7f81728548e3b07a2d5e86"
