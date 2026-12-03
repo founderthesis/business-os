@@ -7,7 +7,9 @@
   "Claude note: '2026-12-03: Simran said yes to the free feature (2 Dec, INBOX:1656); Mail 8a sent for post consent; writing held until they agree (decision 706)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81d4ba72c0c04ce220ee",
+  "at": "2026-12-03T04:44:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature trade Mail 8a (decision 706): their yes came on the pre-29 Nov offer (Mail 7 old version, 20 Nov), call done (23 Oct precall); post consent before publish",
@@ -52,6 +54,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-dca2e9a7-3832-4737-a680-c8e8d39b72af",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81d4ba72c0c04ce220ee",
+   "at": "2026-12-03T04:44:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "pilabs-feature-mail8a-20261203",
