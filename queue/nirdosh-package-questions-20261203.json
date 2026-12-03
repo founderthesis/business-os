@@ -1,0 +1,44 @@
+{
+ "action_key": "42019a301a7f81c1bd6af4d38806e84e:reply:uid-zoya-INBOX-1666",
+ "after_send": [
+  "Activity Email out 'Zoya sent: sponsored detailed package answer to Nirdosh Jagota' linked to the row",
+  "Next action: 'Waiting on Nirdosh: reply on the sponsored appearance, or book a call with Akshay at podm.in/30min (detailed answer sent 3 Dec)'; drop the 8 Dec follow-up 2 (he showed interest; 5c recounts from our last answer)",
+  "Claude note: '2026-12-03: Nirdosh asked detailed questions (disclosure, examples, topics, US audience, fee and refund, links and reuse); Zoya sent the detailed-package answer (decision 432)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Sponsored: detailed package questions (decision 432): routine, never on Akshay's list; a call with Akshay for anything left",
+  "evidence_ref": "zoya-inbox:INBOX:1666"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Nirdosh,</p><p>thanks for the detailed questions. most of them are answered here: podm.in/why-sponsor</p><p>one thing worth knowing: Akshay is more of a B2B voice than a consumer influencer. if you want to reach a business audience, this is the right show for you. it&#x27;s also a strong platform for founder branding.</p><p>you can reuse the episode and clips on your own channels, and we add your accounts as collaborators on our posts.</p><p>if anything is still open after that, happy to set up a quick call with Akshay. you can pick a time at podm.in/30min.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 17:32 UTC, Nirdosh Jagota wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thanks for following up, and for sending the details. Before I decide, could you clarify a few points?<br>Disclosure, examples, topics and review, audience fit, fee and terms, links and usage.<br>Happy to jump on a short call once I have these answers.</blockquote></div>",
+  "subject": "Re: One biotech experiment left to fund. Which would you choose?",
+  "text": "hi Nirdosh,\n\nthanks for the detailed questions. most of them are answered here: podm.in/why-sponsor\n\none thing worth knowing: Akshay is more of a B2B voice than a consumer influencer. if you want to reach a business audience, this is the right show for you. it's also a strong platform for founder branding.\n\nyou can reuse the episode and clips on your own channels, and we add your accounts as collaborators on our posts.\n\nif anything is still open after that, happy to set up a quick call with Akshay. you can pick a time at podm.in/30min.\n\nbest,\nZoya \u2728\n\nOn Wed, 2 Dec 2026 at 17:32 UTC, Nirdosh Jagota wrote:\n> Thanks for following up, and for sending the details. Before I decide, could you clarify a few points?\n> Disclosure, examples, topics and review, audience fit, fee and terms, links and usage.\n> Happy to jump on a short call once I have these answers."
+ },
+ "engagement_ref": "42019a301a7f81c1bd6af4d38806e84e",
+ "expires": "2026-12-03T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:17:54+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "nirdosh-package-questions-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:25:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1666",
+ "to_refs": [
+  "people:42019a301a7f81a4a890de403162ee11"
+ ],
+ "voice": "zoya"
+}
