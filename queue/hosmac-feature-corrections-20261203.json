@@ -5,7 +5,7 @@
   "Claude note: '2026-12-03: Hasti flagged two facts in the live feature; Zoya confirmed both will be corrected; Ranjita's correction step added'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature (decisions 636, 667): a factual error flagged after publishing is corrected by Ranjita; Zoya confirms on the thread",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-03T13:51:25+00:00",
    "attempt": "att-ctudefugxv",
+   "evidence": null,
    "owner": "cse_019pwcUztnGPrk6yCygffHao",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:6bd3f333-88f3-46e9-878f-c61e82a6ff59",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T13:51:25+00:00",
-  "attempt": "att-ctudefugxv",
-  "owner": "cse_019pwcUztnGPrk6yCygffHao"
- },
  "content": {
   "html": "<p>hi Hasti,</p><p>thanks for flagging these. we'll correct both in the article:</p><p>1/ the revenue figure will say it's the combined figure for India and the UAE, wherever it appears</p><p>2/ the investor will read as the family office of Narottam Sekhsaria</p><p>we'll let you know once the changes are live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 17:09, Hasti Bhanushali wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Greetings!<br><br>Thank you for publishing the article.<br><br>There are 1-2 minor changes in the facts &amp; figures mentioned; I am<br>highlighting them here:<br><br>1) The revenue that you&#x27;ve mentioned is a combined figure from India &amp; UAE,<br>also we could remove this from the headline perhaps<br>2) The investor is mentioned as Narottam Sekhsaria, however it should be<br>The family office of Narottam Sekhsaria (it was not his solo investment)<br><br>Request you to kindly make these edits. If any confusion, we can get on a<br>quick call.</blockquote></div>",
   "subject": "Re: Re: Podcast Guest Opportunity | Dr. Vivek Desai, Founder & Managing Director, HOSMAC",
@@ -54,6 +52,13 @@
    "attempt": "att-ctudefugxv",
    "event": "claimed",
    "owner": "cse_019pwcUztnGPrk6yCygffHao"
+  },
+  {
+   "at": "2026-12-03T13:52:34+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:6bd3f333-88f3-46e9-878f-c61e82a6ff59",
+   "result": "accepted"
   }
  ],
  "id": "hosmac-feature-corrections-20261203",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-03T13:20:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 21:38 JST (session_019pwcV4juaDMGJfvmYQJk8K), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1698",
  "to_refs": [
   "people:3f219a301a7f81b98b60ff67e6805566"
