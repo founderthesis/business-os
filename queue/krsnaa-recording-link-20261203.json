@@ -5,7 +5,9 @@
   "Claude note: '2026-12-03: recording booked via zcal for Tue 8 Dec 15:00 IST (18:30 JST); Zoya sent podm.in/studio to Shub and Dhriti'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-813d-a307-e57f7dac8b48",
+  "at": "2026-12-03T14:47:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording link (wording page; STEP 0r, decision 445; podm.in/studio from 3 Dec, decision 727): a booked FT recording; guest has no address, so To the company-side invite attendee",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:7c8b97ae-89c4-486f-84b3-f04d9464e05f",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-813d-a307-e57f7dac8b48",
+   "at": "2026-12-03T14:47:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "krsnaa-recording-link-20261203",
