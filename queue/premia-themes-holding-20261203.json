@@ -6,7 +6,7 @@
   "Claude note: '2026-12-03: Sneha asked again for talking points (2 Dec); themes holding line sent; on Akshay's list (decision 707)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Themes on request (Rules for Zoya section 4, widens decision 453): no prep note yet, one holding line; themes from our side need Akshay's yes with no precall notes (decision 413); holding reply is an Akshay ask (decision 707)",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-03T03:56:39+00:00",
    "attempt": "att-nwcansppxu",
+   "evidence": "sent via draft send",
    "owner": "sndr-run-a",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe-b097ab62-4b08-428f-8013-3149cc718b93",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:3ee19a301a7f818a989af9ecb090d680"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T03:56:39+00:00",
-  "attempt": "att-nwcansppxu",
-  "owner": "sndr-run-a"
- },
  "content": {
   "html": "<p>hi Sneha,</p><p>noted. we&#x27;ll share a few broad talking points for Sinduri shortly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 04:06 UTC, Sneha Lekhwar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Just following up once again regarding the questions for Sinduri Ma&#x27;am. The team is requesting a questionnaire or a few potential talking points that could be shared with us for reference.<br><br>We require these details to complete the internal formalities and take the payment process forward.</blockquote></div>",
   "subject": "Re: Re: Podcast Feature Opportunity \u2013 Ms. Sinduri Reddy, Founder of Premia Academy",
@@ -49,6 +47,13 @@
    "attempt": "att-nwcansppxu",
    "event": "claimed",
    "owner": "sndr-run-a"
+  },
+  {
+   "at": "2026-12-03T04:00:36+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send",
+   "provider_id": "mcpe-b097ab62-4b08-428f-8013-3149cc718b93",
+   "result": "accepted"
   }
  ],
  "id": "premia-themes-holding-20261203",
@@ -56,7 +61,7 @@
  "not_before": "2026-12-03T03:25:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 12:38 JST",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1647",
  "to_refs": [
   "people:3f119a301a7f81e5b891fd4a180e0a9b"
