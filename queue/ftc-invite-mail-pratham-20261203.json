@@ -1,7 +1,7 @@
 {
  "action_key": "42b19a301a7f81869a11c4996c8299ef:ftc-invite-mail",
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay, 3 Dec CTO chat: 'I want to invite Pratt also to the wa group - did he send his no? If not then follow up'; text is the approved FT Community invite by mail, word for word, first name changed",
@@ -12,17 +12,15 @@
   {
    "at": "2026-12-03T07:51:58+00:00",
    "attempt": "att-mecuznakvf",
+   "evidence": null,
    "owner": "sender-019pwcUzpZ-1650",
-   "parts": {}
+   "parts": {},
+   "provider_id": "gmail:1a23ae3b771fca32",
+   "result": "accepted"
   }
  ],
  "cc_refs": [],
  "channel": "email",
- "claim": {
-  "at": "2026-12-03T07:51:58+00:00",
-  "attempt": "att-mecuznakvf",
-  "owner": "sender-019pwcUzpZ-1650"
- },
  "content": {
   "html": "<p>Hi Pratt,</p><p>Thanks again for speaking to me the other day, I learnt a lot from it!</p><p>I&#x27;d like to invite you to the curated community of founders and VCs I have interviewed till date: 550+ folks, ranging from bootstrapped founders to unicorns and IPOed companies.</p><p>A few of the folks in the group:</p><p>Abhishek Goyal (Tracxn), Alok Goyal (Stellaris Venture Partners), Amit Jain (CarDekho), Aneesh Reddy (Capillary Technologies), Ankit Garg (Wakefit), Ankit Mehta (ideaForge), Ashish Singhal (CoinSwitch), Beerud Sheth (Gupshup and Upwork), Bhavin Shah (Moveworks), Gaurav Khatri (Noise), Jaydeep Barman (Rebel Foods), Krishna Kumar (Simplilearn), Mark Kahn (Omnivore), Neeraj Khandelwal (CoinDCX), Pranav Pai (3one4 Capital), Rohit Chennamaneni (Darwinbox), Sasha Mirchandani (Kae Capital), Shan Kadavil (FreshToHome), Srinath Ravichandran (Agnikul Cosmos), Vishal Gondal (GOQii) and Vivek Narain (The Quorum)</p><p>... and 500+ more, full list at: podm.in/community</p><p>It&#x27;s a WhatsApp group. If you&#x27;d like to be added and introduced to the community, just reply with your WhatsApp number.</p><p>Thanks &amp; Regards,<br>Akshay Datt</p>",
   "new_thread": true,
@@ -48,6 +46,13 @@
    "attempt": "att-mecuznakvf",
    "event": "claimed",
    "owner": "sender-019pwcUzpZ-1650"
+  },
+  {
+   "at": "2026-12-03T07:52:15+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "gmail:1a23ae3b771fca32",
+   "result": "accepted"
   }
  ],
  "id": "ftc-invite-mail-pratham-20261203",
@@ -56,7 +61,7 @@
  "recipient_note": "Fresh mail to the guest alone, no Cc (personal invite, template 'FT Community invite by mail').",
  "rule_version": "CTO 3 Dec, decision 700",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:42519a301a7f814f838dc54885426dfa"
  ],
