@@ -5,7 +5,9 @@
   "Claude note on the Skyljo row: '2026-12-03: Palak (one2en) re-pitched Skyljo on the Decimal Point release thread and asked for a number; Zoya shared Akshay's WhatsApp and a holding line; Akshay's ask on the row'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-819e-8f91-d71915b56401",
+  "at": "2026-12-03T13:01:50+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer: someone needs a number (Rules for Zoya section 4, Akshay 28 Nov; decision 613 for PR contacts) plus the holding line for the Skyljo re-pitch, which is on Akshay's list (decisions 571, 621, 707)",
@@ -57,6 +59,11 @@
    "evidence": "draft send accepted 12:54Z",
    "provider_id": "sent:2058",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-819e-8f91-d71915b56401",
+   "at": "2026-12-03T13:01:50+00:00",
+   "event": "applied"
   }
  ],
  "id": "skyljo-number-holding-20261203",
