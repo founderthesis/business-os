@@ -7,7 +7,9 @@
   "Claude note: '2026-12-03: release Mail 6 (patron ask) sent; release sequence done'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81a4-85f9-c4ecedeb3d4c",
+  "at": "2026-12-03T08:54:50+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 Mail 6, patron ask at +7 days, only if they shared (decision 601); skips checked: not sponsored, not a patron, no patron no, no open complaint; Guest shared = Posted",
@@ -71,6 +73,11 @@
    "event": "reconciled",
    "evidence": "Found in Zoya Sent: [Gmail]/Sent Mail:1993 at 2026-12-03T03:53:01Z, subject 'Re: myHQ Episode releasing this Thursday | Founder Thesis pod', the patron ask to Utkarsh; checked by the 17:38 wake",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81a4-85f9-c4ecedeb3d4c",
+   "at": "2026-12-03T08:54:50+00:00",
+   "event": "applied"
   }
  ],
  "id": "myhq-release-mail6-20261203",
