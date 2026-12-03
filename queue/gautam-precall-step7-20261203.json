@@ -1,0 +1,57 @@
+{
+ "action_key": "3f019a301a7f8120be93f84d3ae3730f:followup:seq-2-7:2026-12-02T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 7 to Debanjali (Gautam Saraugi)' (Kind Email out, Source Gmail, Engagement linked)",
+  "Next action: replace segment 'Zoya [followup seq-2-7 2026-12-02T00:00:00+09:00]: precall step 7 on 2 Dec' with 'Zoya [followup seq-2-8 2026-12-10T00:00:00+09:00]: precall step 8 on 10 Dec' (other segments stay)",
+  "Zoya date = 2026-12-10",
+  "Chase step = 7",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '3 Dec, Zoya to Debanjali (Gautam Saraugi): precall step 7'",
+  "Claude note line '2026-12-03: Zoya sent precall step 7 (who's-been-on angle)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 1 step 7 (Tier 1; milestone angle needs a sales-page milestone, so mail 8's who's-been-on angle with names from the approved show credentials list); Debanjali confirmed 18 Nov PR Pundit still represents Gautam; nothing since our 25 Nov step 6",
+  "evidence_ref": "notion:engagement:3f019a301a7f8120be93f84d3ae3730f"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f8173b378c7371eb85530",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Debanjali,</p><p>Akshay has sat down with Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods) and Dinesh Agarwal (IndiaMART) on Founder Thesis. Gautam would fit right in. would a 30-minute planning call work sometime soon? you can book it with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 09:07 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Debanjali,<br><br>thanks for confirming. if the next few months are packed for Gautam, just tell us a month that suits and we&#x27;ll come back then. or you can book a 30-minute planning call with Akshay now: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
+  "subject": "RE: Founder Thesis",
+  "text": "hi Debanjali,\n\nAkshay has sat down with Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods) and Dinesh Agarwal (IndiaMART) on Founder Thesis. Gautam would fit right in. would a 30-minute planning call work sometime soon? you can book it with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728\n\nOn Wed, 25 Nov 2026 at 09:07 UTC, Zoya wrote:\n> hey Debanjali,\n>\n> thanks for confirming. if the next few months are packed for Gautam, just tell us a month that suits and we'll come back then. or you can book a 30-minute planning call with Akshay now: podm.in/30min\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f8120be93f84d3ae3730f",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f8120be93f84d3ae3730f",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-03T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:38:18+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "gautam-precall-step7-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 25 Nov step 6 (latest): To Debanjali, Cc Dhruvi (PR Pundit, on the latest) and Akshay. Peers are names from the approved show credentials (verified on the guest list).",
+ "rule_version": "zoya-slow composer 3 Dec 12:28 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1702",
+ "to_refs": [
+  "people:3ed19a301a7f81e38aaaf1fdc28083ac"
+ ],
+ "voice": "zoya"
+}
