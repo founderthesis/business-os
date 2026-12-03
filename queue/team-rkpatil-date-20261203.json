@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent: release date note to Sarika for R.K. Patil (Thu 29 Apr)' linked to the row"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release date, Founder Thesis only (decision 698): Zoya sets the next free slot and tells Sarika in Zoya <> Team",
@@ -15,16 +15,17 @@
    "at": "2026-12-03T13:54:41+00:00",
    "attempt": "att-hfhmycrhrp",
    "owner": "cse_019pwcUztnGPrk6yCygffHao",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-03T13:55:00+00:00",
+     "provider_id": "3EB0CFCE82D4C3FA51576E",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-03T13:54:41+00:00",
-  "attempt": "att-hfhmycrhrp",
-  "owner": "cse_019pwcUztnGPrk6yCygffHao"
- },
  "content": {
   "parts": [
    {
@@ -52,6 +53,13 @@
    "attempt": "att-hfhmycrhrp",
    "event": "claimed",
    "owner": "cse_019pwcUztnGPrk6yCygffHao"
+  },
+  {
+   "at": "2026-12-03T13:55:00+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0CFCE82D4C3FA51576E",
+   "result": "accepted"
   }
  ],
  "id": "team-rkpatil-date-20261203",
@@ -59,7 +67,7 @@
  "not_before": "2026-12-03T13:20:00+00:00",
  "rule_version": "rules-gate wake 3 Dec 21:38 JST (session_019pwcV4juaDMGJfvmYQJk8K), release 1816f62, four rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
