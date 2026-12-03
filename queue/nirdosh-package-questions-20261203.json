@@ -6,7 +6,9 @@
   "Claude note: '2026-12-03: Nirdosh asked detailed questions (disclosure, examples, topics, US audience, fee and refund, links and reuse); Zoya sent the detailed-package answer (decision 432)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f8137a8f4f5a3e23891d3",
+  "at": "2026-12-03T04:44:37+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored: detailed package questions (decision 432): routine, never on Akshay's list; a call with Akshay for anything left",
@@ -51,6 +53,11 @@
    "evidence": "sent via draft send",
    "provider_id": "mcpe-69c67352-d176-4c5a-a3d7-74a9922da083",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f8137a8f4f5a3e23891d3",
+   "at": "2026-12-03T04:44:37+00:00",
+   "event": "applied"
   }
  ],
  "id": "nirdosh-package-questions-20261203",
