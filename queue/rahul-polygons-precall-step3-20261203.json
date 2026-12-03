@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 3 (who listens)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f81bc8fe1d9e549ee27ba",
+  "at": "2026-12-03T04:46:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 3 'who listens' (Tier 2); nothing from Radhika since our 25 Nov step 2",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send; To set explicitly and read back",
    "provider_id": "mcpe-55a04039-2ec1-4119-adff-362795a28974",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f81bc8fe1d9e549ee27ba",
+   "at": "2026-12-03T04:46:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "rahul-polygons-precall-step3-20261203",
