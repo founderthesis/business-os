@@ -10,7 +10,9 @@
   "Claude note line '2026-12-03: Zoya sent precall step 7 to Tanvesha (milestone angle, 1.25mn YouTube views; Tier 1 inbound weekly to month 3, next 10 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a30-1a7f-81ef-9d91-fe5eb65713d6",
+  "at": "2026-12-03T12:03:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 step 7 (Tier 1, milestone angle with the approved 1.25mn YouTube views figure); Tier 1 inbound weekly cadence after month 1 (decision 375); Tanvesha's 19 Nov questions were answered on 19 Nov, nothing from their side since our 26 Nov step 6",
@@ -70,6 +72,11 @@
    "evidence": null,
    "provider_id": "3b99a507-f233-4598-8795-b0869c77deb9",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a30-1a7f-81ef-9d91-fe5eb65713d6",
+   "at": "2026-12-03T12:03:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "arun-precall-step7-20261203",
