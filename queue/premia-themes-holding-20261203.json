@@ -1,0 +1,47 @@
+{
+ "action_key": "3f019a301a7f81178bd4ea089dfa2cf2:reply:uid-zoya-INBOX-1647",
+ "after_send": [
+  "Activity Email out 'Zoya sent: themes holding line to Sneha for Sinduri Reddy (Premia)' linked to the row",
+  "Waiting on: add Akshay; Next action: prepend 'Akshay: Sneha (Premia) asks again (2 Dec) for talking points before Sinduri's planning call, for their payment formalities. Recommend: ok Zoya sending 4 broad themes drafted from the eval (decision 413). Or: hold to the planning call. Answer in Your call'; drop the misc nudge 2 segment (answered)",
+  "Claude note: '2026-12-03: Sneha asked again for talking points (2 Dec); themes holding line sent; on Akshay's list (decision 707)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Themes on request (Rules for Zoya section 4, widens decision 453): no prep note yet, one holding line; themes from our side need Akshay's yes with no precall notes (decision 413); holding reply is an Akshay ask (decision 707)",
+  "evidence_ref": "zoya-inbox:INBOX:1647"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f219a301a7f81e9b73bd96ddcc60514",
+  "thread-cc:Sneha's colleague (Konnections, pre15)",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:3ee19a301a7f818a989af9ecb090d680"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Sneha,</p><p>noted. we&#x27;ll share a few broad talking points for Sinduri shortly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 04:06 UTC, Sneha Lekhwar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Just following up once again regarding the questions for Sinduri Ma&#x27;am. The team is requesting a questionnaire or a few potential talking points that could be shared with us for reference.<br><br>We require these details to complete the internal formalities and take the payment process forward.</blockquote></div>",
+  "subject": "Re: Re: Podcast Feature Opportunity \u2013 Ms. Sinduri Reddy, Founder of Premia Academy",
+  "text": "hi Sneha,\n\nnoted. we'll share a few broad talking points for Sinduri shortly.\n\nbest,\nZoya \u2728\n\nOn Wed, 2 Dec 2026 at 04:06 UTC, Sneha Lekhwar wrote:\n> Just following up once again regarding the questions for Sinduri Ma'am. The team is requesting a questionnaire or a few potential talking points that could be shared with us for reference.\n> \n> We require these details to complete the internal formalities and take the payment process forward."
+ },
+ "engagement_ref": "3f019a301a7f81178bd4ea089dfa2cf2",
+ "expires": "2026-12-03T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-03T03:17:56+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "premia-themes-holding-20261203",
+ "mode": "live",
+ "not_before": "2026-12-03T03:25:00+00:00",
+ "rule_version": "rules-gate wake 3 Dec 12:38 JST",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1647",
+ "to_refs": [
+  "people:3f119a301a7f81e5b891fd4a180e0a9b"
+ ],
+ "voice": "zoya"
+}
