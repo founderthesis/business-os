@@ -6,7 +6,9 @@
   "Claude note line '2026-12-03: Diya: team on offsite, call with Sumit the week after they are back; acknowledged'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42b19a301a7f818bbab6ce23246eb1db",
+  "at": "2026-12-03T06:58:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us, once per thread per 7 days, no signature",
@@ -58,6 +60,11 @@
    "evidence": "MCP Emails draft send accepted; To and Cc set from resolved refs",
    "provider_id": "7abb486b-cc45-4b31-bdb0-1abac45b7cba",
    "result": "accepted"
+  },
+  {
+   "activity": "42b19a301a7f818bbab6ce23246eb1db",
+   "at": "2026-12-03T06:58:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "phitku-thumbs-20261203b",
