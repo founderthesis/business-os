@@ -5,7 +5,9 @@
   "Row: Waiting on Zoya, Next action 'Zoya: check in with Anavit (4WD PR) on Vishal, Jan 2027 (Akshay, 3 Dec: maybe next year)', Zoya date 2027-01-11, Next date cleared, Your call cleared, Claude note line '2026-12-04: Akshay's call (3 Dec, maybe next year) sent to Anavit; check in Jan 2027'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81b7-a6dd-c2e65da95d1d",
+  "at": "2026-12-04T04:50:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call): on WhatsApp to Sarika, 3 Dec: 'I don't want to interview him currently', 'Maybe next year'; same recipients as our 3 Dec reply on this thread (RECIPIENTS 1); no date promised (decision 418)",
@@ -60,6 +62,11 @@
    "evidence": "sent; Sent copy Sent Mail:2079; To and Cc match refs",
    "provider_id": "203f4b44-9f75-44d8-931d-f8898f3216e7",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81b7-a6dd-c2e65da95d1d",
+   "at": "2026-12-04T04:50:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "wtf-not-now-20261204b",
