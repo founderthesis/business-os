@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Sujal nudged (INBOX 1720) offering a free sample short; Zoya re-sent podm.in/pitch-to-us; Akshay decides once the form lands'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8124-94a4-fdaec43a2e91",
+  "at": "2026-12-04T08:56:55+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Vendor or service pitch redirect (wording page; decision 225): prices, trials and terms stay Akshay's once the form lands (decision 239)",
@@ -57,6 +59,11 @@
    "evidence": "sent via draft, To/Cc read back equal to resolved refs",
    "provider_id": "sent 2026-12-04T08:55:14.405Z",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8124-94a4-fdaec43a2e91",
+   "at": "2026-12-04T08:56:55+00:00",
+   "event": "applied"
   }
  ],
  "id": "novix-sujal-form-20261204",
