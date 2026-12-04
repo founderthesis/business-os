@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Smita asked for sample features (INBOX 1716); Zoya confirmed her two examples are the format, call link again; thread INBOX:1716: replied'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-810c-b88c-df32a4e7a09f",
+  "at": "2026-12-04T08:56:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine reply on the free feature (decisions 636, 667, 706): what the feature is, from the wording page; founderthesis.com and podm.in/30min are approved links",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "3bbcc00c-ff00-4d1e-987f-616b3ff8db54",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-810c-b88c-df32a4e7a09f",
+   "at": "2026-12-04T08:56:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "lavish-smita-samples-20261204",
