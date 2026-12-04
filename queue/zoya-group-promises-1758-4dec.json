@@ -21,7 +21,13 @@
    "at": "2026-12-04T09:51:50+00:00",
    "attempt": "att-hqhuxxrbke",
    "owner": "cse_019pwcV1E9LW8biqMA6wqnFN",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-04T09:52:01+00:00",
+     "provider_id": "3EB09C1316367DF6E7ED93",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -75,6 +81,13 @@
    "attempt": "att-hqhuxxrbke",
    "event": "claimed",
    "owner": "cse_019pwcV1E9LW8biqMA6wqnFN"
+  },
+  {
+   "at": "2026-12-04T09:52:01+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB09C1316367DF6E7ED93",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-promises-1758-4dec",
