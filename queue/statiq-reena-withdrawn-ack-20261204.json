@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: reply to Reena (Group Teamwork): noted Akshit's withdrawal' (Kind Email out, Source Gmail, Engagement linked)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200): their side withdrew Akshit from the podcast",
@@ -14,8 +14,11 @@
   {
    "at": "2026-12-04T06:56:36+00:00",
    "attempt": "att-cduxwvryvw",
+   "evidence": null,
    "owner": "cse_019pwcV1kro5HysRG4EtX8Lj",
-   "parts": {}
+   "parts": {},
+   "provider_id": "79c12eeb-9c6a-4886-ae65-3b54df2f53c8",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -23,11 +26,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-04T06:56:36+00:00",
-  "attempt": "att-cduxwvryvw",
-  "owner": "cse_019pwcV1kro5HysRG4EtX8Lj"
- },
  "content": {
   "html": "<p>hi Reena,</p><p>thanks for letting us know, noted. if things change for Akshit later, do get in touch.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 05:05 UTC, Reena Teamwork wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,\r<br>\r<br>Thank you for considering Statiq. Unfortunately, the Akshit won&#x27;t be able\r<br>to participate in the podcast due to some internal reasons. Apologies for\r<br>the inconvenience, and thank you for understanding.</blockquote></div>",
   "subject": "Re: Seeking Podcast Opportunity || Building India\u2019s EV Charging Network \u2013 Statiq\u2019s Growth Journey",
@@ -52,6 +50,13 @@
    "attempt": "att-cduxwvryvw",
    "event": "claimed",
    "owner": "cse_019pwcV1kro5HysRG4EtX8Lj"
+  },
+  {
+   "at": "2026-12-04T06:56:46+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "79c12eeb-9c6a-4886-ae65-3b54df2f53c8",
+   "result": "accepted"
   }
  ],
  "id": "statiq-reena-withdrawn-ack-20261204",
@@ -60,7 +65,7 @@
  "recipient_note": "Reply on Reena's 4 Dec 05:05Z mail (INBOX 1710: From Reena, To Zoya, Cc Anvi, ad@): To Reena, Cc Anvi and Akshay.",
  "rule_version": "zoya-day wake 4 Dec 15:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1710",
  "to_refs": [
   "people:40b19a301a7f812d9fa6c559d9b4b8e7"
