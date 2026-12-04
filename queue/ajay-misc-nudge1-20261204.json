@@ -10,7 +10,9 @@
   "Claude note line '2026-12-04: Zoya sent misc nudge 1 to Renu (Saturday time, Ajay's email); nudge 2 on 11 Dec (5 working days, Cadences)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8185-b893-d95c3444f5e4",
+  "at": "2026-12-04T04:48:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 4 misc chase nudge 1 (Akshay's 24 Nov ask for a Saturday time and Ajay's email; his 28 Nov hand-written mail paused the chase 4 working days, decision 375, to 4 Dec)",
@@ -62,6 +64,11 @@
    "evidence": "sent to Renu, cc ad",
    "provider_id": "025621b5-a8de-4c1f-bb3b-34975c30210d",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8185-b893-d95c3444f5e4",
+   "at": "2026-12-04T04:48:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "ajay-misc-nudge1-20261204",
