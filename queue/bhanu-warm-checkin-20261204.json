@@ -8,7 +8,7 @@
   "Claude note line '2026-12-04: Zoya sent the one warm check-in to Mayurakshi (decision 625, 30 days after her 4 Nov mail); nothing more unless they write; Park proposals 18 Dec if silent'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Pause on their word (decision 625; Rules for Zoya: follow-ups 5c pause table): Mayurakshi wrote 4 Nov 'we'll reach out as and when we can move this forward'; 30 days on, one short warm check-in on the primary thread, then nothing unless they write (then Park proposals)",
@@ -18,19 +18,17 @@
   {
    "at": "2026-12-04T03:56:33+00:00",
    "attempt": "att-pknxfccwda",
+   "evidence": "sent to Mayurakshi, cc ad",
    "owner": "cse_019pwcV14Phwk2WkRHvU9A2h",
-   "parts": {}
+   "parts": {},
+   "provider_id": "a4a4c358-03a1-412c-9420-cb483d2f978a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-04T03:56:33+00:00",
-  "attempt": "att-pknxfccwda",
-  "owner": "cse_019pwcV14Phwk2WkRHvU9A2h"
- },
  "content": {
   "html": "<p>hi Mayurakshi,</p><p>hope you&#x27;re well. checking in on Bhanu&#x27;s conversation with Akshay on Founder Thesis. whenever you&#x27;re ready to move forward, a 2-hour recording slot can be booked here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 16 Nov 2026 at 07:09 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hey Mayurakshi,</p><p>checking in on Bhanu&#39;s recording slot. thanks for coordinating!</p><p>best,<br>Zoya \u2728</p></blockquote></div>",
   "subject": "Re: Re: Exploring Opportunity | A Made-in-India Global Tech Story: Bhanu Chopra, RateGain for Your Podcast",
@@ -55,6 +53,13 @@
    "attempt": "att-pknxfccwda",
    "event": "claimed",
    "owner": "cse_019pwcV14Phwk2WkRHvU9A2h"
+  },
+  {
+   "at": "2026-12-04T03:56:57+00:00",
+   "event": "outcome",
+   "evidence": "sent to Mayurakshi, cc ad",
+   "provider_id": "a4a4c358-03a1-412c-9420-cb483d2f978a",
+   "result": "accepted"
   }
  ],
  "id": "bhanu-warm-checkin-20261204",
@@ -63,7 +68,7 @@
  "recipient_note": "Reply on Zoya's 16 Nov mail (Sent 1327, the thread's latest; Mayurakshi's 4 Nov mail is their last): To Mayurakshi, Cc Akshay.",
  "rule_version": "zoya-slow composer 4 Dec 11:54 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1327",
  "to_refs": [
   "people:40e19a301a7f810cac11fe2aaa0d617b"
