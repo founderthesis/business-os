@@ -1,0 +1,42 @@
+{
+ "action_key": "group-zoya:digest:2026-12-04T19:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-1938-4dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest (decision 304)",
+  "evidence_ref": "notion:activity:42c19a301a7f812b959fe6a79b1270cc"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 18:51\n- new on your list: Pratik Sud (Synq Work): his 4 Dec precall didn't happen, the invite mail got stuck at his server. I'd ask Esther to rebook\n- Akshay Munjal: Himanshu also asks if Mr. Munjal can post his own screenshot of the feature call. added to your open ask\n- Vimal Singh SV: Simran chased again, our holding reply already went. still on your list\n- Suyash Singh (GalaxEye): precall done, it's a book. I'm asking Rumi for recording slots\n- Pritika Singh (MOHH): feature call done, the feature is with Ranjita\n- Fireside Ventures: Tanvi passed for now, row closed"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-04T13:55:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T10:58:59+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-1938-4dec",
+ "mode": "live",
+ "not_before": "2026-12-04T11:05:00+00:00",
+ "rule_version": "WhatsApp phase 4 Dec 19:38 JST wake (prompt whatsapp.txt at 1816f62)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
