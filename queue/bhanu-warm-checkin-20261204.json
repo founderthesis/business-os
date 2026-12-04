@@ -1,0 +1,54 @@
+{
+ "action_key": "3f019a301a7f812c997fed3c232aae9d:checkin:625:2026-12-04T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: warm check-in to Mayurakshi (RateGain) for Bhanu Chopra' (Kind Email out, Source Gmail, Engagement linked)",
+  "Next action: replace segment 'Zoya [checkin 625 2026-12-04T00:00:00+09:00]: one warm check-in to Mayurakshi on the primary thread on 4 Dec, then Park if silent. No other chase.' with 'Zoya [followup park-625 2026-12-18T00:00:00+09:00]: no reply to the 4 Dec check-in: Park proposals on 18 Dec (decision 625, no other chase)' (the 'Fix' and 'Waiting on Mayurakshi' segments stay)",
+  "Zoya date = 2026-12-18",
+  "Last activity = '4 Dec, Zoya to Mayurakshi (RateGain): the one warm check-in (decision 625)'",
+  "Claude note line '2026-12-04: Zoya sent the one warm check-in to Mayurakshi (decision 625, 30 days after her 4 Nov mail); nothing more unless they write; Park proposals 18 Dec if silent'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Pause on their word (decision 625; Rules for Zoya: follow-ups 5c pause table): Mayurakshi wrote 4 Nov 'we'll reach out as and when we can move this forward'; 30 days on, one short warm check-in on the primary thread, then nothing unless they write (then Park proposals)",
+  "evidence_ref": "notion:engagement:3f019a301a7f812c997fed3c232aae9d"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Mayurakshi,</p><p>hope you&#x27;re well. checking in on Bhanu&#x27;s conversation with Akshay on Founder Thesis. whenever you&#x27;re ready to move forward, a 2-hour recording slot can be booked here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 16 Nov 2026 at 07:09 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hey Mayurakshi,</p><p>checking in on Bhanu&#39;s recording slot. thanks for coordinating!</p><p>best,<br>Zoya \u2728</p></blockquote></div>",
+  "subject": "Re: Re: Exploring Opportunity | A Made-in-India Global Tech Story: Bhanu Chopra, RateGain for Your Podcast",
+  "text": "hi Mayurakshi,\n\nhope you're well. checking in on Bhanu's conversation with Akshay on Founder Thesis. whenever you're ready to move forward, a 2-hour recording slot can be booked here: podm.in/book\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f812c997fed3c232aae9d",
+ "expect": [
+  {
+   "equals": "Booking",
+   "page": "3f019a301a7f812c997fed3c232aae9d",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T03:07:36+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "bhanu-warm-checkin-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T03:30:00+00:00",
+ "recipient_note": "Reply on Zoya's 16 Nov mail (Sent 1327, the thread's latest; Mayurakshi's 4 Nov mail is their last): To Mayurakshi, Cc Akshay.",
+ "rule_version": "zoya-slow composer 4 Dec 11:54 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1327",
+ "to_refs": [
+  "people:40e19a301a7f810cac11fe2aaa0d617b"
+ ],
+ "voice": "zoya"
+}
