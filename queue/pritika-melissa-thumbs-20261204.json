@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: \ud83d\udc4d to Melissa (Alphabet Media)' (Kind Email out, Source Gmail, Engagement 40219a301a7f81cf9331c31d14f879c0, Action key the record's)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a301a7f81058977e2a545ced90c",
+  "at": "2026-12-04T14:47:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 404 emoji acknowledgement: an update with no ask, under 48 hours, first on this thread in 7 days",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "80d81f28-efb2-4ecd-9fc9-0fab16eac2db",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a301a7f81058977e2a545ced90c",
+   "at": "2026-12-04T14:47:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "pritika-melissa-thumbs-20261204",
