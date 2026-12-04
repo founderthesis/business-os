@@ -5,7 +5,7 @@
   "Claude note line '2026-12-04: Himanshu asked for a screen recording or screenshot of the feature call (INBOX 1723); Zoya: the call is never published, only the article (decision 699); thread INBOX:1723: replied'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Fixed answer 'Is the feature call recorded or published?' (decision 699, Rules for Zoya section 4); the LinkedIn post line is the feature trade's Mail 4 (decision 706)",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-04T08:54:43+00:00",
    "attempt": "att-zzjqmhcrcc",
+   "evidence": "sent via draft, To/Cc read back equal to resolved refs",
    "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent 2026-12-04T08:54:55.795Z",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-04T08:54:43+00:00",
-  "attempt": "att-zzjqmhcrcc",
-  "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r"
- },
  "content": {
   "html": "<p>hi Himanshu,</p><p>the call itself is never published, even if we record it, so there&#x27;s no recording or screenshot to share. the only thing that comes out of it is the written feature on founderthesis.com.</p><p>once it&#x27;s live, we&#x27;ll send you the link with a ready line Mr. Munjal can post on LinkedIn.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 07:41 UTC, Himanshu Gonsola wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,\r<br>\r<br>Can you please screen record or take a screenshot of the interaction? It will help us to create a nice post for LinkedIn.\r<br>\r<br>\r<br>\r<br>\r<br>\r<br>\r<br>Regards,\r<br>\r<br>Himanshu Gonsola| Account Manager | Delhi\r<br>\r<br>\r<br>Website&lt;http://www.adfactorspr.com/&gt; | Blog&lt;http://blog.adfactorspr.com/&gt; | Facebook&lt;https://www.facebook.com/AdfactorsPROfficial/&gt; | Twitter&lt;https://twitter.com/AdfactorsPR&gt; | LinkedIn&lt;https://www.linkedin.com/company/adfactors-pr/&gt; | Instagram&lt;https://www.instagram.com/adfactors_pr/&gt;\r<br>\r<br>\r<br>\r<br>Disclaimer: The information in this email is confidential and is intended solely for the addressee(s). Access to this email by anyone else is unauthorized. If you are not an intended recipient, you must not read, use or disseminate the information contained in this email\r<br>\r<br>________________________________</blockquote></div>",
   "subject": "Re: Exploring podcast for Akshay Munjal, Founder, Hero Education and Pro-Chancellor, BML Munjal University (BMU).",
@@ -52,6 +50,13 @@
    "attempt": "att-zzjqmhcrcc",
    "event": "claimed",
    "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r"
+  },
+  {
+   "at": "2026-12-04T08:54:56+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft, To/Cc read back equal to resolved refs",
+   "provider_id": "sent 2026-12-04T08:54:55.795Z",
+   "result": "accepted"
   }
  ],
  "id": "munjal-himanshu-no-recording-20261204",
@@ -60,7 +65,7 @@
  "recipient_note": "Reply on Himanshu's 4 Dec 07:41Z mail (INBOX 1723: From Himanshu, To Zoya, Cc ad@): To Himanshu, Cc Akshay",
  "rule_version": "zoya-day wake 4 Dec 17:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1723",
  "to_refs": [
   "people:3ed19a301a7f8105a3f8f6203a0f9b76"
