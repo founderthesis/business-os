@@ -6,7 +6,9 @@
   "Claude note line '2026-12-04: Asmi welcomed Zoya 09:18Z (INBOX:1728); holding reply sent (decision 437); the Akshay ask stays; thread INBOX:1728: on Akshay's list (Zoya day 19:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a301a7f81818c09e05f363de9ef",
+  "at": "2026-12-04T11:07:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 437, 571): their side welcomed Zoya after the loop-in and expects next steps; the pitch waits on Akshay's decision (row New, Waiting on Akshay, eval running)",
@@ -66,6 +68,11 @@
    "owner": "cse_019pwcUzw9QA8uaueQQyYYZe",
    "provider_id": "1c890f86-a687-48cb-85e5-6a00b91d4ac2",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a301a7f81818c09e05f363de9ef",
+   "at": "2026-12-04T11:07:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "lalit-asmi-hold-20261204",
