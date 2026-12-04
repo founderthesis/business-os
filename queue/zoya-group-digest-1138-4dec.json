@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c b (decision 304): digest in the Zoya group when something worth his attention happened",
   "evidence_ref": "notion:engagement:42c19a301a7f8193af98d6c042f00efe"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T03:54:37+00:00",
+   "attempt": "att-yzqhzjbpvf",
+   "owner": "cse_019pwcV14Phwk2WkRHvU9A2h",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-04T03:54:37+00:00",
+  "attempt": "att-yzqhzjbpvf",
+  "owner": "cse_019pwcV14Phwk2WkRHvU9A2h"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-04T02:53:08+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T03:54:37+00:00",
+   "attempt": "att-yzqhzjbpvf",
+   "event": "claimed",
+   "owner": "cse_019pwcV14Phwk2WkRHvU9A2h"
   }
  ],
  "id": "zoya-group-digest-1138-4dec",
@@ -34,7 +52,7 @@
  "not_before": "2026-12-04T02:53:07+00:00",
  "rule_version": "rules-gate wake 4 Dec 11:38 JST (cse_019pwcV2qyehf3QhPJi8nA2Q), release 1816f62, four rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
