@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Upasana offered Mohit for a recording Sat 12 Dec 11:00 to 13:00 IST and asked for themes (INBOX 1724); Zoya sent the holding lines; Akshay asked (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8171-b07e-e93b8024383b",
+  "at": "2026-12-04T08:56:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Tier 1 slot offer goes to Akshay (decisions 425, 654); holding line (decisions 390, 571, 707); themes ask before a recording: 'will share the themes shortly' (decision 453)",
@@ -57,6 +59,11 @@
    "evidence": "sent via draft, To/Cc read back equal to resolved refs",
    "provider_id": "sent 2026-12-04T08:54:12.310Z",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8171-b07e-e93b8024383b",
+   "at": "2026-12-04T08:56:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "inmobi-upasana-hold-20261204",
