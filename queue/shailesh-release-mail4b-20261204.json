@@ -9,7 +9,7 @@
   "Claude note line '2026-12-04: release check +24h: Shailesh reposted the episode 3 Dec 11:53 UTC with his own note; Mail 4b sent to Kshitija and Tanmay; Mail 5 not needed; Mail 6 (patron ask) on 10 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "FT Release v2 Mail 4b (decision 601): +24h LinkedIn check found Shailesh's repost of the episode with his own note (3 Dec 11:53 UTC, after Mail 3 at 08:54 UTC); recipients as Mail 3 (decision 702: Shailesh off the chain, so the line names him)",
@@ -19,8 +19,11 @@
   {
    "at": "2026-12-04T09:53:40+00:00",
    "attempt": "att-wmvkqjtxbt",
+   "evidence": null,
    "owner": "cse_019pwcV1E9LW8biqMA6wqnFN",
-   "parts": {}
+   "parts": {},
+   "provider_id": "af824a0d-6f1a-4a6d-a154-623ca4f0abe1 (Sent 2101)",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -32,11 +35,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-04T09:53:40+00:00",
-  "attempt": "att-wmvkqjtxbt",
-  "owner": "cse_019pwcV1E9LW8biqMA6wqnFN"
- },
  "content": {
   "html": "<p>hey Kshitija and Tanmay,</p><p>saw Shailesh&#x27;s post on the episode, thank you! \ud83d\ude4f</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 28 Nov 2026 at 17:23 UTC, Shripad Nagarnaik wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay,\r<br>\r<br>Happy to collaborate on this with you. Please loop in Kshitija Dewoolkar and Tanmay Worlikar for the same.\r<br>\r<br>Regards,\r<br>Shripad\r<br>\r<br>Get Outlook for iOS&lt;https://aka.ms/o0ukef&gt;</blockquote></div>",
   "subject": "Re: Decimal Point Episode releasing Thursday, 3 Dec | Founder Thesis pod",
@@ -61,6 +59,13 @@
    "attempt": "att-wmvkqjtxbt",
    "event": "claimed",
    "owner": "cse_019pwcV1E9LW8biqMA6wqnFN"
+  },
+  {
+   "at": "2026-12-04T09:55:00+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "af824a0d-6f1a-4a6d-a154-623ca4f0abe1 (Sent 2101)",
+   "result": "accepted"
   }
  ],
  "id": "shailesh-release-mail4b-20261204",
@@ -69,7 +74,7 @@
  "recipient_note": "Reply on Shripad's 28 Nov message (the main chain's latest outside message; Palak's 3 Dec side mail to Zoya alone was answered separately). Same recipients as Mail 2 and Mail 3: To Kshitija and Tanmay; Cc Shripad, Palak, Garima, Liji, Akshay, team@. Shailesh stays off (decision 702).",
  "rule_version": "zoya-slow composer 4 Dec 17:58 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1513",
  "to_refs": [
   "people:42619a301a7f81399aaecbfebd1efd5e",
