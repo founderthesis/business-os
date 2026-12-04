@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Zoya sent Dhriti the holding reply on her exception ask (INBOX 1725); Akshay decides (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8114-9d6b-f609d6beb1c6",
+  "at": "2026-12-04T08:56:50+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): Dhriti's 1725 answers Akshay's own postpone mail and asks for an exception (FAST STEP 1 b); the ask goes on Akshay's list in the same wake",
@@ -58,6 +60,11 @@
    "evidence": "sent via draft, To/Cc read back equal to resolved refs",
    "provider_id": "sent 2026-12-04T08:54:38.552Z",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8114-9d6b-f609d6beb1c6",
+   "at": "2026-12-04T08:56:50+00:00",
+   "event": "applied"
   }
  ],
  "id": "krsnaa-dhriti-hold-20261204",
