@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: \ud83d\udc4d to Rumi (80 db)' (Kind Email out, Source Gmail, Engagement 41b19a301a7f8111b57ad6361f0b6735, Action key the record's)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a301a7f813ca79ee7d6d19368fe",
+  "at": "2026-12-04T14:48:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 404 emoji acknowledgement: an update with no ask, under 48 hours, first on this thread in 7 days",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "db9461b9-6452-4216-86cb-3095551ad850",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a301a7f813ca79ee7d6d19368fe",
+   "at": "2026-12-04T14:48:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "suyash-rumi-thumbs-20261204",
