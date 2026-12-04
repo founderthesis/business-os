@@ -2,7 +2,9 @@
  "action_key": "42519a301a7f8169a96ed29be960facc:reply:msg-INBOX-1703",
  "after_send": "Row 42519a301a7f8169a96ed29be960facc: Activity 'Zoya sent: reply to Pratham: feature written from the call, link once live, no date yet (20 Dec noted)' (Kind Email out, Engagement linked); Next action unchanged (Ranjita's segment already carries his 20 Dec hope); Claude note line '2026-12-04: Zoya replied to Pratham (feature date ask): written from the call, link on the thread once live, no date committed, his 20 Dec hope noted for Ranjita'.",
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8190-a230-e345e2f9e1ce",
+  "at": "2026-12-04T00:43:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Written features are ours to write (decision 667: we write it from the call, share the link once live, correct factual errors after); no deadline from our side (decision 418)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "mcpemails 6aa079d0-f560-4a3b-b2ef-18d79820b6d9",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8190-a230-e345e2f9e1ce",
+   "at": "2026-12-04T00:43:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "thelo-feature-date-20261204",
