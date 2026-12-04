@@ -7,7 +7,9 @@
   "Claude note line '2026-12-04: Palak wrote 10:29Z: yes, wants a call to finalise the date, shared her number (Phone on her People row); Zoya replied with Akshay's WhatsApp and podm.in/30min (fixed answer); thread INBOX:1730: replied (Zoya day 19:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a301a7f810a858bfa66dac814f1",
+  "at": "2026-12-04T11:07:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer 'Someone needs a call or a number' (Rules for Zoya section 4, Akshay 27 and 28 Oct, decision 613): share Akshay's WhatsApp, a call to be scheduled goes through podm.in/30min (decision 569)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "20109500-b9fe-4928-9510-751ddcc71236",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a301a7f810a858bfa66dac814f1",
+   "at": "2026-12-04T11:07:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "gurmeet-palak-call-20261204",
