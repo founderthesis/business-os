@@ -9,7 +9,9 @@
   "Claude note line '2026-12-04: release check +24h: Shailesh reposted the episode 3 Dec 11:53 UTC with his own note; Mail 4b sent to Kshitija and Tanmay; Mail 5 not needed; Mail 6 (patron ask) on 10 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a301a7f8105ba8dc670317247a7",
+  "at": "2026-12-04T10:53:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 Mail 4b (decision 601): +24h LinkedIn check found Shailesh's repost of the episode with his own note (3 Dec 11:53 UTC, after Mail 3 at 08:54 UTC); recipients as Mail 3 (decision 702: Shailesh off the chain, so the line names him)",
@@ -66,6 +68,11 @@
    "evidence": null,
    "provider_id": "af824a0d-6f1a-4a6d-a154-623ca4f0abe1 (Sent 2101)",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a301a7f8105ba8dc670317247a7",
+   "at": "2026-12-04T10:53:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "shailesh-release-mail4b-20261204",
