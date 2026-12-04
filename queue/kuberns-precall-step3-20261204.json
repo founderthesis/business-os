@@ -15,11 +15,23 @@
   "authority": "Routine 2 chain 2 mail 3 (who listens), on Akshay's 12 Nov offer of a call with the Kuberns founder; founder, not Charan, takes the call (decision 552)",
   "evidence_ref": "notion:engagement:3f119a301a7f81cd9ca1ca1d4a159e78"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T03:57:33+00:00",
+   "attempt": "att-dsbjsdnnvx",
+   "owner": "cse_019pwcV14Phwk2WkRHvU9A2h",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-04T03:57:33+00:00",
+  "attempt": "att-dsbjsdnnvx",
+  "owner": "cse_019pwcV14Phwk2WkRHvU9A2h"
+ },
  "content": {
   "html": "<p>hi Charan,</p><p>in case it helps your founders decide, here&#x27;s more on who watches Founder Thesis: <a href=\"https://podm.in/note\">podm.in/note</a></p><p>if they&#x27;d like the call with Akshay, they can book a 30-minute planning call with him here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 06:59 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hey Charan,</p><p>checking back on the call with your founder. it&#39;s 30 minutes with Akshay, and they can book a 30-minute planning call with him here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p></blockquote></div>",
   "subject": "Re: Show Your Viewers What Two Indian Founders Built Without VC Funding",
@@ -38,6 +50,12 @@
   {
    "at": "2026-12-04T03:06:03+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T03:57:33+00:00",
+   "attempt": "att-dsbjsdnnvx",
+   "event": "claimed",
+   "owner": "cse_019pwcV14Phwk2WkRHvU9A2h"
   }
  ],
  "id": "kuberns-precall-step3-20261204",
@@ -46,7 +64,7 @@
  "recipient_note": "Reply on Zoya's 27 Nov step 2 (Sent 1791, the thread's latest; nothing from Charan since in either inbox): To Charan, Cc Akshay.",
  "rule_version": "zoya-slow composer 4 Dec 11:54 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1791",
  "to_refs": [
   "people:3f119a301a7f8102b496ff8a08f56b5a"
