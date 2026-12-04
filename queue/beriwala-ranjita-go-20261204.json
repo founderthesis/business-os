@@ -5,7 +5,7 @@
   "Claude note line '2026-12-04: Ranjita told on WhatsApp the feature is cleared (post agreed)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature trade (decision 706): post agreed, so Ranjita's publish step starts; team WhatsApp in Zoya's voice (decision 226, CLAUDE.md)",
@@ -16,15 +16,16 @@
    "at": "2026-12-04T06:57:19+00:00",
    "attempt": "att-pgreuvbqmm",
    "owner": "cse_019pwcV1kro5HysRG4EtX8Lj",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-04T06:57:34+00:00",
+     "provider_id": "3EB0B5C7A6C3A292BB1B62",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-04T06:57:19+00:00",
-  "attempt": "att-pgreuvbqmm",
-  "owner": "cse_019pwcV1kro5HysRG4EtX8Lj"
- },
  "content": {
   "parts": [
    {
@@ -52,6 +53,13 @@
    "attempt": "att-pgreuvbqmm",
    "event": "claimed",
    "owner": "cse_019pwcV1kro5HysRG4EtX8Lj"
+  },
+  {
+   "at": "2026-12-04T06:57:34+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0B5C7A6C3A292BB1B62",
+   "result": "accepted"
   }
  ],
  "id": "beriwala-ranjita-go-20261204",
@@ -59,7 +67,7 @@
  "not_before": "2026-12-04T06:55:00+00:00",
  "rule_version": "zoya-day wake 4 Dec 15:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
