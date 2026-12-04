@@ -10,7 +10,9 @@
   "Claude note line '2026-12-04: Zoya sent the recording slot ask to Sharon (podm.in/book), Akshay's precall next step; Tier 2, so no recording chase (decisions 594, 618)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81de-b00a-db754637b576",
+  "at": "2026-12-04T04:50:28+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's precall next step (Gemini notes 2 Dec, 25:56: 'I will coordinate with your team on when to set this up'); wording page 'Recording slot request'; podm.in/book after the call (decisions 425, 654); Tier 2, so no slot chase after this (decisions 594, 618)",
@@ -62,6 +64,11 @@
    "evidence": "sent to Sharon, cc ad",
    "provider_id": "d517ae97-1d67-4394-9a90-d5b4b88bbc5b",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81de-b00a-db754637b576",
+   "at": "2026-12-04T04:50:28+00:00",
+   "event": "applied"
   }
  ],
  "id": "ajit-recording-slot-ask-20261204",
