@@ -7,7 +7,9 @@
   "Claude note line '2026-12-04: Sharon asked for talking points and day-of guidelines (INBOX 1715); Zoya replied: themes to follow once the prep note is in, setup checklist with the recording link (decision 453); thread INBOX:1715: replied'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81fd-8c48-f3a0ca2ce4ce",
+  "at": "2026-12-04T08:56:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Themes on request before a recording (decision 453): no prep note yet, so the one holding line 'will share the themes shortly'; recording logistics are routine (Rules for Zoya section 4), from the wording page's Recording link checklist",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "0812dd02-da91-4af1-a022-49ab8f134e1e",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81fd-8c48-f3a0ca2ce4ce",
+   "at": "2026-12-04T08:56:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "ajit-sharon-themes-dayof-20261204",
