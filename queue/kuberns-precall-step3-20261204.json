@@ -9,7 +9,9 @@
   "Claude note line '2026-12-04: Zoya sent precall step 3 to Charan (who listens, podm.in/note and podm.in/30min), Cc Akshay; step 4 on 14 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8197-a33a-eee33e580720",
+  "at": "2026-12-04T04:49:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 3 (who listens), on Akshay's 12 Nov offer of a call with the Kuberns founder; founder, not Charan, takes the call (decision 552)",
@@ -61,6 +63,11 @@
    "evidence": "sent to Charan, cc ad",
    "provider_id": "ff47508d-544c-4474-8bff-ed1b29dc9270",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8197-a33a-eee33e580720",
+   "at": "2026-12-04T04:49:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "kuberns-precall-step3-20261204",
