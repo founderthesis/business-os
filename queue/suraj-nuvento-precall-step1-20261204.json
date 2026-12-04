@@ -11,7 +11,9 @@
   "Claude note line '2026-12-04: Zoya sent precall step 1 (chain 2, Tier 1.5) to Fathima, Aman Kaur and Akshay in Cc; first chase since Akshay's 15 Oct booking ask; step 2 on 11 Dec (7-day gap; chain days already passed) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a301a7f8111abd8ce2a2eda8198",
+  "at": "2026-12-04T10:53:05+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 1 (Tier 1.5), Akshay's call 15 Oct 'ask them to book via podm.in/30min'; no chase since his 15 Oct ask, last exchange with their side 14 Oct (51 days, under the 60-day interest-first line, decision 569); interest check, no promise (Akshay, 3 Dec); booking link named per decision 569",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "9a88d538-387a-4e37-943d-08eb51540bd7",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a301a7f8111abd8ce2a2eda8198",
+   "at": "2026-12-04T10:53:05+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-nuvento-precall-step1-20261204",
