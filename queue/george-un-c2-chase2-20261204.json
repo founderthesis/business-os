@@ -1,0 +1,57 @@
+{
+ "action_key": "3f119a301a7f81a697ddc3ae930bc422:nurture:seq-7-2:2026-11-27T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: nurture 2 to Rachel and Michalina (Maneuvre) for George Kikvadze' (Kind Email out, Source Gmail, Engagement linked)",
+  "Next action: replace segment 'Zoya [nurture seq-7-2 2026-11-27T00:00:00+09:00]: C2 for un# chase 2 on 4 Dec, To Rachel and Michalina, Cc Akshay (drop Ravi: mailbox dead, decision 643)' with 'Zoya [nurture seq-7-3 2026-12-18T00:00:00+09:00]: C2 for un# chase 3 (themes offer) to Rachel and Michalina on 18 Dec' (the 'Waiting on Rachel and Michalina' segment stays)",
+  "Chase step = 2",
+  "Zoya date = 2026-12-18",
+  "Waiting on: Zoya and Guest or PR stay",
+  "Last activity = '4 Dec, Zoya to Rachel and Michalina (Maneuvre): C2 for un# chase 2 for George's windows'",
+  "Claude note line '2026-12-04: Zoya sent C2 for un# chase 2 to Rachel and Michalina (Ravi dropped, decision 643); chase 3 (themes offer) 18 Dec after the 14-day nurture gap'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Client show mails C2 for un# chase 2 (approved 10 Nov, decision 540), on Akshay's 6 Nov call to chase Rachel and Michalina for George's windows; held 27 Nov for the 14-day nurture gap, due 4 Dec; no times proposed (decision 446)",
+  "evidence_ref": "notion:engagement:3f119a301a7f81a697ddc3ae930bc422"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Rachel and Michalina,</p><p>we&#x27;d still love to bring George&#x27;s story to the un# audience. let us know how we can make that happen.</p><p>a few windows that suit him over the next few weeks, with time zones, would be a great start.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 20 Nov 2026 at 04:43 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Rachel and Michalina,</p><p>starting a fresh thread so this doesn&#39;t get buried. Sri would still love to have George on un#.</p><p>could you share 3 or 4 windows that suit George over the next few weeks, with time zones? once we have them, we&#39;ll check with Sri and come back to you.</p><p>best,<br>Zoya \u2728</p></blockquote></div>",
+  "subject": "Re: Bitfury <> un# Podcast",
+  "text": "hi Rachel and Michalina,\n\nwe'd still love to bring George's story to the un# audience. let us know how we can make that happen.\n\na few windows that suit him over the next few weeks, with time zones, would be a great start.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f119a301a7f81a697ddc3ae930bc422",
+ "expect": [
+  {
+   "equals": "LT chase",
+   "page": "3f119a301a7f81a697ddc3ae930bc422",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T03:03:00+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "george-un-c2-chase2-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T03:30:00+00:00",
+ "recipient_note": "Reply on Zoya's 20 Nov 'Bitfury <> un# Podcast' (Sent 1514, the thread's latest; no reply since in either inbox): To Rachel and Michalina, Cc Akshay; Ravi dropped (mailbox dead, decision 643). Sri not added (never added on our own).",
+ "rule_version": "zoya-slow composer 4 Dec 11:54 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1514",
+ "to_refs": [
+  "people:3ed19a301a7f81b9a6aefa475526679a",
+  "people:3ed19a301a7f815aa5ddce4053286c1b"
+ ],
+ "voice": "zoya"
+}
