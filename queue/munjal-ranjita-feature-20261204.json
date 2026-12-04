@@ -5,7 +5,7 @@
   "Claude note line '2026-12-04: Ranjita told on WhatsApp to write the Akshay Munjal feature (Find My College first)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free written feature step 3 (decisions 636, 641, 645 in routines/zoya-day.md): after the feature call, Ranjita writes and publishes; Zoya WhatsApps her; post agreed 3 Dec (decision 706 gate met)",
@@ -16,15 +16,16 @@
    "at": "2026-12-04T08:55:47+00:00",
    "attempt": "att-asyyuayacw",
    "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-04T08:56:32+00:00",
+     "provider_id": "3EB0AEA855E87ECDDCD32E",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-04T08:55:47+00:00",
-  "attempt": "att-asyyuayacw",
-  "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r"
- },
  "content": {
   "parts": [
    {
@@ -52,6 +53,13 @@
    "attempt": "att-asyyuayacw",
    "event": "claimed",
    "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r"
+  },
+  {
+   "at": "2026-12-04T08:56:32+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0AEA855E87ECDDCD32E",
+   "result": "accepted"
   }
  ],
  "id": "munjal-ranjita-feature-20261204",
@@ -59,7 +67,7 @@
  "not_before": "2026-12-04T08:45:00+00:00",
  "rule_version": "zoya-day wake 4 Dec 17:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
