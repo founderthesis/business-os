@@ -2,7 +2,9 @@
  "action_key": "42819a301a7f81c2a7d5f4fbdf68517d:hold:msg-INBOX-1704:2026-12-04T07:51:00+09:00",
  "after_send": "Row 42819a301a7f81c2a7d5f4fbdf68517d: Activity 'Zoya sent: holding reply to Sofia (recording time and Dennis plus Sean)' (Kind Email out, Engagement linked); Next action unchanged (Akshay's scheduling ask stays); Claude note line '2026-12-04: Zoya sent Sofia the holding reply; Akshay decides the pair and timing (decision 446)'.",
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8152-b029-ca965e27e919",
+  "at": "2026-12-04T00:43:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571): un# scheduling and the two-guest offer are Akshay's (decision 446); his ask is on the row (inbox actions 4 Dec)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "sent:2072 msgid 8595be97-85ac-4f21-951a-3e1d18d4b4ea",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8152-b029-ca965e27e919",
+   "at": "2026-12-04T00:43:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "newtonlabs-sofia-hold-20261204",
