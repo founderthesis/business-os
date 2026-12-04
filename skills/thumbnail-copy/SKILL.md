@@ -139,6 +139,22 @@ Step 1: **25 thumbnail options**, no titles. Table `# | Pick | Thumbnail copy | 
 
 Step 2, only after the editor ticks picks: **one title per picked thumbnail**. Table `# | Picked thumbnail | YouTube title | Chars | Keyword it targets`.
 
+## The YouTube Studio Ask Gemini prompt
+
+Every editing doc's Thumbnail options tab ends with a ready-to-paste prompt for Ask Gemini in YouTube Studio, under the heading "YouTube Studio: Ask Gemini prompt", in a code block (Ranjita, 4 Dec). It gets a second, independent set of ideas from the platform's own expert, so it deliberately does not carry this skill's rules.
+
+How Gemini in Studio works, and so how the prompt is written:
+- **It reads only the text in the prompt.** It cannot watch the video or read the transcript, and the transcript is too long to paste. The prompt carries everything Gemini needs to know about the episode.
+- **Treat it as the expert, not an assistant.** Open by casting it as YouTube's own thumbnail and packaging expert, and ask it to work step by step, be bold and creative, and use what it already knows about search trends, viewer behaviour, suggested and browse traffic, and click-through.
+- **Teach it the episode, not thumbnail craft.** No review rules, word counts, angle lists or house style in the prompt.
+
+The prompt has three parts:
+1. **The episode:** the show and host in one line; the guest and company; what the business does in plain words, with the scale figures (customers, team, network, revenue, each traceable to the transcript or Tracxn); then how the conversation flows, as 6 to 10 numbered sections in episode order, each with the facts and 1 or 2 of the guest's or host's strongest lines in quotes (lightly cleaned for reading; the verbatim bytes stay in the Intro montage and VO tab).
+2. **Facts to keep straight:** one line naming any claim that is contradicted or only a forecast (from the doc's flags), and any guest restriction or cut, named by topic only, never its content. Nothing from a proposed cut goes in the prompt. On un#, add the line "say onchain finance, tokenization, RWAs and stablecoins; never crypto or DeFi" (decision 688), and keep those two words out of the cleaned quotes.
+3. **What I need from you**, these five asks in this order: a discovery map (who would want the video, the searches and trends around it with the episode's own topics named, rising terms and real search volume, which popular videos or channels it sits next to in suggested and browse); viewer psychology (what makes each audience click, what belief the episode overturns); 20 thumbnail concepts, each on a different lever, with the text, the visual, the audience and search or browse behaviour it targets, the section and line that pays it off, and why it should win on click-through; titles for its top 5 carrying the search terms from step 1; and the 2 it would A/B test first, with what each result would teach.
+
+Model: the Hari Kiran Chereddi @ HRV Pharma editing doc, tab 8 (4 Dec 2026).
+
 ## Writing the title half
 
 - **The title carries the who.** Guest's full name and company in every title, usually after a pipe: `… | Raagulan Pathmanathan, KAST`. Add the host's credential hook only if it earns space (ex-Circle, ex-Flipkart).
@@ -297,3 +313,6 @@ Then check the winner was actually applied in Studio. Three concluded tests are 
 - No full search-optimised title sets or descriptions. The title half of each combo is written here; full FT title sets are `ft-episode-titles`, descriptions are `ft-show-notes`.
 - No analytics interpretation beyond the evidence table.
 - No copy for shows outside the four in the network.
+
+## Lessons
+- 2026-12-04: every editing doc's Thumbnail options tab carries the YouTube Studio Ask Gemini prompt (section above). Ranjita: "do not give our rules - youtube studio is a thumbnail expert - I want to leverage that expertise instead of using it like an assistant... you need to educate it about the episode content, not about thumbnail best practices"; "it can not watch the video. it can only read text that is in the prompt"; "make this a part of the github skill - when ranjita or sarika spins up a chat to create an editing or copywriting doc - it should include this prompt in the output doc" (HRV Pharma editing doc chat).
