@@ -11,11 +11,23 @@
   "authority": "Vendor or service pitch redirect (wording page; decision 225): prices, trials and terms stay Akshay's once the form lands (decision 239)",
   "evidence_ref": "zoya-inbox:INBOX:1720"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T08:54:58+00:00",
+   "attempt": "att-sezjurccar",
+   "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-04T08:54:58+00:00",
+  "attempt": "att-sezjurccar",
+  "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r"
+ },
  "content": {
   "html": "<p>hey Sujal,</p><p>thanks for the offer. could you fill out this form so we can take a look at your offering? podm.in/pitch-to-us</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 06:53 UTC, Sujal K. Choudhary wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay, hi Zoya,<br><br>Picking this back up. Nothing has reached me since the 22nd, and I would rather nudge once than quietly assume it died.<br><br>So instead of another coordination thread, I will just do the work. Point me at one recent Founder Thesis episode and I will build one short from it this week with the visual framework treatment I described, and send it over. No cost, nothing owed. If it earns a place on the feed, use it. If it does not, you have seen exactly what we would be like to work with and it cost you one line of reply.<br><br>If the timing is simply wrong, say so and I will close the loop rather than keep writing.<br><br>Sujal Kumar Choudhary</blockquote></div>",
   "subject": "Re:  Visual framework architecture and retention engineering for Founder Thesis",
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-04T08:49:54+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T08:54:58+00:00",
+   "attempt": "att-sezjurccar",
+   "event": "claimed",
+   "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r"
   }
  ],
  "id": "novix-sujal-form-20261204",
@@ -42,7 +60,7 @@
  "recipient_note": "Reply on Sujal's 4 Dec 06:53Z mail (INBOX 1720: From Sujal, To ad@, Cc Zoya): To Sujal, Cc Akshay",
  "rule_version": "zoya-day wake 4 Dec 17:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1720",
  "to_refs": [
   "people:42c19a301a7f815fb382c838032b1940"
