@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya answered Saurabh Garg on WhatsApp: ack and Tracxn ask queued' (Source WhatsApp, Source ID 'wa-reply:3BF3AFB4AF4498F99471', Engagement the Task row 42c19a301a7f81e3b546efcbfc82f99f, People Saurabh Garg)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8148-a6c6-e67bb1ef5048",
+  "at": "2026-12-04T02:50:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0z (decisions 673, 686): Akshay's zoya tag in his chat with SG, who is on the whitelist, gets an ack and a reply there; ack rule (Akshay, 27 Nov)",
@@ -76,6 +78,11 @@
    "part": 2,
    "provider_id": "3EB0CDFFDBB8D7052DB5C1",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8148-a6c6-e67bb1ef5048",
+   "at": "2026-12-04T02:50:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "sg-tracxn-ack-20261204",
