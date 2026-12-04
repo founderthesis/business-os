@@ -6,7 +6,9 @@
   "Claude note line '2026-12-04: Zoya acked Arjun's 30 Nov yes (post agreed); Vishal Sharma (Jajabor) added to People and Stakeholders'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81cb-80b7-cd53334a4280",
+  "at": "2026-12-04T04:49:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200, Rules for Zoya section 4): Arjun's 30 Nov yes to Mail 8b; recipients from his message less Zoya (RECIPIENTS 1)",
@@ -59,6 +61,11 @@
    "evidence": "MCP Emails reply sent 02:53:12Z, To arjun, Cc vishal and ad@",
    "provider_id": "msgid:e5712e55-47f1-4406-b628-fbc6f826fa26",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81cb-80b7-cd53334a4280",
+   "at": "2026-12-04T04:49:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "mintoak-ack-arjun-20261204",
