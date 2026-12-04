@@ -1,0 +1,52 @@
+{
+ "action_key": "41b19a301a7f81b1afe9cef66b25a76c:reply:msg-INBOX-1537:ack",
+ "after_send": [
+  "Activity Email out 'Zoya sent: ack to Arjun (Mintoak post agreed)' linked to the row",
+  "Next action: drop the 'Zoya: send a short ack to Arjun...' segment; Waiting on: remove Zoya if no Zoya segment is left",
+  "Claude note line '2026-12-04: Zoya acked Arjun's 30 Nov yes (post agreed); Vishal Sharma (Jajabor) added to People and Stakeholders'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Acknowledgement (decision 200, Rules for Zoya section 4): Arjun's 30 Nov yes to Mail 8b; recipients from his message less Zoya (RECIPIENTS 1)",
+  "evidence_ref": "zoya-inbox:INBOX:1537"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42c19a301a7f815f858aee8434b3cc91",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Arjun, noted. see you on the 8 Dec call.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 04:49 UTC, Arjun Sridhar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Yes, that works, no problem!<br><br>Best,<br>Arjun</blockquote></div>",
+  "subject": "Re: Founder story: building the platform behind merchant apps for banks",
+  "text": "thanks Arjun, noted. see you on the 8 Dec call.\n\nbest,\nZoya \u2728\n\nOn Mon, 30 Nov 2026 at 04:49 UTC, Arjun Sridhar wrote:\n> Hi Zoya,\n> \n> Yes, that works, no problem!\n> \n> Best,\n> Arjun"
+ },
+ "engagement_ref": "41b19a301a7f81b1afe9cef66b25a76c",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "41b19a301a7f81b1afe9cef66b25a76c",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-04T14:48:12+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T02:48:27+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mintoak-ack-arjun-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T02:48:12+00:00",
+ "rule_version": "rules-gate wake 4 Dec 11:38 JST (cse_019pwcV2qyehf3QhPJi8nA2Q), release 1816f62, four rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1537",
+ "to_refs": [
+  "people:3f019a301a7f8179a469ee86843cfab1"
+ ],
+ "voice": "zoya"
+}
