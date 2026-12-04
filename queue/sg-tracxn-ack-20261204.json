@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya answered Saurabh Garg on WhatsApp: ack and Tracxn ask queued' (Source WhatsApp, Source ID 'wa-reply:3BF3AFB4AF4498F99471', Engagement the Task row 42c19a301a7f81e3b546efcbfc82f99f, People Saurabh Garg)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp STEP 0z (decisions 673, 686): Akshay's zoya tag in his chat with SG, who is on the whitelist, gets an ack and a reply there; ack rule (Akshay, 27 Nov)",
@@ -20,17 +20,17 @@
      "at": "2026-12-04T01:51:41+00:00",
      "provider_id": "3EB030F9227E85AEBD8835",
      "result": "accepted"
+    },
+    "2": {
+     "at": "2026-12-04T01:51:48+00:00",
+     "provider_id": "3EB0CDFFDBB8D7052DB5C1",
+     "result": "accepted"
     }
    }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-04T01:51:20+00:00",
-  "attempt": "att-dfdxqjqhjz",
-  "owner": "cse_019pwcV4vNs99ezgS1ruL4y1"
- },
  "content": {
   "parts": [
    {
@@ -69,6 +69,13 @@
    "part": 1,
    "provider_id": "3EB030F9227E85AEBD8835",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-04T01:51:48+00:00",
+   "event": "part_outcome",
+   "part": 2,
+   "provider_id": "3EB0CDFFDBB8D7052DB5C1",
+   "result": "accepted"
   }
  ],
  "id": "sg-tracxn-ack-20261204",
@@ -76,7 +83,7 @@
  "not_before": "2026-12-04T00:58:00+00:00",
  "rule_version": "WhatsApp phase 4 Dec 09:45 JST for wake session_019pwcV24VSE6vKQ9aFcQ1E7 (prompt whatsapp.txt at 1816f62)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3ed19a301a7f81ad8e2fd15573bf1d1f"
  ],
