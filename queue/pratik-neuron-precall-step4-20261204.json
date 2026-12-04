@@ -9,7 +9,9 @@
   "Claude note line '2026-12-04: Zoya sent precall step 4 (peers: Sheetanshu Tyagi, Saurav Kumar, Akshay Shekhar) to Chirag, Cc Akshay; step 5 on 11 Dec (PR cadence, 5 working days)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81e5-ad02-e41be7f1013c",
+  "at": "2026-12-04T04:49:55+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 4 (peers), Tier 2, PR cadence (5 working days after 27 Nov); peers verified on Episodes (EMO Energy, Euler Motors, Kazam YouTube episodes), picked for EV batteries; interest check, no promise (Akshay, 3 Dec)",
@@ -61,6 +63,11 @@
    "evidence": "sent to Chirag, cc ad",
    "provider_id": "bb60ec62-50a7-4d40-b2ef-fd4fee762b0b",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81e5-ad02-e41be7f1013c",
+   "at": "2026-12-04T04:49:55+00:00",
+   "event": "applied"
   }
  ],
  "id": "pratik-neuron-precall-step4-20261204",
