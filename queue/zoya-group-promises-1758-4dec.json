@@ -1,0 +1,72 @@
+{
+ "action_key": "group-zoya:promises:2026-12-04T17:58",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: precall promises (Pratham Shankar (Thelo))' (Source WhatsApp, Source ID 'promises:qf1p972itmeaujg7io8r1cs36o', Engagement 42519a301a7f8169a96ed29be960facc, Captured today)",
+  "Activity WhatsApp 'Zoya posted: precall promises (Shruti Mehrotra (Mihuru))' (Source WhatsApp, Source ID 'promises:jffh99clqb84egi8nim3cerhso', Engagement 42419a301a7f8147a806ccf6691a307d, Captured today)",
+  "Activity WhatsApp 'Zoya posted: precall promises (Sanjay K. Agarwal (CBS Technologies))' (Source WhatsApp, Source ID 'promises:se1q6c1mi0ho4n7s3su1rmvcus', Engagement 41d19a301a7f81ad88a7d3e4e7fc2882, Captured today)",
+  "Activity WhatsApp 'Zoya posted: precall promises (Ajit Vaze (AARAV))' (Source WhatsApp, Source ID 'promises:3c9t2c7fd658aubuluvqrne2g8', Engagement 41c19a301a7f81c1b089fdc83846a0c3, Captured today)",
+  "Activity WhatsApp 'Zoya posted: precall promises (Aman Arora (Magical Theatre) feature call)' (Source WhatsApp, Source ID 'promises:e642423pr201degaqnbncamlac', Engagement 3f019a301a7f81249148d12f4439ede4, Captured today)",
+  "Activity WhatsApp 'Zoya posted: precall promises (Vimal Singh SV (ReadyAssist))' (Source WhatsApp, Source ID 'promises:00nr8qdnsu6tfu1mu0suvkc4kc', Engagement 3f019a301a7f81f9a459f1bb181b10b2, Captured today)",
+  "Activity WhatsApp 'Zoya posted: precall promises (Siddharth Chaturvedi (AISECT))' (Source WhatsApp, Source ID 'promises:12thpjgfkqdtogsmqk4m2ch850', Engagement 3f019a301a7f8182b711e97b29bd2dc8, Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0b precall promises (decisions 360, 409)",
+  "evidence_ref": "notion:engagement:42519a301a7f8169a96ed29be960facc"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 from the Pratham Shankar (Thelo) precall I noted:\n- Ranjita: feature on Thelo's business model\n- Pratham: send his WhatsApp number\nanything else you promised?"
+   },
+   {
+    "seq": 2,
+    "text": "Zoya \u2728 from the Shruti Mehrotra (Mihuru) precall I noted:\n- Akshay: member list and past guest list for intros\n- keep the airline/OTA partner undisclosed for a couple of months\nanything else you promised?"
+   },
+   {
+    "seq": 3,
+    "text": "Zoya \u2728 from the Sanjay K. Agarwal (CBS Technologies) precall I noted:\n- Ranjita: the written feature\nanything else you promised?"
+   },
+   {
+    "seq": 4,
+    "text": "Zoya \u2728 from the Ajit Vaze (AARAV) precall I noted:\n- Zoya: coordinate recording dates with his team, slow pace\n- Akshay: optional factory and lab shoot when in India Jan or Feb\nanything else you promised?"
+   },
+   {
+    "seq": 5,
+    "text": "Zoya \u2728 from the Aman Arora (Magical Theatre) feature call precall I noted:\n- Ranjita: publish the feature by about 12 Dec\n- Aman: mail you an invite to the Orchha Fort show (Jan)\nanything else you promised?"
+   },
+   {
+    "seq": 6,
+    "text": "Zoya \u2728 from the Vimal Singh SV (ReadyAssist) precall I noted:\n- Akshay: come back to Simran\nanything else you promised?"
+   },
+   {
+    "seq": 7,
+    "text": "Zoya \u2728 from the Siddharth Chaturvedi (AISECT) precall I noted:\n- Akshay: send the member list\n- Akshay: set up the recording with his team in Jan or Feb for an April or May release\nanything else you promised?"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-04T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T09:03:29+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-promises-1758-4dec",
+ "mode": "live",
+ "not_before": "2026-12-04T09:00:00+00:00",
+ "rule_version": "WhatsApp pass 4 Dec 17:58 JST, prompt 1816f62",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
