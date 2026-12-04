@@ -1,0 +1,55 @@
+{
+ "action_key": "40219a301a7f81cf9331c31d14f879c0:decision:call-featurecall-20261204:2026-12-04T19:00:00+09:00",
+ "after_send": [
+  "Activity \"Zoya sent: ask to Melissa (Alphabet Media) for Pritika Singh's WhatsApp number\" (Kind Email out, Source Gmail, Engagement 40219a301a7f81cf9331c31d14f879c0, Action key the record's)",
+  "Next action: replace segment \"Zoya: ask Melissa for Pritika's WhatsApp number for Akshay (4 Dec call)\" with \"Waiting on Melissa (Alphabet Media): Pritika's WhatsApp number (asked 4 Dec)\"",
+  "Waiting on: add Guest or PR",
+  "Last activity = \"4 Dec, Zoya to Melissa: Pritika's WhatsApp number\"",
+  "Claude note line \"2026-12-04: Zoya asked Melissa for Pritika's WhatsApp number (feature call notes) (Zoya day 19:38)\""
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay on the 4 Dec feature call (Gemini notes: Melissa to share Pritika's number, Akshay to WhatsApp her once the feature is live), handed to Zoya by inbox actions 19:44 JST",
+  "evidence_ref": "notion:engagement:40219a301a7f81cf9331c31d14f879c0"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40219a301a7f81bca91fc1579973a85b",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Melissa,</p><p>thanks for setting up Pritika's call with Akshay today. could you share Pritika's WhatsApp number? Akshay would like to stay in touch with her directly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 09:56 UTC, Melissa Vaz wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Yes, Pritika has confirmed that she will share a LinkedIn post.<br><br>Regards,<br>Melissa</blockquote></div>",
+  "subject": "Re: Podcast Guest Opportunity | Pritika Singh, Founder, MOHH",
+  "text": "hi Melissa,\n\nthanks for setting up Pritika's call with Akshay today. could you share Pritika's WhatsApp number? Akshay would like to stay in touch with her directly.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "40219a301a7f81cf9331c31d14f879c0",
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "40219a301a7f81cf9331c31d14f879c0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T10:51:12+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pritika-melissa-whatsapp-ask-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T10:55:00+00:00",
+ "recipient_note": "Reply on Melissa's 3 Dec 09:56Z message (INBOX:1687, latest), From Melissa To Zoya Cc Shweta, ad@. To Melissa, Cc Shweta, Akshay.",
+ "rule_version": "zoya-day wake 4 Dec 19:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1687",
+ "to_refs": [
+  "people:40019a301a7f81728548e3b07a2d5e86"
+ ],
+ "voice": "zoya"
+}
