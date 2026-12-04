@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c b digest (decision 304)",
   "evidence_ref": "notion:activity:42c19a301a7f8100a636fe0053fe140f"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T09:51:16+00:00",
+   "attempt": "att-ycquxxxama",
+   "owner": "cse_019pwcV1E9LW8biqMA6wqnFN",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-04T09:51:16+00:00",
+  "attempt": "att-ycquxxxama",
+  "owner": "cse_019pwcV1E9LW8biqMA6wqnFN"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-04T09:01:38+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T09:51:16+00:00",
+   "attempt": "att-ycquxxxama",
+   "event": "claimed",
+   "owner": "cse_019pwcV1E9LW8biqMA6wqnFN"
   }
  ],
  "id": "zoya-group-digest-1758-4dec",
@@ -34,7 +52,7 @@
  "not_before": "2026-12-04T09:00:00+00:00",
  "rule_version": "WhatsApp pass 4 Dec 17:58 JST, prompt 1816f62",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
