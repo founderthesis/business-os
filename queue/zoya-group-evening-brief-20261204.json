@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c a evening brief, first run at or after 21:00 JST (decision 304)",
   "evidence_ref": "whatsapp.txt at 1816f62, STEP 0c a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T13:54:03+00:00",
+   "attempt": "att-dbwyaapfae",
+   "owner": "cse_019pwcV1rNRuyY823CRJX7JD",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-04T13:54:03+00:00",
+  "attempt": "att-dbwyaapfae",
+  "owner": "cse_019pwcV1rNRuyY823CRJX7JD"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-04T12:57:30+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T13:54:03+00:00",
+   "attempt": "att-dbwyaapfae",
+   "event": "claimed",
+   "owner": "cse_019pwcV1rNRuyY823CRJX7JD"
   }
  ],
  "id": "zoya-group-evening-brief-20261204",
@@ -34,7 +52,7 @@
  "not_before": "2026-12-04T13:00:00+00:00",
  "rule_version": "WhatsApp phase 4 Dec 21:38 JST wake (prompt whatsapp.txt at 1816f62)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
