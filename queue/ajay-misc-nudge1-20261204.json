@@ -1,0 +1,56 @@
+{
+ "action_key": "41e19a301a7f81fc8e6bf0b52436ad71:followup:seq-4-1:2026-12-01T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: misc nudge 1 to Renu (Adfactors) for Ajay Lakhotia' (Kind Email out, Source Gmail, Engagement linked)",
+  "Next action: replace segment 'Zoya [followup seq-4-1 2026-12-01T00:00:00+09:00]: misc nudge 1 to Renu (Saturday time and Ajay's email) on 4 Dec' with 'Zoya [followup seq-4-2 2026-12-11T00:00:00+09:00]: misc nudge 2 to Renu on 11 Dec' (the Renu and 'send the precall invite' segments stay)",
+  "Chase step = 1",
+  "Zoya date = 2026-12-11",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Last activity = '4 Dec, Zoya to Renu (Adfactors): misc nudge 1, Saturday time and Ajay's email'",
+  "Claude note line '2026-12-04: Zoya sent misc nudge 1 to Renu (Saturday time, Ajay's email); nudge 2 on 11 Dec (5 working days, Cadences)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 4 misc chase nudge 1 (Akshay's 24 Nov ask for a Saturday time and Ajay's email; his 28 Nov hand-written mail paused the chase 4 working days, decision 375, to 4 Dec)",
+  "evidence_ref": "notion:engagement:41e19a301a7f81fc8e6bf0b52436ad71"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Renu,</p><p>following up on Ajay&#x27;s 30-minute call with Akshay. could you share a Saturday time that suits Ajay, and his email for the invite?</p><p>once we have both, I&#x27;ll send the invite.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 28 Nov 2026 at 17:17 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><div dir=\"ltr\"><div>let me know if I can help set this up Renu</div><div><b><i>Thanks &amp; Regards,</i></b><br><b>Akshay Datt</b></div></div></blockquote></div>",
+  "subject": "Re: Discussing the possibility of considering Ajay Lakhotia, Founder & CEO of StockGro in the The Founder Thesis podcast",
+  "text": "hi Renu,\n\nfollowing up on Ajay's 30-minute call with Akshay. could you share a Saturday time that suits Ajay, and his email for the invite?\n\nonce we have both, I'll send the invite.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41e19a301a7f81fc8e6bf0b52436ad71",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "41e19a301a7f81fc8e6bf0b52436ad71",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T03:03:45+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ajay-misc-nudge1-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T03:30:00+00:00",
+ "recipient_note": "Reply on Akshay's 28 Nov 17:17Z mail (INBOX 1512, the thread's latest: From ad@, To Zoya, Cc Renu): To Renu, Cc Akshay. No reply from Renu in either inbox or on WhatsApp since.",
+ "rule_version": "zoya-slow composer 4 Dec 11:54 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1512",
+ "to_refs": [
+  "people:41e19a301a7f819babd6d7f4f6949163"
+ ],
+ "voice": "zoya"
+}
