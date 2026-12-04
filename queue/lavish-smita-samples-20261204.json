@@ -1,0 +1,51 @@
+{
+ "action_key": "41a19a301a7f811baf2dde788cfff13d:reply:msg-INBOX-1716",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Smita: the feature format matches her examples' (Kind Email out, Source Gmail, Engagement linked)",
+  "Claude note line '2026-12-04: Smita asked for sample features (INBOX 1716); Zoya confirmed her two examples are the format, call link again; thread INBOX:1716: replied'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine reply on the free feature (decisions 636, 667, 706): what the feature is, from the wording page; founderthesis.com and podm.in/30min are approved links",
+  "evidence_ref": "zoya-inbox:INBOX:1716"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Smita,</p><p>yes, those two are good examples of the format: a written feature on founderthesis.com, built from a 30-minute call between Akshay and the founder, with no video.</p><p>once Lavish is ok with it, he can pick a slot here: podm.in/30min</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 06:04 UTC, smita agarwal wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,\r<br>\r<br>While I am checking this with Lavish, would it be possible for you to share\r<br>2\u20133 sample stories of a similar nature? I came across a few examples and\r<br>wanted to understand if the interaction would follow a similar format,\r<br>albeit without the video component.\r<br>\r<br>\r<br>   1.\r<br>   https://www.founderthesis.com/p/the-architect-of-agility-rohit-chennamanenis\r<br>   2. https://www.founderthesis.com/p/ankit-mehta-the-deep-tech-visionary\r<br>\r<br>Please let me know your thoughts.\r<br>Thanks,\r<br>Smita</blockquote></div>",
+  "subject": "Re: Seeking Podcast Opportunity | From Corporate Leadership to Entrepreneurship \u2013 Mr. Lavish Soni",
+  "text": "hi Smita,\n\nyes, those two are good examples of the format: a written feature on founderthesis.com, built from a 30-minute call between Akshay and the founder, with no video.\n\nonce Lavish is ok with it, he can pick a slot here: podm.in/30min\n\nbest,\nZoya \u2728\n\nOn Fri, 4 Dec 2026 at 06:04 UTC, smita agarwal wrote:\n> Hi Zoya,\r\n> \r\n> While I am checking this with Lavish, would it be possible for you to share\r\n> 2\u20133 sample stories of a similar nature? I came across a few examples and\r\n> wanted to understand if the interaction would follow a similar format,\r\n> albeit without the video component.\r\n> \r\n> \r\n>    1.\r\n>    https://www.founderthesis.com/p/the-architect-of-agility-rohit-chennamanenis\r\n>    2. https://www.founderthesis.com/p/ankit-mehta-the-deep-tech-visionary\r\n> \r\n> Please let me know your thoughts.\r\n> Thanks,\r\n> Smita"
+ },
+ "engagement_ref": "41a19a301a7f811baf2dde788cfff13d",
+ "expect": [
+  {
+   "empty": true,
+   "page": "41a19a301a7f811baf2dde788cfff13d",
+   "property": "Your call"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T06:43:01+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "lavish-smita-samples-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T06:50:00+00:00",
+ "recipient_note": "Reply on Smita's 4 Dec 06:04Z mail (INBOX 1716: From Smita, To Zoya, Cc ad@): To Smita, Cc Akshay.",
+ "rule_version": "zoya-day wake 4 Dec 15:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1716",
+ "to_refs": [
+  "people:41a19a301a7f81f89267f22393ce7d93"
+ ],
+ "voice": "zoya"
+}
