@@ -12,11 +12,23 @@
   "authority": "Feature trade Mail 8a, one-time backfill to features agreed before 29 Nov whose call is done (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov); Nischay off the chain on their side's latest message (decision 702)",
   "evidence_ref": "notion:row:42019a301a7f81e7bbe3fd8e2d15640d"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T02:52:26+00:00",
+   "attempt": "att-ykkxfhsxpd",
+   "owner": "cse_019pwcV1S1iJreodqcYAPf1V",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-04T02:52:26+00:00",
+  "attempt": "att-ykkxfhsxpd",
+  "owner": "cse_019pwcV1S1iJreodqcYAPf1V"
+ },
  "content": {
   "html": "<p>hi Kanav,</p><p>Jonna's feature on founderthesis.com is nearly ready. one thing before we publish: we ask every featured founder for one LinkedIn post tagging Akshay with the link, something like:</p><p>\"had an interesting chat with Akshay Datt on the journey of building innernet. check it out here: <link>\"</p><p>could you confirm Jonna is ready to do that? we'll publish as soon as we hear back.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 18:22 UTC, kt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi zoya,<br><br>thanks for sharing the details. sounds interesting!<br><br>my co-founder, jonna, has already booked a call with akshay for friday at 12:30 pm. looking forward to the conversation and learning more about the feature.</blockquote></div>",
   "subject": "Re: an episode idea for Founder Thesis",
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-04T02:48:29+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T02:52:26+00:00",
+   "attempt": "att-ykkxfhsxpd",
+   "event": "claimed",
+   "owner": "cse_019pwcV1S1iJreodqcYAPf1V"
   }
  ],
  "id": "innernet-feature-mail8a-20261204",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-04T02:48:12+00:00",
  "rule_version": "rules-gate wake 4 Dec 11:38 JST (cse_019pwcV2qyehf3QhPJi8nA2Q), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1449",
  "to_refs": [
   "people:42019a301a7f81a2bd27e5a73c4df617"
