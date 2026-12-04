@@ -26,6 +26,8 @@ Data sources: Activities 290f715d-fd45-4203-ade6-3642c2326c6c, Engagements 5522e
 
 Properties are flat: text and title as strings, select and status as a name, multi_select as a list, dates as "YYYY-MM-DD" or an ISO datetime, relations as a list of page ids. `update` replaces a relation's whole list, so read it first and send the full list. Formula and rollup fields come back on read and can't be written.
 
+Text has no 2,000-character limit: bos.py splits long rich text into chunks on write and joins them on read. Never trim a field like Claude note to fit; prepend the new line and write the whole value back (4 Dec: a run cut two notes to 2,000 and they were restored from page history).
+
 Where a prompt gives a SQL query, write the same thing as a Notion filter:
 
 | SQL | --filter |
