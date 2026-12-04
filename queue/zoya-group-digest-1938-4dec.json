@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-1938-4dec', Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81bf-b1ec-d39f27646105",
+  "at": "2026-12-04T12:52:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0c b digest (decision 304)",
@@ -53,6 +55,11 @@
    "part": 1,
    "provider_id": "3EB03F66FCA09E4AFA8E0B",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81bf-b1ec-d39f27646105",
+   "at": "2026-12-04T12:52:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-digest-1938-4dec",
