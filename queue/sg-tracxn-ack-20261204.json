@@ -1,0 +1,53 @@
+{
+ "action_key": "42c19a301a7f81e3b546efcbfc82f99f:wa-0z-reply:sg-tracxn:2026-12-04",
+ "after_send": [
+  "Activity WhatsApp 'Zoya answered Saurabh Garg on WhatsApp: ack and Tracxn ask queued' (Source WhatsApp, Source ID 'wa-reply:3BF3AFB4AF4498F99471', Engagement the Task row 42c19a301a7f81e3b546efcbfc82f99f, People Saurabh Garg)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0z (decisions 673, 686): Akshay's zoya tag in his chat with SG, who is on the whitelist, gets an ack and a reply there; ack rule (Akshay, 27 Nov)",
+  "evidence_ref": "notion:activity:42c19a301a7f811586f0f3db8a7dc3df"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "zoya here: noted, on it"
+   },
+   {
+    "seq": 2,
+    "text": "zoya here: Akshay asked me to pull the Tracxn data on Skin Inspired for you. I'll mail it to you at my next run, sorry it took a day.\n\nZoya, Akshay's AI Chief of Staff"
+   }
+  ]
+ },
+ "engagement_ref": "42c19a301a7f81e3b546efcbfc82f99f",
+ "expect": [
+  {
+   "equals": "Handed over",
+   "page": "42c19a301a7f81e3b546efcbfc82f99f",
+   "property": "Task state"
+  }
+ ],
+ "expires": "2026-12-04T05:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T00:59:27+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "sg-tracxn-ack-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T00:58:00+00:00",
+ "rule_version": "WhatsApp phase 4 Dec 09:45 JST for wake session_019pwcV24VSE6vKQ9aFcQ1E7 (prompt whatsapp.txt at 1816f62)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3ed19a301a7f81ad8e2fd15573bf1d1f"
+ ],
+ "voice": "zoya"
+}
