@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: Spyne 7 Dec release off, note to Sarika' linked to the row"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8180-9d20-eade7ed86b46",
+  "at": "2026-12-04T00:43:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's instruction in Zoya <> Video Team, 3 Dec 15:57Z ('Kill the episode') and 16:03Z; release dates are Sarika's (decision 514), so she is told in Zoya <> Team",
@@ -60,6 +62,11 @@
    "part": 1,
    "provider_id": "wa 3EB0840F59268F1628EEA7",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8180-9d20-eade7ed86b46",
+   "at": "2026-12-04T00:43:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-spyne-off-20261204",
