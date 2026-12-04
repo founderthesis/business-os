@@ -1,0 +1,55 @@
+{
+ "action_key": "3f019a301a7f81a0aa13d0fb8bc338bc:followup:seq-2-4:2026-12-04T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 4 to Chirag (Benedict PR) for Pratik Kamdar' (Kind Email out, Source Gmail, Engagement linked)",
+  "Next action: replace segment 'Zoya [followup seq-2-4 2026-12-04T00:00:00+09:00]: precall step 4 to Chirag on 4 Dec (PR cadence)' with 'Zoya [followup seq-2-5 2026-12-11T00:00:00+09:00]: precall step 5 to Chirag on 11 Dec (PR cadence)' (the 'Waiting on Chirag' segment stays)",
+  "Chase step = 4",
+  "Zoya date = 2026-12-11",
+  "Last activity = '4 Dec, Zoya to Chirag (Benedict PR): precall step 4 (peers: EMO Energy, Euler Motors, Kazam)'",
+  "Claude note line '2026-12-04: Zoya sent precall step 4 (peers: Sheetanshu Tyagi, Saurav Kumar, Akshay Shekhar) to Chirag, Cc Akshay; step 5 on 11 Dec (PR cadence, 5 working days)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 2 chain 2 mail 4 (peers), Tier 2, PR cadence (5 working days after 27 Nov); peers verified on Episodes (EMO Energy, Euler Motors, Kazam YouTube episodes), picked for EV batteries; interest check, no promise (Akshay, 3 Dec)",
+  "evidence_ref": "notion:engagement:3f019a301a7f81a0aa13d0fb8bc338bc"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Chirag,</p><p>conversations on the show include Sheetanshu Tyagi (EMO Energy), Saurav Kumar (Euler Motors) and Akshay Shekhar (Kazam).</p><p>would Pratik still like to share Neuron Energy&#x27;s story with our audience? you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 06:59 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Chirag,</p><p>any word from Pratik on the call? in case it helps him decide, here&#39;s more on who watches Founder Thesis: <a href=\"https://podm.in/note\">podm.in/note</a>. you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p></blockquote></div>",
+  "subject": "Re: Podcast Opportunity | Pratik Kamdar, Co-Founder & CEO, Neuron Energy \u2013 Building India's EV Battery Business",
+  "text": "hi Chirag,\n\nconversations on the show include Sheetanshu Tyagi (EMO Energy), Saurav Kumar (Euler Motors) and Akshay Shekhar (Kazam).\n\nwould Pratik still like to share Neuron Energy's story with our audience? you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81a0aa13d0fb8bc338bc",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81a0aa13d0fb8bc338bc",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T03:07:37+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pratik-neuron-precall-step4-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T03:30:00+00:00",
+ "recipient_note": "Reply on Zoya's 27 Nov step 3 (Sent 1789, the thread's latest; Chirag's 20 Nov 'asked Pratik, will confirm' is their last): To Chirag, Cc Akshay.",
+ "rule_version": "zoya-slow composer 4 Dec 11:54 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1789",
+ "to_refs": [
+  "people:3f819a301a7f81fabfd6ecacf8b07762"
+ ],
+ "voice": "zoya"
+}
