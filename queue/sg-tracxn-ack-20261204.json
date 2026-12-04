@@ -15,7 +15,13 @@
    "at": "2026-12-04T01:51:20+00:00",
    "attempt": "att-dfdxqjqhjz",
    "owner": "cse_019pwcV4vNs99ezgS1ruL4y1",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-04T01:51:41+00:00",
+     "provider_id": "3EB030F9227E85AEBD8835",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -56,6 +62,13 @@
    "attempt": "att-dfdxqjqhjz",
    "event": "claimed",
    "owner": "cse_019pwcV4vNs99ezgS1ruL4y1"
+  },
+  {
+   "at": "2026-12-04T01:51:41+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB030F9227E85AEBD8835",
+   "result": "accepted"
   }
  ],
  "id": "sg-tracxn-ack-20261204",
