@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: reply to Tulika: thanks, link once live' (Kind Email out, Source Gmail, Engagement linked)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-815f-9805-fb84db67bcff",
+  "at": "2026-12-04T08:56:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200) of the post agreement on Mail 8a (decision 706)",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "296aa9fc-c6fc-4249-93d9-2a6e60c20ff7",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-815f-9805-fb84db67bcff",
+   "at": "2026-12-04T08:56:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "beriwala-tulika-post-agreed-ack-20261204",
