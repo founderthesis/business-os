@@ -1,0 +1,42 @@
+{
+ "action_key": "group-zoya:digest:2026-12-04T17:58",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-1758-4dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest (decision 304)",
+  "evidence_ref": "notion:activity:42c19a301a7f8100a636fe0053fe140f"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 14:51\n- Krsnaa: Dhriti asks you to keep 8 Dec after your postpone mail. on your list\n- Vobiz: price held, Spotlight offered, they want both founders on. on your list\n- InMobi: Upasana offers Mohit for Sat 12 Dec. on your list\n- booked: Sonal Kharat precall 9 Dec (eval running), Pratik Kamdar precall 16 Dec\n- Lalit Das (Agentra AI): Benedict PR's pitch is looped in with a row. Asmi also rang you on WhatsApp; your 'wait 3-4 days' is noted on it\n- Akshay Munjal's founderthesis.com feature is with Ranjita"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-04T11:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T09:01:38+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-1758-4dec",
+ "mode": "live",
+ "not_before": "2026-12-04T09:00:00+00:00",
+ "rule_version": "WhatsApp pass 4 Dec 17:58 JST, prompt 1816f62",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
