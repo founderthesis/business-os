@@ -10,7 +10,9 @@
   "Activity WhatsApp 'Zoya posted: precall promises (Siddharth Chaturvedi (AISECT))' (Source WhatsApp, Source ID 'promises:12thpjgfkqdtogsmqk4m2ch850', Engagement 3f019a301a7f8182b711e97b29bd2dc8, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a301a7f81ffa909f517433efe39",
+  "at": "2026-12-04T10:53:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0b precall promises (decisions 360, 409)",
@@ -155,6 +157,11 @@
    "part": 7,
    "provider_id": "3EB099241BDE8A18E37681",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a301a7f81ffa909f517433efe39",
+   "at": "2026-12-04T10:53:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-promises-1758-4dec",
