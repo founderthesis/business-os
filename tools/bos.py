@@ -494,6 +494,13 @@ def cmd_notion(a):
         return {"id": pid, "removed_blocks": len(old_ids), "appended_blocks": len(blocks)}
     if a.op == "comment":
         return notion("POST", "/comments", {"parent": {"page_id": nid(a.target)}, "rich_text": rich(a.text or "")})
+    if a.op == "files":
+        page = notion("GET", f"/pages/{nid(a.target)}")
+        out = {}
+        for name, v in (page.get("properties") or {}).items():
+            if v.get("type") == "files":
+                out[name] = [{"name": f.get("name"), "url": (f.get(f.get("type")) or {}).get("url")} for f in v.get("files", [])]
+        return out
     if a.op == "trash":
         return flat_page(notion("PATCH", f"/pages/{nid(a.target)}", {"in_trash": True}))
     if a.op == "search":
@@ -587,7 +594,7 @@ def main(argv=None):
     sub = p.add_subparsers(dest="svc", required=True)
 
     n = sub.add_parser("notion")
-    n.add_argument("op", choices=["get", "body", "schema", "query", "create", "page", "update", "append", "replace", "comment", "search", "trash"])
+    n.add_argument("op", choices=["get", "body", "schema", "query", "create", "page", "update", "append", "replace", "comment", "search", "trash", "files"])
     n.add_argument("target")
     n.add_argument("--filter")
     n.add_argument("--sorts")

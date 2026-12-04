@@ -19,6 +19,7 @@ python3 -I tools/bos.py notion replace <page> --markdown @file        rewrite a 
 python3 -I tools/bos.py notion comment <page> --text '<text>'
 python3 -I tools/bos.py notion search '<text>'
 python3 -I tools/bos.py notion trash <page>
+python3 -I tools/bos.py notion files <page>               every files property with name and signed URL (expires in about an hour on the API; download at once)
 ```
 
 Data sources: Activities 290f715d-fd45-4203-ade6-3642c2326c6c, Engagements 5522ee21-d8e5-4ec0-bf3e-90bcf88d24c5, People e6c44319-7f81-4da6-8b80-8441a4875d7a, Episodes 5d250752-6db8-4ab6-8467-c68f5838278a, Decisions cfcc0ef3-3e83-4655-98ed-56ed950b02ec. Run `schema` once for the exact property names; `collection://` ids work as they are.
