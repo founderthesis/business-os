@@ -6,7 +6,9 @@
   "Claude note line '2026-12-04: Mail 8a (post consent) sent to Tulika; publishing held until agreed (decision 706)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81ea-8feb-daa3d8b12f19",
+  "at": "2026-12-04T04:49:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature trade Mail 8a, one-time backfill to features agreed before 29 Nov whose call is done (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov)",
@@ -58,6 +60,11 @@
    "evidence": "sent to tulika only, cc ad; subject kept as thread subject (Wealth Creation); <link> escaped in html",
    "provider_id": "6a229199-43bd-41be-9fa7-3a755632708e",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81ea-8feb-daa3d8b12f19",
+   "at": "2026-12-04T04:49:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "beriwala-feature-mail8a-20261204b",
