@@ -9,7 +9,9 @@
   "Claude note line '2026-12-04: Zoya asked Rumi to book a 2-hour recording slot at podm.in/book after the precall (Akshay: book) (Zoya day 19:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81b1-be12-c07bc0ec6485",
+  "at": "2026-12-04T12:52:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call on the 4 Dec precall (Gemini notes: 'when do you want to record?', 'I'll coordinate with your team to record'), handed to Zoya by inbox actions 19:44 JST; Recording slot request wording (podm.in/book only after the call, decision 365)",
@@ -61,6 +63,11 @@
    "evidence": "sent 11:53:29Z, To Rumi Cc ad@",
    "provider_id": "82b91f1d-7aa8-4551-9f72-a366230fc9d2",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81b1-be12-c07bc0ec6485",
+   "at": "2026-12-04T12:52:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "suyash-rumi-recording-slot-20261204",
