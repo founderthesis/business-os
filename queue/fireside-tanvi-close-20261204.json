@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Tanvi passed for Fireside (INBOX 1722): they want organic or sponsored settled before any call, and one partner only; Zoya acknowledged; They declined'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8100-a77e-e95eb1772423",
+  "at": "2026-12-04T08:56:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200, wording page 'Acknowledgement') to a clear no: Fireside passes on both partners' calls",
@@ -57,6 +59,11 @@
    "evidence": "sent 08:53Z, Sent copy To tanvi, Cc ad@, text chain present, html body not returned",
    "provider_id": "Sent Mail:2095",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8100-a77e-e95eb1772423",
+   "at": "2026-12-04T08:56:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "fireside-tanvi-close-20261204",
