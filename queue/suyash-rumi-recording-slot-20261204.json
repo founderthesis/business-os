@@ -1,0 +1,55 @@
+{
+ "action_key": "41b19a301a7f8111b57ad6361f0b6735:decision:call-precall-20261204:2026-12-04T18:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: recording slot ask to Rumi (80 db) for Suyash Singh' (Kind Email out, Source Gmail, Engagement 41b19a301a7f8111b57ad6361f0b6735, Action key the record's)",
+  "Next action: replace segment \"Zoya: ask Rumi (80 db) for Suyash's recording slots (Akshay on the 4 Dec precall: book)\" with 'Waiting on Rumi (80 db): book a 2-hour recording slot for Suyash at podm.in/book (asked 4 Dec)'",
+  "Waiting on: Guest or PR replaces Zoya",
+  "Chase step = 0",
+  "Last activity = '4 Dec, Zoya to Rumi: recording slot ask'",
+  "Claude note line '2026-12-04: Zoya asked Rumi to book a 2-hour recording slot at podm.in/book after the precall (Akshay: book) (Zoya day 19:38)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's call on the 4 Dec precall (Gemini notes: 'when do you want to record?', 'I'll coordinate with your team to record'), handed to Zoya by inbox actions 19:44 JST; Recording slot request wording (podm.in/book only after the call, decision 365)",
+  "evidence_ref": "notion:engagement:41b19a301a7f8111b57ad6361f0b6735"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Rumi,</p><p>thanks for setting up today's call with Suyash. as the next step, could you book a 2 hour recording slot for him here: <a href=\"https://podm.in/book\">podm.in/book</a>?</p><p>looking forward to the conversation.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 07:08 UTC, Rumi Pandey wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Yes, we are working on it. The GalaxEye team is expected to confirm the<br>time slots on Monday, most likely for 4th and 7th December.<br><br>Once the slots are confirmed, I'll update you on Monday and block the<br>calendars accordingly.<br><br>Thanks &amp; Regards,<br><br>Rumi Pandey<br>Senior Account Executive</blockquote></div>",
+  "subject": "Re: Seeking interest to be considered for The Founder Thesis : Building Space-Tech From a 3-BHK: Journey of Suyash Singh, Co-founder & CEO, GalaxEye",
+  "text": "hi Rumi,\n\nthanks for setting up today's call with Suyash. as the next step, could you book a 2 hour recording slot for him here: podm.in/book?\n\nlooking forward to the conversation.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41b19a301a7f8111b57ad6361f0b6735",
+ "expect": [
+  {
+   "equals": "Booking",
+   "page": "41b19a301a7f8111b57ad6361f0b6735",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T10:51:14+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "suyash-rumi-recording-slot-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T10:55:00+00:00",
+ "recipient_note": "Reply on Rumi's 27 Nov message (INBOX:1491, latest outside message; Zoya's 27 Nov 08:56Z reply came after). From Rumi To Zoya Cc ad@. To Rumi, Cc Akshay. Quote omits her signature phone and links (privacy scan).",
+ "rule_version": "zoya-day wake 4 Dec 19:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1491",
+ "to_refs": [
+  "people:3f019a301a7f810f896fd01ce0209e4e"
+ ],
+ "voice": "zoya"
+}
