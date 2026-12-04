@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: reply to Reena (Group Teamwork): noted Akshit's withdrawal' (Kind Email out, Source Gmail, Engagement linked)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8134-99e7-d4bd9ba1dcac",
+  "at": "2026-12-04T08:56:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200): their side withdrew Akshit from the podcast",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "79c12eeb-9c6a-4886-ae65-3b54df2f53c8",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8134-99e7-d4bd9ba1dcac",
+   "at": "2026-12-04T08:56:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "statiq-reena-withdrawn-ack-20261204",
