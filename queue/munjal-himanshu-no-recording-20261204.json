@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Himanshu asked for a screen recording or screenshot of the feature call (INBOX 1723); Zoya: the call is never published, only the article (decision 699); thread INBOX:1723: replied'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8122-9cdd-cdfb2882d749",
+  "at": "2026-12-04T08:56:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer 'Is the feature call recorded or published?' (decision 699, Rules for Zoya section 4); the LinkedIn post line is the feature trade's Mail 4 (decision 706)",
@@ -57,6 +59,11 @@
    "evidence": "sent via draft, To/Cc read back equal to resolved refs",
    "provider_id": "sent 2026-12-04T08:54:55.795Z",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8122-9cdd-cdfb2882d749",
+   "at": "2026-12-04T08:56:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "munjal-himanshu-no-recording-20261204",
