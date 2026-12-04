@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c b digest (decision 304)",
   "evidence_ref": "notion:activity:42c19a301a7f812b959fe6a79b1270cc"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T11:53:42+00:00",
+   "attempt": "att-adykxyertz",
+   "owner": "cse_019pwcV435AepJyF3U8DM9TC",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-04T11:53:42+00:00",
+  "attempt": "att-adykxyertz",
+  "owner": "cse_019pwcV435AepJyF3U8DM9TC"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-04T10:58:59+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T11:53:42+00:00",
+   "attempt": "att-adykxyertz",
+   "event": "claimed",
+   "owner": "cse_019pwcV435AepJyF3U8DM9TC"
   }
  ],
  "id": "zoya-group-digest-1938-4dec",
@@ -34,7 +52,7 @@
  "not_before": "2026-12-04T11:05:00+00:00",
  "rule_version": "WhatsApp phase 4 Dec 19:38 JST wake (prompt whatsapp.txt at 1816f62)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
