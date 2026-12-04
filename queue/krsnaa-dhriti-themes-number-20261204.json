@@ -1,0 +1,52 @@
+{
+ "action_key": "3f019a301a7f81149283e54f0390a198:reply:msg-INBOX-1711",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Dhriti (PR Pundit): themes for the 8 Dec recording and Akshay's WhatsApp number' (Kind Email out, Source Gmail, Engagement linked)",
+  "Last activity = '4 Dec, Zoya to Dhriti: themes and Akshay's WhatsApp'",
+  "Claude note line '2026-12-04: Dhriti asked for the questions and a contact number (INBOX 1711); Zoya sent the prep note's broad themes (decision 453) and Akshay's WhatsApp (fixed answer); thread INBOX:1711: replied'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Themes on request before a recording (decision 453): broad themes from the guest prep note 42b19a301a7f81a2914aed597b803159, never a question list; fixed answer 'Someone needs a call or a number' (Rules for Zoya section 4; decisions 543, 613): share Akshay's WhatsApp, WhatsApp only",
+  "evidence_ref": "zoya-inbox:INBOX:1711"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Dhriti,</p><p>there&#x27;s no question list, the conversation is free-flowing. here are the broad themes Akshay would like to cover with Krsnaa:</p><p>1/ how India Circus started<br>2/ from designing for other brands to building India Circus<br>3/ how the home decor business works in India<br>4/ growing online and in stores<br>5/ building a founder-led brand inside a large group<br>6/ what&#x27;s next for India Circus</p><p>on the number: Akshay is outside India, so it&#x27;s whatsapp only: {akshay_whatsapp}. could you also share your whatsapp number?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 05:12 UTC, Dhriti Gulati wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,\r<br>\r<br>Good morning! Could you please share the questions for the interaction. Also, request you to share your contact number for easier coordination.\r<br>\r<br>Thank you</blockquote></div>",
+  "subject": "RE: Exploring Podcast Opportunity with Krsnaa Mehta, Senior Vice President \u2013 Executive Director, India Circus (A Godrej Enterprises Group brand) | Founder Thesis",
+  "text": "hi Dhriti,\n\nthere's no question list, the conversation is free-flowing. here are the broad themes Akshay would like to cover with Krsnaa:\n\n1/ how India Circus started\n2/ from designing for other brands to building India Circus\n3/ how the home decor business works in India\n4/ growing online and in stores\n5/ building a founder-led brand inside a large group\n6/ what's next for India Circus\n\non the number: Akshay is outside India, so it's whatsapp only: {akshay_whatsapp}. could you also share your whatsapp number?\n\nbest,\nZoya \u2728\n\nOn Fri, 4 Dec 2026 at 05:12 UTC, Dhriti Gulati wrote:\n> Hi Zoya,\r\n> \r\n> Good morning! Could you please share the questions for the interaction. Also, request you to share your contact number for easier coordination.\r\n> \r\n> Thank you"
+ },
+ "engagement_ref": "3f019a301a7f81149283e54f0390a198",
+ "expect": [
+  {
+   "empty": true,
+   "page": "3f019a301a7f81149283e54f0390a198",
+   "property": "Your call"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T06:42:59+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "krsnaa-dhriti-themes-number-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T06:50:00+00:00",
+ "recipient_note": "Reply on Dhriti's 4 Dec 05:12Z mail (INBOX 1711, the thread's latest: From Dhriti, To Zoya, Cc ad@): To Dhriti, Cc Akshay.",
+ "rule_version": "zoya-day wake 4 Dec 15:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1711",
+ "to_refs": [
+  "people:3f019a301a7f8157b984c350897c52e2"
+ ],
+ "voice": "zoya"
+}
