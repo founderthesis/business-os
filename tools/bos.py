@@ -13,9 +13,16 @@ Every command prints one JSON document on stdout. A failure prints
   notion body <page>                     page text, one block per line
   notion schema <data_source>            property name -> type
   notion query <data_source> [--filter JSON] [--sorts JSON] [--limit N]
-  notion create <data_source> --props JSON [--body TEXT]
+  notion create <data_source> --props JSON [--body TEXT | --markdown MD]
   notion update <page> --props JSON
-  notion append <page> --text TEXT
+  notion append <page> --text TEXT | --markdown MD
+  notion page <parent_page> --title T --markdown MD   a page inside a page (evals, dossiers, notes)
+  notion replace <page> --markdown MD               rewrite a page's body in place (child pages kept)
+  notion comment <page> --text TEXT                 a page comment (inline markdown ok)
+  Any of --markdown, --body, --text, --props, --filter may be @path to read a file.
+  Markdown: # to ###, - / 1. lists (nest with two spaces), - [ ] to-dos, > quotes,
+  ``` code, ---, | tables |, !> callout (optional emoji first: !> \u2705 text), ![caption](https://image),
+  **bold**, *italic*, `code`, [text](https://url).
   notion search <text> [--limit N]
   notion trash <page>                    move a row to Trash (restorable)
 
@@ -258,6 +265,128 @@ def text_blocks(text):
     return out
 
 
+# ---------------------------------------------------------------- Markdown -> blocks
+
+_INLINE = re.compile(r"(\*\*(?P<b>.+?)\*\*|`(?P<c>[^`]+)`|\[(?P<lt>[^\]]+)\]\((?P<lu>https?://[^)\s]+)\)|(?<![\w*])\*(?P<i>[^*\n]+)\*(?![\w*]))")
+
+
+def rich(text):
+    """Inline markdown (**bold**, *italic*, `code`, [text](url)) -> rich_text, 1,900-char chunks."""
+    out, pos = [], 0
+    def add(t, ann=None, link=None):
+        for i in range(0, len(t), 1900):
+            r = {"type": "text", "text": {"content": t[i:i + 1900]}}
+            if link:
+                r["text"]["link"] = {"url": link}
+            if ann:
+                r["annotations"] = ann
+            out.append(r)
+    for m in _INLINE.finditer(text or ""):
+        if m.start() > pos:
+            add(text[pos:m.start()])
+        if m.group("b") is not None:
+            add(m.group("b"), {"bold": True})
+        elif m.group("c") is not None:
+            add(m.group("c"), {"code": True})
+        elif m.group("lt") is not None:
+            add(m.group("lt"), None, m.group("lu"))
+        else:
+            add(m.group("i"), {"italic": True})
+        pos = m.end()
+    if pos < len(text or ""):
+        add(text[pos:])
+    return out
+
+
+def _cells(line):
+    return [c.strip() for c in line.strip().strip("|").split("|")]
+
+
+def md_blocks(text):
+    """Markdown -> Notion blocks: # to ###, - and * lists, 1. lists, [ ] and [x] to-dos,
+    > quotes, ``` code, --- dividers, | tables |, and nested list items by two-space indent."""
+    lines = (text or "").split("\n")
+    out, stack, i = [], [], 0      # stack: (indent, block) for nesting list children
+    def put(block, indent=0):
+        while stack and stack[-1][0] >= indent:
+            stack.pop()
+        if stack and indent > 0:
+            parent = stack[-1][1]
+            parent[parent["type"]].setdefault("children", []).append(block)
+        else:
+            out.append(block)
+        if block["type"] in ("bulleted_list_item", "numbered_list_item", "to_do"):
+            stack.append((indent, block))
+    def blk(t, txt, **extra):
+        return {"object": "block", "type": t, t: dict({"rich_text": rich(txt)}, **extra)}
+    while i < len(lines):
+        raw = lines[i]
+        line = raw.rstrip()
+        indent = len(raw) - len(raw.lstrip(" "))
+        s = line.strip()
+        if s.startswith("```"):
+            lang = s[3:].strip() or "plain text"
+            body = []
+            i += 1
+            while i < len(lines) and not lines[i].strip().startswith("```"):
+                body.append(lines[i])
+                i += 1
+            put({"object": "block", "type": "code", "code": {"rich_text": chunks("\n".join(body)), "language": lang}})
+            stack.clear()
+            i += 1
+            continue
+        if s.startswith("|") and i + 1 < len(lines) and re.match(r"^\s*\|?\s*:?-{2,}", lines[i + 1]):
+            head = _cells(s)
+            rows = [head]
+            i += 2
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                rows.append(_cells(lines[i]))
+                i += 1
+            w = len(head)
+            kids = [{"object": "block", "type": "table_row",
+                     "table_row": {"cells": [rich(r[k]) if k < len(r) else [] for k in range(w)]}} for r in rows]
+            put({"object": "block", "type": "table",
+                 "table": {"table_width": w, "has_column_header": True, "has_row_header": False, "children": kids}})
+            stack.clear()
+            continue
+        if not s:
+            stack.clear()
+            i += 1
+            continue
+        m = re.match(r"^(#{1,3})\s+(.*)$", s)
+        if m:
+            put(blk(f"heading_{len(m.group(1))}", m.group(2)))
+        elif re.match(r"^(-{3,}|\*{3,})$", s):
+            put({"object": "block", "type": "divider", "divider": {}})
+        elif re.match(r"^[-*]\s+\[( |x|X)\]\s+", s):
+            mm = re.match(r"^[-*]\s+\[( |x|X)\]\s+(.*)$", s)
+            put(blk("to_do", mm.group(2), checked=mm.group(1).lower() == "x"), indent)
+        elif re.match(r"^[-*]\s+", s):
+            put(blk("bulleted_list_item", re.sub(r"^[-*]\s+", "", s)), indent)
+        elif re.match(r"^\d+[.)]\s+", s):
+            put(blk("numbered_list_item", re.sub(r"^\d+[.)]\s+", "", s)), indent)
+        elif s.startswith("!>"):
+            mm = re.match(r"^!>\s*(\S+)?\s+(.*)$", s) if re.match(r"^!>\s*[^\w\s*`\[]", s) else None
+            icon, txt = (mm.group(1), mm.group(2)) if mm else ("\U0001F4A1", s[2:].strip())
+            put(blk("callout", txt, icon={"type": "emoji", "emoji": icon}))
+        elif re.match(r"^!\[[^\]]*\]\(https?://[^)\s]+\)$", s):
+            mm = re.match(r"^!\[([^\]]*)\]\((https?://[^)\s]+)\)$", s)
+            put({"object": "block", "type": "image",
+                 "image": {"type": "external", "external": {"url": mm.group(2)}, "caption": rich(mm.group(1))}})
+        elif s.startswith(">"):
+            put(blk("quote", s.lstrip(">").strip()))
+        else:
+            put(blk("paragraph", s))
+            stack.clear()
+        i += 1
+    return out
+
+
+def append_blocks(pid, blocks):
+    for k in range(0, len(blocks), 100):
+        notion("PATCH", f"/blocks/{pid}/children", {"children": blocks[k:k + 100]})
+
+
 def block_text(b):
     t = b.get("type")
     v = b.get(t) or {}
@@ -271,6 +400,10 @@ def block_text(b):
         return f"<database {b['id']}: {v.get('title', '')}>"
     if t == "code":
         return "```\n" + txt + "\n```"
+    if t == "table_row":
+        return "| " + " | ".join(plain(c) for c in v.get("cells", [])) + " |"
+    if t == "divider":
+        return "---"
     return prefix + txt
 
 
@@ -315,9 +448,19 @@ def cmd_notion(a):
         ds = nid(a.target)
         body = {"parent": {"type": "data_source_id", "data_source_id": ds},
                 "properties": to_props(ds, json.loads(a.props or "{}"))}
-        if a.body:
-            body["children"] = text_blocks(a.body)[:100]
-        return flat_page(notion("POST", "/pages", body))
+        blocks = md_blocks(a.markdown) if a.markdown else text_blocks(a.body) if a.body else []
+        body["children"] = blocks[:100]
+        page = notion("POST", "/pages", body)
+        append_blocks(page["id"], blocks[100:])
+        return flat_page(page)
+    if a.op == "page":
+        body = {"parent": {"type": "page_id", "page_id": nid(a.target)},
+                "properties": {"title": {"title": chunks(a.title or "Untitled")}}}
+        blocks = md_blocks(a.markdown) if a.markdown else text_blocks(a.body) if a.body else []
+        body["children"] = blocks[:100]
+        page = notion("POST", "/pages", body)
+        append_blocks(page["id"], blocks[100:])
+        return {"id": page["id"], "url": page.get("url"), "blocks": len(blocks)}
     if a.op == "update":
         pid = nid(a.target)
         props = json.loads(a.props or "{}")
@@ -329,10 +472,28 @@ def cmd_notion(a):
         return flat_page(notion("PATCH", f"/pages/{pid}", {"properties": out}))
     if a.op == "append":
         pid = nid(a.target)
-        blocks = text_blocks(a.text)
-        for i in range(0, len(blocks), 100):
-            notion("PATCH", f"/blocks/{pid}/children", {"children": blocks[i:i + 100]})
+        blocks = md_blocks(a.markdown) if a.markdown else text_blocks(a.text)
+        append_blocks(pid, blocks)
         return {"id": pid, "appended_blocks": len(blocks)}
+    if a.op == "replace":
+        pid = nid(a.target)
+        old_ids, cursor = [], None
+        while True:
+            q = "?page_size=100" + (f"&start_cursor={cursor}" if cursor else "")
+            d = notion("GET", f"/blocks/{pid}/children{q}")
+            old_ids += [b["id"] for b in d.get("results", []) if b["type"] not in ("child_page", "child_database")]
+            if not d.get("has_more"):
+                break
+            cursor = d["next_cursor"]
+        blocks = md_blocks(a.markdown or a.text or "")
+        if not blocks:
+            raise Fail("replace needs --markdown; refusing to empty a page")
+        append_blocks(pid, blocks)
+        for bid in old_ids:
+            notion("DELETE", f"/blocks/{bid}")
+        return {"id": pid, "removed_blocks": len(old_ids), "appended_blocks": len(blocks)}
+    if a.op == "comment":
+        return notion("POST", "/comments", {"parent": {"page_id": nid(a.target)}, "rich_text": rich(a.text or "")})
     if a.op == "trash":
         return flat_page(notion("PATCH", f"/pages/{nid(a.target)}", {"in_trash": True}))
     if a.op == "search":
@@ -426,7 +587,7 @@ def main(argv=None):
     sub = p.add_subparsers(dest="svc", required=True)
 
     n = sub.add_parser("notion")
-    n.add_argument("op", choices=["get", "body", "schema", "query", "create", "update", "append", "search", "trash"])
+    n.add_argument("op", choices=["get", "body", "schema", "query", "create", "page", "update", "append", "replace", "comment", "search", "trash"])
     n.add_argument("target")
     n.add_argument("--filter")
     n.add_argument("--sorts")
@@ -434,6 +595,8 @@ def main(argv=None):
     n.add_argument("--props")
     n.add_argument("--body")
     n.add_argument("--text")
+    n.add_argument("--markdown", help="markdown text, or @file to read it from a file")
+    n.add_argument("--title")
 
     m = sub.add_parser("mail")
     m.add_argument("tool")
@@ -449,6 +612,10 @@ def main(argv=None):
     w.add_argument("--query")
 
     a = p.parse_args(argv)
+    for k in ("markdown", "body", "text", "props", "filter"):
+        v = getattr(a, k, None)
+        if isinstance(v, str) and v.startswith("@") and os.path.isfile(v[1:]):
+            setattr(a, k, open(v[1:], encoding="utf-8").read())
     try:
         if a.svc == "notion":
             out = cmd_notion(a)

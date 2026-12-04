@@ -64,3 +64,35 @@ class Mail(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_md_blocks_shapes():
+    import bos
+    md = "# Verdict\n\n**Strong consider** for [FT](https://founderthesis.com)\n\n- one\n  - nested\n- two\n1. first\n- [x] done\n> quote\n---\n```\ncode line\n```\n| A | B |\n|---|---|\n| 1 | *x* |\n"
+    b = bos.md_blocks(md)
+    types = [x["type"] for x in b]
+    assert types == ["heading_1", "paragraph", "bulleted_list_item", "bulleted_list_item",
+                     "numbered_list_item", "to_do", "quote", "divider", "code", "table"]
+    p = b[1]["paragraph"]["rich_text"]
+    assert p[0]["annotations"]["bold"] and p[2]["text"]["link"]["url"] == "https://founderthesis.com"
+    assert b[2]["bulleted_list_item"]["children"][0]["type"] == "bulleted_list_item"
+    assert b[5]["to_do"]["checked"] is True
+    t = b[9]["table"]
+    assert t["table_width"] == 2 and len(t["children"]) == 2
+    assert t["children"][1]["table_row"]["cells"][1][0]["annotations"]["italic"]
+
+
+def test_rich_chunks_long_text():
+    import bos
+    r = bos.rich("a" * 4000)
+    assert [len(x["text"]["content"]) for x in r] == [1900, 1900, 200]
+
+
+def test_md_callout_and_image():
+    import bos
+    b = bos.md_blocks("!> ✅ **Book immediately**\n!> plain note\n![Market map](https://example.com/m.png)")
+    assert [x["type"] for x in b] == ["callout", "callout", "image"]
+    assert b[0]["callout"]["icon"]["emoji"] == "✅"
+    assert b[0]["callout"]["rich_text"][0]["annotations"]["bold"]
+    assert b[1]["callout"]["rich_text"][0]["text"]["content"] == "plain note"
+    assert b[2]["image"]["external"]["url"] == "https://example.com/m.png"

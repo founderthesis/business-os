@@ -1,6 +1,6 @@
 # tools/bos.py: Notion, mail and WhatsApp without connectors (decision 725)
 
-Connector permissions reset every 2 to 3 days and a reset stalls any unattended run on a prompt nobody sees (decision 724). Zoya's unattended runs call the APIs through `python3 -I tools/bos.py` in Bash instead. The keys are network secrets on the Default environment; the proxy adds them, so no key ever appears in a command or its output. Chats with Akshay keep the connectors.
+Connector permissions reset every 2 to 3 days and a reset stalls any unattended run on a prompt nobody sees (decision 724). Zoya's unattended runs call the APIs through `python3 -I tools/bos.py` in Bash instead. The keys are network secrets on the Default environment; the proxy adds them, so no key ever appears in a command or its output. Chats with Akshay keep the connectors. Since 4 Dec every unattended run and every chat a wake starts uses bos.py for Notion, MCP Emails and Blueticks (decision 730).
 
 Every command prints one JSON document. A failure prints `{"error": ...}` and exits 2: read the error, fix the call once, else carry the item.
 
@@ -13,7 +13,10 @@ python3 -I tools/bos.py notion schema <data source id>
 python3 -I tools/bos.py notion query <data source id> --filter '<JSON>' --sorts '<JSON>' --limit N
 python3 -I tools/bos.py notion create <data source id> --props '<JSON>' --body '<text>'
 python3 -I tools/bos.py notion update <page> --props '<JSON>'
-python3 -I tools/bos.py notion append <page> --text '<text>'
+python3 -I tools/bos.py notion append <page> --text '<text>'          (or --markdown @file)
+python3 -I tools/bos.py notion page <parent page> --title '<title>' --markdown @file   a page inside a page (eval, dossier, note)
+python3 -I tools/bos.py notion replace <page> --markdown @file        rewrite a page body in place, child pages kept
+python3 -I tools/bos.py notion comment <page> --text '<text>'
 python3 -I tools/bos.py notion search '<text>'
 python3 -I tools/bos.py notion trash <page>
 ```
@@ -37,6 +40,8 @@ Where a prompt gives a SQL query, write the same thing as a Notion filter:
 | ORDER BY Date DESC | `--sorts '[{"property":"Date","direction":"descending"}]'` |
 
 Title properties use `"title"` in place of `"rich_text"` (`{"property":"Summary","title":{"contains":"..."}}`). Check `has_more` in the result and raise `--limit` when you need every row.
+
+Markdown for --markdown: `#` to `###`, `-` and `1.` lists (nest with two spaces), `- [ ]` to-dos, `>` quotes, `!> ✅ text` callouts, ``` code, `---`, `| tables |`, `![caption](https://image)`, **bold**, *italic*, `code`, [text](https://url). Any of --markdown, --body, --text, --props, --filter can be `@path` to read a file, which avoids shell quoting.
 
 ## Mail (MCP Emails)
 
