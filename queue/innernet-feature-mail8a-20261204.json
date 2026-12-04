@@ -6,7 +6,9 @@
   "Claude note line '2026-12-04: Mail 8a (post consent) sent to Kanav; publishing held until agreed (decision 706)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8122-a25e-cc3448978bfa",
+  "at": "2026-12-04T04:49:36+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature trade Mail 8a, one-time backfill to features agreed before 29 Nov whose call is done (decision 706, wording page 'Free feature: the LinkedIn post trade', approved by Akshay 29 Nov); Nischay off the chain on their side's latest message (decision 702)",
@@ -58,6 +60,11 @@
    "evidence": "MCP Emails reply sent 02:52:59Z, To kanav, Cc ad@",
    "provider_id": "msgid:ce910537-c7ea-4c1f-a737-f06034ecf8e6",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8122-a25e-cc3448978bfa",
+   "at": "2026-12-04T04:49:36+00:00",
+   "event": "applied"
   }
  ],
  "id": "innernet-feature-mail8a-20261204",
