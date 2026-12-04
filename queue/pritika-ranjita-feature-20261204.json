@@ -6,7 +6,9 @@
   "Claude note line '2026-12-04: Ranjita told on WhatsApp to write the Pritika Singh feature (post agreed 3 Dec) (Zoya day 19:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81ae-997c-d8bf64e7eb86",
+  "at": "2026-12-04T12:52:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free written feature step 3 (decisions 636, 641, 645 in routines/zoya-day.md): after the feature call, Ranjita writes and publishes; Zoya WhatsApps her; post agreed 3 Dec (decision 706 gate met)",
@@ -61,6 +63,11 @@
    "part": 1,
    "provider_id": "3EB00277DC7844267CCF19",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81ae-997c-d8bf64e7eb86",
+   "at": "2026-12-04T12:52:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "pritika-ranjita-feature-20261204",
