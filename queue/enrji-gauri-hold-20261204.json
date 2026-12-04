@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Gauri chased (INBOX 1714, any update?); holding reply sent, chase added to Akshay's ask (decision 707); thread INBOX:1714: on Akshay's list'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8167-a409-f0f0525cfb97",
+  "at": "2026-12-04T08:56:44+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply when someone chases a row waiting on Akshay (decisions 390, 571, 707): his decision on Abheet Singh Bagga (ENRJI) is open on the row",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "7f389537-eaa7-44a7-8e58-11bd808773ee",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8167-a409-f0f0525cfb97",
+   "at": "2026-12-04T08:56:44+00:00",
+   "event": "applied"
   }
  ],
  "id": "enrji-gauri-hold-20261204",
