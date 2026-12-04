@@ -1,0 +1,42 @@
+{
+ "action_key": "group:zoya:morning-brief:2026-12-05",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: morning brief' (Source WhatsApp, Source ID 'outbox:zoya-group-morning-brief-20261205', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp routine STEP 0c a (morning brief, first run at or after 08:00 JST, decision 304)",
+  "evidence_ref": "whatsapp.txt at 1816f62, STEP 0c a"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 morning brief\n- on your list: 89 (62 FT, 8 un#, 2 B2S, 17 other), oldest first:\n- Mekin Maheshwari: comment on his LinkedIn post\n- Rob Ford (CoreStack, PaaS): replied, wants a catch-up call next week. reply with times\n- Dale Vaz (PaaS): schedule the Sahi follow-up\n- Ryan Louvar (un#): post copies for WisdomTree compliance, confirm Wed 9 Dec\n- AdaptlyPost: the buy decision\n- Adrian promotion audit (un#): read it and pick the fixes\n- new since last night: Rob Ford (CoreStack); Mike Cagney (un#), Richard says Mike is in NYC for 10 days and asks if only 9am ET works; evals in for Vikas Choudhury (precall, Tier 2?), Lalit Das (precall before any yes) and Siddharth Chaturvedi (re-run after the precall)\n- sent since last night: 0 mails by Zoya, 0 by your account\n- snoozes back by 7 Dec: Puneet Garg (Damsun). no thank-you drafts waiting. FT Community: Siddharth said yes, waiting for your add\n- today: no guest calls. Bangalore brunch from 13:00 JST, Alok Goyal and Edul Patel can't make it\n- stuck: nothing. inbox ran at 08:50"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-05T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T23:55:15+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-morning-brief-20261205",
+ "mode": "live",
+ "not_before": "2026-12-04T23:00:00+00:00",
+ "rule_version": "rules-gate wake 5 Dec 08:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
