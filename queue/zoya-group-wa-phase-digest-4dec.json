@@ -1,0 +1,47 @@
+{
+ "action_key": "group:zoya:wa-phase-digest:4dec-am",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-wa-phase-digest-4dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0z (Zoya group post for a tag answered elsewhere) and STEP 0c b (digest of rows newly on Akshay's list), decisions 304, 673",
+  "evidence_ref": "notion:activity:42c19a301a7f811586f0f3db8a7dc3df"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 from your chat with Saurabh Garg SG: your 3 Dec ask (Tracxn data on Skin Inspired, mailed to SG) is now a task for me, it goes out at my next run. sorry, it sat a day"
+   },
+   {
+    "seq": 2,
+    "text": "Zoya \u2728 since 08:54\n- Hari (HRV): tell Ajab what takes Mon 7 Dec, and ok Hari's intro soundbytes. on your list\n- Mike Cagney (un#): Navra passed and our last word was your holding reply. close it or wait for Sri? on your list\n- Vishal Nigam: your 'maybe next year' to Sarika is in Your call, the inbox replies to Anavit\n- FT Community meetup Sat 5 Dec: Srikanth booked a table for 12, 9:30 to 11:30 am"
+   }
+  ]
+ },
+ "engagement_ref": "42c19a301a7f81e3b546efcbfc82f99f",
+ "expect": [],
+ "expires": "2026-12-04T05:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T00:59:28+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-wa-phase-digest-4dec",
+ "mode": "live",
+ "not_before": "2026-12-04T00:58:00+00:00",
+ "rule_version": "WhatsApp phase 4 Dec 09:45 JST for wake session_019pwcV24VSE6vKQ9aFcQ1E7 (prompt whatsapp.txt at 1816f62)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
