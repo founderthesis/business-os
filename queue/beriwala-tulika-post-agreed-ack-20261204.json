@@ -10,11 +10,23 @@
   "authority": "Acknowledgement (decision 200) of the post agreement on Mail 8a (decision 706)",
   "evidence_ref": "zoya-inbox:INBOX:1717"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T06:55:58+00:00",
+   "attempt": "att-hvqtkbpubn",
+   "owner": "cse_019pwcV1kro5HysRG4EtX8Lj",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-04T06:55:58+00:00",
+  "attempt": "att-hvqtkbpubn",
+  "owner": "cse_019pwcV1kro5HysRG4EtX8Lj"
+ },
  "content": {
   "html": "<p>hi Tulika,</p><p>thanks, that&#x27;s great. we&#x27;ll share the link as soon as the feature is live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 06:10 UTC, Tulika Majumdar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,\r<br>\r<br>Yes, sure. We will be happy to do that. Please share the link once the\r<br>feature is published, and we&#x27;ll arrange the LinkedIn post.\r<br>We will also share the link on Insta story and FB</blockquote></div>",
   "subject": "Re: Guest Appearance Proposal | Mohit Beriwala \u2013 Finance, Investing & Wealth Creation",
@@ -33,6 +45,12 @@
   {
    "at": "2026-12-04T06:42:55+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T06:55:58+00:00",
+   "attempt": "att-hvqtkbpubn",
+   "event": "claimed",
+   "owner": "cse_019pwcV1kro5HysRG4EtX8Lj"
   }
  ],
  "id": "beriwala-tulika-post-agreed-ack-20261204",
@@ -41,7 +59,7 @@
  "recipient_note": "Reply on Tulika's 4 Dec 06:10Z mail (INBOX 1717: From Tulika, To Zoya, no Cc): To Tulika, Cc Akshay.",
  "rule_version": "zoya-day wake 4 Dec 15:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1717",
  "to_refs": [
   "people:41719a301a7f81ab905ae14e065bf765"
