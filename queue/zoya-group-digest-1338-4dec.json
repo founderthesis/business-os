@@ -1,0 +1,43 @@
+{
+ "action_key": "group-zoya:digest:2026-12-04T13:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: done' for Akshay's SG Tracxn ask (Source ID done: plus that message's wa key, as in the wake record), Captured today",
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-1338-4dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0a2 done report (decisions 315, 330) and STEP 0c b digest (decision 304)",
+  "evidence_ref": "notion:engagement:42c19a301a7f81e3b546efcbfc82f99f"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 12:54\n- done: SG's Tracxn data on SkinInspired went by mail 11:52, task closed\n- new on your list: Entrust (Rajmohan, PaaS) wants a proposal with costs and a follow-up with Sreepriya, from the 30 Nov call. send it with Saurabh?\n- Ajit Vaze: Sharon asked if there are commercials. told her no, the episode is free, and the recording slot ask is with her\n- 3 chats stuck on a Notion permission prompt; the CTO has it"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-04T07:58:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T04:55:13+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-1338-4dec",
+ "mode": "live",
+ "not_before": "2026-12-04T04:58:00+00:00",
+ "rule_version": "zoya-day wake 4 Dec 13:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
