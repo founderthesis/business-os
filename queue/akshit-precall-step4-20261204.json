@@ -10,7 +10,9 @@
   "Claude note line '2026-12-04: Zoya sent precall step 4 to Akshit (peers: Akshay Shekhar, Sumit Ahuja, Amit Gupta), Reena, Anvi, Saksham, Akshay in Cc; step 5 on 19 Dec (chain 2 day 40 from the 31 Oct exchange... Cadences days 3, 8, 15, 25, 40)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81c0-92ee-de0f0a51a64d",
+  "at": "2026-12-04T04:49:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 4 (peers), Tier 2; peers verified on Episodes (Kazam, ElectreeFi, Yulu YouTube episodes), picked for EV charging; interest check, no promise (Akshay, 3 Dec)",
@@ -65,6 +67,11 @@
    "evidence": "sent to Akshit, cc 4",
    "provider_id": "2caad526-76e0-4ccf-bdcd-5a1ce51d5a87",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81c0-92ee-de0f0a51a64d",
+   "at": "2026-12-04T04:49:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "akshit-precall-step4-20261204",
