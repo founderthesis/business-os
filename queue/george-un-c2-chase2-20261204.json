@@ -10,7 +10,9 @@
   "Claude note line '2026-12-04: Zoya sent C2 for un# chase 2 to Rachel and Michalina (Ravi dropped, decision 643); chase 3 (themes offer) 18 Dec after the 14-day nurture gap'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-811d-8131-f57355455637",
+  "at": "2026-12-04T04:49:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Client show mails C2 for un# chase 2 (approved 10 Nov, decision 540), on Akshay's 6 Nov call to chase Rachel and Michalina for George's windows; held 27 Nov for the 14-day nurture gap, due 4 Dec; no times proposed (decision 446)",
@@ -62,6 +64,11 @@
    "evidence": "sent to Rachel and Michalina, cc ad",
    "provider_id": "0abff52e-7c09-43c5-a5c4-3e56303cd200",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-811d-8131-f57355455637",
+   "at": "2026-12-04T04:49:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "george-un-c2-chase2-20261204",
