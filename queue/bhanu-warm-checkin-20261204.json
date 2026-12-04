@@ -8,7 +8,9 @@
   "Claude note line '2026-12-04: Zoya sent the one warm check-in to Mayurakshi (decision 625, 30 days after her 4 Nov mail); nothing more unless they write; Park proposals 18 Dec if silent'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-813c-9a40-ddfebd3d1c63",
+  "at": "2026-12-04T04:49:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Pause on their word (decision 625; Rules for Zoya: follow-ups 5c pause table): Mayurakshi wrote 4 Nov 'we'll reach out as and when we can move this forward'; 30 days on, one short warm check-in on the primary thread, then nothing unless they write (then Park proposals)",
@@ -60,6 +62,11 @@
    "evidence": "sent to Mayurakshi, cc ad",
    "provider_id": "a4a4c358-03a1-412c-9420-cb483d2f978a",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-813c-9a40-ddfebd3d1c63",
+   "at": "2026-12-04T04:49:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "bhanu-warm-checkin-20261204",
