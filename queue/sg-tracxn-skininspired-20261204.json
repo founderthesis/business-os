@@ -5,7 +5,9 @@
   "Task row: Task state Done, Waiting on cleared, Your call cleared, Next action cleared, Claude note line '2026-12-04: Tracxn data on SkinInspired mailed to SG (Outbox sg-tracxn-skininspired-20261204)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8116-8e48-ceb0f562aced",
+  "at": "2026-12-04T04:50:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's WhatsApp ask in his chat with SG, 3 Dec 14:49 JST: 'can you get data from tracxn for this company and share with SG via email' (decision 703: his ask is the approval)",
@@ -58,6 +60,11 @@
    "evidence": "MCP Emails sent 02:52:43Z, To and Cc as resolved",
    "provider_id": "msgid:d216e207-749c-4f25-8da5-8fdfd86789ac",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8116-8e48-ceb0f562aced",
+   "at": "2026-12-04T04:50:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "sg-tracxn-skininspired-20261204",
