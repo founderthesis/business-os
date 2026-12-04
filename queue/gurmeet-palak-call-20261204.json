@@ -13,11 +13,23 @@
   "authority": "Fixed answer 'Someone needs a call or a number' (Rules for Zoya section 4, Akshay 27 and 28 Oct, decision 613): share Akshay's WhatsApp, a call to be scheduled goes through podm.in/30min (decision 569)",
   "evidence_ref": "notion:engagement:3f019a301a7f81d79709e4b14ae5cd22"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T10:51:35+00:00",
+   "attempt": "att-rurdeaxjag",
+   "owner": "cse_019pwcUzw9QA8uaueQQyYYZe",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-04T10:51:35+00:00",
+  "attempt": "att-rurdeaxjag",
+  "owner": "cse_019pwcUzw9QA8uaueQQyYYZe"
+ },
  "content": {
   "html": "<p>hi Palak,</p><p>I don't have a number to share, so the quickest way is to WhatsApp Akshay directly on {akshay_whatsapp}.</p><p>or if you'd rather fix a time, you can book a 30-minute call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a>, and add Gurmeet when you book.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 10:29 UTC, Palak Chopra wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Yes, Zoya. Can we both connect over a call to finalise the date at the<br>earliest possible?</blockquote></div>",
   "subject": "Re: The Making of Ubalance Naturals: A Brand Born From the Need for Smarter, Holistic Wellness Solutions",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-04T10:46:24+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T10:51:35+00:00",
+   "attempt": "att-rurdeaxjag",
+   "event": "claimed",
+   "owner": "cse_019pwcUzw9QA8uaueQQyYYZe"
   }
  ],
  "id": "gurmeet-palak-call-20261204",
@@ -44,7 +62,7 @@
  "recipient_note": "Reply on Palak's 4 Dec 10:29Z message (INBOX:1730), From Palak To Zoya Cc ad@. To Palak, Cc Akshay. Quote omits her phone number line (privacy scan).",
  "rule_version": "zoya-day wake 4 Dec 19:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1730",
  "to_refs": [
   "people:3f019a301a7f815ea147d4d17398d30e"
