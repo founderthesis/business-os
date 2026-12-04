@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: \ud83d\udc4d to Chirag (Benedict PR)' (Kind Email out, Source Gmail, Engagement linked)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-814d-87d9-e621be5ccd54",
+  "at": "2026-12-04T08:56:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing, under 48 hours old, once per thread per 7 days",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "11704902-3df8-44c4-9137-6e55325c6669",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-814d-87d9-e621be5ccd54",
+   "at": "2026-12-04T08:56:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "pratik-chirag-thumbs-20261204",
