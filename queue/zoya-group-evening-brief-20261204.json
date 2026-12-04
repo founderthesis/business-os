@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted: evening brief' (Source WhatsApp, Source ID 'outbox:zoya-group-evening-brief-20261204', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp STEP 0c a evening brief, first run at or after 21:00 JST (decision 304)",
@@ -15,16 +15,17 @@
    "at": "2026-12-04T13:54:03+00:00",
    "attempt": "att-dbwyaapfae",
    "owner": "cse_019pwcV1rNRuyY823CRJX7JD",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-04T13:54:15+00:00",
+     "provider_id": "3EB0163AA92289F24BD71F",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-04T13:54:03+00:00",
-  "attempt": "att-dbwyaapfae",
-  "owner": "cse_019pwcV1rNRuyY823CRJX7JD"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +46,13 @@
    "attempt": "att-dbwyaapfae",
    "event": "claimed",
    "owner": "cse_019pwcV1rNRuyY823CRJX7JD"
+  },
+  {
+   "at": "2026-12-04T13:54:15+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0163AA92289F24BD71F",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-evening-brief-20261204",
@@ -52,7 +60,7 @@
  "not_before": "2026-12-04T13:00:00+00:00",
  "rule_version": "WhatsApp phase 4 Dec 21:38 JST wake (prompt whatsapp.txt at 1816f62)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
