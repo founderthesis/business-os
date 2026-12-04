@@ -1,0 +1,42 @@
+{
+ "action_key": "group-zoya:digest:2026-12-04T11:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-1138-4dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b (decision 304): digest in the Zoya group when something worth his attention happened",
+  "evidence_ref": "notion:engagement:42c19a301a7f8193af98d6c042f00efe"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 10:52\n- new on your list: an agency (Shamsher Bal, MS & MS) pitches an unnamed tech-manufacturing founder, asks rates and a B2B tie-up. I'm looped in on the thread\n- SG's Tracxn data on SkinInspired: mail going now\n- Vishal Nigam: your 'maybe next year' goes to Anavit by mail at 12:50"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-04T05:53:07+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T02:53:08+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-1138-4dec",
+ "mode": "live",
+ "not_before": "2026-12-04T02:53:07+00:00",
+ "rule_version": "rules-gate wake 4 Dec 11:38 JST (cse_019pwcV2qyehf3QhPJi8nA2Q), release 1816f62, four rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
