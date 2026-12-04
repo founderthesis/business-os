@@ -8,7 +8,9 @@
   "Claude note line \"2026-12-04: Zoya asked Melissa for Pritika's WhatsApp number (feature call notes) (Zoya day 19:38)\""
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81f0-9c2c-db04e1638d58",
+  "at": "2026-12-04T12:52:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay on the 4 Dec feature call (Gemini notes: Melissa to share Pritika's number, Akshay to WhatsApp her once the feature is live), handed to Zoya by inbox actions 19:44 JST",
@@ -61,6 +63,11 @@
    "evidence": "sent 2026-12-04T11:52:02Z, Sent Mail:2105, To and Cc match",
    "provider_id": "e7be29dd-c3ef-499b-b988-a26bf0aa75a7",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81f0-9c2c-db04e1638d58",
+   "at": "2026-12-04T12:52:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "pritika-melissa-whatsapp-ask-20261204",
