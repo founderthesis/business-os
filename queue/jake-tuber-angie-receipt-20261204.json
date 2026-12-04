@@ -6,7 +6,9 @@
   "Last activity = '4 Dec, Zoya to Angie: pitch receipt'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a301a7f811695a7e59e100af060",
+  "at": "2026-12-04T14:47:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FAST STEP 1d, decision 584: fresh pitch to Zoya, ad@ not on From, To or Cc (checked in Bash)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "a8bb3026-403b-4ec0-ab5b-1685e1bd6173",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a301a7f811695a7e59e100af060",
+   "at": "2026-12-04T14:47:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "jake-tuber-angie-receipt-20261204",
