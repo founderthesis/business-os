@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Akanksha asked (INBOX 1721) about promotion, both founders, and a lower fee; Zoya held the price and offered Spotlight (decision 237), answered promotion, holding line on both founders; Akshay asked (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-81db-a60e-e810bdd89411",
+  "at": "2026-12-04T08:57:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Price negotiation: hold the price, offer The Spotlight Podcast (decision 237, wording page); promotion from 'Sponsored: what's included' and 'Sponsored: detailed package questions' (decision 432); the two-founder ask gets the holding line and goes on Akshay's list (decisions 571, 707)",
@@ -58,6 +60,11 @@
    "evidence": "sent via draft, To/Cc read back equal to resolved refs",
    "provider_id": "sent 2026-12-04T08:55:29.742Z",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-81db-a60e-e810bdd89411",
+   "at": "2026-12-04T08:57:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "vobiz-akanksha-negotiation-20261204",
