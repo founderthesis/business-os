@@ -8,7 +8,9 @@
   "Claude note line '2026-12-04: Sharon asked if commercials are involved (INBOX 1707); Zoya replied no, the episode is free (fixed answer, decision 585)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-818f-8d1f-d72fdd517b43",
+  "at": "2026-12-04T04:54:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer: wording page 'Commercials asked before the precall' point 1 ('if it's a fit, the episode is free. there are no commercials at all'), after the 2 Dec precall whose next step from Akshay is the recording (Gemini notes 2 Dec; recording slot ask queued 4 Dec); decision 585 standard answers first",
@@ -60,6 +62,11 @@
    "evidence": "sent 2026-12-04T04:51:55Z, To Sharon, Cc ad@, draft read back matched",
    "provider_id": "6cf6b0c0-1071-4193-b9aa-ab0ab6586262",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-818f-8d1f-d72fdd517b43",
+   "at": "2026-12-04T04:54:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "ajit-sharon-no-commercials-20261204",
