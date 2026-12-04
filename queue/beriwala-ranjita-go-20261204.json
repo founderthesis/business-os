@@ -5,7 +5,9 @@
   "Claude note line '2026-12-04: Ranjita told on WhatsApp the feature is cleared (post agreed)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8109-a795-f1a40d8f199b",
+  "at": "2026-12-04T08:56:41+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature trade (decision 706): post agreed, so Ranjita's publish step starts; team WhatsApp in Zoya's voice (decision 226, CLAUDE.md)",
@@ -60,6 +62,11 @@
    "part": 1,
    "provider_id": "3EB0B5C7A6C3A292BB1B62",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8109-a795-f1a40d8f199b",
+   "at": "2026-12-04T08:56:41+00:00",
+   "event": "applied"
   }
  ],
  "id": "beriwala-ranjita-go-20261204",
