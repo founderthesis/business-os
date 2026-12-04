@@ -5,7 +5,7 @@
   "Claude note line '2026-12-04: Tanvi passed for Fireside (INBOX 1722): they want organic or sponsored settled before any call, and one partner only; Zoya acknowledged; They declined'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200, wording page 'Acknowledgement') to a clear no: Fireside passes on both partners' calls",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-04T08:52:09+00:00",
    "attempt": "att-fhttcqnhwh",
+   "evidence": "sent 08:53Z, Sent copy To tanvi, Cc ad@, text chain present, html body not returned",
    "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r",
-   "parts": {}
+   "parts": {},
+   "provider_id": "Sent Mail:2095",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-04T08:52:09+00:00",
-  "attempt": "att-fhttcqnhwh",
-  "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r"
- },
  "content": {
   "html": "<p>hi Tanvi,</p><p>understood, thanks for letting us know.</p><p>if things change, do get in touch.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 07:39 UTC, Tanvi Mokal wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hello Zoya,\r<br>\r<br>Thank you for clarifying.\r<br>\r<br>I understand that the call is to explore the possibility of an organic video appearance. However, the Fireside team would prefer to know the nature of the opportunity upfront, rather than getting on a call without clarity on whether it would be organic or sponsored.\r<br>\r<br>They would also prefer to have only one of the partners considered for the opportunity.\r<br>\r<br>Given this, we would like to pass on the opportunity for now.\r<br>\r<br>Thank you for your time and understanding.\r<br>\r<br>Regards,\u00a0\r<br>\r<br>\r<br>\r<br>\r<br>\r<br>Tanvi Mokal\u00a0\r<br>\r<br>Sr. Public Relations Associate\r<br>\r",
   "subject": "Re: Podcast Guest Opportunity | Fireside Ventures",
@@ -52,6 +50,13 @@
    "attempt": "att-fhttcqnhwh",
    "event": "claimed",
    "owner": "cse_019pwcV4Nkc1tNEjFLFN9J5r"
+  },
+  {
+   "at": "2026-12-04T08:53:44+00:00",
+   "event": "outcome",
+   "evidence": "sent 08:53Z, Sent copy To tanvi, Cc ad@, text chain present, html body not returned",
+   "provider_id": "Sent Mail:2095",
+   "result": "accepted"
   }
  ],
  "id": "fireside-tanvi-close-20261204",
@@ -60,7 +65,7 @@
  "recipient_note": "Reply on Tanvi's 4 Dec 07:39Z mail (INBOX 1722: From Tanvi, To Zoya, Cc ad@): To Tanvi, Cc Akshay",
  "rule_version": "zoya-day wake 4 Dec 17:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1722",
  "to_refs": [
   "people:3f019a301a7f814a938bdbb254ffa91c"
