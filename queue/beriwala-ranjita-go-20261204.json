@@ -11,8 +11,20 @@
   "authority": "Free feature trade (decision 706): post agreed, so Ranjita's publish step starts; team WhatsApp in Zoya's voice (decision 226, CLAUDE.md)",
   "evidence_ref": "zoya-inbox:INBOX:1717"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-04T06:57:19+00:00",
+   "attempt": "att-pgreuvbqmm",
+   "owner": "cse_019pwcV1kro5HysRG4EtX8Lj",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-04T06:57:19+00:00",
+  "attempt": "att-pgreuvbqmm",
+  "owner": "cse_019pwcV1kro5HysRG4EtX8Lj"
+ },
  "content": {
   "parts": [
    {
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-04T06:50:15+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T06:57:19+00:00",
+   "attempt": "att-pgreuvbqmm",
+   "event": "claimed",
+   "owner": "cse_019pwcV1kro5HysRG4EtX8Lj"
   }
  ],
  "id": "beriwala-ranjita-go-20261204",
@@ -41,7 +59,7 @@
  "not_before": "2026-12-04T06:55:00+00:00",
  "rule_version": "zoya-day wake 4 Dec 15:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
