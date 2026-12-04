@@ -5,7 +5,9 @@
   "Activity WhatsApp 'Zoya posted: done' Source ID 'done:AC6288FB2BE1910CA5218406210C695C' (Spyne)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8131-a3e7-f144460fe0e5",
+  "at": "2026-12-04T00:43:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp routine STEP 0c a (morning brief, first run at or after 08:00 JST) and 0a ack and done report (decisions 304, 315, 330)",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "wa 3EB0F7BB19B8C4CBFBCAAE",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8131-a3e7-f144460fe0e5",
+   "at": "2026-12-04T00:43:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-morning-brief-20261204",
