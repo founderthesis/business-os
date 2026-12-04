@@ -5,7 +5,9 @@
   "Claude note line on 3ed19a301a7f8151a3e6fdb196f14e6f: '2026-12-04: asked Sarika in Zoya <> Team to confirm Mon 14 Dec (release step 2)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8179-84ba-f24cfac0a8a4",
+  "at": "2026-12-04T00:43:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 2 (decisions 628, 638): 10 days before Planned release, Zoya asks Sarika in Zoya <> Team to confirm that exact date",
@@ -61,6 +63,11 @@
    "part": 1,
    "provider_id": "wa 3EB0361B8209B256027DC9",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8179-84ba-f24cfac0a8a4",
+   "at": "2026-12-04T00:43:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-rohit-date-confirm-20261204",
