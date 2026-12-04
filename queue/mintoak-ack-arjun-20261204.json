@@ -6,7 +6,7 @@
   "Claude note line '2026-12-04: Zoya acked Arjun's 30 Nov yes (post agreed); Vishal Sharma (Jajabor) added to People and Stakeholders'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200, Rules for Zoya section 4): Arjun's 30 Nov yes to Mail 8b; recipients from his message less Zoya (RECIPIENTS 1)",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-04T02:52:28+00:00",
    "attempt": "att-fmcparbetw",
+   "evidence": "MCP Emails reply sent 02:53:12Z, To arjun, Cc vishal and ad@",
    "owner": "cse_019pwcV1S1iJreodqcYAPf1V",
-   "parts": {}
+   "parts": {},
+   "provider_id": "msgid:e5712e55-47f1-4406-b628-fbc6f826fa26",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-04T02:52:28+00:00",
-  "attempt": "att-fmcparbetw",
-  "owner": "cse_019pwcV1S1iJreodqcYAPf1V"
- },
  "content": {
   "html": "<p>thanks Arjun, noted. see you on the 8 Dec call.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 04:49 UTC, Arjun Sridhar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Yes, that works, no problem!<br><br>Best,<br>Arjun</blockquote></div>",
   "subject": "Re: Founder story: building the platform behind merchant apps for banks",
@@ -54,6 +52,13 @@
    "attempt": "att-fmcparbetw",
    "event": "claimed",
    "owner": "cse_019pwcV1S1iJreodqcYAPf1V"
+  },
+  {
+   "at": "2026-12-04T02:53:17+00:00",
+   "event": "outcome",
+   "evidence": "MCP Emails reply sent 02:53:12Z, To arjun, Cc vishal and ad@",
+   "provider_id": "msgid:e5712e55-47f1-4406-b628-fbc6f826fa26",
+   "result": "accepted"
   }
  ],
  "id": "mintoak-ack-arjun-20261204",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-04T02:48:12+00:00",
  "rule_version": "rules-gate wake 4 Dec 11:38 JST (cse_019pwcV2qyehf3QhPJi8nA2Q), release 1816f62, four rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1537",
  "to_refs": [
   "people:3f019a301a7f8179a469ee86843cfab1"
