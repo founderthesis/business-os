@@ -27,6 +27,12 @@
   {
    "at": "2026-12-04T23:55:15+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-04T23:55:32+00:00",
+   "by": "cse_019pwcV1b5vQ8SyQki9UAtDq",
+   "event": "cancelled",
+   "reason": "requeued: expiry 12:00 JST falls before the next weekend sender pass (12:50 JST)"
   }
  ],
  "id": "zoya-group-morning-brief-20261205",
@@ -34,7 +40,7 @@
  "not_before": "2026-12-04T23:00:00+00:00",
  "rule_version": "rules-gate wake 5 Dec 08:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "group:Zoya"
  ],
