@@ -8,7 +8,7 @@
   "Claude note line \"2026-12-04: Zoya asked Melissa for Pritika's WhatsApp number (feature call notes) (Zoya day 19:38)\""
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay on the 4 Dec feature call (Gemini notes: Melissa to share Pritika's number, Akshay to WhatsApp her once the feature is live), handed to Zoya by inbox actions 19:44 JST",
@@ -18,8 +18,11 @@
   {
    "at": "2026-12-04T11:51:05+00:00",
    "attempt": "att-pdeagtzpty",
+   "evidence": "sent 2026-12-04T11:52:02Z, Sent Mail:2105, To and Cc match",
    "owner": "cse_019pwcV435AepJyF3U8DM9TC",
-   "parts": {}
+   "parts": {},
+   "provider_id": "e7be29dd-c3ef-499b-b988-a26bf0aa75a7",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-04T11:51:05+00:00",
-  "attempt": "att-pdeagtzpty",
-  "owner": "cse_019pwcV435AepJyF3U8DM9TC"
- },
  "content": {
   "html": "<p>hi Melissa,</p><p>thanks for setting up Pritika's call with Akshay today. could you share Pritika's WhatsApp number? Akshay would like to stay in touch with her directly.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 09:56 UTC, Melissa Vaz wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Yes, Pritika has confirmed that she will share a LinkedIn post.<br><br>Regards,<br>Melissa</blockquote></div>",
   "subject": "Re: Podcast Guest Opportunity | Pritika Singh, Founder, MOHH",
@@ -56,6 +54,13 @@
    "attempt": "att-pdeagtzpty",
    "event": "claimed",
    "owner": "cse_019pwcV435AepJyF3U8DM9TC"
+  },
+  {
+   "at": "2026-12-04T11:52:17+00:00",
+   "event": "outcome",
+   "evidence": "sent 2026-12-04T11:52:02Z, Sent Mail:2105, To and Cc match",
+   "provider_id": "e7be29dd-c3ef-499b-b988-a26bf0aa75a7",
+   "result": "accepted"
   }
  ],
  "id": "pritika-melissa-whatsapp-ask-20261204",
@@ -64,7 +69,7 @@
  "recipient_note": "Reply on Melissa's 3 Dec 09:56Z message (INBOX:1687, latest), From Melissa To Zoya Cc Shweta, ad@. To Melissa, Cc Shweta, Akshay.",
  "rule_version": "zoya-day wake 4 Dec 19:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1687",
  "to_refs": [
   "people:40019a301a7f81728548e3b07a2d5e86"
