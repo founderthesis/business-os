@@ -1,0 +1,42 @@
+{
+ "action_key": "group-zoya:digest:2026-12-04T21:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: evening brief' (Source WhatsApp, Source ID 'outbox:zoya-group-evening-brief-20261204', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c a evening brief, first run at or after 21:00 JST (decision 304)",
+  "evidence_ref": "whatsapp.txt at 1816f62, STEP 0c a"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 evening brief\n- on your list: 88 (62 FT, 8 un#, 2 B2S, 16 other), oldest first:\n- Shailesh Dhuri: ok WhatsApp 2 (live today) or send it yourself\n- Hari Kiran Chereddi: tell Ajab which episode takes Mon 7 Dec, confirm Hari's intro soundbytes\n- Sanjay Varnwal (Spyne): pick a re-record time\n- Redseer: Aanshul never booked the 1 Dec call. nudge or close?\n- Mike Cagney (un#): close politely unless Sri takes an overnight slot\n- Ryan Louvar (un#): post copies to Matthew for compliance, confirm Wed 9 Dec\n- new since the morning: Jake Tuber (via Angie, Ambition PR) and Vikas Choudhury (via Vishal, Jajabor), evals to come; Lalit Das (eval running); Sonal Kharat (9 Dec precall); Magari; Shamsher Bal's unnamed founder; Entrust proposal; Pratik Sud rebook; Krsnaa 8 Dec; Vobiz; InMobi\n- sent since the morning: 34 mails by Zoya (Spyne re-record, Krsnaa hold, Vobiz, SkinInspired to SG, Suyash's slots), 4 by your account\n- snoozes back by 6 Dec: Puneet Garg (Damsun). no thank-you drafts waiting. FT Community: Gulab Patil to invite; Visakh and Eshaan invited, no yes yet\n- also: Melissa shared Pritika Singh's number (on People); Rumi is checking GalaxEye for Suyash's slot\n- stuck: nothing. inbox ran at 21:46"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-04T13:59:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T12:57:30+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-evening-brief-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T13:00:00+00:00",
+ "rule_version": "WhatsApp phase 4 Dec 21:38 JST wake (prompt whatsapp.txt at 1816f62)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
