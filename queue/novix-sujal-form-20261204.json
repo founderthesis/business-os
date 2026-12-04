@@ -1,0 +1,51 @@
+{
+ "action_key": "42019a301a7f8198a812cf2fadda6aa7:reply:msg-INBOX-1720",
+ "after_send": [
+  "Row 42019a301a7f8198a812cf2fadda6aa7: Activity 'Zoya sent: reply to Sujal (Novix): form link again' (Kind Email out, Engagement linked)",
+  "Claude note line '2026-12-04: Sujal nudged (INBOX 1720) offering a free sample short; Zoya re-sent podm.in/pitch-to-us; Akshay decides once the form lands'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Vendor or service pitch redirect (wording page; decision 225): prices, trials and terms stay Akshay's once the form lands (decision 239)",
+  "evidence_ref": "zoya-inbox:INBOX:1720"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Sujal,</p><p>thanks for the offer. could you fill out this form so we can take a look at your offering? podm.in/pitch-to-us</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 06:53 UTC, Sujal K. Choudhary wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay, hi Zoya,<br><br>Picking this back up. Nothing has reached me since the 22nd, and I would rather nudge once than quietly assume it died.<br><br>So instead of another coordination thread, I will just do the work. Point me at one recent Founder Thesis episode and I will build one short from it this week with the visual framework treatment I described, and send it over. No cost, nothing owed. If it earns a place on the feed, use it. If it does not, you have seen exactly what we would be like to work with and it cost you one line of reply.<br><br>If the timing is simply wrong, say so and I will close the loop rather than keep writing.<br><br>Sujal Kumar Choudhary</blockquote></div>",
+  "subject": "Re:  Visual framework architecture and retention engineering for Founder Thesis",
+  "text": "hey Sujal,\n\nthanks for the offer. could you fill out this form so we can take a look at your offering? podm.in/pitch-to-us\n\nbest,\nZoya \u2728\n\nOn Fri, 4 Dec 2026 at 06:53 UTC, Sujal K. Choudhary wrote:\n> Hi Akshay, hi Zoya,\n> \n> Picking this back up. Nothing has reached me since the 22nd, and I would rather nudge once than quietly assume it died.\n> \n> So instead of another coordination thread, I will just do the work. Point me at one recent Founder Thesis episode and I will build one short from it this week with the visual framework treatment I described, and send it over. No cost, nothing owed. If it earns a place on the feed, use it. If it does not, you have seen exactly what we would be like to work with and it cost you one line of reply.\n> \n> If the timing is simply wrong, say so and I will close the loop rather than keep writing.\n> \n> Sujal Kumar Choudhary"
+ },
+ "engagement_ref": "42019a301a7f8198a812cf2fadda6aa7",
+ "expect": [
+  {
+   "empty": true,
+   "page": "42019a301a7f8198a812cf2fadda6aa7",
+   "property": "Your call"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T08:49:54+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "novix-sujal-form-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T08:45:00+00:00",
+ "recipient_note": "Reply on Sujal's 4 Dec 06:53Z mail (INBOX 1720: From Sujal, To ad@, Cc Zoya): To Sujal, Cc Akshay",
+ "rule_version": "zoya-day wake 4 Dec 17:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1720",
+ "to_refs": [
+  "people:42c19a301a7f815fb382c838032b1940"
+ ],
+ "voice": "zoya"
+}
