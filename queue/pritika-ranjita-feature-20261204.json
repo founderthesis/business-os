@@ -1,0 +1,50 @@
+{
+ "action_key": "40219a301a7f81cf9331c31d14f879c0:team:ranjita-feature-write:2026-12-04",
+ "after_send": [
+  "Activity WhatsApp 'Zoya to Ranjita: Pritika Singh feature to write from the 4 Dec call' (Engagement 40219a301a7f81cf9331c31d14f879c0)",
+  "Next action: remove segment 'Zoya: WhatsApp Ranjita: new feature for Pritika Singh (MOHH), call notes link (4 Dec)'",
+  "Claude note line '2026-12-04: Ranjita told on WhatsApp to write the Pritika Singh feature (post agreed 3 Dec) (Zoya day 19:38)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free written feature step 3 (decisions 636, 641, 645 in routines/zoya-day.md): after the feature call, Ranjita writes and publishes; Zoya WhatsApps her; post agreed 3 Dec (decision 706 gate met)",
+  "evidence_ref": "notion:engagement:40219a301a7f81cf9331c31d14f879c0"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 new feature for founderthesis.com: Pritika Singh (MOHH), call notes: https://docs.google.com/document/d/1LIplSDly9xrl6RQvhZ-TJmGUm51niGoHURSR3OcSmR4 . post agreed 3 Dec. row: https://app.notion.com/p/40219a301a7f81cf9331c31d14f879c0"
+   }
+  ]
+ },
+ "engagement_ref": "40219a301a7f81cf9331c31d14f879c0",
+ "expect": [
+  {
+   "empty": true,
+   "page": "40219a301a7f81cf9331c31d14f879c0",
+   "property": "Your call"
+  }
+ ],
+ "expires": "2026-12-04T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T10:51:31+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pritika-ranjita-feature-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T10:55:00+00:00",
+ "rule_version": "zoya-day wake 4 Dec 19:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
