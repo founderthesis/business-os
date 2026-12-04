@@ -2,7 +2,9 @@
  "action_key": "3ed19a301a7f81b68d05c102ba22adda:decision:call-wa-AC6288FB2BE1910CA5218406210C695C:2026-12-04T01:03:47+09:00",
  "after_send": "Row 3ed19a301a7f81b68d05c102ba22adda: Activity 'Zoya sent: re-record notice to Sanjay (Spyne): technical issues, Mon 7 Dec release off, re-recording' (Kind Email out, Engagement linked); Next action unchanged (Akshay's re-record segment stays); Claude note line '2026-12-04: Zoya told Sanjay and the Spyne team the 23 Jul recording has technical issues, 7 Dec release off, re-record to come (Akshay, WhatsApp 3 Dec)'.",
  "application": {
-  "state": "pending"
+  "activity": "42c19a30-1a7f-8147-93a8-ff021698ac3a",
+  "at": "2026-12-04T00:43:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's instruction to Zoya, Zoya <> Video Team WhatsApp, 3 Dec 16:03Z: 'tell spyne team that there are technical issues with the recording because of which we will need to record again'",
@@ -54,6 +56,11 @@
    "evidence": null,
    "provider_id": "mcpemails b70da42c-2e44-47f3-97e5-4593a5ba78a5",
    "result": "accepted"
+  },
+  {
+   "activity": "42c19a30-1a7f-8147-93a8-ff021698ac3a",
+   "at": "2026-12-04T00:43:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "spyne-rerecord-notice-20261204",
