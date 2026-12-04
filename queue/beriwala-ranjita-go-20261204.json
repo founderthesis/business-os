@@ -1,0 +1,49 @@
+{
+ "action_key": "41719a301a7f81e58cd6cf0469ceb077:team:ranjita-publish-go:2026-12-04",
+ "after_send": [
+  "Activity WhatsApp 'Zoya to Ranjita: Mohit Beriwala feature cleared to publish (post agreed)' (Engagement linked)",
+  "Claude note line '2026-12-04: Ranjita told on WhatsApp the feature is cleared (post agreed)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature trade (decision 706): post agreed, so Ranjita's publish step starts; team WhatsApp in Zoya's voice (decision 226, CLAUDE.md)",
+  "evidence_ref": "zoya-inbox:INBOX:1717"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Mohit Beriwala (Shree Rama Managers) has agreed to the LinkedIn post, so his founderthesis.com feature from the 27 Nov call is good to write and publish. it's on the row: https://app.notion.com/p/41719a301a7f81e58cd6cf0469ceb077"
+   }
+  ]
+ },
+ "engagement_ref": "41719a301a7f81e58cd6cf0469ceb077",
+ "expect": [
+  {
+   "equals": "Post agreed",
+   "page": "41719a301a7f81e58cd6cf0469ceb077",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-04T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T06:50:15+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "beriwala-ranjita-go-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T06:55:00+00:00",
+ "rule_version": "zoya-day wake 4 Dec 15:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
