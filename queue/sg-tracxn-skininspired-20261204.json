@@ -1,0 +1,50 @@
+{
+ "action_key": "42c19a301a7f81e3b546efcbfc82f99f:mail:sg-tracxn-skininspired:2026-12-04",
+ "after_send": [
+  "Activity Email out 'Zoya sent: Tracxn data on SkinInspired to SG' linked to Task row 42c19a301a7f81e3b546efcbfc82f99f, People Saurabh Garg",
+  "Task row: Task state Done, Waiting on cleared, Your call cleared, Next action cleared, Claude note line '2026-12-04: Tracxn data on SkinInspired mailed to SG (Outbox sg-tracxn-skininspired-20261204)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's WhatsApp ask in his chat with SG, 3 Dec 14:49 JST: 'can you get data from tracxn for this company and share with SG via email' (decision 703: his ask is the approval)",
+  "evidence_ref": "notion:activity:42c19a301a7f811586f0f3db8a7dc3df"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi SG,</p><p>Akshay asked me to pull the Tracxn data on SkinInspired for you. here's what Tracxn has:</p><p>1/ what it is: a Udaipur-based, internet-first skincare brand (moisturisers, sunscreens, serums, cleansers), founded 2022. founder and CEO: Piyush Jain<br>2/ revenue: about INR 6.9 Cr in FY25 (up 246% on FY24), net loss about INR 3.5 Cr in FY25<br>3/ funding: about USD 4.4M in total equity. latest round: a USD 2.9M Series A on 4 Dec 2025, led by Unilever Ventures. latest valuation on Tracxn: about USD 12.5M (26 Feb 2026)<br>4/ investors include Unilever Ventures, Spring Marketing Capital, Lotus Herbals, Patni Wealth Advisors, Indian Silicon Valley Capital, and angels including Arjun Vaidya, Shaili Chopra and Swapnil Sheth<br>5/ team: 17 employees (labour filing, May 2026)<br>6/ Tracxn's own notes: a network of 200+ collaborating dermatologists and 24 SKUs. Tracxn score 61 of 100, with growth at 92</p><p>all figures are Tracxn's, not checked against the company's filings.</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "Tracxn data: SkinInspired",
+  "text": "hi SG,\n\nAkshay asked me to pull the Tracxn data on SkinInspired for you. here's what Tracxn has:\n\n1/ what it is: a Udaipur-based, internet-first skincare brand (moisturisers, sunscreens, serums, cleansers), founded 2022. founder and CEO: Piyush Jain\n2/ revenue: about INR 6.9 Cr in FY25 (up 246% on FY24), net loss about INR 3.5 Cr in FY25\n3/ funding: about USD 4.4M in total equity. latest round: a USD 2.9M Series A on 4 Dec 2025, led by Unilever Ventures. latest valuation on Tracxn: about USD 12.5M (26 Feb 2026)\n4/ investors include Unilever Ventures, Spring Marketing Capital, Lotus Herbals, Patni Wealth Advisors, Indian Silicon Valley Capital, and angels including Arjun Vaidya, Shaili Chopra and Swapnil Sheth\n5/ team: 17 employees (labour filing, May 2026)\n6/ Tracxn's own notes: a network of 200+ collaborating dermatologists and 24 SKUs. Tracxn score 61 of 100, with growth at 92\n\nall figures are Tracxn's, not checked against the company's filings.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42c19a301a7f81e3b546efcbfc82f99f",
+ "expect": [
+  {
+   "equals": "Handed over",
+   "page": "42c19a301a7f81e3b546efcbfc82f99f",
+   "property": "Task state"
+  }
+ ],
+ "expires": "2026-12-04T14:41:05+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T02:41:12+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "sg-tracxn-skininspired-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T02:41:05+00:00",
+ "rule_version": "rules-gate wake 4 Dec 11:38 JST (cse_019pwcV2qyehf3QhPJi8nA2Q), release 1816f62, four rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "to_refs": [
+  "people:3ed19a301a7f81ad8e2fd15573bf1d1f"
+ ],
+ "voice": "zoya"
+}
