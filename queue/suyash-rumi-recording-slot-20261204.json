@@ -9,7 +9,7 @@
   "Claude note line '2026-12-04: Zoya asked Rumi to book a 2-hour recording slot at podm.in/book after the precall (Akshay: book) (Zoya day 19:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's call on the 4 Dec precall (Gemini notes: 'when do you want to record?', 'I'll coordinate with your team to record'), handed to Zoya by inbox actions 19:44 JST; Recording slot request wording (podm.in/book only after the call, decision 365)",
@@ -19,19 +19,17 @@
   {
    "at": "2026-12-04T11:53:15+00:00",
    "attempt": "att-bccgjgqrtv",
+   "evidence": "sent 11:53:29Z, To Rumi Cc ad@",
    "owner": "cse_019pwcV435AepJyF3U8DM9TC",
-   "parts": {}
+   "parts": {},
+   "provider_id": "82b91f1d-7aa8-4551-9f72-a366230fc9d2",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-04T11:53:15+00:00",
-  "attempt": "att-bccgjgqrtv",
-  "owner": "cse_019pwcV435AepJyF3U8DM9TC"
- },
  "content": {
   "html": "<p>hi Rumi,</p><p>thanks for setting up today's call with Suyash. as the next step, could you book a 2 hour recording slot for him here: <a href=\"https://podm.in/book\">podm.in/book</a>?</p><p>looking forward to the conversation.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 27 Nov 2026 at 07:08 UTC, Rumi Pandey wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Yes, we are working on it. The GalaxEye team is expected to confirm the<br>time slots on Monday, most likely for 4th and 7th December.<br><br>Once the slots are confirmed, I'll update you on Monday and block the<br>calendars accordingly.<br><br>Thanks &amp; Regards,<br><br>Rumi Pandey<br>Senior Account Executive</blockquote></div>",
   "subject": "Re: Seeking interest to be considered for The Founder Thesis : Building Space-Tech From a 3-BHK: Journey of Suyash Singh, Co-founder & CEO, GalaxEye",
@@ -56,6 +54,13 @@
    "attempt": "att-bccgjgqrtv",
    "event": "claimed",
    "owner": "cse_019pwcV435AepJyF3U8DM9TC"
+  },
+  {
+   "at": "2026-12-04T11:53:35+00:00",
+   "event": "outcome",
+   "evidence": "sent 11:53:29Z, To Rumi Cc ad@",
+   "provider_id": "82b91f1d-7aa8-4551-9f72-a366230fc9d2",
+   "result": "accepted"
   }
  ],
  "id": "suyash-rumi-recording-slot-20261204",
@@ -64,7 +69,7 @@
  "recipient_note": "Reply on Rumi's 27 Nov message (INBOX:1491, latest outside message; Zoya's 27 Nov 08:56Z reply came after). From Rumi To Zoya Cc ad@. To Rumi, Cc Akshay. Quote omits her signature phone and links (privacy scan).",
  "rule_version": "zoya-day wake 4 Dec 19:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1491",
  "to_refs": [
   "people:3f019a301a7f810f896fd01ce0209e4e"
