@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-1938-4dec', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp STEP 0c b digest (decision 304)",
@@ -15,16 +15,17 @@
    "at": "2026-12-04T11:53:42+00:00",
    "attempt": "att-adykxyertz",
    "owner": "cse_019pwcV435AepJyF3U8DM9TC",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-04T11:53:53+00:00",
+     "provider_id": "3EB03F66FCA09E4AFA8E0B",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-04T11:53:42+00:00",
-  "attempt": "att-adykxyertz",
-  "owner": "cse_019pwcV435AepJyF3U8DM9TC"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +46,13 @@
    "attempt": "att-adykxyertz",
    "event": "claimed",
    "owner": "cse_019pwcV435AepJyF3U8DM9TC"
+  },
+  {
+   "at": "2026-12-04T11:53:53+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB03F66FCA09E4AFA8E0B",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-digest-1938-4dec",
@@ -52,7 +60,7 @@
  "not_before": "2026-12-04T11:05:00+00:00",
  "rule_version": "WhatsApp phase 4 Dec 19:38 JST wake (prompt whatsapp.txt at 1816f62)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
