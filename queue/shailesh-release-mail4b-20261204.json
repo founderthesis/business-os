@@ -1,0 +1,61 @@
+{
+ "action_key": "3ed19a301a7f81b2aff6eb3a6e93cae8:followup:seq-6-4:2026-12-04T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: release Mail 4b to Kshitija and Tanmay (Decimal Point) for Shailesh' (Kind Email out, Source Gmail, Engagement 3ed19a301a7f81b2aff6eb3a6e93cae8, Episode 3ed19a301a7f817d807bda5b9721c689)",
+  "Next action: replace segment 'Zoya: release checks +24h (4 Dec), +72h (6 Dec), +7d (10 Dec) for Shailesh' with 'Zoya [followup seq-6-6 2026-12-10T00:00:00+09:00]: release Mail 6 (patron ask) to Shailesh on 10 Dec' (the Akshay WhatsApp 2 segment stays)",
+  "Zoya date = 2026-12-10",
+  "Episode 3ed19a301a7f817d807bda5b9721c689: Guest shared = Posted",
+  "Last activity = '4 Dec, Zoya to Kshitija and Tanmay (Decimal Point): release Mail 4b, thanks for Shailesh's post'",
+  "Claude note line '2026-12-04: release check +24h: Shailesh reposted the episode 3 Dec 11:53 UTC with his own note; Mail 4b sent to Kshitija and Tanmay; Mail 5 not needed; Mail 6 (patron ask) on 10 Dec (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "FT Release v2 Mail 4b (decision 601): +24h LinkedIn check found Shailesh's repost of the episode with his own note (3 Dec 11:53 UTC, after Mail 3 at 08:54 UTC); recipients as Mail 3 (decision 702: Shailesh off the chain, so the line names him)",
+  "evidence_ref": "notion:engagement:3ed19a301a7f81b2aff6eb3a6e93cae8"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42619a301a7f8189b1d8e97e5f3a4185",
+  "people:3ed19a301a7f818da691f5edfb9ef2c1",
+  "people:3ed19a301a7f81c6894bde5d5eab96ae",
+  "people:3ed19a301a7f8102b020cc390976fe00",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:42919a301a7f81378ee8e656d6b35885"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Kshitija and Tanmay,</p><p>saw Shailesh&#x27;s post on the episode, thank you! \ud83d\ude4f</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 28 Nov 2026 at 17:23 UTC, Shripad Nagarnaik wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay,\r<br>\r<br>Happy to collaborate on this with you. Please loop in Kshitija Dewoolkar and Tanmay Worlikar for the same.\r<br>\r<br>Regards,\r<br>Shripad\r<br>\r<br>Get Outlook for iOS&lt;https://aka.ms/o0ukef&gt;</blockquote></div>",
+  "subject": "Re: Decimal Point Episode releasing Thursday, 3 Dec | Founder Thesis pod",
+  "text": "hey Kshitija and Tanmay,\n\nsaw Shailesh's post on the episode, thank you! \ud83d\ude4f\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3ed19a301a7f81b2aff6eb3a6e93cae8",
+ "expect": [
+  {
+   "equals": "Form filled",
+   "page": "3ed19a301a7f81b2aff6eb3a6e93cae8",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-05T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-04T09:06:05+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "shailesh-release-mail4b-20261204",
+ "mode": "live",
+ "not_before": "2026-12-04T09:30:00+00:00",
+ "recipient_note": "Reply on Shripad's 28 Nov message (the main chain's latest outside message; Palak's 3 Dec side mail to Zoya alone was answered separately). Same recipients as Mail 2 and Mail 3: To Kshitija and Tanmay; Cc Shripad, Palak, Garima, Liji, Akshay, team@. Shailesh stays off (decision 702).",
+ "rule_version": "zoya-slow composer 4 Dec 17:58 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1513",
+ "to_refs": [
+  "people:42619a301a7f81399aaecbfebd1efd5e",
+  "people:42619a301a7f812da782e1c1342b0428"
+ ],
+ "voice": "zoya"
+}
