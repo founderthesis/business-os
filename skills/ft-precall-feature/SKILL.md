@@ -28,7 +28,7 @@ The reader is a founder, operator or investor in India who found the page throug
 - **Optional:** the Engagement row (for the founder's name, company and role as we have them recorded) and the People row. Use these only to identify who is who, never as a source of facts in the piece.
 - **Optional, checkable public sources:** the company's own website, the founder's LinkedIn profile, registry filings, reputable press. Open the page; cite the URL. If a page will not open, it is not a source.
 
-If there is no transcript (notes only, or no recording), stop and say so: the feature needs the founder's own words. Suggest booking a 30-minute feature call with Akshay (podm.in/30min).
+If there is no transcript (notes only, or no recording), stop and say so: the feature needs the founder's own words. Suggest booking a 45-minute feature call with Akshay (podm.in/ft-feature, decision 743).
 
 ## Step 1: Read the whole call
 
