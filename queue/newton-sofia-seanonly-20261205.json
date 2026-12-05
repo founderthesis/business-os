@@ -6,7 +6,9 @@
   "Claude note line on both rows '2026-12-05: Sofia asked for Sean's windows; Sean on his own, in place of Dennis (Akshay 5 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42d19a301a7f81f3bd17d1e8ad7f1636",
+  "at": "2026-12-05T11:49:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call in Your call, 5 Dec: 'prep a new engagement for Sean Li ... want to have only Sean on the pod. 2 guests formats are tough to pull off' (un# one guest per company, decision 721); answers Sofia's 3 Dec question after our 4 Dec holding reply",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "c579127c-c64f-4f63-bde7-aaac8f7bf1b2",
    "result": "accepted"
+  },
+  {
+   "activity": "42d19a301a7f81f3bd17d1e8ad7f1636",
+   "at": "2026-12-05T11:49:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "newton-sofia-seanonly-20261205",
