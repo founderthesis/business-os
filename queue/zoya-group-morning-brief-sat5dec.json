@@ -10,9 +10,21 @@
   "authority": "WhatsApp routine STEP 0c a (morning brief, first run at or after 08:00 JST, decision 304)",
   "evidence_ref": "whatsapp.txt at 1816f62, STEP 0c a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-05T00:51:04+00:00",
+   "attempt": "att-wwhmjfjtpu",
+   "owner": "cse_019pwcV4mRrtKKKoFSYd17Bz",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-05T00:51:04+00:00",
+  "attempt": "att-wwhmjfjtpu",
+  "owner": "cse_019pwcV4mRrtKKKoFSYd17Bz"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-04T23:55:38+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-05T00:51:04+00:00",
+   "attempt": "att-wwhmjfjtpu",
+   "event": "claimed",
+   "owner": "cse_019pwcV4mRrtKKKoFSYd17Bz"
   }
  ],
  "id": "zoya-group-morning-brief-sat5dec",
@@ -34,7 +52,7 @@
  "not_before": "2026-12-04T23:00:00+00:00",
  "rule_version": "rules-gate wake 5 Dec 08:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
