@@ -12,11 +12,23 @@
   "authority": "Akshay's call in Your call, 5 Dec: 'decline' (Tier Hard Decline, so no sponsored line); un# decline from C4 with the sponsored offer dropped (decisions 235, 313); closes our 1 Dec 'looping in Akshay' receipt",
   "evidence_ref": "notion:42a19a301a7f81289b45c64e8a617014:Your call (5 Dec 05:46Z)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-05T07:53:49+00:00",
+   "attempt": "att-zhhcacauen",
+   "owner": "cse_019pwcUzQBoYrZiLPppSksgy",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-05T07:53:49+00:00",
+  "attempt": "att-zhhcacauen",
+  "owner": "cse_019pwcUzQBoYrZiLPppSksgy"
+ },
  "content": {
   "html": "<p>Hi Roxanne,</p><p>thanks for proposing Viru for un#.</p><p>we have limited slots, and after going through Viru's profile we won't be able to offer an appearance on the show right now.</p><p>thank you for thinking of us.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 2 Dec 2026 at 03:25 UTC, Roxanne Rittberg wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Sounds good, thanks for the update.<br><br>Best,<br><br>Roxanne</blockquote></div>",
   "subject": "Re: the un# podcast guest idea: AndX Global founder and former Merrill Lynch and Rabobank executive on tokenizing land",
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-05T07:45:41+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-05T07:53:49+00:00",
+   "attempt": "att-zhhcacauen",
+   "event": "claimed",
+   "owner": "cse_019pwcUzQBoYrZiLPppSksgy"
   }
  ],
  "id": "andx-decline-20261205",
@@ -36,7 +54,7 @@
  "recipient_note": "Reply on Roxanne's 2 Dec message (INBOX 1646: From Roxanne, To Zoya, Cc ad@): To Roxanne, Cc Akshay.",
  "rule_version": "zoya-day wake 5 Dec 16:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1646",
  "to_refs": [
   "people:42a19a301a7f819e8b27ca761fa6ca1d"
