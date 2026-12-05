@@ -1,0 +1,42 @@
+{
+ "action_key": "group:zoya:morning-brief:2026-12-06",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: morning brief' (Source WhatsApp, Source ID 'outbox:zoya-group-morning-brief-20261206', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp routine STEP 0c a (morning brief, first run at or after 08:00 JST, decision 304)",
+  "evidence_ref": "whatsapp.txt at 1816f62, STEP 0c a"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 morning brief, Sun 6 Dec\n- your calls from last night: all 30 worked. 26 mails queued (precall invites to Vikas, Lalit, Pravesh, Adrija, Neetish; Yogesh call offer; two options to Ramakant, Pratik, Ameet, Benjamin; S+A offers to Jake and Magari; Hard Decline to Shrutt; free feature to Vimal and Siddharth; themes to Premia; both Vobiz founders ok; label answer plus article option to Nirdosh; Mohit's 12 Dec slot taken with a short flow call asked)\n- your Gmail Drafts: Guy Tytunovich (CHEQ) pre-release mail for Wed 16 Dec, send by Wed 9 Dec\n- on your list: 19 open. new one: Jenny Stilwell set to Hard Decline, but Millie agreed the free feature on 2 Dec. what should we tell them?\n- Krsnaa 8 Dec: your push-back is noted, the invite stays until Dhriti agrees\n- today: no guest calls. Mon 7 Dec: Divir 14:30 JST, Nimish Goel precall 19:30 JST"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-06T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-05T23:57:18+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-morning-brief-20261206",
+ "mode": "live",
+ "not_before": "2026-12-05T23:57:17+00:00",
+ "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
