@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted: morning brief' (Source WhatsApp, Source ID 'outbox:zoya-group-morning-brief-sat5dec', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp routine STEP 0c a (morning brief, first run at or after 08:00 JST, decision 304)",
@@ -15,16 +15,17 @@
    "at": "2026-12-05T00:51:04+00:00",
    "attempt": "att-wwhmjfjtpu",
    "owner": "cse_019pwcV4mRrtKKKoFSYd17Bz",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-05T00:51:38+00:00",
+     "provider_id": "3EB0707238A04619C35975",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-05T00:51:04+00:00",
-  "attempt": "att-wwhmjfjtpu",
-  "owner": "cse_019pwcV4mRrtKKKoFSYd17Bz"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +46,13 @@
    "attempt": "att-wwhmjfjtpu",
    "event": "claimed",
    "owner": "cse_019pwcV4mRrtKKKoFSYd17Bz"
+  },
+  {
+   "at": "2026-12-05T00:51:38+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0707238A04619C35975",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-morning-brief-sat5dec",
@@ -52,7 +60,7 @@
  "not_before": "2026-12-04T23:00:00+00:00",
  "rule_version": "rules-gate wake 5 Dec 08:38 JST (Rules for Zoya 69496/69496, wording 83309/83309, Cadences 6834/6834, Client show mails 29770/29770)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
