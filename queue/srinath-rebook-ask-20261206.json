@@ -6,7 +6,7 @@
   "Claude note line '2026-12-06: rebook ask sent to Srinath after the 4 Dec no-show, Akshay's call'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'ask again to book a precall, remain polite' (no-show note, rebook line, decisions 234, 236)",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-05T23:54:43+00:00",
    "attempt": "att-unskuyjsnp",
+   "evidence": null,
    "owner": "cse_019pwcUzhDjkU4KvP65h8c2B",
-   "parts": {}
+   "parts": {},
+   "provider_id": "zoya-sent Sent Mail:2142",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-05T23:54:43+00:00",
-  "attempt": "att-unskuyjsnp",
-  "owner": "cse_019pwcUzhDjkU4KvP65h8c2B"
- },
  "content": {
   "html": "<p>hi Srinath,</p><p>Akshay was on the call for Fri 4 Dec, 1:00 pm IST, but we missed you there. no worries, we know how travel and launches can get.</p><p>we&#x27;d still love to have the conversation. could you pick a new time that suits you here? podm.in/30min</p><p>just add Vishnupriya to the invite if she&#x27;d like to join.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 02:08 UTC, Srinath Ravichandran wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya - I was in a flight that got delayed and hence missed this.<br>Will rebook.<br>Apologies for the miss.</blockquote></div>",
   "subject": "Re: Guest idea : Srinath Ravichandran on turning a rocket factory into a space infrastructure business",
@@ -48,6 +46,13 @@
    "attempt": "att-unskuyjsnp",
    "event": "claimed",
    "owner": "cse_019pwcUzhDjkU4KvP65h8c2B"
+  },
+  {
+   "at": "2026-12-05T23:54:58+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "zoya-sent Sent Mail:2142",
+   "result": "accepted"
   }
  ],
  "id": "srinath-rebook-ask-20261206",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on Srinath's 1 Dec mail (INBOX 1585: From Srinath, To Zoya, Cc Vishnupriya and ad@): To Srinath, Cc Vishnupriya and Akshay.",
  "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1585",
  "to_refs": [
   "people:3ed19a301a7f81228d20f009cb1174e3"
