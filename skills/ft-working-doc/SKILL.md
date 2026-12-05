@@ -122,3 +122,4 @@ directly.
 ## Lessons
 
 - 2026-11-26: the newsletter theme is Ranjita's pick, never the run's; the doc stops only for that (Ranjita, 19 Nov decision, via the Episode copywriter chat, 26 Nov).
+- 2026-12-05: un# copy docs add 3 X posts for the guest's own account (Guest posts tab) and 3 for the company account (Guest company posts tab), below the LinkedIn posts; each under 280 characters with the link, facts from the tape only. Ranjita: "In un# copywriting document add 3 X posts to go out from the guest's page and 3 X posts to go out from the guest's company page" (copywriter chat, 5 Dec; decision 734).
