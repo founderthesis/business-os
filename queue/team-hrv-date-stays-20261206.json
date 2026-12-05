@@ -1,0 +1,44 @@
+{
+ "action_key": "3ed19a301a7f810f9c50e3b2d2d38e24:team-date-stays:2026-12-06",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: Hari's release date stays as is (Akshay)' (Source WhatsApp, Engagement linked)",
+  "Row: drop the 'tell Ajab' segment from Next action"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's call on the HRV row (Your call, 5 Dec): 'release date stays as is'; team WhatsApp is Zoya's (Rules for Zoya section 6)",
+  "evidence_ref": "notion:3ed19a301a7f810f9c50e3b2d2d38e24:Your call"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Ajab, Sarika: Akshay says Hari Kiran's (HRV Pharma) release date stays as is, so nothing moves into Mon 7 Dec (Spyne's old slot)."
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f810f9c50e3b2d2d38e24",
+ "expect": [],
+ "expires": "2026-12-07T05:54:30+00:00",
+ "history": [
+  {
+   "at": "2026-12-05T23:54:31+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-hrv-date-stays-20261206",
+ "mode": "live",
+ "not_before": "2026-12-05T23:54:30+00:00",
+ "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
