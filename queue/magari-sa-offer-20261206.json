@@ -6,7 +6,7 @@
   "Claude note line '2026-12-06: Sponsored + paid article offer sent to Melissa, Akshay's Tier pick'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored + paid article (decision 736): 'Sponsored + paid article: no organic slot (via PR)'",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-05T23:58:44+00:00",
    "attempt": "att-svdkrwrwbx",
+   "evidence": null,
    "owner": "cse_019pwcUzhDjkU4KvP65h8c2B",
-   "parts": {}
+   "parts": {},
+   "provider_id": "zoya-sent Sent Mail:2154",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-05T23:58:44+00:00",
-  "attempt": "att-svdkrwrwbx",
-  "owner": "cse_019pwcUzhDjkU4KvP65h8c2B"
- },
  "content": {
   "html": "<p>hey Melissa!</p><p>thanks for proposing Vishal for Founder Thesis - Akshay loves what Vishal is building at Magari.</p><p>unfortunately we can&#x27;t offer an organic slot on Founder Thesis right now. the only way we can feature Vishal is through our sponsored route, with pricing starting at INR 20,000 (or USD 250).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 06:39 UTC, Melissa Vaz wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Dear Akshay &amp; Zoya,<br><br>I&#x27;m writing to you on behalf of *Magari* &lt; a<br>contemporary Indian furniture brand reimagining the intersection of design,<br>manufacturing and Indian craftsmanship.<br><br>At a time when India&#x27;s furniture market is witnessing evolving consumer<br>preferences, greater demand for organised retail and an increasing appetite<br>for well-designed home solutions, Magari is building a differentiated<br>business around contemporary Indian furniture.<br><br>At the heart of Magari&#x27;s business model is a distinctive approach to<br>product development. Rather than simply reproducing traditional Indian<br>craft, the brand experiments with materials, techniques and contemporary<br>design sensibilities to create furniture suited to modern urban consumers.<br>It combines traditional craftsmanship with modern manufacturing, working<br>closely with local artisans while managing key stages</blockquote></div>",
   "subject": "Re: With regard to Magari Furniture for The Founder Thesis podcast",
@@ -47,6 +45,13 @@
    "attempt": "att-svdkrwrwbx",
    "event": "claimed",
    "owner": "cse_019pwcUzhDjkU4KvP65h8c2B"
+  },
+  {
+   "at": "2026-12-05T23:58:59+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "zoya-sent Sent Mail:2154",
+   "result": "accepted"
   }
  ],
  "id": "magari-sa-offer-20261206",
@@ -55,7 +60,7 @@
  "recipient_note": "Reply on Melissa's 4 Dec pitch (INBOX 1718: From Melissa, To Zoya and ad@): To Melissa, Cc Akshay.",
  "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1718",
  "to_refs": [
   "people:40019a301a7f81728548e3b07a2d5e86"
