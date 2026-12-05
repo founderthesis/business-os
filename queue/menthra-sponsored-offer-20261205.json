@@ -12,13 +12,25 @@
   "authority": "Akshay's Tier pick Sponsored on the row, 5 Dec ~11:09Z, at Decision pending (decision 738: his Tier pick is the decision; decision 235: Zoya sends his decision mail); wording 'Sponsored: no organic slot (via PR)'",
   "evidence_ref": "notion:42b19a301a7f81a79d26c1264385b908:Tier (set 5 Dec 11:09Z, Tier acted empty)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-05T12:55:00+00:00",
+   "attempt": "att-qhcxvrngtk",
+   "owner": "cse_019pwcUzNMRVN9LEJpWViuVd",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42b19a301a7f8115a985c92fdbbdfb74",
   "people:42b19a301a7f811fa6b6fd268e95bc3a",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-05T12:55:00+00:00",
+  "attempt": "att-qhcxvrngtk",
+  "owner": "cse_019pwcUzNMRVN9LEJpWViuVd"
+ },
  "content": {
   "html": "<p>hey Ragini!</p><p>thanks for proposing Dinakara for Founder Thesis - Akshay loves what Dinakara is building at Menthra AI, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but there are two ways we can feature Dinakara:</p><p>1/ a free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a> (~300k monthly search impressions).</p><p>2/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested in either?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 09:00 UTC, Ragini Singh wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hello Akshay,<br><br>Happy to connect with you again!<br><br>Mental health, had gained significant attention during the pandemic, has now become a much wider conversation spanning across age groups and aspects of everyday life \u2013 from young adults navigating relationships and personal challenges to working professionals dealing with workplace stress, career uncertainty and the pressures of everyday living.<br><br>With more people increasingly turning to AI platforms like ChatGPT for emotional support, Menthra identified an emerging gap in the ecosystem: the need for a dedicated, accessible platform that focuses on mental well-being and provides support as people navigate different emotional and life transitions.<br><br>We wanted to introduce you to Menthra AI, an app designed to support mental well-being and address the growing need for accessible emotional support across different life stages<br><br>We believe the founder&#x27;s journey and vision could make for an interesting conversation on Founder Thesis, particularly around:<br><br>- The founding vision: What led to the founding of Menthra AI, the gaps identified in the mental wellness ecosystem, and the inspiration behind building a dedicated AI-led platform.<br>- Democratising access to mental healthcare: Why mental wellbeing is a universal concern across age groups and genders, and how technology can enable continuous counselling, personalised support and convenient access to mental health specialists, helping individuals navigate the different stages and challenges of life.<br>- The road ahead for Menthra AI: The vision for scaling the platform, driving adoption among individuals and institutions, and exploring opportunities across customer acquisition, strategic partnerships, talent and capital to fuel future growth.<br><br>We believe this conversation would offer an interesting perspective on how AI can go beyond productivity and information-led applications to address a deeper human need  making emotional well-being support more accessible and part of everyday life.<br><br>Would love to explore the possibility of featuring the founder of Menthra AI on Founder Thesis.<br><br>Please let us know if this is of interest to you.<br><br>Thank you</blockquote></div>",
   "subject": "Re: Building a Support System for Mental Well-being - Menthra AI",
@@ -37,6 +49,12 @@
   {
    "at": "2026-12-05T11:42:15+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-05T12:55:00+00:00",
+   "attempt": "att-qhcxvrngtk",
+   "event": "claimed",
+   "owner": "cse_019pwcUzNMRVN9LEJpWViuVd"
   }
  ],
  "id": "menthra-sponsored-offer-20261205",
@@ -45,7 +63,7 @@
  "recipient_note": "Reply on Akshay's 3 Dec loop-in (INBOX 1691: From ad@, To Ragini, Cc Supriya, Nasreen, Zoya): To Ragini, Cc Supriya, Nasreen, Akshay. Quote: Ragini's 3 Dec pitch (the loop-in's own line fails the handle scan).",
  "rule_version": "zoya-day wake 5 Dec 20:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1691",
  "to_refs": [
   "people:3ee19a301a7f81bcb3f1d995cac69daf"
