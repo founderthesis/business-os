@@ -1,0 +1,46 @@
+{
+ "action_key": "42c19a301a7f815aa587e21061a10e9d:decision-precall:2026-12-06",
+ "after_send": [
+  "Activity 'Zoya sent: FT precall invite (Tier 1.5) to Asmi Khatri for Lalit Das (Akshay's call 5 Dec)' (Kind Email out, Engagement linked)",
+  "Row: Status Precall requested, Waiting on Guest or PR, Next action 'Waiting on Asmi: Lalit's precall booking at podm.in/30min (asked 6 Dec)', Next date 2026-12-09",
+  "Claude note line '2026-12-06: precall invite sent to Asmi (Tier 1.5), Akshay's call'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's call 'ask for precall' (Your call, 5 Dec), Tier 1.5; FT precall invite to PR (wording page); decisions 235, 654",
+  "evidence_ref": "notion:42c19a301a7f815aa587e21061a10e9d:Your call"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Asmi!</p><p>thanks for waiting, and for sending Lalit&#x27;s profile our way.</p><p>we&#x27;d love to kick this off with an informal 30 min call with Lalit. It&#x27;s how we start with every guest: it helps us hear more about his journey and venture and shape the conversation from there.</p><p>Could you grab a slot here? podm.in/30min</p><p>just add Lalit&#x27;s email when you book, and everyone gets a calendar invite with a Meet link.</p><p>A bit about us, for the team there:</p><ul><li>600+ founders interviewed so far (podm.in/guest-list), including Manish Sabharwal, Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods), Dinesh Agarwal (IndiaMART), Bhavin Turakhia (Zeta) and Rajendra S. Pawar (NIIT)</li><li>285k+ followers on LinkedIn, 50k+ of them director level and above</li><li>1.25mn views on YouTube, and 250k+ downloads across 20+ audio apps</li><li>55% of our mobile listeners are on an iPhone</li><li>300k+ Google search impressions a month for guest profiles on founderthesis.com</li></ul><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 4 Dec 2026 at 09:18 UTC, Asmi Khatri wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay,<br><br>Thanks for connecting us!<br><br>Hi Zoya,<br><br>Looking forward to coordinating with you. Please let me know if you need<br>any additional details from our end.<br><br>Best regards,<br>Asmi</blockquote></div>",
+  "subject": "Re: Podcast || Founder Thesis || Lalit Das",
+  "text": "hey Asmi!\n\nthanks for waiting, and for sending Lalit's profile our way.\n\nwe'd love to kick this off with an informal 30 min call with Lalit. It's how we start with every guest: it helps us hear more about his journey and venture and shape the conversation from there.\n\nCould you grab a slot here? podm.in/30min\n\njust add Lalit's email when you book, and everyone gets a calendar invite with a Meet link.\n\nA bit about us, for the team there:\n\n- 600+ founders interviewed so far (podm.in/guest-list), including Manish Sabharwal, Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods), Dinesh Agarwal (IndiaMART), Bhavin Turakhia (Zeta) and Rajendra S. Pawar (NIIT)\n- 285k+ followers on LinkedIn, 50k+ of them director level and above\n- 1.25mn views on YouTube, and 250k+ downloads across 20+ audio apps\n- 55% of our mobile listeners are on an iPhone\n- 300k+ Google search impressions a month for guest profiles on founderthesis.com\n\nbest,\nZoya \u2728\n\nOn Fri, 4 Dec 2026 at 09:18 UTC, Asmi Khatri wrote:\n> Hi Akshay,\n> \n> Thanks for connecting us!\n> \n> Hi Zoya,\n> \n> Looking forward to coordinating with you. Please let me know if you need\n> any additional details from our end.\n> \n> Best regards,\n> Asmi"
+ },
+ "engagement_ref": "42c19a301a7f815aa587e21061a10e9d",
+ "expect": [],
+ "expires": "2026-12-07T11:43:20+00:00",
+ "history": [
+  {
+   "at": "2026-12-05T23:43:20+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "lalit-precall-invite-20261206",
+ "mode": "live",
+ "not_before": "2026-12-05T23:43:20+00:00",
+ "recipient_note": "Reply on Zoya's 4 Dec holding reply (Sent 2104, To Asmi), answering Asmi's INBOX 1728 (From Asmi, To ad@, Cc Zoya): To Asmi, Cc Akshay. Quote is Asmi's own text without her signature number.",
+ "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2104",
+ "to_refs": [
+  "people:42c19a301a7f81b18819f3212756616c"
+ ],
+ "voice": "zoya"
+}
