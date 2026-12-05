@@ -423,6 +423,24 @@ def body_lines(block_id, depth=0, limit=2000):
         cursor = d["next_cursor"]
 
 
+def find_block(block_id, needle, depth=0):
+    """First block under block_id (depth-first, toggles included) whose text contains needle."""
+    cursor = None
+    while True:
+        q = "?page_size=100" + (f"&start_cursor={cursor}" if cursor else "")
+        d = notion("GET", f"/blocks/{block_id}/children{q}")
+        for b in d.get("results", []):
+            if needle in block_text(b):
+                return b, block_id
+            if b.get("has_children") and b["type"] not in ("child_page", "child_database") and depth < 3:
+                hit = find_block(b["id"], needle, depth + 1)
+                if hit:
+                    return hit
+        if not d.get("has_more"):
+            return None
+        cursor = d["next_cursor"]
+
+
 def cmd_notion(a):
     if a.op == "get":
         return flat_page(notion("GET", f"/pages/{nid(a.target)}"))
@@ -494,6 +512,36 @@ def cmd_notion(a):
         return {"id": pid, "removed_blocks": len(old_ids), "appended_blocks": len(blocks)}
     if a.op == "comment":
         return notion("POST", "/comments", {"parent": {"page_id": nid(a.target)}, "rich_text": rich(a.text or "")})
+    if a.op == "insert":
+        # insert --markdown after the block containing --after (searched depth-first)
+        pid = nid(a.target)
+        hit = find_block(pid, a.after or "")
+        if not a.after or not hit:
+            raise Fail("insert: --after text not found on the page")
+        anchor, parent = hit
+        blocks = md_blocks(a.markdown or a.text or "")
+        after = anchor["id"]
+        for k in range(0, len(blocks), 100):
+            d = notion("PATCH", f"/blocks/{parent}/children", {"children": blocks[k:k + 100], "position": {"type": "after_block", "after_block": {"id": after}}})
+            after = d["results"][-1]["id"] if d.get("results") else after
+        return {"id": pid, "after_block": anchor["id"], "inserted_blocks": len(blocks)}
+    if a.op == "edit":
+        # replace the whole text of the block containing --old with --text (inline markdown)
+        pid = nid(a.target)
+        hit = find_block(pid, a.old or "")
+        if not a.old or not hit:
+            raise Fail("edit: --old text not found on the page")
+        b, _ = hit
+        t = b["type"]
+        notion("PATCH", f"/blocks/{b['id']}", {t: {"rich_text": rich(a.text or "")}})
+        return {"id": pid, "block": b["id"], "type": t}
+    if a.op == "comments":
+        d = notion("GET", f"/comments?block_id={nid(a.target)}&page_size=100")
+        return {"comments": [{"id": c["id"], "discussion": c.get("discussion_id"), "created": c.get("created_time"),
+                              "text": plain(c.get("rich_text"))} for c in d.get("results", [])]}
+    if a.op == "ds-update":
+        # raw data source PATCH: --props '{"properties": {...}}' (schema changes, option lists)
+        return notion("PATCH", f"/data_sources/{nid(a.target)}", json.loads(a.props or "{}"))
     if a.op == "files":
         page = notion("GET", f"/pages/{nid(a.target)}")
         out = {}
@@ -594,7 +642,7 @@ def main(argv=None):
     sub = p.add_subparsers(dest="svc", required=True)
 
     n = sub.add_parser("notion")
-    n.add_argument("op", choices=["get", "body", "schema", "query", "create", "page", "update", "append", "replace", "comment", "search", "trash", "files"])
+    n.add_argument("op", choices=["get", "body", "schema", "query", "create", "page", "update", "append", "replace", "comment", "search", "trash", "files", "insert", "edit", "comments", "ds-update"])
     n.add_argument("target")
     n.add_argument("--filter")
     n.add_argument("--sorts")
@@ -604,6 +652,8 @@ def main(argv=None):
     n.add_argument("--text")
     n.add_argument("--markdown", help="markdown text, or @file to read it from a file")
     n.add_argument("--title")
+    n.add_argument("--after", help="insert: text of the block to insert after")
+    n.add_argument("--old", help="edit: text inside the block to rewrite")
 
     m = sub.add_parser("mail")
     m.add_argument("tool")

@@ -72,3 +72,9 @@ Sending keeps every WhatsApp rule in CLAUDE.md: Zoya's own voice only to the Zoy
 ## Tests
 
 `python3 -I tools/test_bos.py` runs offline. A live check: `wa ping`, `mail inbox_list '{}'`, `notion query <Decisions> --limit 1`.
+
+Page edits without the connector (5 Dec):
+- `notion insert <page> --after '<text of a block>' --markdown '<md>'` inserts blocks right after the first block containing that text (toggles searched too).
+- `notion edit <page> --old '<text inside a block>' --text '<inline md>'` rewrites that block's whole text; pass the full new line.
+- `notion ds-update <data source> --props '{"properties": {...}}'` is a raw schema PATCH. A select's option list replaces the old one, so list every option.
+- `notion comments <page>` reads comments once the Zoya integration has the "Read comments" capability (Notion, Settings, Connections, Zoya, Capabilities). Until then it returns 403 and comments are read with the connector's notion-get-comments.
