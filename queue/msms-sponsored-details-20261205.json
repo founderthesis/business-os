@@ -6,7 +6,9 @@
   "Claude note line '2026-12-05: sponsored details and fee sent to Shamsher (Akshay 5 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42d19a301a7f815ca5ecf6b706bfa997",
+  "at": "2026-12-05T11:49:05+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call in Your call, 5 Dec: 'share sponsored proposal' and 'treat as sponsored'; wording 'Sponsored: detailed package questions' (decision 432) with the fee from 'Sponsored commercials (FT)', since they asked for commercial terms",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "929e5164-306f-4827-b28b-65525e6b49b6",
    "result": "accepted"
+  },
+  {
+   "activity": "42d19a301a7f815ca5ecf6b706bfa997",
+   "at": "2026-12-05T11:49:05+00:00",
+   "event": "applied"
   }
  ],
  "id": "msms-sponsored-details-20261205",
