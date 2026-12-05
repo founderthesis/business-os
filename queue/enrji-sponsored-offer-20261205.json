@@ -6,7 +6,9 @@
   "Claude note line '2026-12-05: sponsored offer sent to Gauri (video only, no free feature, Akshay 5 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42d19a301a7f81f4afcad952bd1fd7a1",
+  "at": "2026-12-05T11:49:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call in Your call, 5 Dec: 'only sponsored, no free feature' (decision 235: Zoya sends his decision mail); wording 'Sponsored: no organic slot (via PR)' with the free-feature option dropped on his instruction",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "90f94419-02d1-4833-b7db-9e1d8d19f1a1",
    "result": "accepted"
+  },
+  {
+   "activity": "42d19a301a7f81f4afcad952bd1fd7a1",
+   "at": "2026-12-05T11:49:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "enrji-sponsored-offer-20261205",
