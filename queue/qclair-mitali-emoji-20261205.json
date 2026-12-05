@@ -5,7 +5,7 @@
   "Claude note line '2026-12-05: Mitali confirmed the Riverside link is on the invite and Col. Sai will use it (INBOX 1746); thumbs-up sent'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Decision 404: bare emoji reply to a no-ask update under 48 hours old, once per thread per 7 days (last emoji on this thread 18 Nov)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-05T12:55:48+00:00",
    "attempt": "att-drhzcsznzn",
+   "evidence": null,
    "owner": "cse_019pwcUzNMRVN9LEJpWViuVd",
-   "parts": {}
+   "parts": {},
+   "provider_id": "36afaa82-6fec-4323-b67c-637d5a5b0aef",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-05T12:55:48+00:00",
-  "attempt": "att-drhzcsznzn",
-  "owner": "cse_019pwcUzNMRVN9LEJpWViuVd"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Sat, 5 Dec 2026 at 11:41 UTC, Mitali Ahuja wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thank you for informing us. We have checked it Riverside Link is updated in the calendar. We will inform Col. Sai to join the same link.<br><br>Thank you and have a great weekend ahead!<br><br>Thank you<br>Mitali Ahuja</blockquote></div>",
   "subject": "Re: Invitation: [Recording] Founders Thesis Podcast x Qclairvoyance Quant... @ Fri 23 Oct 2026 18:00 - 20:30 (GMT+9)",
@@ -54,6 +52,13 @@
    "attempt": "att-drhzcsznzn",
    "event": "claimed",
    "owner": "cse_019pwcUzNMRVN9LEJpWViuVd"
+  },
+  {
+   "at": "2026-12-05T12:56:14+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "36afaa82-6fec-4323-b67c-637d5a5b0aef",
+   "result": "accepted"
   }
  ],
  "id": "qclair-mitali-emoji-20261205",
@@ -62,7 +67,7 @@
  "recipient_note": "Reply on Mitali's 5 Dec mail (INBOX 1746: From Mitali, To Zoya, Cc Col. Sai, Tanni, Akshay): To Mitali, Cc Col. Sai, Tanni, Akshay.",
  "rule_version": "zoya-day wake 5 Dec 20:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1746",
  "to_refs": [
   "people:3f019a301a7f81f2b379f3a873450033"
