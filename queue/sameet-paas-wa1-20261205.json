@@ -13,8 +13,20 @@
   "covers_revision": "WhatsApp draft r1 (zoya-slow 4 Dec): 1/ hi Sameet, hope all well! 2/ wanted to know if you would like to move forward on the podcast idea for EIQ GTM",
   "evidence_ref": "notion:41119a301a7f812d9f00ee50bb113fa7:Your call 'send' (5 Dec 06:19Z)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-05T07:52:23+00:00",
+   "attempt": "att-ghncuqdkdu",
+   "owner": "cse_019pwcUzQBoYrZiLPppSksgy",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-05T07:52:23+00:00",
+  "attempt": "att-ghncuqdkdu",
+  "owner": "cse_019pwcUzQBoYrZiLPppSksgy"
+ },
  "content": {
   "parts": [
    {
@@ -40,6 +52,12 @@
   {
    "at": "2026-12-05T07:45:49+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-05T07:52:23+00:00",
+   "attempt": "att-ghncuqdkdu",
+   "event": "claimed",
+   "owner": "cse_019pwcUzQBoYrZiLPppSksgy"
   }
  ],
  "id": "sameet-paas-wa1-20261205",
@@ -48,7 +66,7 @@
  "recipient_note": "Akshay's own chat with Sameet; chat read 5 Dec 07:5xZ: last message is Akshay's 11 Nov, nothing since.",
  "rule_version": "zoya-day wake 5 Dec 16:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f019a301a7f81459960ce7b86a33782"
  ],
