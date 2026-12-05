@@ -18,7 +18,13 @@
    "at": "2026-12-05T07:52:23+00:00",
    "attempt": "att-ghncuqdkdu",
    "owner": "cse_019pwcUzQBoYrZiLPppSksgy",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-05T07:52:41+00:00",
+     "provider_id": "3EB050EDE3FEAC5EE4E34D",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
@@ -58,6 +64,13 @@
    "attempt": "att-ghncuqdkdu",
    "event": "claimed",
    "owner": "cse_019pwcUzQBoYrZiLPppSksgy"
+  },
+  {
+   "at": "2026-12-05T07:52:41+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB050EDE3FEAC5EE4E34D",
+   "result": "accepted"
   }
  ],
  "id": "sameet-paas-wa1-20261205",
