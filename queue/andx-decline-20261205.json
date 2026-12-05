@@ -6,7 +6,9 @@
   "Claude note line '2026-12-05: decline sent to Roxanne (Akshay 5 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42d19a301a7f813396f5d206219a1be7",
+  "at": "2026-12-05T11:49:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call in Your call, 5 Dec: 'decline' (Tier Hard Decline, so no sponsored line); un# decline from C4 with the sponsored offer dropped (decisions 235, 313); closes our 1 Dec 'looping in Akshay' receipt",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "22d68268-2e22-4233-a0d0-8611ddb2454c",
    "result": "accepted"
+  },
+  {
+   "activity": "42d19a301a7f813396f5d206219a1be7",
+   "at": "2026-12-05T11:49:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "andx-decline-20261205",
