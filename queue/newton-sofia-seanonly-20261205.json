@@ -12,11 +12,23 @@
   "authority": "Akshay's call in Your call, 5 Dec: 'prep a new engagement for Sean Li ... want to have only Sean on the pod. 2 guests formats are tough to pull off' (un# one guest per company, decision 721); answers Sofia's 3 Dec question after our 4 Dec holding reply",
   "evidence_ref": "notion:42819a301a7f81c2a7d5f4fbdf68517d:Your call (5 Dec 06:19Z)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-05T07:55:03+00:00",
+   "attempt": "att-skzhmbzvaf",
+   "owner": "cse_019pwcUzQBoYrZiLPppSksgy",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-05T07:55:03+00:00",
+  "attempt": "att-skzhmbzvaf",
+  "owner": "cse_019pwcUzQBoYrZiLPppSksgy"
+ },
  "content": {
   "html": "<p>hi Sofia,</p><p>thanks! we keep un# to one guest per episode, since two-guest conversations are hard to pull off, so we'd love to have Sean on his own, in place of Dennis.</p><p>could you share a few times over the next few weeks that suit Sean? we'll check them with Sri and come back to you.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 16:49 UTC, Sofia Krusmark wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thanks so much for coming back!<br><br>When are you thinking of doing the recording? It&#x27;s possible we could have<br>Dennis and Sean come on together for the podcast, if that suits? But I&#x27;d<br>need to check Sean&#x27;s availability against your proposed time.<br><br>Warmest,<br><br>Sofia</blockquote></div>",
   "subject": "Re: Guest: From Anthropic to SpaceX, Crypto's Private-Market Play",
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-05T07:45:47+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-05T07:55:03+00:00",
+   "attempt": "att-skzhmbzvaf",
+   "event": "claimed",
+   "owner": "cse_019pwcUzQBoYrZiLPppSksgy"
   }
  ],
  "id": "newton-sofia-seanonly-20261205",
@@ -36,7 +54,7 @@
  "recipient_note": "Reply on Sofia's 3 Dec message (INBOX 1704: From Sofia, To Zoya, Cc ad@): To Sofia, Cc Akshay.",
  "rule_version": "zoya-day wake 5 Dec 16:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1704",
  "to_refs": [
   "people:42819a301a7f81e4a43ac67e18ddb560"
