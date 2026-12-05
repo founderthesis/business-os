@@ -1,0 +1,42 @@
+{
+ "action_key": "vendor:ansh-chauhan:reply:msg-INBOX-1741:2026-12-05",
+ "after_send": [
+  "Activity 'Zoya sent: vendor pitch-to-us form to Ansh Chauhan' (Kind Email out, no Engagement until the form lands)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Vendor or service pitch redirect (decisions 225, 235): Akshay looped Zoya in on Ansh's clipping pitch (INBOX 1741, 5 Dec)",
+  "evidence_ref": "zoya-inbox:INBOX:1741"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Ansh! could you fill out this form so we can take a look at your offering? podm.in/pitch-to-us</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 5 Dec 2026 at 06:02 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">adding Zoya &lt;Zoya&gt; to coordinate</blockquote></div>",
+  "subject": "Re: Quick idea for Founder Thesis Shorts",
+  "text": "hey Ansh! could you fill out this form so we can take a look at your offering? podm.in/pitch-to-us\n\nbest,\nZoya \u2728\n\nOn Sat, 5 Dec 2026 at 06:02 UTC, Akshay Datt wrote:\n> adding Zoya <Zoya> to coordinate"
+ },
+ "expires": "2026-12-06T13:51:01+00:00",
+ "history": [
+  {
+   "at": "2026-12-05T07:51:02+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ansh-pitch-to-us-20261205",
+ "mode": "live",
+ "not_before": "2026-12-05T07:51:01+00:00",
+ "recipient_note": "Reply on Akshay's 5 Dec loop-in from his other address (INBOX 1741: To Ansh and Zoya): To Ansh, Cc Akshay at ad@ (his other alias dropped).",
+ "rule_version": "zoya-day wake 5 Dec 16:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1741",
+ "to_refs": [
+  "people:42d19a301a7f813db157ceb8c443b7e9"
+ ],
+ "voice": "zoya"
+}
