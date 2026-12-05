@@ -1,0 +1,46 @@
+{
+ "action_key": "42919a301a7f8187b870d3805b116a82:decision-call:2026-12-06",
+ "after_send": [
+  "Activity 'Zoya sent: Akshay's answer to Tushita: strong preference for Milind, informal call with Yogesh offered' (Kind Email out, Engagement linked)",
+  "Row: Status Precall requested, Waiting on Guest or PR, Next action 'Waiting on Tushita: Yogesh's informal call booking at podm.in/30min (asked 6 Dec); Milind still preferred', Next date 2026-12-09",
+  "Claude note line '2026-12-06: Akshay's answer sent to Tushita (Milind preferred, informal call with Yogesh)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's call (Your call, 5 Dec): 'say that I have a strong preference for Milind, but I am happy to do an informal call with Yogesh and see if he would be a good fit in place of Milind' (decision 372)",
+  "evidence_ref": "notion:42919a301a7f8187b870d3805b116a82:Your call"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Tushita,</p><p>thanks for waiting. Akshay has a strong preference for Milind, so we&#x27;d still love to do the episode with him when he&#x27;s back from his travels.</p><p>that said, Akshay is happy to do an informal 30-minute call with Yogesh, to see if he would be a good fit in place of Milind. could you grab a slot here? podm.in/30min</p><p>just add Yogesh&#x27;s email when you book, and everyone gets a calendar invite with a Meet link.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 09:12 UTC, Tushita Sahni wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Perfect, we&#x27;ll wait to hear from you.</blockquote></div>",
+  "subject": "Re: Podcast Guest Suggestion: Milind Kothari, Chairman & Group CEO, BDO India | The Business of Building and Scaling a Professional Services Firm",
+  "text": "hi Tushita,\n\nthanks for waiting. Akshay has a strong preference for Milind, so we'd still love to do the episode with him when he's back from his travels.\n\nthat said, Akshay is happy to do an informal 30-minute call with Yogesh, to see if he would be a good fit in place of Milind. could you grab a slot here? podm.in/30min\n\njust add Yogesh's email when you book, and everyone gets a calendar invite with a Meet link.\n\nbest,\nZoya \u2728\n\nOn Tue, 1 Dec 2026 at 09:12 UTC, Tushita Sahni wrote:\n> Perfect, we'll wait to hear from you."
+ },
+ "engagement_ref": "42919a301a7f8187b870d3805b116a82",
+ "expect": [],
+ "expires": "2026-12-07T11:43:33+00:00",
+ "history": [
+  {
+   "at": "2026-12-05T23:43:33+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "yogesh-informal-call-20261206",
+ "mode": "live",
+ "not_before": "2026-12-05T23:43:33+00:00",
+ "recipient_note": "Reply on Tushita's 1 Dec 09:12Z mail (INBOX 1615: From Tushita, To Zoya, Cc ad@): To Tushita, Cc Akshay.",
+ "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1615",
+ "to_refs": [
+  "people:3ed19a301a7f815cab1fca72c28a17e7"
+ ],
+ "voice": "zoya"
+}
