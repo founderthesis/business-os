@@ -6,7 +6,7 @@
   "Claude note line '2026-12-06: precall invite sent to Paritosh (Tier 2), Akshay's call'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's call 'set up precall' (Your call, 5 Dec), Tier 2; FT precall invite to PR (wording page); decision 654",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-05T23:56:51+00:00",
    "attempt": "att-eknjvwepnc",
+   "evidence": null,
    "owner": "cse_019pwcUzhDjkU4KvP65h8c2B",
-   "parts": {}
+   "parts": {},
+   "provider_id": "zoya-sent Sent Mail:2149",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-05T23:56:51+00:00",
-  "attempt": "att-eknjvwepnc",
-  "owner": "cse_019pwcUzhDjkU4KvP65h8c2B"
- },
  "content": {
   "html": "<p>hey Paritosh!</p><p>thanks for waiting, and for sending Adrija&#x27;s profile our way.</p><p>we&#x27;d love to kick this off with an informal 30 min call with Adrija. It&#x27;s how we start with every guest: it helps us understand her journey and venture and find the angle our audience will enjoy most.</p><p>Could you grab a slot here? podm.in/30min</p><p>just add Adrija&#x27;s email when you book, and everyone gets a calendar invite with a Meet link.</p><p>A bit about us, for the team there:</p><ul><li>600+ founders interviewed so far (podm.in/guest-list), including Manish Sabharwal, Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods), Dinesh Agarwal (IndiaMART), Bhavin Turakhia (Zeta) and Rajendra S. Pawar (NIIT)</li><li>285k+ followers on LinkedIn, 50k+ of them director level and above</li><li>1.25mn views on YouTube, and 250k+ downloads across 20+ audio apps</li><li>55% of our mobile listeners are on an iPhone</li><li>300k+ Google search impressions a month for guest profiles on founderthesis.com</li></ul><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:48 UTC, paritosh mishra wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hello Zoya, hope you are doing well.<br><br>My colleague Manya shared your recent note regarding Founder Thesis. While<br>we align on Arindam&#x27;s schedule separately, I wanted to reach out to explore<br>a strong editorial fit for<br>*Adrija Agarwal, President &amp; Founder of Sattva Ventures (Sattva Group).*<br>Given her leadership across venture building, strategic investments, and<br>scaling one of India&#x27;s prominent real estate and diversified business<br>groups, her journey offers compelling insights for your audience.<br><br>Would you be open to featuring Adrija for an organic podcast episode on*<br>Founder Thesis*? Alternatively, if an organic podcast slot is currently<br>tight, we would love to take forward the *written founder feature format on<br>founderthesis.com &lt; built around a 30-minute<br>conversation with Akshay.*<br><br>I have attached Adrija&#x27;s profile for your reference. Do let me know which<br>format works best, and I would be happy to coordinate on dates and next<br>steps.<br><br>Best Regards,<br>Paritosh Mishra<br>____________________________________________<br>Senior Acc. Executive | Communicate India  | [number]</blockquote></div>",
   "subject": "Re: Editorial Feature / Podcast Proposal: Adrija Agarwal (President & Founder, Sattva Ventures) | Founder Thesis",
@@ -47,6 +45,13 @@
    "attempt": "att-eknjvwepnc",
    "event": "claimed",
    "owner": "cse_019pwcUzhDjkU4KvP65h8c2B"
+  },
+  {
+   "at": "2026-12-05T23:57:06+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "zoya-sent Sent Mail:2149",
+   "result": "accepted"
   }
  ],
  "id": "sattva-precall-invite-20261206",
@@ -55,7 +60,7 @@
  "recipient_note": "Reply on Zoya's 1 Dec holding reply (Sent 1983, To Paritosh, Cc ad@), answering Paritosh's INBOX 1634 (To Zoya, Cc ad@): To Paritosh, Cc Akshay.",
  "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1983",
  "to_refs": [
   "people:42919a301a7f8199b9efd4e44d2ffe60"
