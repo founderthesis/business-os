@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: vendor pitch-to-us form to Ansh Chauhan' (Kind Email out, no Engagement until the form lands)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42d19a301a7f812e9ad2dfe1af0335e8",
+  "at": "2026-12-05T11:49:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Vendor or service pitch redirect (decisions 225, 235): Akshay looped Zoya in on Ansh's clipping pitch (INBOX 1741, 5 Dec)",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "3c8652c0-7779-4600-ac66-850c7d91a7ec",
    "result": "accepted"
+  },
+  {
+   "activity": "42d19a301a7f812e9ad2dfe1af0335e8",
+   "at": "2026-12-05T11:49:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "ansh-pitch-to-us-20261205",
