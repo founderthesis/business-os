@@ -6,7 +6,7 @@
   "Claude note line '2026-12-05: PaaS WhatsApp 1 sent from Akshay's WhatsApp on his ok'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay",
@@ -23,16 +23,16 @@
      "at": "2026-12-05T07:52:41+00:00",
      "provider_id": "3EB050EDE3FEAC5EE4E34D",
      "result": "accepted"
+    },
+    "2": {
+     "at": "2026-12-05T07:52:47+00:00",
+     "provider_id": "3EB0FB3D1B23D93BDDF8DC",
+     "result": "accepted"
     }
    }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-05T07:52:23+00:00",
-  "attempt": "att-ghncuqdkdu",
-  "owner": "cse_019pwcUzQBoYrZiLPppSksgy"
- },
  "content": {
   "parts": [
    {
@@ -71,6 +71,13 @@
    "part": 1,
    "provider_id": "3EB050EDE3FEAC5EE4E34D",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-05T07:52:47+00:00",
+   "event": "part_outcome",
+   "part": 2,
+   "provider_id": "3EB0FB3D1B23D93BDDF8DC",
+   "result": "accepted"
   }
  ],
  "id": "sameet-paas-wa1-20261205",
@@ -79,7 +86,7 @@
  "recipient_note": "Akshay's own chat with Sameet; chat read 5 Dec 07:5xZ: last message is Akshay's 11 Nov, nothing since.",
  "rule_version": "zoya-day wake 5 Dec 16:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f019a301a7f81459960ce7b86a33782"
  ],
