@@ -6,7 +6,9 @@
   "Claude note line '2026-12-05: PaaS WhatsApp 1 sent from Akshay's WhatsApp on his ok'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42d19a301a7f814bbaadda72f3af95b1",
+  "at": "2026-12-05T11:49:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -78,6 +80,11 @@
    "part": 2,
    "provider_id": "3EB0FB3D1B23D93BDDF8DC",
    "result": "accepted"
+  },
+  {
+   "activity": "42d19a301a7f814bbaadda72f3af95b1",
+   "at": "2026-12-05T11:49:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "sameet-paas-wa1-20261205",
