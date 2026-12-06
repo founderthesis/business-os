@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: Sponsored + paid article offer sent to Melissa, Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8153bc97e537261ef937",
+  "at": "2026-12-06T00:12:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored + paid article (decision 736): 'Sponsored + paid article: no organic slot (via PR)'",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2154",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8153bc97e537261ef937",
+   "at": "2026-12-06T00:12:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "magari-sa-offer-20261206",
