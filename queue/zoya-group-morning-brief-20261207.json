@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c morning brief (decision 304), first run at or after 08:00 JST",
   "evidence_ref": "routine:whatsapp:0c"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-06T23:54:12+00:00",
+   "attempt": "att-jgkrcujacd",
+   "owner": "cse_019pwcUzPxf8GZ8sgQAV2fCX",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-06T23:54:12+00:00",
+  "attempt": "att-jgkrcujacd",
+  "owner": "cse_019pwcUzPxf8GZ8sgQAV2fCX"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-06T23:02:11+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-06T23:54:12+00:00",
+   "attempt": "att-jgkrcujacd",
+   "event": "claimed",
+   "owner": "cse_019pwcUzPxf8GZ8sgQAV2fCX"
   }
  ],
  "id": "zoya-group-morning-brief-20261207",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-06T23:00:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
