@@ -1,0 +1,52 @@
+{
+ "action_key": "42e19a301a7f81c5af03db1ce35d5aff:hold:msg-zoya-INBOX-1769:2026-12-07T07:50:00+09:00",
+ "after_send": [
+  "Activity Email out 'Zoya sent: holding reply to Ansh Chauhan' (Source ID msgid of the send, Action key, Engagement 42e19a301a7f81c5af03db1ce35d5aff)",
+  "Next action: remove the segment 'Zoya: holding reply to Ansh (decision 390)', keep Akshay's segment; Waiting on: Akshay (Zoya off)",
+  "Claude note line '2026-12-07: Zoya holding reply to Ansh; his meeting ask is on Akshay's list'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Holding reply (decisions 390, 571): his ask (a meeting on his Shorts offer) is on Akshay's list on this row (decision 707)",
+  "evidence_ref": "notion:42e19a301a7f81a1b50dc578c7d9b52e"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Ansh, will get back to you on this</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 6 Dec 2026 at 12:08 UTC, Ansh Chauhan wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">I\u2019ve filled out the entire form and included one video as a sample. If you<br>have any questions or need any clarification, we can schedule a meeting at<br>your convenience to discuss everything in detail.</blockquote></div>",
+  "subject": "Re: Quick idea for Founder Thesis Shorts",
+  "text": "hi Ansh, will get back to you on this\n\nbest,\nZoya \u2728\n\nOn Sun, 6 Dec 2026 at 12:08 UTC, Ansh Chauhan wrote:\n> I\u2019ve filled out the entire form and included one video as a sample. If you\n> have any questions or need any clarification, we can schedule a meeting at\n> your convenience to discuss everything in detail."
+ },
+ "engagement_ref": "42e19a301a7f81c5af03db1ce35d5aff",
+ "expect": [
+  {
+   "equals": "Decision pending",
+   "page": "42e19a301a7f81c5af03db1ce35d5aff",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-08T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T22:54:48+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ansh-holding-20261207",
+ "mode": "live",
+ "not_before": "2026-12-06T22:30:00+00:00",
+ "recipient_note": "Ansh 6 Dec 12:08Z (latest): From Ansh, To Zoya, Cc Akshay: To Ansh; Cc Akshay.",
+ "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1769",
+ "to_refs": [
+  "people:42d19a301a7f813db157ceb8c443b7e9"
+ ],
+ "voice": "zoya"
+}
