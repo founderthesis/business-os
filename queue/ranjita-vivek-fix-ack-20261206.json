@@ -1,0 +1,43 @@
+{
+ "action_key": "ranjita-dm:wa-ack:3A7EE41ECF80C4D51358",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: ack to Ranjita on Vivek's feature fix' (Source WhatsApp, Source ID 'wa-ack:3A7EE41ECF80C4D51358', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "decision 748 (feature fixes: check the live page, tell Ranjita what is still wrong); team WhatsApp (decision 226)",
+  "evidence_ref": "notion:42e19a301a7f81f48401f3329f70bb2d"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "zoya here: got it, thanks. checked Vivek's live page: subtitle and body are right now. the search snippet data still shows the old revenue line, probably cache, I'll recheck tomorrow"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-06T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T04:02:09+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-vivek-fix-ack-20261206",
+ "mode": "live",
+ "not_before": "2026-12-06T04:02:00+00:00",
+ "recipient_note": "Ranjita's own chat, reply to her 'Done'.",
+ "rule_version": "zoya-day wake 6 Dec 12:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
