@@ -5,7 +5,9 @@
   "Claude note line '2026-12-06: Zeenat told Akshay revisits in August'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81eda8a2f4a0d22101d9",
+  "at": "2026-12-06T00:12:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'will revist in August, resurface it then, and inform the PR team of the same'",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "zoya-sent noid",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81eda8a2f4a0d22101d9",
+   "at": "2026-12-06T00:12:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "nupur-august-20261206",
