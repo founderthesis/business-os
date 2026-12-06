@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: reply to Deepa Medhi: thumbs up, she will come back on the precall booking (decision 404)' (Kind Email out, Engagement linked)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81cb9154d4abaa5587c7",
+  "at": "2026-12-06T07:54:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "decision 404 (an update that asks nothing gets only a bare thumbs up, once per thread per 7 days, under 48 hours old)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "Sent:2163",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81cb9154d4abaa5587c7",
+   "at": "2026-12-06T07:54:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "smartworks-deepa-ack-20261206",
