@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent: ack to Ranjita on Vivek's feature fix' (Source WhatsApp, Source ID 'wa-ack:3A7EE41ECF80C4D51358', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "decision 748 (feature fixes: check the live page, tell Ranjita what is still wrong); team WhatsApp (decision 226)",
@@ -15,16 +15,17 @@
    "at": "2026-12-06T04:53:33+00:00",
    "attempt": "att-xepkcjjbxn",
    "owner": "cse_019pwcV3LRuvbtWgbJE21f9e",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-06T04:53:42+00:00",
+     "provider_id": "3EB0F8E6ED93F9870849F6",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-06T04:53:33+00:00",
-  "attempt": "att-xepkcjjbxn",
-  "owner": "cse_019pwcV3LRuvbtWgbJE21f9e"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +46,13 @@
    "attempt": "att-xepkcjjbxn",
    "event": "claimed",
    "owner": "cse_019pwcV3LRuvbtWgbJE21f9e"
+  },
+  {
+   "at": "2026-12-06T04:53:42+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0F8E6ED93F9870849F6",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-vivek-fix-ack-20261206",
@@ -53,7 +61,7 @@
  "recipient_note": "Ranjita's own chat, reply to her 'Done'.",
  "rule_version": "zoya-day wake 6 Dec 12:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
