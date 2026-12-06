@@ -85,7 +85,8 @@ Aim for **8 to 12 targeted searches**, at least three of them on the numbers. St
 3. **Track evidence.**
    - *Track A:* the hard problem they owned, with the number (outlets, distributors, markets, a system rolled out); the channels they run; interviews or talks where they explain it.
    - *Track B:* what they see that an FMCG insider can't, and a talk, report or article where they show it.
-   - *Pull:* industry stages, press quotes, LinkedIn following.
+   - *Pull and Visibility:* industry stages, press coverage (mainstream business press vs trade press), podcast and long-interview appearances, LinkedIn following.
+   - *Scale:* revenue, reach (outlets, countries), team and valuation of the company, and the size of the part the guest runs.
    - *Access:* Divir's commercial flag, plus what the person actually decides (budget, markets, systems).
 4. **The playbook thread.** One to three verbatim lines with links where the guest explains how their sales or distribution system works.
 5. **Openness.** At least one long-form appearance (podcast or long YouTube interview). Do they go deep, name people, admit failures?
@@ -167,33 +168,39 @@ For a Decline on someone from Divir's list, add one held-back line on how Akshay
 
 ### Step 5: the eval page (Notion, decisions 610 to 612)
 
-The eval is a Notion page **inside the guest's Engagement** (a child page of the Engagement row). Title: `Pathfinders eval: <Name> @ <Company> (<D Mon YYYY>)`. Page icon: 🟢 Book immediately, 🟠 Strong consider, 🔴 Decline. No claude.ai artifact and no Eval slot. Follow the layout of ft-guest-eval Step 6 (Akshay, 28 Nov); the model page is Eval: Pratham Shankar @ Thelo (Notion 42519a301a7f814c8a0bfb8a3b33c2a8). An auto-decline from Step 1 gets no page.
+The eval is a Notion page **inside the guest's Engagement** (a child page of the Engagement row). Title: `Pathfinders eval: <Name> @ <Company> (<D Mon YYYY>)`. Page icon: 🟢 Book immediately, 🟠 Strong consider, 🔴 Decline. No claude.ai artifact and no Eval slot. The model page is Pathfinders eval: Annu Gupta @ Haldiram's (Notion 42e19a301a7f81549814c350951b3db4, rewritten 6 Dec to Akshay's comments). An auto-decline from Step 1 gets no page.
 
-**Positive page.** The page may reach Divir and FieldAssist. It carries **no contact details, fees or internal status.** Risks, gaps, sensitivities, guardedness, competitor ties and relationship notes drive the score but never appear on it. They go in the chat as "Held back from the page" bullets (at most three), and in one "Held back:" line under the callout on the Engagement body, which stays internal.
+**Positive page.** Divir reads it, and it may reach FieldAssist. It carries **no contact details, fees or internal status.** Risks, gaps, sensitivities, guardedness, competitor ties and relationship notes drive the score but never appear on it. They go in the chat as "Held back from the page" bullets (at most three), and in one "Held back:" line under the callout on the Engagement body, which stays internal.
 
-Write it to be skimmed: lead with the point, bullets over paragraphs, at most two columns side by side, detail in closed toggles, Notion-flavoured markdown (callout, columns, toggle, tables), never HTML. Sections, in this order:
+Write it to be skimmed: lead with the point, bullets over paragraphs, at most two columns side by side, detail in closed toggles, Notion-flavoured markdown (callout, columns, toggle, tables), never HTML. Sections, in this order (layout below):
 
-**Page layout, Akshay 28 Nov (approved; model page: Eval: Pratham Shankar @ Thelo, 42519a301a7f814c8a0bfb8a3b33c2a8; it replaces the 23 Nov layout).** The business and the written message come first, and the industry teaching stands alone further down. No infographics (Akshay, 23 Nov): the scorecard, stack and comparables are Notion tables, never images.
+**Page layout (Akshay, 6 Dec, on the Annu Gupta eval; replaces the 28 Nov layout for Pathfinders).** **Divir reads these pages.** Write every line for him: no internal lingo ("leans book", "booking", "tie-break", "second wave", "Access", "track record with us"), no notes about order, timing or who should do what, and no sentence addressed to Akshay. Internal calls go in the chat report and the Engagement's "Held back:" line only. No infographics: tables only.
 
-1. **Verdict callout** (green, orange or red background). Line 1, bold: the verdict, Fit `n/10` and Pull `n/10`. Line 2: the track and the reason to book, in one sentence. Line 3: "**Next:**" what goes to Divir or why not. If Akshay has replied to the guest, quote his actual words with the date, never a bare "you replied".
-2. **## The business**, right under the callout. Short paragraphs, each led by a bold label: **What it is** (the brand and its categories in plain terms, the company, founding year, site as a link), **Who pays and how much** (shoppers, retailers, distributors; price points or margins where public), **Scale** (revenue, outlets, distributors, countries, each graded filing or press, self-reported figures labelled as such), **How it grows** (the channels that reach the shop counter), and **Who's behind it** (the guest and their role, with their LinkedIn as a link, "(likely match: <why>)" when unconfirmed).
-3. **## The pitch**: the guest's reply, or their pitch, word for word as a quote block, with the subject, the sender's name and role, the date and time in JST, and whether it came from the guest, an EA or a PR person. Leave out email addresses and phone numbers. Then Akshay's reply, if any, quoted with its date. No written message (a name from Divir's list, an outbound invite with no answer yet): one line saying so and how the name came in.
-4. **Scorecard table**, as wide as the callout: `<table fit-page-width="true" header-row="true">` with `<colgroup><col /><col /><col width="459" /></colgroup>`, columns blank | Score | Why. Rows: Fit, Pull and the track (never Access), then revenue or scale, retail reach or outlets, team or sales force size, and founding year or listing status, each with its source year.
-5. **Why book / Why it could miss** in two columns, three bullets each. Keep the "why it could miss" bullets positive and factual (the gap in the story, not a sensitivity); real risks and anything commercial stay held back.
-6. `---`, then **## Industry context**, standalone:
-   - **### The sector in 30 seconds**: 3 to 5 bullets (market size with year and source, who leads, how the category reaches the shop counter, what is shifting: quick commerce, e-B2B, modern trade, rural).
-   - **### Where <Company> sits in the stack**: a table from manufacturer to distributor to retailer to shopper, with the company's layers and channels labelled. Under it, 2 to 3 sentences on its moat and its bet.
-   - **### Comparable companies**: a table of 4 to 6 peers Divir would recognise (revenue, reach, growth, stage), the company in bold. One bold "Read it this way:" line under it.
-7. `---`, then **toggles, closed:** "📊 Numbers" (a table, one row per number with its date and grade, filing or press; leave out rows that aren't public), "🎯 Why this track" (the evidence behind the Fit score, with links), "🧭 The playbook" (how their sales or distribution system works, one to three verbatim lines with links; omit the toggle if there's nothing), "👤 Career" (five to eight rows, year and event, terse), and "🙋 Better guest available?" only when a named, bookable person at the same company would score higher.
-8. **## Themes to cover**: five to seven bullets. Each is a bold title naming a moment or decision ("the year we cut half our distributors", never "distribution strategy"), plus one line. At least one theme is the playbook that worked and one is what didn't work. Include one theme on keeping one thing excellent while everything else grew. For a guest outside India, at least one theme is a practice from their market and how it would land in India.
-9. **## 🔗 Go deeper**, in two columns, every item a link: the guest (LinkedIn, or a LinkedIn people-search link for "<name> <company>" if none found; the best long-form interview; talks and podcasts), the company (site, company LinkedIn, Tracxn, 2 to 4 substantive news pieces labelled with outlet), the track evidence (the best source for it), and comparables on Tracxn. End with one grey line naming the data sources, the LinkedIn searches tried and the date pulled.
+On the page, verdicts read: **Invite now** (Book immediately), **Strong candidate** (Strong consider), **Not for this season** (Decline). The Engagement's Eval verdict select keeps the internal names.
 
-**The Engagement body.** Keep it short: one callout (same colour as the verdict) with the verdict, Fit, Pull and track on line 1 and the next step on line 2, then the "Held back:" line, then the eval page as a child page, then the pitch in one line. Set Eval link to the eval page's URL, plus Eval verdict and Eval date. On a re-run, update the eval page and the callout in place; never start a second eval page.
+1. **Verdict callout** (green, orange or red background). Line 1, bold: the page verdict, Fit `n/10` and the track. Line 2: who they are and the one reason to invite, in one sentence. Nothing else.
+2. **Why invite / Why it could miss** in two columns, three bullets each, right under the callout. Factual and fair to the guest; risks that are internal (commercial ties, sensitivities) stay held back.
+3. **Scorecard table**, as wide as the callout: `<table fit-page-width="true" header-row="true">` with `<colgroup><col /><col /><col width="459" /></colgroup>`, columns blank | Rating | Why. Rows, in order:
+   - **Fit** (Step 3a).
+   - **Pull** (Step 3c).
+   - **Visibility** (1 to 10): the online footprint. News coverage (mainstream business press scores higher than trade press), podcast and long-interview appearances, conference stages, LinkedIn following. Name the evidence in Why.
+   - **Scale** (1 to 10): one holistic rating of the company the guest runs or ran, combining revenue, reach (outlets, countries), team size and valuation or market cap. Put the figures, graded and dated, in Why. If the guest runs only part of the company, say how big that part is.
+   - **Track**: A or B, with the role in one phrase.
+   Access never appears.
+4. **## The episode**, three bold-led lines: **The question it answers** (one question, in the audience's words), **How it answers it** (the guest's chapters or evidence, in two or three sentences), **What Divir and his audience take away** (two or three concrete lessons for sales and route-to-market leaders).
+5. **## Themes to cover**: five to seven bullets. Each is a bold title naming a moment or decision ("the year we cut half our distributors", never "distribution strategy"), plus one line. At least one theme is the playbook that worked and one is what didn't work. For a guest outside India, at least one theme is a practice from their market and how it would land in India.
+6. `---`, then **## The company and its market**, written so a reader new to the industry gets it in 20 seconds. No prose explainer of the business. In order: (a) one bold "In one line:" sentence: what the company is, its size, where it stands today on the thing the guest is hired to change. (b) "### How <product> reaches <customer>": a numbered-step table, columns Step / Today / What has to change, one row per step from making to the end buyer, plain words (no "layer", "channel", "the bet"). (c) "### Who has done this before": 3 to 5 companies, columns Company / How it went (or what it did) / What it shows, the last column saying in plain words why the comparison matters. No stage or valuation column, no bare unlabelled tables, no "Read it this way" line. Scale figures live in the scorecard, not here.
+7. **## History of interaction**: one or two bullets each for Divir (relationship, how the name came in, route) and ThePodium (Founder Thesis episode, mail, calls; "none found" if none). Never a commercial status. Every Pathfinders guest is outbound, so there is no "pitch" section.
+8. **Toggles, closed:** "👤 Career" (five to eight rows, years and role) and "📊 Numbers and sources" (one row per number with its date and grade). Add "🙋 Better guest available?" only when a named, bookable person at the same company would score higher.
+9. **## 🔗 Go deeper**, in two columns, every item a link: the guest (LinkedIn, the best long-form interview, talks and podcasts) and the company (site, company LinkedIn, 2 to 4 substantive news pieces labelled with outlet). End with one grey line naming the data sources, the LinkedIn searches tried and the date pulled.
+
+**The Engagement body.** Keep it short: one callout (same colour as the verdict) with the verdict, Fit, Pull and track on line 1 (the Engagement is internal, so the internal verdict name and the tie-break are fine here) and the next step on line 2, then the "Held back:" line, then the eval page as a child page, then the pitch in one line. Set Eval link to the eval page's URL, plus Eval verdict and Eval date. On a re-run, update the eval page and the callout in place; never start a second eval page.
 
 ### Step 6: tightening pass (mandatory)
 
 A first draft is always 30 to 40% too long. Re-read once as an editor whose only job is to cut.
-- **Each fact lives in one section.** Business description in The business; the sector, stack and comparables in Industry context; numbers in Numbers; dates in Career; track evidence in Why this track; how the system works in The playbook; why book in the callout and scorecard.
+- **Each fact lives in one section.** Scale figures in the scorecard; the stack and comparables in The company and its market; numbers in Numbers and sources; dates in Career; the guest's playbook in The episode and Themes; why invite in the callout, the two columns and the scorecard.
+- **The Divir test:** read every line as Divir. Cut any word he wouldn't use and any sentence that is really a note to Akshay.
 - **Career is a spine:** year plus event, no numbers, no adjectives.
 - **Cut throat-clearing:** "notably", "it's worth noting", "interestingly".
 - **The test for every sentence:** it states a fact the reader doesn't have, or makes a call they need. Otherwise cut it.
@@ -201,7 +208,7 @@ A first draft is always 30 to 40% too long. Re-read once as an editor whose only
 ### Step 7: report in chat
 
 ```
-Verdict: Strong consider, leans book. Fit 7, Access 8, Pull 6. Track A.
+Verdict: Strong consider, leans book. Fit 7, Access 8, Pull 6, Visibility 5, Scale 8. Track A.
 Warmth (Divir's list): Medium, via <route>. Season 1 order: <first wave / later>.
 Eval page: <Notion link>
 Held back from the page:
@@ -238,3 +245,7 @@ The axes come from the calls with FieldAssist (14 Aug, 23 Sep, 13 and 16 Nov, 6 
 
 - 2026-11-28: Eval layout: business description up top with the verdict, the pitch mail word for word, industry context standalone; LinkedIn via Reach, retrying the email display-name variant (Akshay approved the Thelo eval, CTO chat, 28 Nov).
 - 2026-12-06: Score Pathfinders like un#: independent Fit, Access (un#'s Partnership, FieldAssist's sales relationships, never on the page) and Pull (un#'s Discovery, the credibility ladder), with Divir's two tracks replacing the three lanes (Akshay, Pathfinders chat, 6 Dec: "Apply similar logic as the un# eval, but customised for this use case and based on the conversations we have had so far").
+- 2026-12-06: Divir reads the evals: "Divir will read the evals - do not write sentences like this" (on "Next: send to Divir as a second-wave name"); "internal lingo - leans book - Divir will not understand"; "uses internal lingo (booking)" (Akshay, comments on the Annu Gupta eval).
+- 2026-12-06: No business explainer: "lead with the verdict and the why book/not book and then consolidate the business explainer with the industry stack. Ensure we keep things tight." No pitch section: "all guests here will come via outbound ... maybe lower down we can have a section called history of interaction" (Akshay, Annu Gupta eval).
+- 2026-12-06: Scorecard adds Visibility ("people who have appeared on news or other podcasts get a higher score") and Scale ("revenue, reach, team, valuation to give a holistic rating. Details can be mentioned in why"), and the page adds an episode theme and positioning: "the one question this episode will answer and how it will answer it" (Akshay, Annu Gupta eval). Theme and positioning sit together in The episode.
+- 2026-12-06: Market section: "this section is a bit confusing and not clear - needs better UX thinking" (Akshay, on the Annu Gupta eval's two stack and comparables tables). Now a one-line summary, a numbered how-it-reaches-the-buyer table (Today / What has to change) and a "Who has done this before" table with a "What it shows" column.
