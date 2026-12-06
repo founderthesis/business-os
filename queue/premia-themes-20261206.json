@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: 4 broad themes sent to Sneha (Akshay's call: send themes); payment reminder now unblocked from 7 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8160a8f3cfcaf51705a9",
+  "at": "2026-12-06T00:12:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call 'send themes' (Your call, 5 Dec) to the proposal 'Zoya sends 4 broad themes drafted from the eval (decision 413)'; themes on request, never a question list",
@@ -55,6 +57,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2150",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8160a8f3cfcaf51705a9",
+   "at": "2026-12-06T00:12:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "premia-themes-20261206",
