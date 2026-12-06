@@ -1,0 +1,54 @@
+{
+ "action_key": "3ed19a301a7f8128bfa2fbdebde5f28a:team:release-date-confirm-sarika:2026-12-07",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: release date asks to Sarika (Ramki 17 Dec, Rohit 14 Dec)' linked to Ramki's Engagement 3ed19a301a7f8140bbb6f52a26e3f74c and Rohit's Engagement 3ed19a301a7f8151a3e6fdb196f14e6f"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release step 2 (decisions 514, 628): -10 days ask to Sarika in Zoya <> Team for Ramki (17 Dec); team ask chase every 2 working days for Rohit (Rules for Zoya, asks of the team)",
+  "evidence_ref": "notion:3ed19a301a7f8128bfa2fbdebde5f28a"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Sarika, 2 release dates to confirm:\n1/ Ramki Gaddipati's (Zeta) episode is pencilled for Thu 17 Dec, ok to confirm?\n2/ Rohit Manglik's (InfoBay.AI) episode for Mon 14 Dec: still ok? asked on 4 Dec. Akshay's Mail 1 to Rohit is due today, so a quick yes helps"
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f8140bbb6f52a26e3f74c",
+ "expect": [
+  {
+   "equals": "Scheduled",
+   "page": "3ed19a301a7f8128bfa2fbdebde5f28a",
+   "property": "Status"
+  },
+  {
+   "equals": "Scheduled",
+   "page": "3ed19a301a7f81c09fcbeb5d8be8e6a0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-07T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T22:57:32+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-ramki-rohit-dates-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T04:30:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
