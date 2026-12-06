@@ -27,6 +27,12 @@
   {
    "at": "2026-12-06T07:53:45+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-06T07:53:57+00:00",
+   "by": "cse_019pwcV4CHoi1Vstu7EgJkyb",
+   "event": "cancelled",
+   "reason": "to_ref case"
   }
  ],
  "id": "zoya-group-digest-6dec1638",
@@ -35,7 +41,7 @@
  "recipient_note": "The Zoya group (Akshay only).",
  "rule_version": "zoya-day wake 6 Dec 16:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "group:zoya"
  ],
