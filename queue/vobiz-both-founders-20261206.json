@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: both founders ok at the same fee, told Akanksha (Akshay's call); Akshay: chase regularly here'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81139c9ccd502ba7a2d6",
+  "at": "2026-12-06T00:12:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'ok with both founders, chase regularly here'; the held answer goes the same wake (decision 623)",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2152",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81139c9ccd502ba7a2d6",
+   "at": "2026-12-06T00:12:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "vobiz-both-founders-20261206",
