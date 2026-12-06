@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: reply to Ansh Chauhan: form link failed, pitch by mail' (Kind Email out, no Engagement until the pitch lands)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8146a2d8d13863bdd19f",
+  "at": "2026-12-06T00:11:47+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Vendor thread is Zoya's (decisions 225, 235); Akshay's number never goes to a vendor (Rules for Zoya section 4); the pitch-to-us form link failed for him, so the pitch comes by mail",
@@ -48,6 +50,11 @@
    "evidence": null,
    "provider_id": "a3b00e43-a37a-448b-a2f2-847e6d2e97cb",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8146a2d8d13863bdd19f",
+   "at": "2026-12-06T00:11:47+00:00",
+   "event": "applied"
   }
  ],
  "id": "ansh-form-broken-reply-20261205",
