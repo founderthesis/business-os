@@ -1,0 +1,46 @@
+{
+ "action_key": "42d19a301a7f81a38f27f91d6b8d3b82:decision-hard-decline:2026-12-06",
+ "after_send": [
+  "Activity 'Zoya sent: Hard Decline: plain no (FT) to Shrutt Ruia (Tier pick)' (Kind Email out, Engagement linked)",
+  "Row: Status We declined, Waiting on empty, Next action empty",
+  "Claude note line '2026-12-06: Hard Decline sent to Shrutt, Akshay's Tier pick'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Tier pick Hard Decline (decision 738): 'Hard Decline: plain no (FT)'",
+  "evidence_ref": "notion:42d19a301a7f81a38f27f91d6b8d3b82:Tier"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Shrutt,</p><p>thanks for thinking of us for your story. we&#x27;ve gone through the profile, it isn&#x27;t the right fit for Founder Thesis right now, so we&#x27;ll pass this time.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 5 Dec 2026 at 07:50 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">thanks Shrutt, adding Zoya to coordinate</blockquote></div>",
+  "subject": "Re: Guest Pitch: Tier-2 Biotech Student Building AI Health Ventures + 15.9M/Mo IG Engine",
+  "text": "hey Shrutt,\n\nthanks for thinking of us for your story. we've gone through the profile, it isn't the right fit for Founder Thesis right now, so we'll pass this time.\n\nbest,\nZoya \u2728\n\nOn Sat, 5 Dec 2026 at 07:50 UTC, Akshay Datt wrote:\n> thanks Shrutt, adding Zoya to coordinate"
+ },
+ "engagement_ref": "42d19a301a7f81a38f27f91d6b8d3b82",
+ "expect": [],
+ "expires": "2026-12-07T12:13:15+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T00:13:15+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "shrutt-hard-decline-20261206-r2",
+ "mode": "live",
+ "not_before": "2026-12-06T00:13:15+00:00",
+ "recipient_note": "Reply on Akshay's 5 Dec loop-in (INBOX 1743: From ad@, To Shrutt, Cc Zoya), a self-pitch: To Shrutt, Cc Akshay. Requeued: first record blocked on a mistyped People ref.",
+ "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1743",
+ "to_refs": [
+  "people:42d19a301a7f81a089ecd34721ca7e5a"
+ ],
+ "voice": "zoya"
+}
