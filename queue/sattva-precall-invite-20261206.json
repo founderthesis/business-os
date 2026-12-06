@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: precall invite sent to Paritosh (Tier 2), Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81a78984c8e7824ff8a8",
+  "at": "2026-12-06T00:12:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call 'set up precall' (Your call, 5 Dec), Tier 2; FT precall invite to PR (wording page); decision 654",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2149",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81a78984c8e7824ff8a8",
+   "at": "2026-12-06T00:12:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "sattva-precall-invite-20261206",
