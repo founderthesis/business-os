@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: two options sent to Palak in a fresh mail, Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81cb8e90d99a1d244537",
+  "at": "2026-12-06T00:12:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'sponsored video or free article'; 'Sponsored: no organic slot (via PR)' (wording page); a fresh mail because her ask came on the Decimal Point thread (one company per conversation; decision 380)",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2151",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81cb8e90d99a1d244537",
+   "at": "2026-12-06T00:12:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "skyljo-two-options-20261206",
