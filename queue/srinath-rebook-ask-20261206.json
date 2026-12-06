@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: rebook ask sent to Srinath after the 4 Dec no-show, Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f813ca341f29bf96d038f",
+  "at": "2026-12-06T00:12:40+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'ask again to book a precall, remain polite' (no-show note, rebook line, decisions 234, 236)",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2142",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f813ca341f29bf96d038f",
+   "at": "2026-12-06T00:12:40+00:00",
+   "event": "applied"
   }
  ],
  "id": "srinath-rebook-ask-20261206",
