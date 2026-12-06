@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: Hard Decline sent to Shrutt, Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f814fb799e8d05aec882d",
+  "at": "2026-12-06T03:50:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Hard Decline (decision 738): 'Hard Decline: plain no (FT)'",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "mcpemails-f2c9e1a5-d6a7-4461-b06e-6816af66b36e",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f814fb799e8d05aec882d",
+   "at": "2026-12-06T03:50:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "shrutt-hard-decline-20261206-r2",
