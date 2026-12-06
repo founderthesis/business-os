@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: ack to Ranjita on Vivek's feature fix' (Source WhatsApp, Source ID 'wa-ack:3A7EE41ECF80C4D51358', Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81b0b323fd05b93b3af6",
+  "at": "2026-12-06T07:52:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "decision 748 (feature fixes: check the live page, tell Ranjita what is still wrong); team WhatsApp (decision 226)",
@@ -53,6 +55,11 @@
    "part": 1,
    "provider_id": "3EB0F8E6ED93F9870849F6",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81b0b323fd05b93b3af6",
+   "at": "2026-12-06T07:52:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-vivek-fix-ack-20261206",
