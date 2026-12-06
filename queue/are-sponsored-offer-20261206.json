@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: sponsored offer (two options) sent to Aparna, Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81718aedf98eba1b7131",
+  "at": "2026-12-06T00:11:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored (decision 738 (a)): 'Sponsored: no organic slot (via PR)'",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2156",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81718aedf98eba1b7131",
+   "at": "2026-12-06T00:11:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "are-sponsored-offer-20261206",
