@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: Akshay took the Sat 12 Dec 11:00 to 13:00 IST slot and asked for a 15 to 20 minute flow call before; Zoya accepted, asked for Mohit's and the EA's addresses for the invite'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81d48302ed85501ace1e",
+  "at": "2026-12-06T03:50:37+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'take it, but also request a 15-20 min call before saturday to plan the flow of conversation etc.'; calendar checked 6 Dec (Sat 12 Dec 14:30 to 16:30 JST free with margins, decision 406); addresses asked once before the invite (decision 400); themes holding line (Themes on request)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "mcpemails-37d8513a-bdd1-490b-97c8-e8afc455bec1",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81d48302ed85501ace1e",
+   "at": "2026-12-06T03:50:37+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohit-slot-yes-20261206-r2",
