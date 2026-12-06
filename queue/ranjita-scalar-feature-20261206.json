@@ -5,7 +5,9 @@
   "Claude note line '2026-12-06: Ranjita WhatsApped the feature step with the 6 Nov notes link'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81799808e82ad2f302f6",
+  "at": "2026-12-06T11:51:44+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "zoya-day duty: free feature step 3 (Ranjita writes and publishes; Zoya WhatsApps her the notes) after the post agreement gate (decision 706); team WhatsApp (decision 226)",
@@ -61,6 +63,11 @@
    "part": 1,
    "provider_id": "3EB0CF5584DBC86AB6C048",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81799808e82ad2f302f6",
+   "at": "2026-12-06T11:51:44+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-scalar-feature-20261206",
