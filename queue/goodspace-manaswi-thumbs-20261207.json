@@ -1,0 +1,50 @@
+{
+ "action_key": "41c19a301a7f817498c0d347eb73c1bd:reply:msg-zoya-INBOX-1771",
+ "after_send": [
+  "Activity Email out 'Zoya sent: reply to Manaswi Vats: thumbs up (decision 404)' (Source ID msgid of the send, Action key, Engagement 41c19a301a7f817498c0d347eb73c1bd)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Decision 404: bare emoji reply to an update with no ask, under 48 hours, once per thread per 7 days",
+  "evidence_ref": "inbox:zoya:INBOX:1771"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Sun, 6 Dec 2026 at 16:49 UTC, Manaswi Vats wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Will do tomorrow. Looks great, thank you!</blockquote></div>",
+  "subject": "Re: Guest pitch for Founder Thesis: Vinay Pasricha, Founder & CEO, GoodSpace AI",
+  "text": "\ud83d\udc4d\n\nOn Sun, 6 Dec 2026 at 16:49 UTC, Manaswi Vats wrote:\n> Will do tomorrow. Looks great, thank you!"
+ },
+ "engagement_ref": "41c19a301a7f817498c0d347eb73c1bd",
+ "expect": [
+  {
+   "equals": "Published",
+   "page": "41c19a301a7f817498c0d347eb73c1bd",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-08T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T22:54:50+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "goodspace-manaswi-thumbs-20261207",
+ "mode": "live",
+ "not_before": "2026-12-06T22:30:00+00:00",
+ "recipient_note": "Manaswi 6 Dec 16:49Z (latest): From Manaswi, To Zoya only: To Manaswi; Cc Akshay (added).",
+ "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1771",
+ "to_refs": [
+  "people:41c19a301a7f81b5a332ef423b059bb1"
+ ],
+ "voice": "zoya"
+}
