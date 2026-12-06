@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: Sponsored + paid article offer sent to Angie, Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81fda7daf4906a7738f2",
+  "at": "2026-12-06T00:11:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored + paid article (decision 736): 'Sponsored + paid article: no organic slot (via PR)', USD first (US guest, UK agency)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2153",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81fda7daf4906a7738f2",
+   "at": "2026-12-06T00:11:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "jake-sa-offer-20261206",
