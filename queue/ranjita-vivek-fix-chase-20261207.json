@@ -1,0 +1,50 @@
+{
+ "action_key": "3f219a301a7f815e8d20d3583af31ee2:team:feature-fix-chase:2026-12-07",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: Vivek's feature fix chase to Ranjita (description still carries the revenue figure)' (Source WhatsApp, Engagement 3f219a301a7f815e8d20d3583af31ee2, Captured today)",
+  "Claude note line '2026-12-07: checked live: meta, og and twitter description and structured data still carry the Rs 50 to 60 crore line; Ranjita chased (decision 748)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Feature correction chase (decision 748): one DM a day at the first wake while a fix is missing, naming only what is still wrong",
+  "evidence_ref": "notion:3f219a301a7f815e8d20d3583af31ee2"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, still pending on Vivek Desai's (HOSMAC) feature: the post's description, which Google, LinkedIn and X show as the preview, still reads \"built HOSMAC from a two-architect practice into a \u20b950 to 60 crore firm that plans, designs and audits India's hospitals\". it needs the revenue figure out, like the subtitle (in Substack: post settings, SEO and social description). https://www.founderthesis.com/p/vivek-desais-hosmac-the-doctor-who\nplease reply here once done so I can tell them"
+   }
+  ]
+ },
+ "engagement_ref": "3f219a301a7f815e8d20d3583af31ee2",
+ "expect": [
+  {
+   "equals": "Published",
+   "page": "3f219a301a7f815e8d20d3583af31ee2",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-07T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T22:58:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-vivek-fix-chase-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T04:30:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
