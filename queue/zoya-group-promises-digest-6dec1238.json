@@ -6,7 +6,9 @@
   "Activity WhatsApp 'Zoya posted: precall promises (Pritika Singh (MOHH))' (Source WhatsApp, Source ID 'promises:jc2hhocf7og5okiiinm4dg011s', Engagement 40219a301a7f81cf9331c31d14f879c0, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81bc8ff5f656bdc05012",
+  "at": "2026-12-06T07:52:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0b precall promises and the Zoya group digest (decisions 304, 360, 409); composed by the WhatsApp one-shot run 42e19a301a7f81f48401f3329f70bb2d",
@@ -103,6 +105,11 @@
    "part": 4,
    "provider_id": "3EB0D4977ABE06E79808B8",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81bc8ff5f656bdc05012",
+   "at": "2026-12-06T07:52:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-promises-digest-6dec1238",
