@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:brief:morning:2026-12-07",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: morning brief' (Source WhatsApp, Source ID 'outbox:zoya-group-morning-brief-20261207', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c morning brief (decision 304), first run at or after 08:00 JST",
+  "evidence_ref": "routine:whatsapp:0c"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 morning brief\n- on your list: 14 (4 FT, 2 un#, 3 PaaS, 2 vendor, 3 tasks), oldest first:\n- Luca Prosperi (un#): Lauren still waiting on slots\n- Todd McDonald (un#): keep Todd, ask Sri for December slots\n- Entrust (Rajmohan): proposal and a starting point\n- Gaurav Seth: Zencastr track recovery, screenshare today\n- Milind Kothari (BDO): pick the replacement on Yogesh's row\n- Sahi: Saurabh sent the tighter deck on WhatsApp, review before it goes to Dale\n- new on your list: Ansh Chauhan (Shorts clipping vendor): park, decline or meet?\n- today: Nimish Goel (TrueFan) precall 19:30 JST, prep on your calendar\n- sent since the last brief: 4 mails queued by Zoya (Sanjay, Manaswi, Sourav, Ansh), 0 by your account\n- Spyne: Sanjay agreed the LinkedIn post, so Ranjita writes his feature now\n- Mike Cagney (un#): Richard took your 9.30 am ET Fri 11 Dec offer, it's on Sri's board"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-07T05:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T23:02:11+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-morning-brief-20261207",
+ "mode": "live",
+ "not_before": "2026-12-06T23:00:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
