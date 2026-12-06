@@ -6,7 +6,9 @@
   "Claude note line '2026-12-05: sponsored offer (two options) sent to Ragini, Akshay's Tier pick Sponsored'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f814aab76e87539d81026",
+  "at": "2026-12-06T00:12:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored on the row, 5 Dec ~11:09Z, at Decision pending (decision 738: his Tier pick is the decision; decision 235: Zoya sends his decision mail); wording 'Sponsored: no organic slot (via PR)'",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "81ea7f79-3421-4f8c-9e6f-4afa0d7cdca8",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f814aab76e87539d81026",
+   "at": "2026-12-06T00:12:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "menthra-sponsored-offer-20261205",
