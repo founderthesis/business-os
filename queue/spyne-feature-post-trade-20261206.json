@@ -7,7 +7,9 @@
   "Claude note line '2026-12-06: Zoya asked Sanjay for the LinkedIn post trade on the feature (decision 706); Ranjita's writing waits on his ok'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a30-1a7f-814b-8952-f3b3f0d61a07",
+  "at": "2026-12-06T22:56:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature LinkedIn post trade, Mail 1 adapted (decision 706: asked when they say yes; the gate before any writing). Akshay offered the written feature himself on the thread, 6 Dec 07:45Z; Sanjay said yes 08:25Z",
@@ -65,6 +67,11 @@
    "evidence": "draft 2500 sent; To/Cc asserted equal to resolved refs",
    "provider_id": "sent:[Gmail]/Sent Mail:2164",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a30-1a7f-814b-8952-f3b3f0d61a07",
+   "at": "2026-12-06T22:56:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "spyne-feature-post-trade-20261206",
