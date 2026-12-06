@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: Tier 1 precall invite sent to Deepa, Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8100bc75f29f6eb47c0a",
+  "at": "2026-12-06T00:12:37+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Tier 1 (decision 738 (a)): FT precall invite to PR, Tier 1 line (decision 654)",
@@ -54,6 +56,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2155",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8100bc75f29f6eb47c0a",
+   "at": "2026-12-06T00:12:37+00:00",
+   "event": "applied"
   }
  ],
  "id": "smartworks-precall-invite-20261206",
