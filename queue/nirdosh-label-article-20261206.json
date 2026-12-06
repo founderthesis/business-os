@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: label answer (not labelled) and sponsored article option sent to Nirdosh'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81b7b34ac2c8a13b8f74",
+  "at": "2026-12-06T00:12:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'they are not labelled as sponsored'; Tier Sponsored -> Sponsored + paid article at Sponsored offered (decision 738 (g)): 'Sponsored article: option added to an open offer (FT)'",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2143",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81b7b34ac2c8a13b8f74",
+   "at": "2026-12-06T00:12:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "nirdosh-label-article-20261206",
