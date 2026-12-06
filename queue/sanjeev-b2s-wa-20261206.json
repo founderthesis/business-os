@@ -18,7 +18,13 @@
    "at": "2026-12-06T04:53:52+00:00",
    "attempt": "att-fsftcguvwa",
    "owner": "cse_019pwcV3LRuvbtWgbJE21f9e",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-06T04:54:01+00:00",
+     "provider_id": "3EB04C3E7683D5578F4CD0",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -59,6 +65,13 @@
    "attempt": "att-fsftcguvwa",
    "event": "claimed",
    "owner": "cse_019pwcV3LRuvbtWgbJE21f9e"
+  },
+  {
+   "at": "2026-12-06T04:54:01+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB04C3E7683D5578F4CD0",
+   "result": "accepted"
   }
  ],
  "id": "sanjeev-b2s-wa-20261206",
