@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: WhatsApp sent as Akshay to Sanjeev (approved, ticked draft)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f812a9dd8d32598296dd0",
+  "at": "2026-12-06T07:52:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -79,6 +81,11 @@
    "part": 2,
    "provider_id": "3EB0E2CDE35826F3B0468B",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f812a9dd8d32598296dd0",
+   "at": "2026-12-06T07:52:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "sanjeev-b2s-wa-20261206",
