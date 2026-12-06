@@ -1,0 +1,44 @@
+{
+ "action_key": "vendor:ansh-chauhan:form-works:2026-12-06",
+ "after_send": [
+  "Activity 'Zoya sent: pitch-to-us form works now, to Ansh Chauhan' (Kind Email out, no Engagement until the pitch lands)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "CTO round 6 Dec 08:49 JST: podm.in/pitch-to-us fixed (checked 23:55Z), one line to Ansh; vendor pitches go to the form (Rules for Zoya section 3)",
+  "evidence_ref": "cto:session_015wSc87F8WCdJKB91Tm34tJ:2026-12-05T23:49Z"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Ansh,</p><p>the form works now: podm.in/pitch-to-us</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sat, 5 Dec 2026 at 08:05 UTC, Ansh Chauhan wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Form link is not working. Can I give you my contact no.</blockquote></div>",
+  "subject": "Re: Quick idea for Founder Thesis Shorts",
+  "text": "hi Ansh,\n\nthe form works now: podm.in/pitch-to-us\n\nbest,\nZoya \u2728\n\nOn Sat, 5 Dec 2026 at 08:05 UTC, Ansh Chauhan wrote:\n> Form link is not working. Can I give you my contact no."
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-07T12:11:27+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T00:11:27+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ansh-form-works-20261206",
+ "mode": "live",
+ "not_before": "2026-12-06T00:11:27+00:00",
+ "recipient_note": "Reply on Ansh's 5 Dec mail (INBOX 1744: From Ansh, To Zoya): To Ansh, Cc Akshay.",
+ "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1744",
+ "to_refs": [
+  "people:42d19a301a7f813db157ceb8c443b7e9"
+ ],
+ "voice": "zoya"
+}
