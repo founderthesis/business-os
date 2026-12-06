@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: precall invite sent to Asmi (Tier 1.5), Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8184b72bc1a9fb2e9a7f",
+  "at": "2026-12-06T00:11:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call 'ask for precall' (Your call, 5 Dec), Tier 1.5; FT precall invite to PR (wording page); decisions 235, 654",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2139",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8184b72bc1a9fb2e9a7f",
+   "at": "2026-12-06T00:11:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "lalit-precall-invite-20261206",
