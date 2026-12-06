@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: no-show note with the two options sent to Ester, Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8163938bcc87a583b50f",
+  "at": "2026-12-06T00:12:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call on the 4 Dec no-show (Your call, 5 Dec): 'free article or paid video' (No-show note, decisions 234, 236; two options as in 'Sponsored: no organic slot after a call ask')",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2145",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8163938bcc87a583b50f",
+   "at": "2026-12-06T00:12:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "pratik-noshow-two-options-20261206",
