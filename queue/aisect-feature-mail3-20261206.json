@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: Mail 3 free feature offer sent to Dhruvi, Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81c8976bc36b72cb0616",
+  "at": "2026-12-06T00:11:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'offer free article based off the precall'; Free feature: the LinkedIn post trade, Mail 3 (decision 706)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2147",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81c8976bc36b72cb0616",
+   "at": "2026-12-06T00:11:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "aisect-feature-mail3-20261206",
