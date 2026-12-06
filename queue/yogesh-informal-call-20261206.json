@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: Akshay's answer sent to Tushita (Milind preferred, informal call with Yogesh)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f817c94a5ea98e828ce81",
+  "at": "2026-12-06T00:12:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'say that I have a strong preference for Milind, but I am happy to do an informal call with Yogesh and see if he would be a good fit in place of Milind' (decision 372)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2140",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f817c94a5ea98e828ce81",
+   "at": "2026-12-06T00:12:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "yogesh-informal-call-20261206",
