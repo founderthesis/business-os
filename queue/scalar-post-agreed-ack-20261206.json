@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: reply to Chirag Bhatia: thumbs up on the post agreement (decision 404)' (Kind Email out, Engagement linked)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81358a47c0ca2d1f771d",
+  "at": "2026-12-06T07:52:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "decision 404 (an update that asks nothing gets only a bare thumbs up, once per thread per 7 days, under 48 hours old); Chirag agreed to the LinkedIn post trade (decision 706)",
@@ -50,6 +52,11 @@
    "evidence": "sent 07:51:58Z, sent copy To Chirag only; Cc ad@ not shown in list, drafted Cc ad@",
    "provider_id": "Sent:2162",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81358a47c0ca2d1f771d",
+   "at": "2026-12-06T07:52:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "scalar-post-agreed-ack-20261206",
