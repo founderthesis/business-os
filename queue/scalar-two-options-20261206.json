@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: two options sent to Chirag on the Scalar thread, Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8161ad7acdfcf06e1049",
+  "at": "2026-12-06T00:12:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'offer free article, or paid video'; Tier Sponsored; 'Sponsored: no organic slot after a call ask', Precall done variant (decision 738); one company per conversation, so on the Scalar thread, not the Findoc one",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2144",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8161ad7acdfcf06e1049",
+   "at": "2026-12-06T00:12:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "scalar-two-options-20261206",
