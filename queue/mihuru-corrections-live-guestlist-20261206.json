@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: corrections live (0.4%, no co-founder line, checked on the page), Maurya told; past guest list sent (decision 491)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8143b770ea4b99069b4a",
+  "at": "2026-12-06T07:52:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "decision 748 step 4 (corrections live: tell their side the same wake; both fixes checked on the live page 6 Dec) and decision 491 (the past guest list Akshay promised on the 2 Dec precall is Zoya's: podm.in/guest-list); founderthesis.com and podm.in/guest-list on the approved list",
@@ -53,6 +55,11 @@
    "evidence": "sent 04:52Z; Sent copy read back, To and Cc as expected",
    "provider_id": "[Gmail]/Sent Mail:2160",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8143b770ea4b99069b4a",
+   "at": "2026-12-06T07:52:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "mihuru-corrections-live-guestlist-20261206",
