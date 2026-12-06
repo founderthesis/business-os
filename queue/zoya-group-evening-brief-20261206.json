@@ -1,0 +1,43 @@
+{
+ "action_key": "group-zoya:evening-brief:2026-12-06",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: evening brief' (Source WhatsApp, Source ID 'outbox:zoya-group-evening-brief-20261206', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c a evening brief in the Zoya group, first run at or after 21:00 JST (decision 304)",
+  "evidence_ref": "run:zoya-day:session_019pwcUzfWJNtqPrD4mnVV2E:20"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 evening brief\n- on your list: 14 (4 FT, 2 un#, 3 PaaS, 5 tasks), oldest first:\n- Luca Prosperi (un#): Lauren still waiting on slots\n- AdaptlyPost: buy Tier 2 and test it\n- Gaurav Seth: Zencastr track recovery, screenshare Mon 7 Dec\n- Entrust (Rajmohan): proposal and a starting point\n- Todd McDonald (un#): keep Todd, ask Sri for December slots\n- Sahi: review Saurabh's deck for Dale (new today)\n- Spyne: Sanjay picked the written feature on your mail; I asked him for the LinkedIn post before Ranjita writes it\n- community: Siddharth Chaturvedi said yes, so Ajit, Gaurav, Pratham and Siddharth are ready to add (Warm Welcomes)\n- sent since the last brief: 2 WhatsApps by Zoya (Ranjita's Scalar feature, digest), 1 mail queued (Spyne)"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-06T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T11:56:28+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-evening-brief-20261206",
+ "mode": "live",
+ "not_before": "2026-12-06T12:00:00+00:00",
+ "recipient_note": "The Zoya group (Akshay only).",
+ "rule_version": "zoya-day wake 6 Dec 20:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
