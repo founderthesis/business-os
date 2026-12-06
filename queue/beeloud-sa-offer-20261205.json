@@ -6,7 +6,9 @@
   "Claude note line '2026-12-05: Sponsored + paid article offer sent to Ryan, Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81d5ab34f17832cd24a3",
+  "at": "2026-12-06T00:11:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' on the row, 5 Dec ~11:10Z, at Decision pending (decisions 736, 738); wording 'Sponsored + paid article: no organic slot (founder wrote directly)', USD first for a Canada-based founder",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "24b36d07-77c2-4958-85b9-88913e0471e4",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81d5ab34f17832cd24a3",
+   "at": "2026-12-06T00:11:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "beeloud-sa-offer-20261205",
