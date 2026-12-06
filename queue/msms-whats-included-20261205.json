@@ -6,7 +6,9 @@
   "Claude note line '2026-12-05: Shamsher asked for deliverables, agency commercials and analytics (INBOX 1745); what's included sent, commercials on Akshay's list (holding line in the same mail)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81f5b30fc09bd608f621",
+  "at": "2026-12-06T00:12:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FAST STEP 1 b: 'Sponsored: what's included (FT)' and 'Sponsored: detailed package questions' (decisions 332, 432), routine; the agency commercials and analytics part goes to Akshay with its holding line inside this mail (decisions 237, 390, 571, 707)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "5ea2dee0-94dc-4121-a9c0-4e231ab2d994",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81f5b30fc09bd608f621",
+   "at": "2026-12-06T00:12:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "msms-whats-included-20261205",
