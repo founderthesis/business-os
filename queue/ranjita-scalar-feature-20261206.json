@@ -1,0 +1,51 @@
+{
+ "action_key": "3f819a301a7f8182b7aafacb6430deb6:team:ranjita-feature:2026-12-06",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: Ramakant's feature step to Ranjita (Scalar Field)' (Source WhatsApp, Engagement 3f819a301a7f8182b7aafacb6430deb6, Captured today)",
+  "Claude note line '2026-12-06: Ranjita WhatsApped the feature step with the 6 Nov notes link'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "zoya-day duty: free feature step 3 (Ranjita writes and publishes; Zoya WhatsApps her the notes) after the post agreement gate (decision 706); team WhatsApp (decision 226)",
+  "evidence_ref": "notion:3f819a301a7f8182b7aafacb6430deb6:Claude note 2026-12-06"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 new feature for founderthesis.com: Ramakant Yadav (Scalar Field), call notes: https://docs.google.com/document/d/1941DLz6i6fucdU2BU4o4Ft0nyQwrgV5lVJp_4XlS67E/edit\nfrom the 6 Nov precall. Chirag (Benedict PR) agreed the LinkedIn post today, so it's clear to write and publish"
+   }
+  ]
+ },
+ "engagement_ref": "3f819a301a7f8182b7aafacb6430deb6",
+ "expect": [
+  {
+   "equals": "Post agreed",
+   "page": "3f819a301a7f8182b7aafacb6430deb6",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-06T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T07:51:31+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-scalar-feature-20261206",
+ "mode": "live",
+ "not_before": "2026-12-06T07:55:00+00:00",
+ "recipient_note": "Ranjita's own one-to-one chat.",
+ "rule_version": "zoya-day wake 6 Dec 16:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
