@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: free feature offered to Simran, call with Vimal himself required (Akshay's call)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f813cb533e19d9b901e8e",
+  "at": "2026-12-06T00:12:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'Offer free article, but we don't write the article without a call with Vimal. Article will be built off a call with Vimal, and if that is not possible, then we close it'; Free feature: the LinkedIn post trade, Mails 1 and 3 (decision 706); podm.in/ft-feature (decision 743)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent noid",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f813cb533e19d9b901e8e",
+   "at": "2026-12-06T00:12:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "readyassist-feature-offer-20261206",
