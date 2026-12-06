@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: loop-in to Astha sent from ad@, precall invite sent by Zoya (Akshay's call: agree)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81e3b820ff59f0058a42",
+  "at": "2026-12-06T00:12:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call 'agree' (Your call, 5 Dec) to the proposal 'reopen, Zoya sends the precall invite'; FT precall invite to PR, Tier 1.5, with 'What the prelim call covers' for her format question (decisions 426, 654)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "zoya-sent Sent Mail:2148",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81e3b820ff59f0058a42",
+   "at": "2026-12-06T00:12:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "pravesh-precall-invite-20261206",
