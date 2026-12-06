@@ -1,0 +1,57 @@
+{
+ "action_key": "wa-send:1a764787-7a03-45b1-8a89-d7af96f325fd:21424cfed8f1",
+ "after_send": [
+  "Activity 'Akshay to Sanjeev Bikhchandani on WhatsApp: recovery wish and recording timing' (Kind WhatsApp, Source WhatsApp, Source ID 'wa-send:1a764787-7a03-45b1-8a89-d7af96f325fd:21424cfed8f1', Engagement linked)",
+  "Row: WhatsApp draft cleared, Send WhatsApp unticked; Next action 'Waiting on Sanjeev: reply to Akshay's 6 Dec WhatsApp on recording timing'; Waiting on Guest or PR",
+  "Claude note line '2026-12-06: WhatsApp sent as Akshay to Sanjeev (approved, ticked draft)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay",
+  "covers_revision": "WhatsApp draft as ticked (sha12 21424cfed8f1): 1/ Sir - hope the recovery is going well! 2/ let me know if this is a good time for the podcast recording",
+  "evidence_ref": "notion:1a7647877a0345b18a89d7af96f325fd:Send WhatsApp ticked"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Sir - hope the recovery is going well!"
+   },
+   {
+    "seq": 2,
+    "text": "let me know if this is a good time for the podcast recording"
+   }
+  ]
+ },
+ "engagement_ref": "1a7647877a0345b18a89d7af96f325fd",
+ "expect": [
+  {
+   "equals": true,
+   "page": "1a7647877a0345b18a89d7af96f325fd",
+   "property": "Send WhatsApp"
+  }
+ ],
+ "expires": "2026-12-06T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-06T04:02:14+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "sanjeev-b2s-wa-20261206",
+ "mode": "live",
+ "not_before": "2026-12-06T04:02:00+00:00",
+ "recipient_note": "Akshay's own chat with Sanjeev (People Phone). STEP 0w checks passed in the WhatsApp one-shot: outside quiet hours, no reply since 13 Nov, no message from Akshay since the draft, no set in 7 days, no time named.",
+ "rule_version": "zoya-day wake 6 Dec 12:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3ed19a301a7f815eb420dea19826b00f"
+ ],
+ "voice": "akshay"
+}
