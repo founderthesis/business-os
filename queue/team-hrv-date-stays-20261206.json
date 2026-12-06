@@ -5,7 +5,9 @@
   "Row: drop the 'tell Ajab' segment from Next action"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f8152a9def09eb8f93a40",
+  "at": "2026-12-06T00:12:44+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call on the HRV row (Your call, 5 Dec): 'release date stays as is'; team WhatsApp is Zoya's (Rules for Zoya section 6)",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "3EB0203E33EDFB635D0114",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f8152a9def09eb8f93a40",
+   "at": "2026-12-06T00:12:44+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-hrv-date-stays-20261206",
