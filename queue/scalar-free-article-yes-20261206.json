@@ -6,7 +6,9 @@
   "Claude note line '2026-12-06: Chirag chose the free article (INBOX 1762, 1763); Zoya asked for the LinkedIn post trade (Mail 1 adapted, call held 6 Nov); no Ranjita step until the post is agreed (decision 706)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81d89e4ffc530cbd2c9d",
+  "at": "2026-12-06T07:52:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 6 Dec): 'offer free article, or paid video'; Chirag chose the free article; feature trade Mail 1 adapted (decision 706: post agreed is the gate), call already held 6 Nov (decision 636: feature from the precall)",
@@ -52,6 +54,11 @@
    "evidence": "sent 04:53Z; Sent copy To and Cc as expected",
    "provider_id": "[Gmail]/Sent Mail:2161",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81d89e4ffc530cbd2c9d",
+   "at": "2026-12-06T07:52:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "scalar-free-article-yes-20261206",
