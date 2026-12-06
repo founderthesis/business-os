@@ -5,7 +5,9 @@
   "Claude note line '2026-12-06: Zeenat told Akshay revisits in August'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42e19a301a7f81a49df8df830afc68c9",
+  "at": "2026-12-06T03:50:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call (Your call, 5 Dec): 'will revist in August, resurface it then, and inform the PR team of the same'; resent after the 6 Dec bounce on Zeenat's old People address, to the address on her own pitch mail (bounce rule, decision 217)",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "mcpemails-560e3e66-8074-4aae-9c82-366c75f4957a",
    "result": "accepted"
+  },
+  {
+   "activity": "42e19a301a7f81a49df8df830afc68c9",
+   "at": "2026-12-06T03:50:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "nupur-august-20261206-r2",
