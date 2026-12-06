@@ -11,9 +11,21 @@
   "authority": "Akshay's call on the HRV row (Your call, 5 Dec): 'release date stays as is'; team WhatsApp is Zoya's (Rules for Zoya section 6)",
   "evidence_ref": "notion:3ed19a301a7f810f9c50e3b2d2d38e24:Your call"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-06T00:00:00+00:00",
+   "attempt": "att-gxqmkehcdp",
+   "owner": "cse_019pwcUzhDjkU4KvP65h8c2B",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-06T00:00:00+00:00",
+  "attempt": "att-gxqmkehcdp",
+  "owner": "cse_019pwcUzhDjkU4KvP65h8c2B"
+ },
  "content": {
   "parts": [
    {
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-05T23:54:31+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-06T00:00:00+00:00",
+   "attempt": "att-gxqmkehcdp",
+   "event": "claimed",
+   "owner": "cse_019pwcUzhDjkU4KvP65h8c2B"
   }
  ],
  "id": "team-hrv-date-stays-20261206",
@@ -36,7 +54,7 @@
  "not_before": "2026-12-05T23:54:30+00:00",
  "rule_version": "zoya-day wake 6 Dec 08:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
