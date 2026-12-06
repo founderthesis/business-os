@@ -10,9 +10,21 @@
   "authority": "decision 748 (feature fixes: check the live page, tell Ranjita what is still wrong); team WhatsApp (decision 226)",
   "evidence_ref": "notion:42e19a301a7f81f48401f3329f70bb2d"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-06T04:53:33+00:00",
+   "attempt": "att-xepkcjjbxn",
+   "owner": "cse_019pwcV3LRuvbtWgbJE21f9e",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-06T04:53:33+00:00",
+  "attempt": "att-xepkcjjbxn",
+  "owner": "cse_019pwcV3LRuvbtWgbJE21f9e"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-06T04:02:09+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-06T04:53:33+00:00",
+   "attempt": "att-xepkcjjbxn",
+   "event": "claimed",
+   "owner": "cse_019pwcV3LRuvbtWgbJE21f9e"
   }
  ],
  "id": "ranjita-vivek-fix-ack-20261206",
@@ -35,7 +53,7 @@
  "recipient_note": "Ranjita's own chat, reply to her 'Done'.",
  "rule_version": "zoya-day wake 6 Dec 12:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
