@@ -12,9 +12,21 @@
   "authority": "Free written feature hand-off to Ranjita (decisions 636, 641, 645; zoya-day duty 3/: WhatsApp her the new feature); Varun exempt from the collab (Akshay, 7 Dec, decision 759)",
   "evidence_ref": "Row change Activity 42f19a301a7f81e79499d1a353f5f53e; requeued 7 Dec 21:38 after the sender blocked the Google doc link (Ranjita's 11:09Z 'ok' answered the calendar message, not this)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T12:51:33+00:00",
+   "attempt": "att-ugzxevprsg",
+   "owner": "cse_019pwcV2GieUd1uz6C5w483S",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-07T12:51:33+00:00",
+  "attempt": "att-ugzxevprsg",
+  "owner": "cse_019pwcV2GieUd1uz6C5w483S"
+ },
  "content": {
   "parts": [
    {
@@ -44,6 +56,12 @@
   {
    "at": "2026-12-07T12:47:55+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T12:51:33+00:00",
+   "attempt": "att-ugzxevprsg",
+   "event": "claimed",
+   "owner": "cse_019pwcV2GieUd1uz6C5w483S"
   }
  ],
  "id": "varun-newfeature-ranjita-20261207-q2",
@@ -51,7 +69,7 @@
  "not_before": "2026-12-07T12:50:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
