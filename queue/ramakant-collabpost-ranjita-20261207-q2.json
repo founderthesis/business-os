@@ -10,9 +10,21 @@
   "authority": "Feature go-live: Mail 8 waits for Ranjita's collab post (decision 759); team WhatsApp in team hours (Rules for Zoya section 6)",
   "evidence_ref": "founderthesis.com feed, 7 Dec 08:10Z; requeued 7 Dec 21:38: Ranjita's 11:09Z 'ok' answered the calendar message, not this ask"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T12:51:28+00:00",
+   "attempt": "att-tvqahrfwny",
+   "owner": "cse_019pwcV2GieUd1uz6C5w483S",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-07T12:51:28+00:00",
+  "attempt": "att-tvqahrfwny",
+  "owner": "cse_019pwcV2GieUd1uz6C5w483S"
+ },
  "content": {
   "parts": [
    {
@@ -32,6 +44,12 @@
   {
    "at": "2026-12-07T12:47:50+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T12:51:28+00:00",
+   "attempt": "att-tvqahrfwny",
+   "event": "claimed",
+   "owner": "cse_019pwcV2GieUd1uz6C5w483S"
   }
  ],
  "id": "ramakant-collabpost-ranjita-20261207-q2",
@@ -39,7 +57,7 @@
  "not_before": "2026-12-07T12:50:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
