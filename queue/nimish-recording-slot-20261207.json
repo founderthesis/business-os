@@ -6,7 +6,9 @@
   "Claude note line '2026-12-07: recording slot request sent to Sourav after the precall (podm.in/book)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f812bb86edd1c619aef9d",
+  "at": "2026-12-07T14:46:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Precall held 7 Dec (Gemini notes: next step 'book a 2 hour slot for the long form podcast recording'); Recording slot request after the call (Rules for Zoya, what a FT chase asks for; decision 654)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "f670417b-a360-4f45-a889-ae1c424ceb7a",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f812bb86edd1c619aef9d",
+   "at": "2026-12-07T14:46:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "nimish-recording-slot-20261207",
