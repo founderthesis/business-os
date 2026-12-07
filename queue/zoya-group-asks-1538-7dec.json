@@ -1,0 +1,42 @@
+{
+ "action_key": "zoya-group:asks:2026-12-07T15:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: 3 asks (Krsnaa, Mohit, Prozeal) and 2 new pitches' (Source WhatsApp, Source ID 'outbox:zoya-group-asks-1538-7dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya group updates to Akshay (decision 304); his asks live on the rows (decision 411)",
+  "evidence_ref": "routine:zoya-day:wake 7 Dec 1538 JST"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 3 on your list, first one is urgent:\n- Krsnaa Mehta (India Circus): Dhriti says the brand is ok with a May/June release and wants to record tomorrow, Tue 8 Dec 18:30 JST as booked. record? (they also ask for questions and your webcam tip)\n- Mohit Saxena (InMobi): can a team member take his planning call? I'd skip the call and send themes by mail\n- Manan (Prozeal): Vaibhav asks 13:00 IST Sat 12 Dec, which clashes with Mohit's recording. offer 13:30 IST or a weekday?\nanswer in Your call on each row. also new pitches: Tanishq Saluja (Glavior.ai, self) and Abhirup Dutta (via Kommune), evals coming"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-07T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T06:50:45+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-asks-1538-7dec",
+ "mode": "live",
+ "not_before": "2026-12-07T06:55:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
