@@ -5,7 +5,7 @@
   "Claude note line '2026-12-07: checked live: meta, og and twitter description and structured data still carry the Rs 50 to 60 crore line; Ranjita chased (decision 748)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature correction chase (decision 748): one DM a day at the first wake while a fix is missing, naming only what is still wrong",
@@ -16,16 +16,17 @@
    "at": "2026-12-07T04:52:07+00:00",
    "attempt": "att-bbdsgswqhb",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-07T04:52:24+00:00",
+     "provider_id": "3EB08228EA4B6A7B2016AB",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-07T04:52:07+00:00",
-  "attempt": "att-bbdsgswqhb",
-  "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
- },
  "content": {
   "parts": [
    {
@@ -53,6 +54,13 @@
    "attempt": "att-bbdsgswqhb",
    "event": "claimed",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
+  },
+  {
+   "at": "2026-12-07T04:52:24+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB08228EA4B6A7B2016AB",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261207",
@@ -60,7 +68,7 @@
  "not_before": "2026-12-07T04:30:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
