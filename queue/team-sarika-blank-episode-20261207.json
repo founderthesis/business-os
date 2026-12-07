@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: blank 8 Dec Episode row ask to Sarika' (Source WhatsApp, Source ID 'outbox:team-sarika-blank-episode-20261207', Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f814eb194c698d8cd0ca3",
+  "at": "2026-12-07T05:03:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "CTO, 7 Dec 12:09 JST: ask Sarika once in Zoya <> Team which episode the blank 8 Dec Episode row is (release dates are Sarika's, decision 514)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB06F4FAE8230A0496B39",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f814eb194c698d8cd0ca3",
+   "at": "2026-12-07T05:03:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-sarika-blank-episode-20261207",
