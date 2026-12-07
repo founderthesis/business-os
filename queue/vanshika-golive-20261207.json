@@ -1,0 +1,50 @@
+{
+ "action_key": "3f019a301a7f819288bad283da0e4e60:reply:msg-INBOX-1787",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Vanshika: Sanjeev's feature goes live Sat 12 Dec' (Kind Email out, Engagement 3f019a301a7f819288bad283da0e4e60)",
+  "Claude note line '2026-12-07: Vanshika asked for a timeline; Zoya gave the Go live date Sat 12 Dec (decision 758)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Timeline ask gets the Go live date (decision 758, routines/zoya-day.md publishing calendar); Go live Sat 12 Dec on the row",
+  "evidence_ref": "zoya-inbox:INBOX:1787"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Vanshika,</p><p>Sanjeev's article goes live on Sat 12 Dec, we'll share the link on this thread that day.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 06:57 UTC, Vanshika Srivastava wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,\r<br>\r<br>Hope you are well.\r<br>\r<br>Could you share a timeline that would help us to set expectation with our\r<br>client.</blockquote></div>",
+  "subject": "Re: Exploring Podcast Opportunity | P. Sanjeev, Founder and CEO of E3 Electric.AI | The Founder Thesis",
+  "text": "hi Vanshika,\n\nSanjeev's article goes live on Sat 12 Dec, we'll share the link on this thread that day.\n\nbest,\nZoya \u2728\n\nOn Mon, 7 Dec 2026 at 06:57 UTC, Vanshika Srivastava wrote:\n> Hi Zoya,\r\n> \r\n> Hope you are well.\r\n> \r\n> Could you share a timeline that would help us to set expectation with our\r\n> client."
+ },
+ "engagement_ref": "3f019a301a7f819288bad283da0e4e60",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "3f019a301a7f819288bad283da0e4e60",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-07T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T08:44:02+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "vanshika-golive-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T08:55:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 17:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1787",
+ "to_refs": [
+  "people:3f019a301a7f8192907cf72773645fb8"
+ ],
+ "voice": "zoya"
+}
