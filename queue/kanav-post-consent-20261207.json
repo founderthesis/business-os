@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Kanav asked for an update; Zoya re-asked for the LinkedIn post confirmation (decision 706)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81fd8fa7d3a0b2fcbc3b",
+  "at": "2026-12-07T10:53:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature trade (decision 706): publish gate is the post agreement; a row not yet on the calendar gets the trade answer, never a date (decision 758)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "618a0383-3a69-4b6b-b710-a6b6adcd2a70",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81fd8fa7d3a0b2fcbc3b",
+   "at": "2026-12-07T10:53:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "kanav-post-consent-20261207",
