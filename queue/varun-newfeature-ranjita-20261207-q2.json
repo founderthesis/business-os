@@ -17,7 +17,13 @@
    "at": "2026-12-07T12:51:33+00:00",
    "attempt": "att-ugzxevprsg",
    "owner": "cse_019pwcV2GieUd1uz6C5w483S",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-07T12:54:40+00:00",
+     "provider_id": "3EB0622F1C9FFCA6D35ED5",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -62,6 +68,13 @@
    "attempt": "att-ugzxevprsg",
    "event": "claimed",
    "owner": "cse_019pwcV2GieUd1uz6C5w483S"
+  },
+  {
+   "at": "2026-12-07T12:54:40+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0622F1C9FFCA6D35ED5",
+   "result": "accepted"
   }
  ],
  "id": "varun-newfeature-ranjita-20261207-q2",
