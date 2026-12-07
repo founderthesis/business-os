@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Zoya sent the holding reply to Yuti (no drafts before publishing; timeline with Akshay)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8130b90cee1082efff7a",
+  "at": "2026-12-07T05:03:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer: no drafts before publishing (decision 667, feature step 5); timeline part waits on Akshay: holding reply, decisions 390, 571, 623, 707; live ask on a Parked row reopened to Decision pending (decision 621)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "4b3be025-410f-43cd-a739-a1b2f1eefddd",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8130b90cee1082efff7a",
+   "at": "2026-12-07T05:03:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "varun-yuti-hold-20261207",
