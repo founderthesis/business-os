@@ -1,0 +1,49 @@
+{
+ "action_key": "3f219a301a7f815e8d20d3583af31ee2:team:feature-fix-chase:2026-12-08",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: Vivek's feature fix chase to Ranjita (description still carries the revenue figure)' (Source WhatsApp, Engagement 3f219a301a7f815e8d20d3583af31ee2, Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Feature correction chase (decision 748): one DM a day at the first wake while a fix is missing, naming only what is still wrong",
+  "evidence_ref": "notion:3f219a301a7f815e8d20d3583af31ee2"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, checked Vivek Desai's (HOSMAC) feature again this morning. the subtitle is fixed, but the post's description, which Google, LinkedIn and X show as the preview, still reads \"built HOSMAC from a two-architect practice into a \u20b950 to 60 crore firm that plans, designs and audits India's hospitals\". it needs the revenue figure out, like the subtitle (in Substack: post settings, SEO and social description). https://www.founderthesis.com/p/vivek-desais-hosmac-the-doctor-who\nplease reply here once done so I can tell them"
+   }
+  ]
+ },
+ "engagement_ref": "3f219a301a7f815e8d20d3583af31ee2",
+ "expect": [
+  {
+   "equals": "Published",
+   "page": "3f219a301a7f815e8d20d3583af31ee2",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-08T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T23:04:27+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-vivek-fix-chase-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T03:30:00+00:00",
+ "rule_version": "whatsapp one-shot of zoya-day wake 8 Dec 07:38 JST, release 1816f62, Rules for Zoya read in full (72014/72014), wording page fetched in full (94822), Cadences read (6834/6834)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
