@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-07: Zoya sent the one warm check-in to Rutasha after her date (Director back after the first week of Dec, 11 Nov; pause table 5c); free feature offer on 14 Dec if still silent (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81429a44fcb429b7b43e",
+  "at": "2026-12-07T04:50:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya: follow-ups 5c pause table: they said they'd come back (Director away till the first week of Dec, 'it will be a sponsored one', 11 Nov); their date wins, then one short warm check-in on the primary thread; podm.in/why-sponsor for a lead weighing up paying (Rules section 2 links)",
@@ -62,6 +64,11 @@
    "evidence": "74716ffd-4212-43d7-96c8-424ffde67f7b",
    "provider_id": "sent-pending",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81429a44fcb429b7b43e",
+   "at": "2026-12-07T04:50:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "lighthouse-sponsored-checkin-20261207",
