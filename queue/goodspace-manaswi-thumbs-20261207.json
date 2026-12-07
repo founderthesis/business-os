@@ -4,7 +4,9 @@
   "Activity Email out 'Zoya sent: reply to Manaswi Vats: thumbs up (decision 404)' (Source ID msgid of the send, Action key, Engagement 41c19a301a7f817498c0d347eb73c1bd)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-810f-ad8b-c76cad638a07",
+  "at": "2026-12-07T00:48:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 404: bare emoji reply to an update with no ask, under 48 hours, once per thread per 7 days",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "sent:2167",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-810f-ad8b-c76cad638a07",
+   "at": "2026-12-07T00:48:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "goodspace-manaswi-thumbs-20261207",
