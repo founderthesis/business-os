@@ -4,7 +4,9 @@
   "Activity Email out 'Zoya sent: reply to Sourav Saha: thumbs up on the precall booking (decision 404)' (Source ID msgid of the send, Action key, Engagement 41d19a301a7f81b4b6bfe223693cb2af)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-81ca-bc75-d04c351792db",
+  "at": "2026-12-07T00:48:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 404: bare emoji reply to an update with no ask (precall booked), under 48 hours, once per thread per 7 days",
@@ -50,6 +52,11 @@
    "evidence": null,
    "provider_id": "sent:2169",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-81ca-bc75-d04c351792db",
+   "at": "2026-12-07T00:48:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "truefan-sourav-thumbs-20261207",
