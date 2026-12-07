@@ -6,7 +6,9 @@
   "Claude note line '2026-12-07: themes from the prep note sent to Upasana; team-member flow call ask still with Akshay'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-8177-b6b9-ff599eb0b84d",
+  "at": "2026-12-07T08:52:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Themes on request before a recording (decision 453), from prep note 42f19a301a7f8134ae52f7ab8759ebc2; answers Upasana's INBOX 1724 and 1783 asks; team-member ask stays with Akshay with the holding line (decisions 390, 571, 707)",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2185",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-8177-b6b9-ff599eb0b84d",
+   "at": "2026-12-07T08:52:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "upasana-themes-20261207",
