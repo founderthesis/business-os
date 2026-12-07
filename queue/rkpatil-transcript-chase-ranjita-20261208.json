@@ -1,0 +1,44 @@
+{
+ "action_key": "3f019a301a7f81c88babf69213d5eba4:transcript-chase:2026-12-08",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: transcript chase to Ranjita for R.K. Patil (asked 3 Dec)' linked to the row and Episode 42b19a301a7f8174aeecf1c94b30a240",
+  "Next action: segment 'Ranjita: R.K. Patil's Riverside transcript (asked 3 Dec, chased 8 Dec)'; Ranjita in Waiting on; no further chase (one chase, then Akshay's list from 10 Dec)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Transcripts are Ranjita's (Rules for Zoya section 5, decisions 445, 644): one chase after 2 working days",
+  "evidence_ref": "notion:3f019a301a7f81c88babf69213d5eba4"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, R.K. Patil @ Vayavya Labs (Founder Thesis) recorded on Riverside on 3 Dec and his transcript isn't on the Episode yet. could you download it from Riverside and send it to me here?"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f81c88babf69213d5eba4",
+ "expect": [],
+ "expires": "2026-12-08T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T23:04:29+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "rkpatil-transcript-chase-ranjita-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T03:30:00+00:00",
+ "rule_version": "whatsapp one-shot of zoya-day wake 8 Dec 07:38 JST, release 1816f62, Rules for Zoya read in full (72014/72014), wording page fetched in full (94822), Cadences read (6834/6834)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
