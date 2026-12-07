@@ -29,6 +29,12 @@
   {
    "at": "2026-12-07T06:49:49+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T06:52:19+00:00",
+   "by": "cse_019pwcV1DW97biQZ9ZhmRGuV",
+   "event": "cancelled",
+   "reason": "Akshay already called Asmi on WhatsApp 06:20Z after her number ask; mail not needed"
   }
  ],
  "id": "asmi-number-20261207",
@@ -37,7 +43,7 @@
  "recipient_note": "INBOX 1784: From Asmi, To Zoya, no Cc. To Asmi, Cc Akshay. {akshay_whatsapp} = Phone on Akshay's People row 40719a301a7f81229cebf6ae22bfed51, filled at send time.",
  "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1784",
  "to_refs": [
   "people:42c19a301a7f81b18819f3212756616c"
