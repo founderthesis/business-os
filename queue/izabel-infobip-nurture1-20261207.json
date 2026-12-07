@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-07: Zoya sent nurture 1 (recent guests: Bhavin Turakhia, Amit Gupta) to Aradhana, Cc Value360 and Akshay; next 5 Feb (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8177a87fea6b690218e2",
+  "at": "2026-12-07T05:03:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 7 angle B (recent guests) on the nurture schedule (Rules for Zoya: follow-ups 5a; nurture started 2 Nov, mail 1 due 30 days after our last mail of 15 Oct); peers from the approved show credentials list (GUEST EXAMPLES), relevance B2B tech; podm.in/book because the planning call is done (prep note and slot ask sent 12 Aug); Akshay in Cc",
@@ -65,6 +67,11 @@
    "evidence": null,
    "provider_id": "d009688f-f8e2-46a2-b67f-c35f47bc034c",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8177a87fea6b690218e2",
+   "at": "2026-12-07T05:03:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "izabel-infobip-nurture1-20261207",
