@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Zoya replied to Sanjay: noted, link once the feature is live'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-8188-ad44-e19fc4862161",
+  "at": "2026-12-07T00:48:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Admin ask: noted, added before release' (they ask for the link once live); decision 200 acknowledgement",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "sent:2168",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-8188-ad44-e19fc4862161",
+   "at": "2026-12-07T00:48:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "spyne-sanjay-noted-20261207",
