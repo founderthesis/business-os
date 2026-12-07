@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Jaspreet: Dr. Renita back in office 14 Dec, she'll share availability next week; precall step 4 moved to 21 Dec (their date wins)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f816bb5e4d2e301befa46",
+  "at": "2026-12-07T12:52:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement for an update with no ask (decision 404)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2192",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f816bb5e4d2e301befa46",
+   "at": "2026-12-07T12:52:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "jaspreet-renita-ack-20261207",
