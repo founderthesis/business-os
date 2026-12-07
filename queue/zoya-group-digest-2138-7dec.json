@@ -1,0 +1,42 @@
+{
+ "action_key": "zoya-group:digest:2026-12-07T21:38:00+09:00",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest (Zoya group, 21:38 wake)' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-2138-7dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya group briefs to Akshay (decision 304)",
+  "evidence_ref": "CLAUDE.md, Zoya group"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 19:55\n- Nimish Goel (TrueFan): precall held, eval now Strong consider. asked Sourav to book the 2-hour recording. a stay-in-touch WhatsApp to Nimish is drafted on his row for your tick (no number on People yet)\n- Mohit Saxena: Kirti (Kommune) pitched him again although he's booked for Sat 12 Dec via Upasana. recommend Zoya tells Kirti it's set. on your list with the team-member planning call ask\n- new pitch: Vidya Subramanian (Wobble Creative & Content) via InkCraft, eval running. your loop-in of Zoya is due on Anshika's mail\n- Eshaan said yes to the FT Community by mail, his row is Accepted for you to add him\n- Palak (Ameet) asked for a sample feature: sent Ramakant's. Priya (Eshaan) wants to see the article before the collab: standard answer going (no pre-publish review, corrections after)"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-07T15:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T12:53:08+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-2138-7dec",
+ "mode": "live",
+ "not_before": "2026-12-07T12:55:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
