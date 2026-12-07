@@ -6,7 +6,9 @@
   "Claude note line '2026-12-07: Palak chose the free written feature; Mail 1 sent (call at podm.in/ft-feature, post trade asked)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-819f-ac53-fc2ae7f38f0a",
+  "at": "2026-12-07T08:52:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature trade Mail 1 (decision 706, wording page) on their yes to the free feature; decision 667 (we write it from the call, no topic or word limit from them); podm.in/ft-feature (decision 743)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2182",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-819f-ac53-fc2ae7f38f0a",
+   "at": "2026-12-07T08:52:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "palak-feature-mail1-20261207",
