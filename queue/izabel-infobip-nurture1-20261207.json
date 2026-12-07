@@ -1,0 +1,59 @@
+{
+ "action_key": "3f019a301a7f81289e41f112fe689ced:nurture:seq-7-1:2026-11-23T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: nurture 1 to Aradhana (Infobip) for Izabel Jelenic' (Kind Email out, Source Gmail, Engagement 3f019a301a7f81289e41f112fe689ced)",
+  "Next action: replace segment 'Zoya [nurture seq-7-1 2026-11-23T00:00:00+09:00]: nurture Aradhana (Infobip): Izabel's recording date (since 15 Oct 2026) on 7 Dec' with 'Zoya [nurture seq-7-2 2027-02-05T00:00:00+09:00]: nurture Aradhana (Infobip): Izabel's recording date (since 15 Oct 2026) on 5 Feb'",
+  "Waiting on: Zoya and Guest or PR (unchanged)",
+  "Chase step = 0",
+  "Zoya date = 2027-02-05 (send date + 60 days, Cadences nurture interval for n=1)",
+  "Last activity: 7 Dec, Zoya to Aradhana: nurture 1 (recent guests angle), Izabel's recording slot",
+  "Claude note line (top): '2026-12-07: Zoya sent nurture 1 (recent guests: Bhavin Turakhia, Amit Gupta) to Aradhana, Cc Value360 and Akshay; next 5 Feb (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 7 angle B (recent guests) on the nurture schedule (Rules for Zoya: follow-ups 5a; nurture started 2 Nov, mail 1 due 30 days after our last mail of 15 Oct); peers from the approved show credentials list (GUEST EXAMPLES), relevance B2B tech; podm.in/book because the planning call is done (prep note and slot ask sent 12 Aug); Akshay in Cc",
+  "evidence_ref": "notion:engagement:3f019a301a7f81289e41f112fe689ced"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f119a301a7f81d0bba2cc99680ce306",
+  "people:3ed19a301a7f81cd9b4ffc8eedd8cf17",
+  "people:3f019a301a7f8129872fdd7207ab8107",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Aradhana,</p><p>checking back in on Izabel. we&#x27;ve had Bhavin Turakhia (Zeta) and Amit Gupta (InMobi) on Founder Thesis, and Izabel&#x27;s story would sit well next to theirs.</p><p>whenever the timing suits, a 2-hour recording slot can be picked here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 15 Oct 2026 at 15:27 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">thanks Aradhana, adding Zoya to coordinate</blockquote></div>",
+  "subject": "Re: Founder Thesis",
+  "text": "hey Aradhana,\n\nchecking back in on Izabel. we've had Bhavin Turakhia (Zeta) and Amit Gupta (InMobi) on Founder Thesis, and Izabel's story would sit well next to theirs.\n\nwhenever the timing suits, a 2-hour recording slot can be picked here: podm.in/book\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81289e41f112fe689ced",
+ "expect": [
+  {
+   "equals": "LT chase",
+   "page": "3f019a301a7f81289e41f112fe689ced",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-08T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T02:54:20+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "izabel-infobip-nurture1-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T04:00:00+00:00",
+ "recipient_note": "Reply on Akshay's 15 Oct loop-in (INBOX:95 in Zoya's inbox, the thread's latest; nothing since). To Aradhana (Infobip PR); Cc everyone else on that message: Chaandini, Krati and Radhika (Value360), Akshay. Mamatha dropped (long break). Aradhana's and Radhika's People Email are empty: Row change 'izabel-people' fills them from the loop-in; the sender blocks this record if they aren't applied yet. The quoted loop-in drops the at-sign before Zoya's name: the Outbox privacy scan refuses handles.",
+ "rule_version": "zoya-slow composer 7 Dec 11:43 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:95",
+ "to_refs": [
+  "people:3f019a301a7f817d9c2ee84be7492d06"
+ ],
+ "voice": "zoya"
+}
