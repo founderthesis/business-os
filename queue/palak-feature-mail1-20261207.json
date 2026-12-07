@@ -1,0 +1,52 @@
+{
+ "action_key": "3f019a301a7f8171800cfa1e9f04b8d5:reply:msg-INBOX-1776",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Palak: free feature Mail 1 (call at podm.in/ft-feature, LinkedIn post trade)' (Kind Email out, Engagement 3f019a301a7f8171800cfa1e9f04b8d5)",
+  "Row: Status Interested, Feature Post asked, Waiting on Guest or PR, Next action 'Waiting on Palak: Ameet books the 45-min feature call (podm.in/ft-feature) and agrees the LinkedIn post (asked 7 Dec)', Next date 2026-12-14",
+  "Claude note line '2026-12-07: Palak chose the free written feature; Mail 1 sent (call at podm.in/ft-feature, post trade asked)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature trade Mail 1 (decision 706, wording page) on their yes to the free feature; decision 667 (we write it from the call, no topic or word limit from them); podm.in/ft-feature (decision 743)",
+  "evidence_ref": "zoya-inbox:INBOX:1776"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Palak,</p><p>great! we write every feature ourselves, from a 45-minute conversation between Akshay and the founder, so there&#x27;s no topic, deadline or word limit to work to on your side. two things before we start:</p><p>1/ could Ameet pick a slot for the call here: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a>? it&#x27;s one-on-one, just Ameet and Akshay.</p><p>2/ the feature is free, and in return we ask for one thing: a LinkedIn post from Ameet&#x27;s own profile tagging Akshay, with the link to the article. something like: &quot;had an interesting chat with Akshay Datt on the journey of building Skyljo. check it out here: &lt;link&gt;&quot;</p><p>does that work?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 04:43 UTC, Palak wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Hope you are doing well.<br><br>Free Written feature will work for us; please let us know the<br>topic,deadline and Word Limit.</blockquote></div>",
+  "subject": "Re: Ameet Padiyar <> Founder Thesis",
+  "text": "hi Palak,\n\ngreat! we write every feature ourselves, from a 45-minute conversation between Akshay and the founder, so there's no topic, deadline or word limit to work to on your side. two things before we start:\n\n1/ could Ameet pick a slot for the call here: podm.in/ft-feature? it's one-on-one, just Ameet and Akshay.\n\n2/ the feature is free, and in return we ask for one thing: a LinkedIn post from Ameet's own profile tagging Akshay, with the link to the article. something like: \"had an interesting chat with Akshay Datt on the journey of building Skyljo. check it out here: <link>\"\n\ndoes that work?\n\nbest,\nZoya \u2728\n\nOn Mon, 7 Dec 2026 at 04:43 UTC, Palak wrote:\n> Hi Zoya,\n> \n> Hope you are doing well.\n> \n> Free Written feature will work for us; please let us know the\n> topic,deadline and Word Limit."
+ },
+ "engagement_ref": "3f019a301a7f8171800cfa1e9f04b8d5",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "3f019a301a7f8171800cfa1e9f04b8d5",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-07T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T06:49:53+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "palak-feature-mail1-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T06:55:00+00:00",
+ "recipient_note": "INBOX 1776: From Palak, To Zoya, Cc ad@. To Palak, Cc Akshay.",
+ "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1776",
+ "to_refs": [
+  "people:3ed19a301a7f818da691f5edfb9ef2c1"
+ ],
+ "voice": "zoya"
+}
