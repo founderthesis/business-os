@@ -6,7 +6,7 @@
   "Claude note line '2026-12-07: Andreas: December and January are full, call with Akshay in February; Zoya said fine and asked for the LinkedIn collab (decision 759, Mail 6)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Reply owed: their own date wins (Rules for Zoya, follow-ups); collab ask replaces the post ask (decision 759, Mail 6 wording, Akshay ok 7 Dec)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-07T11:55:53+00:00",
    "attempt": "att-shknjfjcdg",
+   "evidence": null,
    "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:Sent2191",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T11:55:53+00:00",
-  "attempt": "att-shknjfjcdg",
-  "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
- },
  "content": {
   "html": "<p>hi Andreas,</p><p>february is fine for us. whenever you are ready, you can pick a slot for the 45-minute call with Akshay here: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a></p><p>one change on our side: we're no longer asking you to write a LinkedIn post. instead, when the article goes live, Akshay will share it on his LinkedIn with you added as a collaborator.</p><p>could you confirm you will accept the collab request when it comes in?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 10:34 UTC, Andreas Ehstand wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thanks for following up. December and January are fully booked on my side.<br>Would a call with Akshay in February work for you? If so, I will pick a<br>slot then.<br><br>Best,<br>Andreas</blockquote></div>",
   "subject": "Re: Guest idea for Founder Thesis: what a founder knows and cannot hand over",
@@ -53,6 +51,13 @@
    "attempt": "att-shknjfjcdg",
    "event": "claimed",
    "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
+  },
+  {
+   "at": "2026-12-07T11:59:51+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:Sent2191",
+   "result": "accepted"
   }
  ],
  "id": "andreas-feb-collab-20261207",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-07T10:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 19:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94822/94822, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1801",
  "to_refs": [
   "people:41719a301a7f818cbe37df05a1b36b8f"
