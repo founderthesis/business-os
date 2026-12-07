@@ -11,12 +11,24 @@
   "authority": "Emoji acknowledgement for an update with no ask (decision 404)",
   "evidence_ref": "zoya-inbox:INBOX:1800"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T11:56:38+00:00",
+   "attempt": "att-jjzfmxfpcs",
+   "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f019a301a7f81d5aac6e0b17283d49f",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-07T11:56:38+00:00",
+  "attempt": "att-jjzfmxfpcs",
+  "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
+ },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 10:29 UTC, Jaspreet Kaur wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya<br>Hope you are well<br><br>Dr. Renita will be back in office from Monday, 14th December. Please allow<br>me until next week to check her schedule and get back to you with her<br>availability.<br><br>Thanks for your patience and understanding<br><br>Warm Regards,<br>Jaspreet Kaur<br>Account Executive<br>*Jajabor Brand Consultancy*<br><br>*#ChangeTheDialogue*</blockquote></div>",
   "subject": "Re: Guest suggestion: Dr. Renita Rajan, Founder, CHOSEN",
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-07T10:49:41+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T11:56:38+00:00",
+   "attempt": "att-jjzfmxfpcs",
+   "event": "claimed",
+   "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
   }
  ],
  "id": "jaspreet-renita-ack-20261207",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-07T10:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 19:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94822/94822, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1800",
  "to_refs": [
   "people:42919a301a7f810fa2cccd7d37f6b21b"
