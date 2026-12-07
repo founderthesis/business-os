@@ -1,0 +1,53 @@
+{
+ "action_key": "3f019a301a7f81d58d13d77b14779a28:reply:msg-INBOX-1809",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Priya: no pre-publish review, corrections after; collab ask for Eshaan' (Kind Email out, Engagement 3f019a301a7f81d58d13d77b14779a28)",
+  "Next action: replace the Priya segment with 'Priya: confirm Eshaan will accept the LinkedIn collab (she asked to see the content first; answered 7 Dec)'",
+  "Claude note line '2026-12-07: Priya asked to see the article before Eshaan accepts the collab (INBOX 1809); Zoya gave the standard answer (no pre-publish review, corrections after) and asked again for the collab'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Standard answer (decisions 585, 667; zoya-day: a request to review a feature before it's live, both parts, Akshay 7 Dec); collab ask per decision 759",
+  "evidence_ref": "zoya-inbox:INBOX:1809"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f81b9cd2da81ceee9799",
+  "people:3f019a301a7f81739947f2465f724dcf",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Priya,</p><p>we don't take editing inputs before publishing. we'll share the article on this thread the day it goes live, and if a number or fact in it turns out to be inaccurate, we're happy to correct it.</p><p>the collab request only adds the article to Eshaan's profile, so could you confirm Eshaan will accept it when it comes in?</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 12:30 UTC, Priya Saini wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">We will need to see the content first obviously if he is being added as a<br>collaborator.</blockquote></div>",
+  "subject": "Re: Podcast opportunity For 021 Trade",
+  "text": "hi Priya,\n\nwe don't take editing inputs before publishing. we'll share the article on this thread the day it goes live, and if a number or fact in it turns out to be inaccurate, we're happy to correct it.\n\nthe collab request only adds the article to Eshaan's profile, so could you confirm Eshaan will accept it when it comes in?\n\nbest,\nZoya \u2728\n\nOn Mon, 7 Dec 2026 at 12:30 UTC, Priya Saini wrote:\n> We will need to see the content first obviously if he is being added as a\n> collaborator."
+ },
+ "engagement_ref": "3f019a301a7f81d58d13d77b14779a28",
+ "expect": [
+  {
+   "equals": "Precall done",
+   "page": "3f019a301a7f81d58d13d77b14779a28",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-08T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T12:47:46+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "eshaan-review-answer-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T12:50:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94822/94822, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1809",
+ "to_refs": [
+  "people:42919a301a7f81c79fc2f9ad070c1fb4"
+ ],
+ "voice": "zoya"
+}
