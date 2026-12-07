@@ -10,9 +10,21 @@
   "authority": "Zoya group updates to Akshay (decision 304); his asks live on the rows (decision 411)",
   "evidence_ref": "routine:zoya-day:wake 7 Dec 1538 JST"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T07:55:16+00:00",
+   "attempt": "att-ykqzfedwtm",
+   "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-07T07:55:16+00:00",
+  "attempt": "att-ykqzfedwtm",
+  "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-07T06:50:45+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T07:55:16+00:00",
+   "attempt": "att-ykqzfedwtm",
+   "event": "claimed",
+   "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx"
   }
  ],
  "id": "zoya-group-asks-1538-7dec",
@@ -34,7 +52,7 @@
  "not_before": "2026-12-07T06:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
