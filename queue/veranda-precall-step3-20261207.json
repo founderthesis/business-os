@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-07: Zoya sent precall step 3 (peers: Rajendra S. Pawar, Sanjeev Bikhchandani, Manish Sabharwal) to Akanksha; step 4 on 14 Dec (Tier 1 inbound, weekly) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81e48dbbc0b54d484037",
+  "at": "2026-12-07T04:50:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 mail 3 (peers), Tier 1, adapted: interest check in place of 'would love Suresh too' (Akshay, 3 Dec); peers from the approved show credentials list, picked for education and listed companies (GUEST EXAMPLES); their 'few days' (24 Nov) has passed; Akanksha's 4 and 5 Dec Vobiz mails were replies to her (exempt), no substantive mail to her in 7 days",
@@ -62,6 +64,11 @@
    "evidence": "4384cedb-c37d-4aa6-b08c-966dcdbe1aa8",
    "provider_id": "sent-pending",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81e48dbbc0b54d484037",
+   "at": "2026-12-07T04:50:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "veranda-precall-step3-20261207",
