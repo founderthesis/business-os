@@ -15,19 +15,17 @@
   {
    "at": "2026-12-07T09:52:39+00:00",
    "attempt": "att-gvgebqwqmx",
+   "evidence": "superseded by newer message: Zoya already answered Vanshika at 08:46Z (Sent 2187) with the Go live Sat 12 Dec date",
    "owner": "cse_019pwcV336PEX2BKf4aaDPzW",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T09:52:39+00:00",
-  "attempt": "att-gvgebqwqmx",
-  "owner": "cse_019pwcV336PEX2BKf4aaDPzW"
- },
  "content": {
   "html": "<p>hi Vanshika,</p><p>Sanjeev's article goes live on Sat 12 Dec, we'll share the link on this thread that day.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 06:57 UTC, Vanshika Srivastava wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,\r<br>\r<br>Hope you are well.\r<br>\r<br>Could you share a timeline that would help us to set expectation with our\r<br>client.</blockquote></div>",
   "subject": "Re: Exploring Podcast Opportunity | P. Sanjeev, Founder and CEO of E3 Electric.AI | The Founder Thesis",
@@ -52,6 +50,13 @@
    "attempt": "att-gvgebqwqmx",
    "event": "claimed",
    "owner": "cse_019pwcV336PEX2BKf4aaDPzW"
+  },
+  {
+   "at": "2026-12-07T09:52:52+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Zoya already answered Vanshika at 08:46Z (Sent 2187) with the Go live Sat 12 Dec date",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "vanshika-golive-20261207",
@@ -59,7 +64,7 @@
  "not_before": "2026-12-07T08:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 17:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:1787",
  "to_refs": [
   "people:3f019a301a7f8192907cf72773645fb8"
