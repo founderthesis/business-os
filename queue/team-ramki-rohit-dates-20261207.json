@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent: release date asks to Sarika (Ramki 17 Dec, Rohit 14 Dec)' linked to Ramki's Engagement 3ed19a301a7f8140bbb6f52a26e3f74c and Rohit's Engagement 3ed19a301a7f8151a3e6fdb196f14e6f"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release step 2 (decisions 514, 628): -10 days ask to Sarika in Zoya <> Team for Ramki (17 Dec); team ask chase every 2 working days for Rohit (Rules for Zoya, asks of the team)",
@@ -15,16 +15,17 @@
    "at": "2026-12-07T04:52:26+00:00",
    "attempt": "att-afawvjhbbw",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-07T04:52:43+00:00",
+     "provider_id": "3EB006BF0B306D5B8C7ABA",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-07T04:52:26+00:00",
-  "attempt": "att-afawvjhbbw",
-  "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
- },
  "content": {
   "parts": [
    {
@@ -57,6 +58,13 @@
    "attempt": "att-afawvjhbbw",
    "event": "claimed",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
+  },
+  {
+   "at": "2026-12-07T04:52:43+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB006BF0B306D5B8C7ABA",
+   "result": "accepted"
   }
  ],
  "id": "team-ramki-rohit-dates-20261207",
@@ -64,7 +72,7 @@
  "not_before": "2026-12-07T04:30:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
