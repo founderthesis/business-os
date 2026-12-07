@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: \ud83d\udc4d to Paritosh (will check with Adrija)' (Kind Email out, Engagement 3f019a301a7f81558469c5656555b14a)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-81d5-89f6-f58fd60b4ccd",
+  "at": "2026-12-07T08:52:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of a no-ask update under 48 hours, once per thread per 7 days (decision 404)",
@@ -50,6 +52,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2183",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-81d5-89f6-f58fd60b4ccd",
+   "at": "2026-12-07T08:52:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "paritosh-thumbs-20261207",
