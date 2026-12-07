@@ -1,0 +1,51 @@
+{
+ "action_key": "3f019a301a7f816bbadbe521996cf527:reply:msg-INBOX-1800",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Jaspreet: emoji acknowledgement (Renita back 14 Dec)' (Kind Email out, Engagement 3f019a301a7f816bbadbe521996cf527)",
+  "Claude note line '2026-12-07: Jaspreet: Dr. Renita back in office 14 Dec, she'll share availability next week; precall step 4 moved to 21 Dec (their date wins)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement for an update with no ask (decision 404)",
+  "evidence_ref": "zoya-inbox:INBOX:1800"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f019a301a7f81d5aac6e0b17283d49f",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 10:29 UTC, Jaspreet Kaur wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya<br>Hope you are well<br><br>Dr. Renita will be back in office from Monday, 14th December. Please allow<br>me until next week to check her schedule and get back to you with her<br>availability.<br><br>Thanks for your patience and understanding<br><br>Warm Regards,<br>Jaspreet Kaur<br>Account Executive<br>*Jajabor Brand Consultancy*<br><br>*#ChangeTheDialogue*</blockquote></div>",
+  "subject": "Re: Guest suggestion: Dr. Renita Rajan, Founder, CHOSEN",
+  "text": "\ud83d\udc4d\n\nOn Mon, 7 Dec 2026 at 10:29 UTC, Jaspreet Kaur wrote:\n> Hi Zoya\n> Hope you are well\n> \n> Dr. Renita will be back in office from Monday, 14th December. Please allow\n> me until next week to check her schedule and get back to you with her\n> availability.\n> \n> Thanks for your patience and understanding\n> \n> Warm Regards,\n> Jaspreet Kaur\n> Account Executive\n> *Jajabor Brand Consultancy*\n> \n> *#ChangeTheDialogue*"
+ },
+ "engagement_ref": "3f019a301a7f816bbadbe521996cf527",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f816bbadbe521996cf527",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-07T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T10:49:41+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "jaspreet-renita-ack-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T10:55:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 19:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94822/94822, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1800",
+ "to_refs": [
+  "people:42919a301a7f810fa2cccd7d37f6b21b"
+ ],
+ "voice": "zoya"
+}
