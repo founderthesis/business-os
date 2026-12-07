@@ -5,7 +5,7 @@
   "Claude note line '2026-12-07: Satv filled the guest form for Beerud (photo, logo, LinkedIn); Zoya acknowledged (decision 622); form chaser stopped'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Form-filled reply (decision 622): Guest forms row 42f19a301a7f815eb4f4f3f207b6e770 has photo, logo, guest and company LinkedIn",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-07T12:51:31+00:00",
    "attempt": "att-wcqymcvzdd",
+   "evidence": null,
    "owner": "cse_019pwcV2GieUd1uz6C5w483S",
-   "parts": {}
+   "parts": {},
+   "provider_id": "21df2b91-0ab3-450e-a407-d23d98a3c69c",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T12:51:31+00:00",
-  "attempt": "att-wcqymcvzdd",
-  "owner": "cse_019pwcV2GieUd1uz6C5w483S"
- },
  "content": {
   "html": "<p>hi Satv,</p><p>got it, thanks! the form came in with Beerud's photo, the Gupshup logo and both LinkedIn profiles.</p><p>that's everything we need for now. we'll write again closer to the release.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 09:40 UTC, Satv Bhargav wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Apologies for the late response.<br><br>I have filled the form with the required information. Please let me know if<br>you require anything else from my end.<br><br>Regards,<br>Satv Bhargav<br>PR Executive<br><br>Visit: www.aimhighindia.com</blockquote></div>",
   "subject": "Re: Gratitude! | Beerud @ Gupshup <> Founder Thesis",
@@ -53,6 +51,13 @@
    "attempt": "att-wcqymcvzdd",
    "event": "claimed",
    "owner": "cse_019pwcV2GieUd1uz6C5w483S"
+  },
+  {
+   "at": "2026-12-07T12:53:56+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "21df2b91-0ab3-450e-a407-d23d98a3c69c",
+   "result": "accepted"
   }
  ],
  "id": "satv-beerud-form-20261207-q2",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-07T12:50:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1798",
  "to_refs": [
   "people:3f019a301a7f818d89c5f8afa2bd036b"
