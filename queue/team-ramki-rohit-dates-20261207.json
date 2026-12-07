@@ -10,9 +10,21 @@
   "authority": "Release step 2 (decisions 514, 628): -10 days ask to Sarika in Zoya <> Team for Ramki (17 Dec); team ask chase every 2 working days for Rohit (Rules for Zoya, asks of the team)",
   "evidence_ref": "notion:3ed19a301a7f8128bfa2fbdebde5f28a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T04:52:26+00:00",
+   "attempt": "att-afawvjhbbw",
+   "owner": "cse_019pwcV1KMcyLPCexPD7ve83",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-07T04:52:26+00:00",
+  "attempt": "att-afawvjhbbw",
+  "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
+ },
  "content": {
   "parts": [
    {
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-06T22:57:32+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T04:52:26+00:00",
+   "attempt": "att-afawvjhbbw",
+   "event": "claimed",
+   "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
   }
  ],
  "id": "team-ramki-rohit-dates-20261207",
@@ -46,7 +64,7 @@
  "not_before": "2026-12-07T04:30:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
