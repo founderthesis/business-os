@@ -11,11 +11,23 @@
   "authority": "New pitch to Zoya: receipt (decisions 188, 584, 632); ad@ not on From, To or Cc of INBOX 1785",
   "evidence_ref": "zoya-inbox:INBOX:1785"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T07:51:46+00:00",
+   "attempt": "att-qwxycbxxut",
+   "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-07T07:51:46+00:00",
+  "attempt": "att-qwxycbxxut",
+  "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx"
+ },
  "content": {
   "html": "<p>thanks Megha! looping in Akshay, will get back to you.</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 06:04 UTC, Megha Sarkar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Hope you are doing well.<br><br>What if the story of an AI author began not with technology, but with rejection? ...<br><br>Would you be open to considering an interaction with him?<br><br>Best<br>Megha</blockquote></div>",
   "subject": "Re: Seeking Interview Opportunity | From a sentence written after rejection to an Amazon category bestseller: the story of an author who writes about the systems shaping our lives.",
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-07T06:49:51+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T07:51:46+00:00",
+   "attempt": "att-qwxycbxxut",
+   "event": "claimed",
+   "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx"
   }
  ],
  "id": "megha-abhirup-receipt-20261207",
@@ -36,7 +54,7 @@
  "recipient_note": "INBOX 1785: From Megha, To Zoya only. To Megha, Cc Akshay.",
  "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1785",
  "to_refs": [
   "people:42b19a301a7f8139829ad5ffe72d7544"
