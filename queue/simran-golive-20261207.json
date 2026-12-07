@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Simran asked to close before 10 Dec; Zoya gave the Go live date Wed 16 Dec (decision 758, FIFO)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8172b8aef560fd0c1051",
+  "at": "2026-12-07T10:53:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Timeline ask gets the Go live date (decision 758: first in, first out, never move an earlier row); Go live Wed 16 Dec on the row",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "ff3accc9-fb58-4147-ac95-87bf82d4abed",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8172b8aef560fd0c1051",
+   "at": "2026-12-07T10:53:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "simran-golive-20261207",
