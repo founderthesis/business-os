@@ -10,9 +10,21 @@
   "authority": "Zoya group briefs to Akshay (decision 304)",
   "evidence_ref": "CLAUDE.md, Zoya group"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T11:58:53+00:00",
+   "attempt": "att-mxyvsbqvzd",
+   "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-07T11:58:53+00:00",
+  "attempt": "att-mxyvsbqvzd",
+  "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-07T10:54:57+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T11:58:53+00:00",
+   "attempt": "att-mxyvsbqvzd",
+   "event": "claimed",
+   "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
   }
  ],
  "id": "zoya-group-digest-1938-7dec",
@@ -34,7 +52,7 @@
  "not_before": "2026-12-07T10:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 19:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
