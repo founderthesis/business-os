@@ -16,17 +16,15 @@
   {
    "at": "2026-12-07T11:55:19+00:00",
    "attempt": "att-spvuttcurb",
+   "evidence": "link not on approved list: docs.google.com call-notes doc; also Ranjita wrote 'ok' 11:09Z after record composed",
    "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-07T11:55:19+00:00",
-  "attempt": "att-spvuttcurb",
-  "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
- },
  "content": {
   "parts": [
    {
@@ -62,6 +60,13 @@
    "attempt": "att-spvuttcurb",
    "event": "claimed",
    "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
+  },
+  {
+   "at": "2026-12-07T11:55:21+00:00",
+   "event": "outcome",
+   "evidence": "link not on approved list: docs.google.com call-notes doc; also Ranjita wrote 'ok' 11:09Z after record composed",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "varun-newfeature-ranjita-20261207",
@@ -69,7 +74,7 @@
  "not_before": "2026-12-07T10:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 19:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
