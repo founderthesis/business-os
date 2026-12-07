@@ -12,12 +12,24 @@
   "authority": "Decision 759 Mail 6, one-time collab switch (Akshay ok 7 Dec)",
   "evidence_ref": "zoya-inbox:INBOX:1630"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T11:57:19+00:00",
+   "attempt": "att-ubcsxsgnjx",
+   "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:41b19a301a7f8119b263e56db9c7e748",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-07T11:57:19+00:00",
+  "attempt": "att-ubcsxsgnjx",
+  "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
+ },
  "content": {
   "html": "<p>hi Amit,</p><p>a quick update on Prithvi's feature on founderthesis.com.</p><p>we're no longer asking Prithvi to write a LinkedIn post. instead, Akshay will share the article on his LinkedIn with Prithvi added as a collaborator.</p><p>could you confirm Prithvi will accept the collab request? once you do, we'll set the publishing date.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 11:18 UTC, Partnerships Team wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thank you for the options. We would like to go with the free written<br>feature on founderthesis.com.<br><br>If it is possible, we would be grateful to see the piece before it is<br>published. We would like to check the facts and the details about 360 Labs.<br>No pressure at all if this is not your usual process.<br><br>Could you please also let us know the next steps?<br><br>Thanks,<br>Amit</blockquote></div>",
   "subject": "Re: Guest idea for Founder Thesis: building a private-AI company",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-07T11:01:34+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T11:57:19+00:00",
+   "attempt": "att-ubcsxsgnjx",
+   "event": "claimed",
+   "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
   }
  ],
  "id": "360labs-collab-switch-20261207",
@@ -43,7 +61,7 @@
  "not_before": "2026-12-07T11:01:14+00:00",
  "rule_version": "zoya-mail6 composer 7 Dec 2026 ~20:15 JST, decision 759 Mail 6, rules pages read in full (Rules for Zoya 72014/72014, wording 94822/94822, Cadences 6834/6834)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1630",
  "to_refs": [
   "people:42919a301a7f81858d5deaaa9100f729"
