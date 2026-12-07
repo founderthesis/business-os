@@ -6,7 +6,9 @@
   "Claude note line '2026-12-07: Andreas: December and January are full, call with Akshay in February; Zoya said fine and asked for the LinkedIn collab (decision 759, Mail 6)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f813a9e88e30c6af059d5",
+  "at": "2026-12-07T12:51:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply owed: their own date wins (Rules for Zoya, follow-ups); collab ask replaces the post ask (decision 759, Mail 6 wording, Akshay ok 7 Dec)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2191",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f813a9e88e30c6af059d5",
+   "at": "2026-12-07T12:51:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "andreas-feb-collab-20261207",
