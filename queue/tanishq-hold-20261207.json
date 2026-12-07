@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Tanishq asked for the recording format and dates after Akshay's loop-in; holding reply, decision still with Akshay (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f816d8a83cae33696020b",
+  "at": "2026-12-07T12:52:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply while the row waits on Akshay (decisions 390, 571, 707); his decline ask is already on his list",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2194",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f816d8a83cae33696020b",
+   "at": "2026-12-07T12:52:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "tanishq-hold-20261207",
