@@ -53,10 +53,19 @@
    "part": 1,
    "provider_id": "3EB0A046936A669C53293A",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-07T09:52:49+00:00",
+   "attempt": "att-xuqcrxudyf",
+   "event": "late_outcome_from_stale_owner",
+   "owner": "cse_019pwcV336PEX2BKf4aaDPzW",
+   "provider_id": "3EB0A046936A669C53293A",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-digest-1738-7dec",
  "mode": "live",
+ "needs_reconcile": true,
  "not_before": "2026-12-07T09:00:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 17:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
