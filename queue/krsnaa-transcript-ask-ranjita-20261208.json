@@ -1,0 +1,50 @@
+{
+ "action_key": "3f019a301a7f81149283e54f0390a198:transcript-ask:2026-12-08",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: recording-day transcript ask to Ranjita for Krsnaa Mehta (8 Dec)' linked to the row",
+  "Next action: add 'Zoya: transcript from Ranjita (asked 8 Dec)'; Zoya date 10 Dec"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties; decision 746 Riverside line); scheduled ahead (Akshay, 28 Nov)",
+  "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Krsnaa Mehta @ India Circus (Founder Thesis) recording expected today at 3:00 pm IST on Riverside. please confirm tomorrow that the Riverside file is there, and send me the transcript once done"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f81149283e54f0390a198",
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "3f019a301a7f81149283e54f0390a198",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-08T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T08:42:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "krsnaa-transcript-ask-ranjita-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T03:30:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 17:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
