@@ -6,7 +6,7 @@
   "Claude note line '2026-12-07: themes from the prep note sent to Upasana; team-member flow call ask still with Akshay'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Themes on request before a recording (decision 453), from prep note 42f19a301a7f8134ae52f7ab8759ebc2; answers Upasana's INBOX 1724 and 1783 asks; team-member ask stays with Akshay with the holding line (decisions 390, 571, 707)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-07T07:54:45+00:00",
    "attempt": "att-asewshanps",
+   "evidence": null,
    "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:Sent2185",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T07:54:45+00:00",
-  "attempt": "att-asewshanps",
-  "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx"
- },
  "content": {
   "html": "<p>hi Upasana,</p><p>here are the broad themes Akshay would like to explore with Mohit:</p><p>1/ how InMobi started</p><p>2/ how mobile advertising works, and how it has changed</p><p>3/ building technology from India for the world</p><p>4/ rebuilding a mature company for the AI era</p><p>5/ what India needs to lead in technology</p><p>6/ what&#x27;s next for InMobi</p><p>on the planning call with someone from Mohit&#x27;s team instead, will get back to you on this.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 05:53 UTC, Upasana Sarkar wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thank you for confirming this.<br><br>On the briefing call can one of Mohit&#x27;s team members join instead of him because we have an upcoming Hackathon in Lucknow and Mohit is busy there.<br><br>Also, once you confirm the theme, we will be in a better position to map the conversation track.<br><br>Best,<br>Upasana</blockquote></div>",
   "subject": "Re: Founder Thesis guest idea: Building world-class technology from India, before anyone believed it could be done",
@@ -47,6 +45,13 @@
    "attempt": "att-asewshanps",
    "event": "claimed",
    "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx"
+  },
+  {
+   "at": "2026-12-07T07:55:06+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:Sent2185",
+   "result": "accepted"
   }
  ],
  "id": "upasana-themes-20261207",
@@ -55,7 +60,7 @@
  "recipient_note": "INBOX 1783: From Upasana, To Zoya, Cc ad@. To Upasana, Cc Akshay.",
  "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1783",
  "to_refs": [
   "people:42319a301a7f8113b0cee0a7a7e3a99d"
