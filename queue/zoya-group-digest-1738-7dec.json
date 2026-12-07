@@ -1,0 +1,42 @@
+{
+ "action_key": "zoya-group:digest:2026-12-07T17:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-1738-7dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya group digest (decision 304, whatsapp STEP 0c b)",
+  "evidence_ref": "routine:zoya-day:wake 7 Dec 1738 JST"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 16:55\n- Krsnaa Mehta (India Circus): recording on for tomorrow, 3 pm IST, as you told Dhriti. day-before note goes at 18:50 JST, Ranjita's transcript ask tomorrow morning\n- Manan (Prozeal): your mail to Vaibhav logged, off your list, waiting on his confirmation\n- new pitch: Prashant Nagre (Fermenta Biotech, via Clarity Comms), eval running\n- Julien Sicard and Tanishq Saluja: still need your call in Your call"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-07T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T08:53:16+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-1738-7dec",
+ "mode": "live",
+ "not_before": "2026-12-07T09:00:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 17:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
