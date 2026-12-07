@@ -1,0 +1,50 @@
+{
+ "action_key": "42019a301a7f81e7bbe3fd8e2d15640d:reply:msg-INBOX-1788",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Kanav: article ready, publish once Jonna's LinkedIn post is confirmed' (Kind Email out, Engagement 42019a301a7f81e7bbe3fd8e2d15640d)",
+  "Claude note line '2026-12-07: Kanav asked for an update; Zoya re-asked for the LinkedIn post confirmation (decision 706)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature trade (decision 706): publish gate is the post agreement; a row not yet on the calendar gets the trade answer, never a date (decision 758)",
+  "evidence_ref": "zoya-inbox:INBOX:1788"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Kanav,</p><p>Jonna's article is ready on our side. the one thing we need before we publish is your confirmation that Jonna will put up a LinkedIn post from Jonna's own profile tagging Akshay, with the link to the article. something like:</p><p>\"had an interesting chat with Akshay Datt on the journey of building innernet. check it out here: &lt;link&gt;\"</p><p>once you confirm, it goes on our publishing calendar and we'll share the date here.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 07:13 UTC, kt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi zoya,\r<br>\r<br>\r<br>\r<br>\r<br>any update on moving forward?\r<br>\r<br>\r<br>\r<br>\r<br>best,\r<br>\r<br>kt</blockquote></div>",
+  "subject": "Re: an episode idea for Founder Thesis",
+  "text": "hi Kanav,\n\nJonna's article is ready on our side. the one thing we need before we publish is your confirmation that Jonna will put up a LinkedIn post from Jonna's own profile tagging Akshay, with the link to the article. something like:\n\n\"had an interesting chat with Akshay Datt on the journey of building innernet. check it out here: <link>\"\n\nonce you confirm, it goes on our publishing calendar and we'll share the date here.\n\nbest,\nZoya \u2728\n\nOn Mon, 7 Dec 2026 at 07:13 UTC, kt wrote:\n> hi zoya,\r\n> \r\n> \r\n> \r\n> \r\n> any update on moving forward?\r\n> \r\n> \r\n> \r\n> \r\n> best,\r\n> \r\n> kt"
+ },
+ "engagement_ref": "42019a301a7f81e7bbe3fd8e2d15640d",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "42019a301a7f81e7bbe3fd8e2d15640d",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-07T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T08:44:09+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "kanav-post-consent-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T08:55:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 17:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1788",
+ "to_refs": [
+  "people:42019a301a7f81a2bd27e5a73c4df617"
+ ],
+ "voice": "zoya"
+}
