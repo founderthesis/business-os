@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: pitch receipt sent to Megha (Kommune)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-81d8-816c-f21d2acb9eea",
+  "at": "2026-12-07T08:52:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "New pitch to Zoya: receipt (decisions 188, 584, 632); ad@ not on From, To or Cc of INBOX 1785",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2181",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-81d8-816c-f21d2acb9eea",
+   "at": "2026-12-07T08:52:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "megha-abhirup-receipt-20261207",
