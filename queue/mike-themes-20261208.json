@@ -7,7 +7,7 @@
   "Claude note line (top): '2026-12-08: Zoya replied (Mike's broad themes from the prep note to Richard, Cc Melissa; decision 453) (Zoya day 07:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Themes on request (Rules for Zoya section 4, decision 453): the guest side asked for prep notes before the recording; broad themes from the row's Prep note, never a question list or the link (decision 143); un# show check passed against the un# pitch sheet",
@@ -17,8 +17,11 @@
   {
    "at": "2026-12-07T23:52:16+00:00",
    "attempt": "att-wbutzxnwdu",
+   "evidence": null,
    "owner": "cse_019pwcV4kdjTSwyuf4Ejd4qj",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:568efa27-f842-44d3-a38a-c98e1c7fab81",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T23:52:16+00:00",
-  "attempt": "att-wbutzxnwdu",
-  "owner": "cse_019pwcV4kdjTSwyuf4Ejd4qj"
- },
  "content": {
   "html": "<p>hi Richard,</p><p>on the prep notes: there&#x27;s no set question list, it&#x27;s an unscripted conversation. it opens on the present, on Navra and what Mike has been writing this year, and his own story comes later, past the middle. the broad themes Sri would like to explore:</p><p>1/ Navra: why a wallet, and what onboarding looks like for someone who has never used one</p><p>2/ how a home equity loan lives on Provenance, and the wider debate on how tokenized credit gets counted</p><p>3/ what happens to the margin in lending when the intermediary toll goes, and why banks and credit unions are joining Figure Connect</p><p>4/ YLDS, settlement and collateral that moves in real time</p><p>5/ equity onchain: FGRS, OPEN and the SEC&#x27;s innovation exemption</p><p>6/ Mike&#x27;s own story briefly, and AI agents that move money</p><p>7/ a forward view to close, so it helps to have a horizon in mind</p><p>and happy to bring this week&#x27;s announcement into the conversation, just share it when you can. if anything is off the table, let us know before the recording.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 16:25 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thanks Richard! Hi Melissa!\r<br>\r<br>I can do the recording prep call with Mike any day this week at 5pm ET -\r<br>let me know. I can also do the call at 9 or 10 AM.\r<br>\r<br>Thanks &amp; Regards,\r<br>Akshay Datt</blockquote></div>",
   "subject": "Re: Re: Mike Cagney @ Figure",
@@ -55,6 +53,13 @@
    "attempt": "att-wbutzxnwdu",
    "event": "claimed",
    "owner": "cse_019pwcV4kdjTSwyuf4Ejd4qj"
+  },
+  {
+   "at": "2026-12-07T23:53:14+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:568efa27-f842-44d3-a38a-c98e1c7fab81",
+   "result": "accepted"
   }
  ],
  "id": "mike-themes-20261208",
@@ -63,7 +68,7 @@
  "recipient_note": "Reply on the thread's newest message, Akshay's 16:25Z mail to Richard (INBOX:1815), which answered the scheduling part of Richard's 16:17Z mail; themes part is Zoya's (decision 453). To Richard; Cc Melissa Howle (Figure) and Akshay. Andrew and Sri not on the latest message.",
  "rule_version": "zoya-day wake 8 Dec 07:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1815",
  "to_refs": [
   "people:3ee19a301a7f8165a8fcfdd1289d9d6c"
