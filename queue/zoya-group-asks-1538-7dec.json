@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: 3 asks (Krsnaa, Mohit, Prozeal) and 2 new pitches' (Source WhatsApp, Source ID 'outbox:zoya-group-asks-1538-7dec', Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-81b4-95a7-f3d9643d40c5",
+  "at": "2026-12-07T08:52:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya group updates to Akshay (decision 304); his asks live on the rows (decision 411)",
@@ -53,6 +55,11 @@
    "part": 1,
    "provider_id": "wa:3EB0B9FC752575DB3FE906",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-81b4-95a7-f3d9643d40c5",
+   "at": "2026-12-07T08:52:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-asks-1538-7dec",
