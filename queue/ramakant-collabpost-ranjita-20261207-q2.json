@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent: WhatsApp to Ranjita: is Ramakant's collab post up' (Engagement 3f819a301a7f8182b7aafacb6430deb6)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature go-live: Mail 8 waits for Ranjita's collab post (decision 759); team WhatsApp in team hours (Rules for Zoya section 6)",
@@ -20,17 +20,17 @@
      "at": "2026-12-07T12:54:23+00:00",
      "provider_id": "3EB0AC30728DF3505E2B97",
      "result": "accepted"
+    },
+    "2": {
+     "at": "2026-12-07T12:54:33+00:00",
+     "provider_id": "3EB0931FD893D50200A55E",
+     "result": "accepted"
     }
    }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-07T12:51:28+00:00",
-  "attempt": "att-tvqahrfwny",
-  "owner": "cse_019pwcV2GieUd1uz6C5w483S"
- },
  "content": {
   "parts": [
    {
@@ -63,6 +63,13 @@
    "part": 1,
    "provider_id": "3EB0AC30728DF3505E2B97",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-07T12:54:33+00:00",
+   "event": "part_outcome",
+   "part": 2,
+   "provider_id": "3EB0931FD893D50200A55E",
+   "result": "accepted"
   }
  ],
  "id": "ramakant-collabpost-ranjita-20261207-q2",
@@ -70,7 +77,7 @@
  "not_before": "2026-12-07T12:50:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
