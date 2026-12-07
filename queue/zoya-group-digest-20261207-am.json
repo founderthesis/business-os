@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:digest:2026-12-07T09:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-20261207-am', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest (decision 304): a row newly Waiting on Akshay since the morning brief",
+  "evidence_ref": "routine:whatsapp:0c"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 08:54\n- new on your list: Julien Sicard (Euro Remote Talent), self pitch for Founder Thesis, eval starting now\n- the ad@ loop-in to him was blocked by a safety check, so Zoya isn't on that thread yet: loop her in when you reply, if you want her on it"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-07T05:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T00:49:07+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-20261207-am",
+ "mode": "live",
+ "not_before": "2026-12-07T00:50:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 09:38 JST, release 1816f62, rules pages read in full (72014/72014, 94261/94261, 6834/6834, 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
