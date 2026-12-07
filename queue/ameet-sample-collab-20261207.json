@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Palak asked for a sample feature (INBOX 1803); Zoya sent Ramakant's feature as a sample plus Mail 5 (pre-call): collab replaces the post, go-live date after the call (decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f816cbcd9d9825221612f",
+  "at": "2026-12-07T14:46:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply owed (FAST STEP 1): sample feature from founderthesis.com (approved link: guests' written profiles); Mail 5 pre-call version with the decision 759 switch (Akshay ok 7 Dec); replaces blocked ameet-collab-confirmed-20261207",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent-2202-ccde2b18-846c-4715-8b7e-11d2a4689ce3",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f816cbcd9d9825221612f",
+   "at": "2026-12-07T14:46:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "ameet-sample-collab-20261207",
