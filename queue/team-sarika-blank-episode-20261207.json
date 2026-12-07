@@ -1,0 +1,43 @@
+{
+ "action_key": "42d19a301a7f8036a582dbd985665930:team:blank-episode-ask-sarika:2026-12-07",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: blank 8 Dec Episode row ask to Sarika' (Source WhatsApp, Source ID 'outbox:team-sarika-blank-episode-20261207', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "CTO, 7 Dec 12:09 JST: ask Sarika once in Zoya <> Team which episode the blank 8 Dec Episode row is (release dates are Sarika's, decision 514)",
+  "evidence_ref": "notion:42d19a301a7f8036a582dbd985665930"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Sarika, one Episodes row has Planned release Tue 8 Dec but no name, guest or show. which episode is it meant to be? if it's a stray, say so and I'll remove it"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-07T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T03:09:55+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-sarika-blank-episode-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T04:30:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 11:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
