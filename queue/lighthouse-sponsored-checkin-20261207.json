@@ -1,0 +1,56 @@
+{
+ "action_key": "3f119a301a7f8170bbcaef18f8050a0b:followup:seq-1-3:2026-11-18T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored check-in to Rutasha (Lighthouse), their date passed' (Kind Email out, Source Gmail, Engagement 3f119a301a7f8170bbcaef18f8050a0b)",
+  "Next action: replace segment 'Zoya [followup seq-1-3 2026-11-18T00:00:00+09:00]: sponsored step 3 to Rutasha (Lighthouse) held to 7 Dec, her date (11 Nov)' with 'Zoya [followup seq-1-ff 2026-12-14T00:00:00+09:00]: free feature offer to Rutasha (661) on 14 Dec if still silent'; the Fix and Standing rule segments stay",
+  "Waiting on: Zoya and Guest or PR (unchanged)",
+  "Chase step = 3",
+  "Zoya date = 2026-12-14",
+  "Last activity: 7 Dec, Zoya to Rutasha: check-in on the sponsored appearance (her date passed)",
+  "Claude note line (top): '2026-12-07: Zoya sent the one warm check-in to Rutasha after her date (Director back after the first week of Dec, 11 Nov; pause table 5c); free feature offer on 14 Dec if still silent (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Rules for Zoya: follow-ups 5c pause table: they said they'd come back (Director away till the first week of Dec, 'it will be a sponsored one', 11 Nov); their date wins, then one short warm check-in on the primary thread; podm.in/why-sponsor for a lead weighing up paying (Rules section 2 links)",
+  "evidence_ref": "notion:engagement:3f119a301a7f8170bbcaef18f8050a0b"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Rutasha,</p><p>you&#x27;d mentioned the Director would be back after the first week of December, so checking in: would she like to go ahead with the sponsored appearance on the pod?</p><p>everything that&#x27;s included is here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 11 Nov 2026 at 05:30 UTC, rutasha.bobde wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thank you for contacting us.<br>My director is not free till first week of December, as she is out of town. Whenever we discuss it, I will let you know, and it will be a sponsored one.<br>Thank you for your consideration.<br><br>Regards,<br>Rutasha</blockquote></div>",
+  "subject": "Re: Re: Feature Opportunity for Lighthouse Info Systems Director",
+  "text": "hi Rutasha,\n\nyou'd mentioned the Director would be back after the first week of December, so checking in: would she like to go ahead with the sponsored appearance on the pod?\n\neverything that's included is here: podm.in/why-sponsor\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f119a301a7f8170bbcaef18f8050a0b",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "3f119a301a7f8170bbcaef18f8050a0b",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-08T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T02:52:03+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "lighthouse-sponsored-checkin-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T03:00:00+00:00",
+ "recipient_note": "Reply on Rutasha's 11 Nov mail (INBOX:914, her last on the thread; Zoya's thumbs-up the same day was the only message after it). To Rutasha (in-house at Lighthouse); Cc Akshay (added: her mail had Zoya only).",
+ "rule_version": "zoya-slow composer 7 Dec 11:43 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:914",
+ "to_refs": [
+  "people:3f119a301a7f81d7a7d3c6dc094839c5"
+ ],
+ "voice": "zoya"
+}
