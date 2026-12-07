@@ -1,0 +1,45 @@
+{
+ "action_key": "3f019a301a7f812d8f24e8b4b7dbec9a:reply:msg-INBOX-1781",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Simran Singh Vats: Ankush's feature is being written, link once live' (Kind Email out, Engagement 3f019a301a7f812d8f24e8b4b7dbec9a)",
+  "Claude note line '2026-12-07: Simran asked for an update; Zoya said the feature is being written, link once live'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 'any update?' reply (Rules for Zoya section 4); feature status from the row (Ranjita writing, post agreed 3 Dec)",
+  "evidence_ref": "zoya-inbox:INBOX:1781"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Simran,</p><p>Ankush&#x27;s feature on founderthesis.com is being written now. we&#x27;ll send you the link as soon as it&#x27;s live.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 05:28 UTC, Simran singh vats wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hello Zoya<br><br>Any update on this</blockquote></div>",
+  "subject": "Re: Exploring Podcast | Deepfakes, Synthetic Identities & the New Age of Cyber Threats| pi-labs",
+  "text": "hi Simran,\n\nAnkush's feature on founderthesis.com is being written now. we'll send you the link as soon as it's live.\n\nbest,\nZoya \u2728\n\nOn Mon, 7 Dec 2026 at 05:28 UTC, Simran singh vats wrote:\n> Hello Zoya\n> \n> Any update on this"
+ },
+ "engagement_ref": "3f019a301a7f812d8f24e8b4b7dbec9a",
+ "expect": [],
+ "expires": "2026-12-07T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T06:49:58+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "simran-pilabs-update-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T06:55:00+00:00",
+ "recipient_note": "INBOX 1781: From Simran, To Zoya, Cc ad@. To Simran, Cc Akshay.",
+ "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1781",
+ "to_refs": [
+  "people:3ee19a301a7f8100875ddec26dcd481c"
+ ],
+ "voice": "zoya"
+}
