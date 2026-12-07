@@ -1,0 +1,42 @@
+{
+ "action_key": "zoya-group:digest:2026-12-07T19:38:00+09:00",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest (Zoya group, 19:38 wake)' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-1938-7dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya group briefs to Akshay (decision 304)",
+  "evidence_ref": "CLAUDE.md, Zoya group"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 18:55\n- Simran (pi-labs) asked again to publish Ankush's feature before 10 Dec, she leaves this week. calendar has Wed 16 Dec (first in, first out). on your list, recommend keeping 16 Dec\n- Fermenta (Prashant Nagre): eval done, decline editorially, sponsored only. needs your call\n- Redseer: from your call with Aanshul, you owe them the written-format link so they can mark cuts; they decide on the paid editing by 8 Dec\n- Tanishq asked for recording dates after your loop-in: holding reply going, your decline call still open\n- Beerud: Satv filled the guest form, chasers stopped\n- Andreas (Augmanit): Dec and Jan full, feature call in February, collab asked"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-07T15:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T10:54:57+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-1938-7dec",
+ "mode": "live",
+ "not_before": "2026-12-07T10:55:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 19:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
