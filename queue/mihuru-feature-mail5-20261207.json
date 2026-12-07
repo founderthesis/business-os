@@ -9,7 +9,9 @@
   "Claude note line (top): '2026-12-07: LinkedIn check: no post from Shruti (Reach, latest 27 Sep 2025); Zoya sent Mail 5 to Maurya; checks every 3 days, Mail 5b 17 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8136b39fe298d231c89b",
+  "at": "2026-12-07T04:50:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature: the LinkedIn post trade' Mail 5, word for word (decision 706): no post from Shruti on LinkedIn (Reach list_user_posts on her profile, 7 Dec: latest post 27 Sep 2025), Mail 4 went 3 Dec; the feature URL is a founderthesis.com guest profile (approved link). The 6 Dec mail was a reply to their corrections, so no 7-day hold",
@@ -62,6 +64,11 @@
    "evidence": "f894f270-28ea-48b0-8002-9d5e0979e8b9",
    "provider_id": "sent-pending",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8136b39fe298d231c89b",
+   "at": "2026-12-07T04:50:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "mihuru-feature-mail5-20261207",
