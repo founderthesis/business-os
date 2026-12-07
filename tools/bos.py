@@ -673,6 +673,10 @@ def main(argv=None):
         v = getattr(a, k, None)
         if isinstance(v, str) and v.startswith("@") and os.path.isfile(v[1:]):
             setattr(a, k, open(v[1:], encoding="utf-8").read())
+        elif isinstance(v, str) and v.startswith("@") and not any(c.isspace() for c in v) and ("." in v or "/" in v):
+            # an @path that isn't a file would otherwise be written as literal text (7 Dec: 17 Row change bodies read "@rc_s05.txt")
+            print(json.dumps({"error": f"--{k} {v}: no such file (cwd {os.getcwd()}); pass an absolute path"}))
+            return 2
     try:
         if a.svc == "notion":
             out = cmd_notion(a)
