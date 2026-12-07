@@ -1,0 +1,50 @@
+{
+ "action_key": "3f019a301a7f8171800cfa1e9f04b8d5:reply:msg-INBOX-1803",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Palak: sample feature and collab (Mail 5) for Ameet' (Kind Email out, Engagement 3f019a301a7f8171800cfa1e9f04b8d5)",
+  "Claude note line '2026-12-07: Palak asked for a sample feature (INBOX 1803); Zoya sent Ramakant's feature as a sample plus Mail 5 (pre-call): collab replaces the post, go-live date after the call (decision 759)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Reply owed (FAST STEP 1): sample feature from founderthesis.com (approved link: guests' written profiles); Mail 5 pre-call version with the decision 759 switch (Akshay ok 7 Dec); replaces blocked ameet-collab-confirmed-20261207",
+  "evidence_ref": "zoya-inbox:INBOX:1803"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Palak,</p><p>sure, here's one we published this week: <a href=\"https://www.founderthesis.com/p/ramakant-yadav-scalar-field-the-two\">founderthesis.com/p/ramakant-yadav-scalar-field-the-two</a></p><p>and one small change on our side: Ameet won't need to write a post. when the article goes live, Akshay will share it on his LinkedIn with Ameet added as a collaborator, so Ameet just accepts the collab request.</p><p>we'll share the go-live date after the call.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 11:07 UTC, Palak Gupta wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Can you please share some sample of any feature story.</blockquote></div>",
+  "subject": "Re: Ameet Padiyar <> Founder Thesis",
+  "text": "hi Palak,\n\nsure, here's one we published this week: founderthesis.com/p/ramakant-yadav-scalar-field-the-two\n\nand one small change on our side: Ameet won't need to write a post. when the article goes live, Akshay will share it on his LinkedIn with Ameet added as a collaborator, so Ameet just accepts the collab request.\n\nwe'll share the go-live date after the call.\n\nbest,\nZoya \u2728\n\nOn Mon, 7 Dec 2026 at 11:07 UTC, Palak Gupta wrote:\n> Can you please share some sample of any feature story."
+ },
+ "engagement_ref": "3f019a301a7f8171800cfa1e9f04b8d5",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "3f019a301a7f8171800cfa1e9f04b8d5",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-08T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T12:47:44+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ameet-sample-collab-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T12:50:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94822/94822, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1803",
+ "to_refs": [
+  "people:3ed19a301a7f818da691f5edfb9ef2c1"
+ ],
+ "voice": "zoya"
+}
