@@ -10,7 +10,7 @@
   "Claude note line (top): '2026-12-07: Zoya sent precall step 3 (peers: Rajendra S. Pawar, Sanjeev Bikhchandani, Manish Sabharwal) to Akanksha; step 4 on 14 Dec (Tier 1 inbound, weekly) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Routine 2 chain 1 mail 3 (peers), Tier 1, adapted: interest check in place of 'would love Suresh too' (Akshay, 3 Dec); peers from the approved show credentials list, picked for education and listed companies (GUEST EXAMPLES); their 'few days' (24 Nov) has passed; Akanksha's 4 and 5 Dec Vobiz mails were replies to her (exempt), no substantive mail to her in 7 days",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-07T03:55:40+00:00",
    "attempt": "att-edpkbscxwz",
+   "evidence": "4384cedb-c37d-4aa6-b08c-966dcdbe1aa8",
    "owner": "cse_019pwcV1Zp2bsPQsKJnyPViw",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent-pending",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T03:55:40+00:00",
-  "attempt": "att-edpkbscxwz",
-  "owner": "cse_019pwcV1Zp2bsPQsKJnyPViw"
- },
  "content": {
   "html": "<p>hi Akanksha,</p><p>conversations on the show include Rajendra S. Pawar (NIIT), Sanjeev Bikhchandani (Info Edge) and Manish Sabharwal (TeamLease). if Suresh is still interested in sharing Veranda&#x27;s story with our audience, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 24 Nov 2026 at 05:38 UTC, Akanksha Shukla wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>I have followed up the client. They need a few days to get back on this.<br>Please allow us some time.<br><br>Best Regards,<br>Akanksha Shukla<br>*Team Storynmore*</blockquote></div>",
   "subject": "Re: Re: Exploring a Podcast Opportunity for Veranda Learning Solutions - Listed EdTech Company",
@@ -57,6 +55,13 @@
    "attempt": "att-edpkbscxwz",
    "event": "claimed",
    "owner": "cse_019pwcV1Zp2bsPQsKJnyPViw"
+  },
+  {
+   "at": "2026-12-07T03:55:52+00:00",
+   "event": "outcome",
+   "evidence": "4384cedb-c37d-4aa6-b08c-966dcdbe1aa8",
+   "provider_id": "sent-pending",
+   "result": "accepted"
   }
  ],
  "id": "veranda-precall-step3-20261207",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Akanksha's 24 Nov mail (INBOX:1361, her last on this thread; Zoya's thumbs-up the same day was the only message after it). To Akanksha (Storynmore); Cc Akshay. Mamatha dropped (long break).",
  "rule_version": "zoya-slow composer 7 Dec 11:43 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1361",
  "to_refs": [
   "people:3f019a301a7f81488921dce68eb51cc5"
