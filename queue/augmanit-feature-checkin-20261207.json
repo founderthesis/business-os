@@ -9,7 +9,9 @@
   "Claude note line (top): '2026-12-07: Zoya sent the one free feature check-in to Andreas (decision 661), with the post ask (706) and podm.in/ft-feature (743); no chase after this; Saturday Park proposals if no reply in 30 days from 26 Nov offer (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8158a989f9fbb5adb1be",
+  "at": "2026-12-07T05:03:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature check-in (7 days)' adapted for the founder himself, plus Mail 8b's open ask (decision 706: no article without the LinkedIn post); podm.in/ft-feature for every feature call (decision 743, 45 minutes); 7-day rule from Mail 8b (30 Nov 03:53 UTC) clears at 03:53 UTC today",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "f39ce47a-051a-4da3-917a-73ec540329f2",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8158a989f9fbb5adb1be",
+   "at": "2026-12-07T05:03:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "augmanit-feature-checkin-20261207",
