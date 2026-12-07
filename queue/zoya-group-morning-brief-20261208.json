@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:brief:morning:2026-12-08",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: morning brief' (Source WhatsApp, Source ID 'outbox:zoya-group-morning-brief-20261208', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c morning brief (decision 304), first run at or after 08:00 JST",
+  "evidence_ref": "routine:whatsapp:0c"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 morning brief\n- on your list: 26 (13 FT, 2 un#, 4 PaaS, 2 vendor, 5 tasks), oldest first:\n- Luca Prosperi (un#): Lauren waiting on slots since 12 Nov\n- AdaptlyPost: buy or drop\n- Gaurav Seth: recover his Zencastr tracks\n- Entrust (Rajmohan): proposal and a starting point\n- Todd McDonald (un#): keep Todd, ask Sri for December slots\n- Dale Vaz (Sahi): follow-up and the marketing proposal with Saurabh\n- new since the last brief: 7 FT pitches to decide (Abhirup, Tanishq, Aman @ Edify, Vidya @ Wobble, Prashant @ Fermenta, Julien, Sonal's precall tomorrow), Mohit's planning call, Ankush's feature date, Puneet, the Redseer link, Ansh and Sourabh (vendors), Nimish's WhatsApp tick\n- today: Krsnaa Mehta (India Circus) recording 18:30 JST, his thank-you is on your list for your ok after the call\n- sent since the last brief: 35 mails by Zoya (Nimish, Tanishq, Dhriti, Upasana, Simran), 9 by your account\n- FT Community: 6 said yes and wait to be added (Pratham, Gaurav, Siddharth, Ajit, Shubham, Eshaan), see Warm Welcomes\n- Divir: you shared the guest board with him, so the publish task is closed. Rashi's mock recording waits on Divir's date (he confirms Wed)\n- missed: last night's evening brief"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-08T05:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T23:04:35+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-morning-brief-20261208",
+ "mode": "live",
+ "not_before": "2026-12-07T23:00:00+00:00",
+ "rule_version": "whatsapp one-shot of zoya-day wake 8 Dec 07:38 JST, release 1816f62, Rules for Zoya read in full (72014/72014), wording page fetched in full (94822), Cadences read (6834/6834)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
