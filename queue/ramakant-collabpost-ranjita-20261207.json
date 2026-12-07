@@ -14,17 +14,15 @@
   {
    "at": "2026-12-07T11:55:23+00:00",
    "attempt": "att-usrxsmcsek",
+   "evidence": "superseded by newer message: Ranjita wrote 'ok' at 11:09Z in her chat after record composed 11:03Z",
    "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-07T11:55:23+00:00",
-  "attempt": "att-usrxsmcsek",
-  "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
- },
  "content": {
   "parts": [
    {
@@ -50,6 +48,13 @@
    "attempt": "att-usrxsmcsek",
    "event": "claimed",
    "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
+  },
+  {
+   "at": "2026-12-07T11:55:25+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita wrote 'ok' at 11:09Z in her chat after record composed 11:03Z",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "ramakant-collabpost-ranjita-20261207",
@@ -57,7 +62,7 @@
  "not_before": "2026-12-07T10:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 19:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
