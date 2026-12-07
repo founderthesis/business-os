@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-07: Zoya sent the one warm check-in to Hrithik (their date: Manish back in December, 12 Nov; pause table 5c); free feature offer on 14 Dec if still silent (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81c69646e0dfd3f6abf0",
+  "at": "2026-12-07T04:50:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya: follow-ups 5c pause table: Hrithik said they'd take it forward once Manish is back in December (12 Nov), interest shown; their date wins, then one short warm check-in on the primary thread; podm.in/why-sponsor for a lead weighing up paying",
@@ -62,6 +64,11 @@
    "evidence": "266a6d66-b6d6-43d9-8f7b-40cbe7316632",
    "provider_id": "sent-pending",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81c69646e0dfd3f6abf0",
+   "at": "2026-12-07T04:50:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "byufuel-sponsored-checkin-20261207",
