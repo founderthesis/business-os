@@ -1,0 +1,47 @@
+{
+ "action_key": "3f819a301a7f8182b7aafacb6430deb6:team:feature-live-collab-check:2026-12-07T00:00:00+09:00",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: WhatsApp to Ranjita: is Ramakant's collab post up' (Engagement 3f819a301a7f8182b7aafacb6430deb6)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Feature go-live: Mail 8 waits for Ranjita's collab post (decision 759); team WhatsApp in team hours (Rules for Zoya section 6)",
+  "evidence_ref": "founderthesis.com feed, 7 Dec 08:10Z; requeued 7 Dec 21:38: Ranjita's 11:09Z 'ok' answered the calendar message, not this ask"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, saw Ramakant Yadav's (Scalar Field) feature is live: https://www.founderthesis.com/p/ramakant-yadav-scalar-field-the-two"
+   },
+   {
+    "seq": 2,
+    "text": "is the LinkedIn collab post on Akshay's profile up too? once it is, I'll send Chirag the link"
+   }
+  ]
+ },
+ "engagement_ref": "3f819a301a7f8182b7aafacb6430deb6",
+ "expect": [],
+ "expires": "2026-12-08T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T12:47:50+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ramakant-collabpost-ranjita-20261207-q2",
+ "mode": "live",
+ "not_before": "2026-12-07T12:50:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
