@@ -371,12 +371,25 @@ the Sources list), then **Reviewer notes** containing:
 - the **fact sheet** and a **number check** (each figure with its transcript timestamp or source)
 - any **paid-database figures left out** because the guest's side hasn't made them public
 - any **facts to verify** (unverified details, and quotes to check against audio)
+- for a free feature only, the **LinkedIn collab post** (see its section below)
 - any **infographics** generated (the PNG(s), or the filled template HTML to
   render), with a note on where each sits in the body — or a line saying the data
   didn't warrant one
 
 Do not publish — the person picks the title and thumbnail line and publishes
 themselves.
+
+## LinkedIn collab post (free features only, decision 759)
+
+A free founderthesis.com feature goes out on Akshay's LinkedIn on its go-live day. Ranjita posts it from his account with the founder added as a collaborator; the founder's side has agreed to accept. Write that post at the end of the output, under "LinkedIn collab post". Episode articles don't get one: their release posts come from ft-linkedin-post.
+
+- **Instruction line first, for Ranjita:** "Post from Akshay's LinkedIn on the go-live day, add <founder full name> as collaborator, article link in the first comment."
+- **Akshay's voice, first person.** He spent the hour with them: direct, curious, unimpressed by hype, comfortable with a specific number. Follow ft-linkedin-post's shared craft rules: open on a claim from the story, never "I spoke with" or "excited to share"; two sentences per paragraph at most; no hyperbole; no em dashes.
+- **80 to 150 words.** Name the founder and the company inside the sentences, with the founder's full name as it appears on their LinkedIn so Ranjita can tag them.
+- **Every number** comes from the feature's own SOURCES. Nothing that isn't in the feature.
+- **Close** with a line like "I wrote up <first name>'s story on Founder Thesis. Link in the first comment." Then a separate "First comment:" line with the article link (`[article link]` until it's live).
+- **Two options** on different angles, the recommended one marked ★.
+- **Never** mention that the feature is free, the collab ask, or anything from the Founder Thesis side of the call. It's Akshay's post: no words in the founder's mouth.
 
 ## Reference files
 
@@ -396,3 +409,4 @@ themselves.
 - 2026-11-27 (Akshay with Ranjita, call 27 Nov 20:10 JST): every title carries the founder's name and the company name (SEO). Add imagery: license-free images or an image prompt showing the product in real life (e.g. an EV auto with the Fyn Mobility logo), never a dry text-only post. The preview image must be the right size; to get one, give Claude a previous thumbnail as the example and ask for the prompt. Ranjita decides keep or cut on anything sensitive or off the record. No editing inputs from the guest before publishing (decision 645).
 - 2026-11-28: SEO title, SEO description and slug in post settings; reverse links; alt text (Akshay approved the SEO playbook section 7, CTO chat, 28 Nov).
 - 2026-11-30 (Akshay, Vivek Desai engagement chat, decision 709): "Make it within 1000 words and include 2 infographics." A free founderthesis.com feature (decision 636, from a precall or feature call, no episode) stays within 1,000 words including headings and fast facts, and carries exactly two infographics: the timeline plus one chart of the company's own numbers. Episode articles keep the default length and the 0 to 2 chart rule.
+- 2026-12-07 (Akshay, CTO chat, decision 759): "I will publish a post on linkedin pointing to the article with the founder as a collaborator... The article skill will now also need to generate a linkedin post." A free feature's reviewer notes carry the LinkedIn collab post; episode articles don't.

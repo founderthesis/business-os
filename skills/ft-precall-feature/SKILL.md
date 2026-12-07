@@ -134,11 +134,24 @@ Go through this list and fix anything that fails. Report the result in one line 
 - [ ] SEO title under 60, description 150 to 160, slug set.
 - [ ] Opening two sentences answer "who is X and what does Y do".
 
+## LinkedIn collab post (free features only, decision 759)
+
+A free founderthesis.com feature goes out on Akshay's LinkedIn on its go-live day. Ranjita posts it from his account with the founder added as a collaborator; the founder's side has agreed to accept. Write that post at the end of the output, under "LinkedIn collab post". Episode articles don't get one: their release posts come from ft-linkedin-post.
+
+- **Instruction line first, for Ranjita:** "Post from Akshay's LinkedIn on the go-live day, add <founder full name> as collaborator, article link in the first comment."
+- **Akshay's voice, first person.** He spent the hour with them: direct, curious, unimpressed by hype, comfortable with a specific number. Follow ft-linkedin-post's shared craft rules: open on a claim from the story, never "I spoke with" or "excited to share"; two sentences per paragraph at most; no hyperbole; no em dashes.
+- **80 to 150 words.** Name the founder and the company inside the sentences, with the founder's full name as it appears on their LinkedIn so Ranjita can tag them.
+- **Every number** comes from the feature's own SOURCES. Nothing that isn't in the feature.
+- **Close** with a line like "I wrote up <first name>'s story on Founder Thesis. Link in the first comment." Then a separate "First comment:" line with the article link (`[article link]` until it's live).
+- **Two options** on different angles, the recommended one marked ★.
+- **Never** mention that the feature is free, the collab ask, or anything from the Founder Thesis side of the call. It's Akshay's post: no words in the founder's mouth.
+
 ## Output
 
-Return the Markdown (feature, then the SEO block with SEO title, SEO description, slug and alt text for any image, then SOURCES, then GAPS) in chat or write it to the file path you were given. Do not publish it, upload it, post it, mail it, or write it to Notion; the person who ran the skill hands it to Ranjita, who publishes it on founderthesis.com after review. If the founder later asks for changes, Akshay decides; facts the founder adds by mail still need a source line saying where they came from, and new facts beyond corrections need a call.
+Return the Markdown (feature, then the SEO block with SEO title, SEO description, slug and alt text for any image, then SOURCES, then GAPS, then the LinkedIn collab post) in chat or write it to the file path you were given. Do not publish it, upload it, post it, mail it, or write it to Notion; the person who ran the skill hands it to Ranjita, who publishes it on founderthesis.com after review. If the founder later asks for changes, Akshay decides; facts the founder adds by mail still need a source line saying where they came from, and new facts beyond corrections need a call.
 
 ## Lessons
 
 - 2026-11-27 (Akshay with Ranjita, call 27 Nov 20:10 JST): every title carries the founder's name and the company name (SEO). Add imagery: license-free images or an image prompt showing the product in real life (e.g. an EV auto with the Fyn Mobility logo), never a dry text-only post. The preview image must be the right size; to get one, give Claude a previous thumbnail as the example and ask for the prompt. Ranjita decides keep or cut on anything sensitive or off the record. No editing inputs from the guest before publishing (decision 645).
 - 2026-11-28: SEO title, SEO description and slug in post settings; reverse links; alt text (Akshay approved the SEO playbook section 7, CTO chat, 28 Nov).
+- 2026-12-07 (Akshay, CTO chat, decision 759): "I will publish a post on linkedin pointing to the article with the founder as a collaborator... The article skill will now also need to generate a linkedin post." Every feature now ends with the LinkedIn collab post section; Ranjita posts it from Akshay's LinkedIn.

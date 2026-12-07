@@ -190,9 +190,10 @@ Then stop and let them review.
 
 Open the live URL on founderthesis.com, check it loads on the custom domain, then in
 Search Console run URL Inspection and Request indexing. Log the URL and publish date
-in the Episodes row.
+in the Episodes row. For a free feature (no episode), log the URL in the Engagement's Published feature field instead, and put it into the LinkedIn collab post's "First comment:" line so Ranjita can post it the same day with the founder as collaborator (decision 759).
 
 ## Lessons
 
 - 2026-11-27 (Akshay with Ranjita, call 27 Nov 20:10 JST): every title carries the founder's name and the company name (SEO). Add imagery: license-free images or an image prompt showing the product in real life (e.g. an EV auto with the Fyn Mobility logo), never a dry text-only post. The preview image must be the right size; to get one, give Claude a previous thumbnail as the example and ask for the prompt. Ranjita decides keep or cut on anything sensitive or off the record. No editing inputs from the guest before publishing (decision 645).
 - 2026-11-28: SEO title, SEO description and slug in post settings; reverse links; alt text (Akshay approved the SEO playbook section 7, CTO chat, 28 Nov).
+- 2026-12-07 (Akshay, CTO chat, decision 759): a free feature's live link goes into Published feature and into its LinkedIn collab post's first comment the same day.
