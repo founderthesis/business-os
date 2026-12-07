@@ -1,0 +1,62 @@
+{
+ "action_key": "3f019a301a7f8129b418f49170519e55:followup:seq-5-1:2026-12-01T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: form chaser 1 to Satv (Aim High) for Beerud Sheth' (Kind Email out, Source Gmail, Engagement 3f019a301a7f8129b418f49170519e55, Episode 42219a301a7f81239ba9fefebf27fb44)",
+  "Next action: replace segment 'Zoya [followup seq-5-1 2026-12-01T00:00:00+09:00]: form chaser 1 on 7 Dec' with 'Zoya [followup seq-5-2 2026-12-14T00:00:00+09:00]: form chaser 2 on 14 Dec'; Satv's patron segment stays",
+  "Waiting on: Zoya and Guest or PR (unchanged)",
+  "Chase step = 1",
+  "Zoya date = 2026-12-14",
+  "Last activity: 7 Dec, Zoya to Satv: form chaser 1 for Beerud's episode",
+  "Claude note line (top): '2026-12-07: Zoya sent form chaser 1 (team version) to Satv; chaser 2 on 14 Dec (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 5 mail 1, team version, word for word (decision 523; Cadences: day 7 after the 24 Nov thank-you, held by the 7-day rule to 7 Dec); no guest form on the row or in Guest forms",
+  "evidence_ref": "notion:engagement:3f019a301a7f8129b418f49170519e55"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f81378ee8e656d6b35885",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Satv,</p><p>a quick nudge on the key info and assets for Beerud&#x27;s episode: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>it helps us ensure a smooth, glitch-free release.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Wed, 25 Nov 2026 at 04:10 UTC, Satv Bhargav wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay,<br><br>Thanks a lot.<br><br>Could you please share the details regarding the production costs?<br><br>Regards,<br>Satv Bhargav<br>PR Executive</blockquote></div>",
+  "subject": "Re: Gratitude! | Beerud @ Gupshup <> Founder Thesis",
+  "text": "hi Satv,\n\na quick nudge on the key info and assets for Beerud's episode: podm.in/thank-you\n\nit helps us ensure a smooth, glitch-free release.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f8129b418f49170519e55",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3f019a301a7f8129b418f49170519e55",
+   "property": "Status"
+  },
+  {
+   "empty": true,
+   "page": "3f019a301a7f8129b418f49170519e55",
+   "property": "Guest form"
+  }
+ ],
+ "expires": "2026-12-08T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T02:58:08+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "beerud-form-chaser1-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T03:00:00+00:00",
+ "recipient_note": "Reply on Satv's 25 Nov mail (INBOX:1418, their side's latest; Zoya's 29 Nov patron-cost reply on it went to Satv and Akshay). To Satv (Aim High, PR: team version of routine 5); Cc team@ (on Satv's message, a team address, added back) and Akshay. Beerud and Utpreksha were taken off by their side on Satv's mail and are not added back (decision 702).",
+ "rule_version": "zoya-slow composer 7 Dec 11:43 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1418",
+ "to_refs": [
+  "people:3f019a301a7f818d89c5f8afa2bd036b"
+ ],
+ "voice": "zoya"
+}
