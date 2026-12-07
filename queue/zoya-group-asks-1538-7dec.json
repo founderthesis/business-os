@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted: 3 asks (Krsnaa, Mohit, Prozeal) and 2 new pitches' (Source WhatsApp, Source ID 'outbox:zoya-group-asks-1538-7dec', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya group updates to Akshay (decision 304); his asks live on the rows (decision 411)",
@@ -15,16 +15,17 @@
    "at": "2026-12-07T07:55:16+00:00",
    "attempt": "att-ykqzfedwtm",
    "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-07T07:55:28+00:00",
+     "provider_id": "wa:3EB0B9FC752575DB3FE906",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-07T07:55:16+00:00",
-  "attempt": "att-ykqzfedwtm",
-  "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +46,13 @@
    "attempt": "att-ykqzfedwtm",
    "event": "claimed",
    "owner": "cse_019pwcUzg5HRQVNFTqYyYFsx"
+  },
+  {
+   "at": "2026-12-07T07:55:28+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "wa:3EB0B9FC752575DB3FE906",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-asks-1538-7dec",
@@ -52,7 +60,7 @@
  "not_before": "2026-12-07T06:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
