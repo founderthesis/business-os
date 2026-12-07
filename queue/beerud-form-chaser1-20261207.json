@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-07: Zoya sent form chaser 1 (team version) to Satv; chaser 2 on 14 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8155a98ce5537418b40a",
+  "at": "2026-12-07T04:49:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 5 mail 1, team version, word for word (decision 523; Cadences: day 7 after the 24 Nov thank-you, held by the 7-day rule to 7 Dec); no guest form on the row or in Guest forms",
@@ -68,6 +70,11 @@
    "evidence": "3e0b7349-0019-4407-a69f-132edef36702",
    "provider_id": "sent-pending",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8155a98ce5537418b40a",
+   "at": "2026-12-07T04:49:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "beerud-form-chaser1-20261207",
