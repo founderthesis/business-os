@@ -28,6 +28,12 @@
   {
    "at": "2026-12-07T06:50:00+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T06:55:00+00:00",
+   "by": "cse_019pwcV1DW97biQZ9ZhmRGuV",
+   "event": "cancelled",
+   "reason": "prep note landed 06:54Z; replaced by upasana-themes-20261207 with the themes"
   }
  ],
  "id": "upasana-themes-hold-20261207",
@@ -36,7 +42,7 @@
  "recipient_note": "INBOX 1783: From Upasana, To Zoya, Cc ad@. To Upasana, Cc Akshay.",
  "rule_version": "zoya-day wake 7 Dec 15:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1783",
  "to_refs": [
   "people:42319a301a7f8113b0cee0a7a7e3a99d"
