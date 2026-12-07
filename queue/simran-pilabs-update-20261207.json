@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Simran asked for an update; Zoya said the feature is being written, link once live'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a30-1a7f-8148-a35d-fbd090f528d1",
+  "at": "2026-12-07T08:52:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 'any update?' reply (Rules for Zoya section 4); feature status from the row (Ranjita writing, post agreed 3 Dec)",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2184",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a30-1a7f-8148-a35d-fbd090f528d1",
+   "at": "2026-12-07T08:52:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "simran-pilabs-update-20261207",
