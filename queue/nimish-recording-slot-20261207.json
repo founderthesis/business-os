@@ -1,0 +1,52 @@
+{
+ "action_key": "41d19a301a7f81b4b6bfe223693cb2af:decision:call-precall-20261207:2026-12-07T20:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: recording slot request for Nimish Goel' (Kind Email out, Engagement 41d19a301a7f81b4b6bfe223693cb2af)",
+  "Status Booking; Waiting on Guest or PR; Next action 'Waiting on Sourav: Nimish books the 2-hour recording at podm.in/book (asked 7 Dec)'; Chase step 0; Next date 2026-12-12",
+  "Claude note line '2026-12-07: recording slot request sent to Sourav after the precall (podm.in/book)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Precall held 7 Dec (Gemini notes: next step 'book a 2 hour slot for the long form podcast recording'); Recording slot request after the call (Rules for Zoya, what a FT chase asks for; decision 654)",
+  "evidence_ref": "gmail:1a2502900af15590"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:41d19a301a7f810dac70c5c184194b75",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Sourav,</p><p>thanks for setting up the call with Nimish today. Akshay enjoyed it and would love to record the episode.</p><p>please book a 2 hour recording slot here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>looking forward to the conversation.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 6 Dec 2026 at 15:02 UTC, Sourav Saha wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>I've booked the 30-minute planning call with Akshay for tomorrow (Monday)<br>at 4 PM.<br><br>Looking forward to it!</blockquote></div>",
+  "subject": "Re: Nimish Goel of TrueFan AI for Founder Thesis",
+  "text": "hi Sourav,\n\nthanks for setting up the call with Nimish today. Akshay enjoyed it and would love to record the episode.\n\nplease book a 2 hour recording slot here: podm.in/book\n\nlooking forward to the conversation.\n\nbest,\nZoya \u2728\n\nOn Sun, 6 Dec 2026 at 15:02 UTC, Sourav Saha wrote:\n> Hi Zoya,\n>\n> I've booked the 30-minute planning call with Akshay for tomorrow (Monday)\n> at 4 PM.\n>\n> Looking forward to it!"
+ },
+ "engagement_ref": "41d19a301a7f81b4b6bfe223693cb2af",
+ "expect": [
+  {
+   "equals": "Precall done",
+   "page": "41d19a301a7f81b4b6bfe223693cb2af",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-08T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T12:47:48+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "nimish-recording-slot-20261207",
+ "mode": "live",
+ "not_before": "2026-12-07T12:50:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94822/94822, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1770",
+ "to_refs": [
+  "people:41d19a301a7f81378f4fe6e088bd3229"
+ ],
+ "voice": "zoya"
+}
