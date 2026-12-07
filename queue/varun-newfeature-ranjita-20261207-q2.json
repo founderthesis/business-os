@@ -1,0 +1,59 @@
+{
+ "action_key": "3f019a301a7f81d2a410eaeecc806a01:team:call-cto-20261207:2026-12-07T00:00:00+09:00",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: WhatsApp to Ranjita: new feature Varun Mukhi (Vetro Power)' (Engagement 3f019a301a7f81d2a410eaeecc806a01)",
+  "Next action: in the Zoya segment, drop 'WhatsApp Ranjita the new feature (7 Dec);' so it reads 'Zoya: once Published feature is set, send Yuti the link plus happy to correct anything factually off; no mail before that'; Zoya date 2026-12-29",
+  "Claude note line '2026-12-07: Zoya WhatsApped Ranjita the new feature (go live Tue 29 Dec) (zoya-slow 17:54, sent by Zoya day)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free written feature hand-off to Ranjita (decisions 636, 641, 645; zoya-day duty 3/: WhatsApp her the new feature); Varun exempt from the collab (Akshay, 7 Dec, decision 759)",
+  "evidence_ref": "Row change Activity 42f19a301a7f81e79499d1a353f5f53e; requeued 7 Dec 21:38 after the sender blocked the Google doc link (Ranjita's 11:09Z 'ok' answered the calendar message, not this)"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 new feature for founderthesis.com: Varun Mukhi (Vetro Power), call notes are on the Engagement: https://app.notion.com/p/3f019a301a7f81d2a410eaeecc806a01"
+   },
+   {
+    "seq": 2,
+    "text": "it's on your publishing calendar for Tue 29 Dec. exempt from the LinkedIn collab ask, so no consent mail"
+   },
+   {
+    "seq": 3,
+    "text": "Yuti (Mirabilis) is waiting on it, so I'll send her the link the day it's live"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f81d2a410eaeecc806a01",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "3f019a301a7f81d2a410eaeecc806a01",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-08T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-07T12:47:55+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "varun-newfeature-ranjita-20261207-q2",
+ "mode": "live",
+ "not_before": "2026-12-07T12:50:00+00:00",
+ "rule_version": "zoya-day wake 7 Dec 21:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
