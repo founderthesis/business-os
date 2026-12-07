@@ -179,7 +179,22 @@ Before any theme is written:
 
 ## Sri's brief format (Sri, Arthur Hayes brief, 25 Nov 2026; supersedes "Dossier structure" below where they differ)
 
-Sri rewrote the Arthur Hayes dossier into his own "Host and production brief" and shared it on Slack as the model. After that recording he said our dossier "read as a good research piece but not as talking points" and missed out-of-the-box topics (agentic commerce, how agents actually work). So the dossier is now a brief Sri can run a 60-minute conversation from, not a research file. Research still happens (Phase 1); it shows up inside the questions, not as prose around them.
+Sri rewrote the Arthur Hayes dossier into his own "Host and production brief" and shared it on Slack as the model. After that recording he said our dossier "read as a good research piece but not as talking points" and missed out-of-the-box topics (agentic commerce, how agents actually work). Sri likes the research and keeps it: his brief is built on our dossier, which is why it carries little research of its own (Akshay, 8 Dec: "overall he likes what we build, his feedback was only on questions. his version does not have much research because he got it from our version"). So the dossier keeps every research section below (background, angle, the dated timeline, the deeper briefs, sources) as the reference part, and adds his brief as the front part Sri runs the hour from. What changes is the questions: see "Provocative questions" below.
+
+## Provocative questions (Sri, Arthur Hayes brief; Akshay, 8 Dec)
+
+Our Arthur questions came from the evidence: a fact we found, then a question about it ("by your own bar, was that a pop?"). The guest answers those with a number or by correcting the premise. Sri's came from the guest's thesis, aimed at its weak point, so the guest has to defend something. Build every act's main question, and most follow-up angles, with one of these six moves. The research is the ammunition inside them, not the question itself.
+
+1. **His own legacy turned back on him.** "You helped create the perpetual swap... you could also argue that the perp helped turn crypto into a giant leveraged casino. How do you reconcile those two things?"
+2. **The contradiction inside his worldview.** "Bitcoin was born out of the failure of the traditional financial system and the bailouts of 2008. Yet... the biggest driver of Bitcoin's success is precisely those bailouts... Has Bitcoin become dependent on the very system it was designed to escape?" Also: what he says against what he builds ("You argue we're massively overinvesting in AI compute. How does that square with building a compute economy?").
+3. **Falsifiability.** "the mechanisms change... But the ending is almost always the same... What would actually falsify your thesis?"
+4. **Counterfactual or analogy.** "Had FTX survived long enough for that Anthropic investment to mature... would Silicon Valley be celebrating him...?" / "Electricity is fundamental to economic activity, yet businesses don't denominate their balance sheets in kilowatt-hours."
+5. **The industry-sized question.** One act per brief asks whether the whole field has kept its promise: "If you strip away the wealth created by rising token prices, what do you think crypto has actually contributed to the world over the last fifteen years?" Mark it DO NOT SKIP. Under decision 688 write the same provocation in onchain terms ("Has onchain finance delivered on its promise, or is it the next trade?"); Sri can choose his own words on tape.
+6. **Capture and value.** Who wins when the field succeeds: "Is that crypto winning, or traditional finance absorbing crypto?" / "who captures the economics... Why should it necessarily be the blockchain?"
+
+The test for every main question: could the guest answer it with a talking point, a product line or a single number? Then rewrite it with one of the six moves. Questions that only check a fact go to the follow-up angles or the verify flags.
+
+Hard on ideas, inventions and incentives; never an accusation of the person. "Did the perp help build a casino?" is fair. "Did you mislead investors?" is not. Keep his long spoken shape (preamble, his own read, a number, then the ask) for the main question; the follow-up angles can be short.
 
 **Page 1, editorial direction.**
 - A provocative title question as the episode's frame ("Has crypto failed?" was his; under decision 688 write it in onchain terms, e.g. "Is TradFi absorbing onchain finance?").
@@ -305,7 +320,7 @@ Roughly one turn in three is him compressing a long answer into one sentence and
 
 ## Pushback register
 
-He challenges the architecture and the market logic. He does not challenge the person.
+He challenges the architecture and the market logic, and in his own brief he challenges the guest's ideas, inventions and incentives head on (see "Provocative questions"). He never accuses the person.
 
 **Concede first, then counter.** "Yeah, no, very true. But at the same time, I also feel..."
 
@@ -360,7 +375,11 @@ Give the backstory theme a callback line to the opening question. He does this o
 
 ## The close
 
-One question. Always a horizon with a number attached.
+Two closes; use the conviction close by default, the horizon as an option.
+
+**Conviction close (Sri's brief):** "What's the one thing about the next decade of finance that you think most intelligent people today are getting fundamentally wrong?" Then: "And what is the biggest thing you yourself could be wrong about?"
+
+**Horizon close:** one question with a number attached.
 
 > "Jim, what would a successful tokenized capital market look like to you in 2030?"
 > "what would be your three-year projection around what sky issuance will be at? Where do you see your TVL? Just paint that picture."
@@ -599,3 +618,4 @@ A dossier that only helps two insiders enjoy themselves has failed. Every theme 
 
 - 2026-11-25: our Arthur Hayes dossier "read as a good research piece but not as talking points" and missed out-of-the-box topics like agentic commerce (Sri, after the recording; meeting notes 42319a301a7f802e94c2c9f494f0348c). Fixed by "Sri's brief format" above.
 - 2026-11-27: build every brief in Sri's format from his Arthur Hayes brief on Slack (#unhashed_podcast, 25 Nov), and in the decision 688 vocabulary (Akshay).
+- 2026-12-08: Sri likes what we build; his only feedback was on the questions, and his Arthur brief builds on our research rather than replacing it (Akshay, CTO chat: "overall he likes what we build, his feedback was only on questions. his version does not have much research because he got it from our version. See his work as building on what we submitted"). Kept the research sections; added "Provocative questions" and the conviction close.
