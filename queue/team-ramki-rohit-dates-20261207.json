@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: release date asks to Sarika (Ramki 17 Dec, Rohit 14 Dec)' linked to Ramki's Engagement 3ed19a301a7f8140bbb6f52a26e3f74c and Rohit's Engagement 3ed19a301a7f8151a3e6fdb196f14e6f"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8101afa4c7cd9ec04105",
+  "at": "2026-12-07T05:03:50+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 2 (decisions 514, 628): -10 days ask to Sarika in Zoya <> Team for Ramki (17 Dec); team ask chase every 2 working days for Rohit (Rules for Zoya, asks of the team)",
@@ -65,6 +67,11 @@
    "part": 1,
    "provider_id": "3EB006BF0B306D5B8C7ABA",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8101afa4c7cd9ec04105",
+   "at": "2026-12-07T05:03:50+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-ramki-rohit-dates-20261207",
