@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: checked live: meta, og and twitter description and structured data still carry the Rs 50 to 60 crore line; Ranjita chased (decision 748)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81e8a536cd3500336abc",
+  "at": "2026-12-07T05:03:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature correction chase (decision 748): one DM a day at the first wake while a fix is missing, naming only what is still wrong",
@@ -61,6 +63,11 @@
    "part": 1,
    "provider_id": "3EB08228EA4B6A7B2016AB",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81e8a536cd3500336abc",
+   "at": "2026-12-07T05:03:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261207",
