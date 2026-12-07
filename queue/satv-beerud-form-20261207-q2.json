@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Satv filled the guest form for Beerud (photo, logo, LinkedIn); Zoya acknowledged (decision 622); form chaser stopped'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81c082b6f4b68be12853",
+  "at": "2026-12-07T14:46:54+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Form-filled reply (decision 622): Guest forms row 42f19a301a7f815eb4f4f3f207b6e770 has photo, logo, guest and company LinkedIn",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "21df2b91-0ab3-450e-a407-d23d98a3c69c",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81c082b6f4b68be12853",
+   "at": "2026-12-07T14:46:54+00:00",
+   "event": "applied"
   }
  ],
  "id": "satv-beerud-form-20261207-q2",
