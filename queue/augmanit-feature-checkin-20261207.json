@@ -9,7 +9,7 @@
   "Claude note line (top): '2026-12-07: Zoya sent the one free feature check-in to Andreas (decision 661), with the post ask (706) and podm.in/ft-feature (743); no chase after this; Saturday Park proposals if no reply in 30 days from 26 Nov offer (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Wording page 'Free feature check-in (7 days)' adapted for the founder himself, plus Mail 8b's open ask (decision 706: no article without the LinkedIn post); podm.in/ft-feature for every feature call (decision 743, 45 minutes); 7-day rule from Mail 8b (30 Nov 03:53 UTC) clears at 03:53 UTC today",
@@ -19,19 +19,17 @@
   {
    "at": "2026-12-07T04:54:08+00:00",
    "attempt": "att-gzyfjdyqjp",
+   "evidence": null,
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83",
-   "parts": {}
+   "parts": {},
+   "provider_id": "f39ce47a-051a-4da3-917a-73ec540329f2",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T04:54:08+00:00",
-  "attempt": "att-gzyfjdyqjp",
-  "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
- },
  "content": {
   "html": "<p>hi Andreas,</p><p>checking in on your free written feature on founderthesis.com. once you confirm the LinkedIn post tagging Akshay, you can pick a time for the 45-minute call with him here: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 03:53 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hi Andreas,<br><br>one thing to confirm before your call with Akshay: the feature is free, and in return we ask for one LinkedIn post from you tagging Akshay with the link, something like:<br><br>&quot;had an interesting chat with Akshay Datt on the journey of building Augmanit AI. check it out here: &lt;link&gt;&quot;<br><br>does that work?<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Guest idea for Founder Thesis: what a founder knows and cannot hand over",
@@ -56,6 +54,13 @@
    "attempt": "att-gzyfjdyqjp",
    "event": "claimed",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
+  },
+  {
+   "at": "2026-12-07T04:56:23+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "f39ce47a-051a-4da3-917a-73ec540329f2",
+   "result": "accepted"
   }
  ],
  "id": "augmanit-feature-checkin-20261207",
@@ -64,7 +69,7 @@
  "recipient_note": "Reply on Zoya's Mail 8b of 30 Nov (Sent 1852, the thread's latest; nothing from Andreas since his 26 Nov yes). To Andreas (the founder, self-pitched); Cc Akshay.",
  "rule_version": "zoya-slow composer 7 Dec 11:43 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1852",
  "to_refs": [
   "people:41719a301a7f818cbe37df05a1b36b8f"
