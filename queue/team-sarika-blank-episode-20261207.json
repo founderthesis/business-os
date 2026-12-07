@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent: blank 8 Dec Episode row ask to Sarika' (Source WhatsApp, Source ID 'outbox:team-sarika-blank-episode-20261207', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "CTO, 7 Dec 12:09 JST: ask Sarika once in Zoya <> Team which episode the blank 8 Dec Episode row is (release dates are Sarika's, decision 514)",
@@ -15,16 +15,17 @@
    "at": "2026-12-07T04:52:46+00:00",
    "attempt": "att-xsfvvdfajd",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-07T04:52:56+00:00",
+     "provider_id": "3EB06F4FAE8230A0496B39",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-07T04:52:46+00:00",
-  "attempt": "att-xsfvvdfajd",
-  "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-xsfvvdfajd",
    "event": "claimed",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
+  },
+  {
+   "at": "2026-12-07T04:52:56+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB06F4FAE8230A0496B39",
+   "result": "accepted"
   }
  ],
  "id": "team-sarika-blank-episode-20261207",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-07T04:30:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 11:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
