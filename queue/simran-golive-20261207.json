@@ -5,7 +5,7 @@
   "Claude note line '2026-12-07: Simran asked to close before 10 Dec; Zoya gave the Go live date Wed 16 Dec (decision 758, FIFO)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Timeline ask gets the Go live date (decision 758: first in, first out, never move an earlier row); Go live Wed 16 Dec on the row",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-07T09:53:03+00:00",
    "attempt": "att-gzbpdabmpc",
+   "evidence": null,
    "owner": "cse_019pwcV336PEX2BKf4aaDPzW",
-   "parts": {}
+   "parts": {},
+   "provider_id": "ff3accc9-fb58-4147-ac95-87bf82d4abed",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T09:53:03+00:00",
-  "attempt": "att-gzbpdabmpc",
-  "owner": "cse_019pwcV336PEX2BKf4aaDPzW"
- },
  "content": {
   "html": "<p>hi Simran,</p><p>we publish features in order, one a day, and the earliest free day for Ankush's article is Wed 16 Dec. it goes live then, and we'll share the link on this thread that day.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 08:06 UTC, Simran singh vats wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hello Zoya,\r<br>\r<br>Considering the targets and deliverables we need to achieve, I request you\r<br>to please consider this and try to close it before 10th December.\r<br>Thank you for your understanding.</blockquote></div>",
   "subject": "Re: Exploring Podcast | Deepfakes, Synthetic Identities & the New Age of Cyber Threats| pi-labs",
@@ -52,6 +50,13 @@
    "attempt": "att-gzbpdabmpc",
    "event": "claimed",
    "owner": "cse_019pwcV336PEX2BKf4aaDPzW"
+  },
+  {
+   "at": "2026-12-07T09:53:58+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "ff3accc9-fb58-4147-ac95-87bf82d4abed",
+   "result": "accepted"
   }
  ],
  "id": "simran-golive-20261207",
@@ -59,7 +64,7 @@
  "not_before": "2026-12-07T08:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 17:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1791",
  "to_refs": [
   "people:3ee19a301a7f8100875ddec26dcd481c"
