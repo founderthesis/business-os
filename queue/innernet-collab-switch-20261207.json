@@ -6,7 +6,9 @@
   "Claude note line '2026-12-07: Zoya sent Mail 6 (collab replaces the post ask, decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8142a255e0bb99dac049",
+  "at": "2026-12-07T12:52:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 759 Mail 6, one-time collab switch (Akshay ok 7 Dec)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2200",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8142a255e0bb99dac049",
+   "at": "2026-12-07T12:52:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "innernet-collab-switch-20261207",
