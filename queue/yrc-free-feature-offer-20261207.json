@@ -9,7 +9,9 @@
   "Claude note line (top): '2026-12-07: free feature offered, no chase (661); founder unnamed, offer says YRC's founder; Park proposals 6 Jan if silent (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81dfb7fdcea2b902e5f3",
+  "at": "2026-12-07T04:50:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature offer: silent sponsored lead (FT)', word for word with 'YRC's founder' in the guest-name slot (the pitch never named the founder; no guess); decisions 660, 661; the 11 Sep offer did not name the free feature (5c), so it goes once",
@@ -61,6 +63,11 @@
    "evidence": "2bec1dc5-1be4-4f6e-8b92-a157f6e54a50",
    "provider_id": "sent-pending",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81dfb7fdcea2b902e5f3",
+   "at": "2026-12-07T04:50:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "yrc-free-feature-offer-20261207",
