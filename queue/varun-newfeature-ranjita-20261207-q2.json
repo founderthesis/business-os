@@ -6,7 +6,9 @@
   "Claude note line '2026-12-07: Zoya WhatsApped Ranjita the new feature (go live Tue 29 Dec) (zoya-slow 17:54, sent by Zoya day)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f8113ba85c6de78aeb829",
+  "at": "2026-12-07T14:46:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free written feature hand-off to Ranjita (decisions 636, 641, 645; zoya-day duty 3/: WhatsApp her the new feature); Varun exempt from the collab (Akshay, 7 Dec, decision 759)",
@@ -94,6 +96,11 @@
    "part": 3,
    "provider_id": "3EB094AD907E072CAC98A7",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f8113ba85c6de78aeb829",
+   "at": "2026-12-07T14:46:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "varun-newfeature-ranjita-20261207-q2",
