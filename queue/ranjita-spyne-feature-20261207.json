@@ -11,9 +11,21 @@
   "authority": "zoya-day duty: free feature step 3 (Ranjita writes and publishes; Zoya WhatsApps her) after the post agreement gate (decision 706); team WhatsApp (decision 226)",
   "evidence_ref": "notion:42e19a301a7f817cb14bfb570d509a2a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T04:51:44+00:00",
+   "attempt": "att-scgrccndeq",
+   "owner": "cse_019pwcV1KMcyLPCexPD7ve83",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-07T04:51:44+00:00",
+  "attempt": "att-scgrccndeq",
+  "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
+ },
  "content": {
   "parts": [
    {
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-06T22:57:47+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T04:51:44+00:00",
+   "attempt": "att-scgrccndeq",
+   "event": "claimed",
+   "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
   }
  ],
  "id": "ranjita-spyne-feature-20261207",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-07T04:30:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
