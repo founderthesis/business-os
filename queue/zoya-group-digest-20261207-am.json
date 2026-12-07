@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c b digest (decision 304): a row newly Waiting on Akshay since the morning brief",
   "evidence_ref": "routine:whatsapp:0c"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-07T00:51:22+00:00",
+   "attempt": "att-zuesvummzh",
+   "owner": "cse_019pwcV4SJfaSDyVnRR1jKNt",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-07T00:51:22+00:00",
+  "attempt": "att-zuesvummzh",
+  "owner": "cse_019pwcV4SJfaSDyVnRR1jKNt"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-07T00:49:07+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-07T00:51:22+00:00",
+   "attempt": "att-zuesvummzh",
+   "event": "claimed",
+   "owner": "cse_019pwcV4SJfaSDyVnRR1jKNt"
   }
  ],
  "id": "zoya-group-digest-20261207-am",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-07T00:50:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 09:38 JST, release 1816f62, rules pages read in full (72014/72014, 94261/94261, 6834/6834, 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
