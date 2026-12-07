@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: WhatsApp to Ranjita: is Ramakant's collab post up' (Engagement 3f819a301a7f8182b7aafacb6430deb6)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f815bb6e2c0d42b67950f",
+  "at": "2026-12-07T14:46:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature go-live: Mail 8 waits for Ranjita's collab post (decision 759); team WhatsApp in team hours (Rules for Zoya section 6)",
@@ -70,6 +72,11 @@
    "part": 2,
    "provider_id": "3EB0931FD893D50200A55E",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f815bb6e2c0d42b67950f",
+   "at": "2026-12-07T14:46:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "ramakant-collabpost-ranjita-20261207-q2",
