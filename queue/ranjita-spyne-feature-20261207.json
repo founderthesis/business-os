@@ -5,7 +5,7 @@
   "Claude note line '2026-12-07: Ranjita WhatsApped the feature step (post agreed 6 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "zoya-day duty: free feature step 3 (Ranjita writes and publishes; Zoya WhatsApps her) after the post agreement gate (decision 706); team WhatsApp (decision 226)",
@@ -16,16 +16,17 @@
    "at": "2026-12-07T04:51:44+00:00",
    "attempt": "att-scgrccndeq",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-07T04:52:05+00:00",
+     "provider_id": "3EB0863C57BE93A25A0910",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-07T04:51:44+00:00",
-  "attempt": "att-scgrccndeq",
-  "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
- },
  "content": {
   "parts": [
    {
@@ -53,6 +54,13 @@
    "attempt": "att-scgrccndeq",
    "event": "claimed",
    "owner": "cse_019pwcV1KMcyLPCexPD7ve83"
+  },
+  {
+   "at": "2026-12-07T04:52:05+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0863C57BE93A25A0910",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-spyne-feature-20261207",
@@ -60,7 +68,7 @@
  "not_before": "2026-12-07T04:30:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 07:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
