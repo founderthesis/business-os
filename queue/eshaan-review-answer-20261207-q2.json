@@ -6,7 +6,9 @@
   "Claude note line '2026-12-07: Priya asked to see the article before Eshaan accepts the collab (INBOX 1809); Zoya gave the standard answer (no pre-publish review, corrections after) and asked again for the collab'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81a7b8aef9469bdd33cd",
+  "at": "2026-12-07T14:46:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Standard answer (decisions 585, 667; zoya-day: a request to review a feature before it's live, both parts, Akshay 7 Dec); collab ask per decision 759",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2205",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81a7b8aef9469bdd33cd",
+   "at": "2026-12-07T14:46:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "eshaan-review-answer-20261207-q2",
