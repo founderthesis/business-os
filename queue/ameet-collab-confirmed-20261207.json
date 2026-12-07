@@ -15,19 +15,17 @@
   {
    "at": "2026-12-07T11:55:06+00:00",
    "attempt": "att-pknuztedey",
+   "evidence": "superseded by newer message: Palak INBOX:1803 11:07Z asks for a sample feature story, after record composed",
    "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-07T11:55:06+00:00",
-  "attempt": "att-pknuztedey",
-  "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
- },
  "content": {
   "html": "<p>thanks, Palak!</p><p>one small change on our side: Ameet won't need to write a post. when the article goes live, Akshay will share it on his LinkedIn with Ameet added as a collaborator, so Ameet just accepts the collab request.</p><p>we'll share the go-live date after the call.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 7 Dec 2026 at 10:40 UTC, Palak Gupta wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>That works perfectly. I will have Ameet pick a slot and we are happy to<br>share the post as requested.<br><br>Thanks!</blockquote></div>",
   "subject": "Re: Ameet Padiyar <> Founder Thesis",
@@ -52,6 +50,13 @@
    "attempt": "att-pknuztedey",
    "event": "claimed",
    "owner": "cse_019pwcUzk68Aw7PjCNgoAbSZ"
+  },
+  {
+   "at": "2026-12-07T11:55:31+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Palak INBOX:1803 11:07Z asks for a sample feature story, after record composed",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "ameet-collab-confirmed-20261207",
@@ -59,7 +64,7 @@
  "not_before": "2026-12-07T10:55:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 19:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94822/94822, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:1802",
  "to_refs": [
   "people:3f019a301a7f81a696a7f73df4b511b0"
