@@ -15,7 +15,13 @@
    "at": "2026-12-07T12:51:28+00:00",
    "attempt": "att-tvqahrfwny",
    "owner": "cse_019pwcV2GieUd1uz6C5w483S",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-07T12:54:23+00:00",
+     "provider_id": "3EB0AC30728DF3505E2B97",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -50,6 +56,13 @@
    "attempt": "att-tvqahrfwny",
    "event": "claimed",
    "owner": "cse_019pwcV2GieUd1uz6C5w483S"
+  },
+  {
+   "at": "2026-12-07T12:54:23+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0AC30728DF3505E2B97",
+   "result": "accepted"
   }
  ],
  "id": "ramakant-collabpost-ranjita-20261207-q2",
