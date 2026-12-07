@@ -5,7 +5,9 @@
   "Claude note line '2026-12-07: Simran (leaving pi-labs this week) asked again to publish before 10 Dec; holding reply, on Akshay's list (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "42f19a301a7f81c0af3fe0ead74c6c0b",
+  "at": "2026-12-07T12:52:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply: a publishing-date ask goes to Akshay (Rules for Zoya section 4; decisions 390, 571, 707)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:Sent2193",
    "result": "accepted"
+  },
+  {
+   "activity": "42f19a301a7f81c0af3fe0ead74c6c0b",
+   "at": "2026-12-07T12:52:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "simran-hold-20261207",
