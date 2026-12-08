@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-08: Zoya sent Mail 2 (call booked, decision 759) to Ankit, Cc Akshay (Zoya day 09:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81d29cd3e328c22ecc69",
+  "at": "2026-12-08T02:45:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature: the LinkedIn collab', Mail 2 (decision 759): the feature call is booked; the ask line is left out because the collab is confirmed (his 30 Nov LinkedIn post agreement counts as confirmed, Akshay 7 Dec)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2211",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81d29cd3e328c22ecc69",
+   "at": "2026-12-08T02:45:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "emailwish-feature-call-booked-20261208",
