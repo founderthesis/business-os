@@ -1,0 +1,61 @@
+{
+ "action_key": "41719a301a7f81cf97b6f16073520713:followup:seq-1-2:2026-12-08T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored follow-up 2 (last) to Akbar (Priya Goutham)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 41719a301a7f81cf97b6f16073520713:followup:seq-1-2:2026-12-08T00:00:00+09:00, Engagement 41719a301a7f81cf97b6f16073520713)",
+  "Next action: replace segment 'Zoya [followup seq-1-2 2026-12-08T00:00:00+09:00]: sponsored follow-up 2 (last) to Akbar on 8 Dec, ...' with 'Zoya [followup seq-1-3 2026-12-15T00:00:00+09:00]: no reply to follow-up 2 by 15 Dec: They declined (decision 664)' (Akbar's segment stays)",
+  "Zoya date = 2026-12-15",
+  "Chase step = 2",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Last activity = '8 Dec, Zoya to Akbar: sponsored follow-up 2 (last), Spotlight December price'",
+  "Claude note line '2026-12-08: Zoya sent sponsored follow-up 2 (last) to Akbar (both paid options; Spotlight INR 30,000 holds for a December booking, INR 50,000 from 1 Jan, decision 749)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 1, section 5c follow-up 2 (last) after interest (Akbar's call with Akshay, 24 Nov); Spotlight December price line per decision 749",
+  "evidence_ref": "notion:engagement:41719a301a7f81cf97b6f16073520713"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Akbar,</p><p>just following up one last time on Priya. if a sponsored appearance on Founder Thesis isn't right for Priya just now, The Spotlight Podcast is the lower-priced option.</p><p>the INR 30,000 + GST we quoted for Spotlight holds for a booking confirmed in December. from 1 Jan it moves to INR 50,000 + GST.</p><p>all the Founder Thesis details are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a>. let me know which one suits Priya.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 08:00 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hey Akbar,</p><p>checking in on Priya: would a sponsored appearance on Founder Thesis or on The Spotlight Podcast suit her? happy to answer any questions.</p><p>best,<br>Zoya \u2728</p><div>On Tue, 24 Nov 2026 at 12:45 UTC, Zoya wrote:<br><blockquote>hey Akbar!<br><br>as discussed with Akshay, here are both options for Priya, with links and costs.<br><br>1/ a sponsored appearance on Founder Thesis: INR 1,00,000 + GST (or USD 1,200 for dollar invoicing). The easiest way to think about it is B2B influencer spend. Instead of paying for impressions, Priya gets an hour of attention from the people Bunjy Digital sells to, hires from and raises from: 50k+ director level and above folks follow us on LinkedIn (280k+ followers in all), and guest profiles on founderthesis.com get 300k+ Google search impressions a month. Details: podm.in/sponsored<br><br>2/ The Spotlight Podcast, our second channel, at INR 30,000 + GST, fully payable upfront. Compared with a sponsored Founder Thesis feature:<br><br>\u2022 YouTube reach and engagement will be lower: the channel has fewer followers<br>\u2022 web presence, SEO and AI-engine discovery stay the same: Priya gets an article on founderthesis.com<br>\u2022 LinkedIn engagement is a little lower: one promotional post, no LinkedIn newsletter<br>\u2022 you get the video files and full reuse rights, to publish on your own channel or cut your own clips; we don't make clips for Spotlight<br><br>the Founder Thesis feature details are here: podm.in/why-sponsor<br><br>let me know which one suits Priya!<br><br>best,<br>Zoya \u2728</blockquote></div></blockquote></div>",
+  "subject": "Re: A gentle reminder- How a digital marketing agency makes money when AI does half the work: an episode idea with Priya Goutham",
+  "text": "hey Akbar,\n\njust following up one last time on Priya. if a sponsored appearance on Founder Thesis isn't right for Priya just now, The Spotlight Podcast is the lower-priced option.\n\nthe INR 30,000 + GST we quoted for Spotlight holds for a booking confirmed in December. from 1 Jan it moves to INR 50,000 + GST.\n\nall the Founder Thesis details are here: podm.in/why-sponsor. let me know which one suits Priya.\n\nbest,\nZoya \u2728\n\nOn Tue, 1 Dec 2026 at 08:00 UTC, Zoya wrote:\n> hey Akbar,\n>\n> checking in on Priya: would a sponsored appearance on Founder Thesis or on The Spotlight Podcast suit her? happy to answer any questions.\n>\n> best,\n> Zoya \u2728"
+ },
+ "engagement_ref": "41719a301a7f81cf97b6f16073520713",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "41719a301a7f81cf97b6f16073520713",
+   "property": "Status"
+  },
+  {
+   "equals": "1",
+   "page": "41719a301a7f81cf97b6f16073520713",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-08T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T03:06:58+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "bunjy-sponsored-fu2-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T03:45:00+00:00",
+ "recipient_note": "Reply on Zoya's 1 Dec follow-up 1 (latest on the Bunjy thread, nothing from Akbar since): To Akbar, Cc Akshay, as on that message.",
+ "rule_version": "zoya-slow composer 8 Dec 12:01 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1933",
+ "to_refs": [
+  "people:41719a301a7f81378cf8c98b8fbd32e5"
+ ],
+ "voice": "zoya"
+}
