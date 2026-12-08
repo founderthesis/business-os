@@ -1,0 +1,53 @@
+{
+ "action_key": "3f019a301a7f8136b0bef362b06d0f8c:release-date-update:2026-12-08",
+ "after_send": [
+  "Activity 'Zoya sent: release date update to Erin for Anmol Madan' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a301a7f8136b0bef362b06d0f8c:release-date-update:2026-12-08, Engagement 3f019a301a7f8136b0bef362b06d0f8c, Episode 3fc19a301a7f81fd98ebdf089a97b584, Captured today, sent plain text in the body)",
+  "Last activity = '8 Dec, Zoya to Erin: release date update, now the 2nd week of March (tentative)'",
+  "Claude note line (top) on 3f019a301a7f8136b0bef362b06d0f8c: '2026-12-08: Zoya sent the release date update to Erin (JRB Communications, writing from Johanna's mailbox): now the 2nd week of March, was the 2nd week of February (Planned release 2027-03-08; decision 676, CTO moved FT dates 8 Dec)'",
+  "Next action: 'Release planned 2nd week of February (tentative, told Erin 13 Nov)' becomes 'Release planned 2nd week of March (tentative, told Erin 8 Dec)'; the rest unchanged"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "CTO carried item, 8 Dec 17:40 JST: release-date update under decision 676 (CTO moved 22 FT release dates 17:33 JST; told 2nd week of February, Episode Planned release now 2027-03-08, checked 8 Dec 18:15 JST); wording page 'Release date (post-recording)' (decision 575), with 'now' added; recipients per Rules for Zoya section 2",
+  "evidence_ref": "notion:episode:3fc19a301a7f81fd98ebdf089a97b584"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Erin,</p><p>just wanted to update you that we are now looking at releasing Anmol&#x27;s episode in the 2nd week of March.</p><p>please treat this as tentative guidance, subject to changes. we will confirm the exact date about a week before release.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Fri, 13 Nov 2026 at 17:16 UTC, Johanna Ramos-Boyer wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thank you for the update.<br><br>Best,<br>Erin</blockquote></div>",
+  "subject": "Re: Re: Next Steps | FT Podcast <> Anmol @ RadiantGraph",
+  "text": "hi Erin,\n\njust wanted to update you that we are now looking at releasing Anmol's episode in the 2nd week of March.\n\nplease treat this as tentative guidance, subject to changes. we will confirm the exact date about a week before release.\n\nbest,\nZoya \u2728\n\nOn Fri, 13 Nov 2026 at 17:16 UTC, Johanna Ramos-Boyer wrote:\n> Thank you for the update.\n>\n> Best,\n> Erin"
+ },
+ "engagement_ref": "3f019a301a7f8136b0bef362b06d0f8c",
+ "expect": [
+  {
+   "equals": "2027-03-08",
+   "page": "3fc19a301a7f81fd98ebdf089a97b584",
+   "property": "Planned release"
+  }
+ ],
+ "expires": "2026-12-09T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T09:13:52+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "anmol-release-date-update-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T09:30:00+00:00",
+ "recipient_note": "JRB's 13 Nov reply (From Johanna's mailbox, signed Erin, To Zoya, Cc Akshay) is the latest; greeting is Erin, who signs that mailbox's mails on this thread",
+ "rule_version": "zoya-slow composer 8 Dec 18:07 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1028",
+ "to_refs": [
+  "people:3ee19a301a7f8177bdecd2f081295b0e"
+ ],
+ "voice": "zoya"
+}
