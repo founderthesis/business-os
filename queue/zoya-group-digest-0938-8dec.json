@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: digest (Zoya group, 09:38 wake)' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-0938-8dec', Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81c694f9d97d241eb267",
+  "at": "2026-12-08T02:45:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0c b digest (decision 304): a booking and a row newly Waiting on Akshay since the morning brief",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0529D1179AF1C409783",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81c694f9d97d241eb267",
+   "at": "2026-12-08T02:45:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-digest-0938-8dec",
