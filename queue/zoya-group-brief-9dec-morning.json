@@ -1,0 +1,44 @@
+{
+ "action_key": "zoya-group:brief:9dec-morning",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: morning brief to Akshay (Zoya group, 9 Dec)' (Source WhatsApp, linked to nothing)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya group morning brief (decision 304; Rules for Zoya section 6)",
+  "evidence_ref": "routines/zoya-day.md; whatsapp.txt STEP 0"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 morning brief\n- Ryan Louvar (un#) goes live today 12:30 IST: ok unhashed.co/ryan as his episode link? write ok in Your call on his row, Mail 2 and 3 wait for it\n- Hari Kiran (HRV) goes live tomorrow: he asks to see the episode first, on your list with a recommendation\n- Mike Cagney (un#): Mike can't join tomorrow's 07:00 JST prep call, Richard offers to take it or send a brief. on your list. his mail is under embargo, so the themes reply to him is yours too\n- new pitches, evals running: Barry Coziahr (Team Builders), Andy Pandharikar (Commerce.AI, sent by his AI agent)\n- today: Ankit (EmailWish) feature call 16:30, Sonal (Infimatrix) precall 18:00, Akshay Bector recording 19:00 JST"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f8131b6bbf367e9388b41",
+ "expect": [],
+ "expires": "2026-12-09T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T22:56:18+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-brief-9dec-morning",
+ "mode": "live",
+ "not_before": "2026-12-08T22:55:00+00:00",
+ "recipient_note": "Zoya group (Akshay).",
+ "rule_version": "zoya-day wake 9 Dec 07:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
