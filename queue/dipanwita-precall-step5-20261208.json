@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent precall step 5 (peers: Manish Gupta (Indegene), Aridni Shah (ImmunitoAI) and Anmol Madan (RadiantGraph)) to Danielle'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81a8a84ad124b3debb7f",
+  "at": "2026-12-08T04:47:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 1.5/2) peers mail (mail 4 wording, interest check per Akshay 3 Dec); peers from the Founder Thesis guests list; no reply since the 23 Nov step 4",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "a7687600-b059-4a12-b52b-7ebe82f8924a",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81a8a84ad124b3debb7f",
+   "at": "2026-12-08T04:47:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "dipanwita-precall-step5-20261208",
