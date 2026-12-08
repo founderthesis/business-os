@@ -1,0 +1,54 @@
+{
+ "action_key": "42819a301a7f8105bac9fd510db575a8:reply:msg-CANP26ncJAo+i8uxoiUNFBF9Uy-jy8CLtMvfQQzyV4b8TsQ9NMw",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Mohit and Krish: thanks, Krish welcomed' (Kind Email out, Source Gmail, Engagement 42819a301a7f8105bac9fd510db575a8, Action key)",
+  "Last activity: 8 Dec, Zoya to Krish (SciFin): acknowledged the handover",
+  "Claude note line (top): '2026-12-08: Zoya replied (Mohit handed to Krish, VP Marketing; Krish welcomed)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Acknowledgement of a handover (decision 200) plus intro to the new contact; Built to Share reply is Zoya's (decision 323); show check passed against the Built to Share pitch sheet (name only, no facts)",
+  "evidence_ref": "notion:engagement:42819a301a7f8105bac9fd510db575a8"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42819a301a7f81cb868dee9cbbf9439d",
+  "people:3f119a301a7f81d0bba2cc99680ce306",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Mohit!</p><p>hi Krish, great to e-meet you. Chaandini&#x27;s note about Built to Share is below. happy to answer any questions as you take a look.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 04:45 UTC, Mohit Aron wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Our VP of Marketing - Krish - can assess this further.</blockquote></div>",
+  "subject": "Re: Invite to the Built-2-Share podcast",
+  "text": "thanks Mohit!\n\nhi Krish, great to e-meet you. Chaandini's note about Built to Share is below. happy to answer any questions as you take a look.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42819a301a7f8105bac9fd510db575a8",
+ "expect": [
+  {
+   "equals": "Contacted",
+   "page": "42819a301a7f8105bac9fd510db575a8",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T06:47:02+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mohit-krish-ack-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T06:45:00+00:00",
+ "recipient_note": "Reply on Mohit's 8 Dec 04:45Z mail (INBOX:1823). Latest message: From Mohit (SciFin, his People Email), To Chaandini and Krish, Cc Mohit's second SciFin address (on his People row's Other emails, line 'SciFin, Cc on his 8 Dec mail') and Zoya. So To Krish; Cc Mohit at BOTH SciFin addresses, Chaandini, Akshay.",
+ "rule_version": "zoya-day wake 8 Dec 15:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1823",
+ "to_refs": [
+  "people:43019a301a7f813ab749d1de24f81584"
+ ],
+ "voice": "zoya"
+}
