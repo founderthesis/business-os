@@ -7,7 +7,9 @@
   "Next action, Waiting on, Zoya date and Next date unchanged"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-810e-aeea-fecae15eecd3",
+  "at": "2026-12-08T10:54:36+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "CTO carried item, 8 Dec 17:40 JST: release-date update under decision 676 (CTO moved 22 FT release dates 17:33 JST; told 2nd week of March, Episode Planned release now 2027-03-29, checked 8 Dec 18:15 JST); wording page 'Release date (post-recording)' (decision 575), with 'now' added; recipients per Rules for Zoya section 2",
@@ -60,6 +62,11 @@
    "evidence": "sent 2026-12-08T09:55:42.356Z",
    "provider_id": "ad703593-4d78-4796-a182-0c8d6d4f18a1",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-810e-aeea-fecae15eecd3",
+   "at": "2026-12-08T10:54:36+00:00",
+   "event": "applied"
   }
  ],
  "id": "sankalp-release-date-update-20261208",
