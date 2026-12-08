@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-08: Zoya sent Mail 5 (go live Mon 4 Jan) to Pratham, Cc Akshay (decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81bf-991b-c2578c832cf9",
+  "at": "2026-12-08T08:50:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature: the LinkedIn collab', Mail 5 (decision 759, Akshay, 7 Dec: approved; rows that agreed to the old post count as confirmed); go-live date from Ranjita's publishing calendar (decision 758)",
@@ -77,6 +79,11 @@
    "evidence": "sent via mcp emails",
    "provider_id": "7f3b1f01-400d-4020-8b88-31234bb3cfee",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81bf-991b-c2578c832cf9",
+   "at": "2026-12-08T08:50:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "thelo-collab-mail5-20261208-r",
