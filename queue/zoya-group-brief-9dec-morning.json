@@ -10,9 +10,21 @@
   "authority": "Zoya group morning brief (decision 304; Rules for Zoya section 6)",
   "evidence_ref": "routines/zoya-day.md; whatsapp.txt STEP 0"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-08T23:53:02+00:00",
+   "attempt": "att-dktwqwpdvt",
+   "owner": "cse_019pwcV3iw1URPHHms3PHMHM",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-08T23:53:02+00:00",
+  "attempt": "att-dktwqwpdvt",
+  "owner": "cse_019pwcV3iw1URPHHms3PHMHM"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-08T22:56:18+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T23:53:02+00:00",
+   "attempt": "att-dktwqwpdvt",
+   "event": "claimed",
+   "owner": "cse_019pwcV3iw1URPHHms3PHMHM"
   }
  ],
  "id": "zoya-group-brief-9dec-morning",
@@ -36,7 +54,7 @@
  "recipient_note": "Zoya group (Akshay).",
  "rule_version": "zoya-day wake 9 Dec 07:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
