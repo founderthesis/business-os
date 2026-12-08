@@ -35,6 +35,12 @@
   {
    "at": "2026-12-08T05:00:03+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T05:00:26+00:00",
+   "by": "cse_019pwcV2EfccxA2BaLeKznUy",
+   "event": "cancelled",
+   "reason": "context check: newest message on the thread is ours, opener rewritten"
   }
  ],
  "id": "optimized-collab-mail5-20261208",
@@ -43,7 +49,7 @@
  "recipient_note": "Newest on the thread is Zoya's 30 Nov \ud83d\udc4d (To Vishnupriya, Cc Akshay) after her 30 Nov 08:00Z agreement; reply on it, same recipients.",
  "rule_version": "zoya-day wake 8 Dec 13:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:[Gmail]/Sent Mail:1884",
  "to_refs": [
   "people:3fa19a301a7f818b9677d7e8d080adcf"
