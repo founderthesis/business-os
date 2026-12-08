@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent recording step 2 to Pranav; step 3 on 15 Dec (Tier 1 weekly)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f813eb032c4d0cdbc65cb",
+  "at": "2026-12-08T04:47:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 3 mail 2 (Tier 1 recording slot chase; Pranav's own December date of 17 Nov); Tier 1 inbound weekly (decision 375); nothing from Pranav since 17 Nov",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "8a669960-1f97-4112-9dc4-b2e426976d5b",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f813eb032c4d0cdbc65cb",
+   "at": "2026-12-08T04:47:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "pranav-recording-step2-20261208",
