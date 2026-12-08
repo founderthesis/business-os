@@ -16,12 +16,24 @@
   "authority": "Zoya SLOW routine 1 Mail 2 (last follow-up), section 5c, after Anuradha's commercials ask of 23 Nov (interest shown); Saurabh in Cc per decision 517",
   "evidence_ref": "notion:engagement:41719a301a7f81d7ab46fdc83aacbe30"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-08T03:57:15+00:00",
+   "attempt": "att-vjkwmppfva",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3ed19a301a7f81ad8e2fd15573bf1d1f",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-08T03:57:15+00:00",
+  "attempt": "att-vjkwmppfva",
+  "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
+ },
  "content": {
   "html": "<p>hey Anuradha,</p><p>just following up one last time on Saquib. if a sponsored appearance on the pod isn't right for Saquib just now, the free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a> still stands (guest profiles there get 300k+ Google search impressions a month): just reply and we'll set up the 45-minute call with Akshay.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 08:02 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><p>hi Anuradha,</p><p>has Saquib had a chance to look at the sponsored appearance on the pod? the details are here: <a href=\"https://podm.in/sponsored\">podm.in/sponsored</a></p><p>if that isn't the right fit right now, we could also do a free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a>, built from a 30-minute call with Akshay. either works for us.</p><p>best,<br>Zoya \u2728</p><div>On Mon, 23 Nov 2026 at 04:56 UTC, Anuradha Agarwal wrote:<br><blockquote><p>Hi,</p><p>Do share your commercials.</p></blockquote></div></blockquote></div>",
   "subject": "Re: Founder Thesis | Guest Pitch \u2013 Saquib Ali, Founder of Docpharma",
@@ -45,6 +57,12 @@
   {
    "at": "2026-12-08T03:07:00+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T03:57:15+00:00",
+   "attempt": "att-vjkwmppfva",
+   "event": "claimed",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
   }
  ],
  "id": "docpharma-sponsored-fu2-20261208",
@@ -53,7 +71,7 @@
  "recipient_note": "Reply on Zoya's 1 Dec follow-up 1 (latest, nothing from Anuradha since): To Anuradha, Cc Saurabh Garg (forwarded by Saurabh, decision 517) and Akshay, as on that message.",
  "rule_version": "zoya-slow composer 8 Dec 12:01 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1938",
  "to_refs": [
   "people:3ed19a301a7f81ffa08bcc624da073c3"
