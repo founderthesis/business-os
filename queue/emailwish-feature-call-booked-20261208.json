@@ -6,7 +6,7 @@
   "Claude note line (top): '2026-12-08: Zoya sent Mail 2 (call booked, decision 759) to Ankit, Cc Akshay (Zoya day 09:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Wording page 'Free feature: the LinkedIn collab', Mail 2 (decision 759): the feature call is booked; the ask line is left out because the collab is confirmed (his 30 Nov LinkedIn post agreement counts as confirmed, Akshay 7 Dec)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-08T00:52:04+00:00",
    "attempt": "att-knnjjyznqy",
+   "evidence": null,
    "owner": "cse_019pwcV1FuzpKogSbfNWCLXy",
-   "parts": {}
+   "parts": {},
+   "provider_id": "[Gmail]/Sent Mail:2211",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T00:52:04+00:00",
-  "attempt": "att-knnjjyznqy",
-  "owner": "cse_019pwcV1FuzpKogSbfNWCLXy"
- },
  "content": {
   "html": "<p>thanks, Ankit! your call with Akshay is set for Wed 9 Dec, 1:00 pm IST. the calendar invite is already with you.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Bootstrapping a global SaaS from India",
@@ -53,6 +51,13 @@
    "attempt": "att-knnjjyznqy",
    "event": "claimed",
    "owner": "cse_019pwcV1FuzpKogSbfNWCLXy"
+  },
+  {
+   "at": "2026-12-08T00:54:25+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "[Gmail]/Sent Mail:2211",
+   "result": "accepted"
   }
  ],
  "id": "emailwish-feature-call-booked-20261208",
@@ -61,7 +66,7 @@
  "recipient_note": "Our side wrote last (Zoya's 30 Nov 22:53Z booking-link mail to Ankit, Cc Akshay); reply on it, To Ankit, Cc Akshay. Nobody else on the thread.",
  "rule_version": "zoya-day wake 8 Dec 09:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1901",
  "to_refs": [
   "people:42319a301a7f81b9a37bdc85dcd16d99"
