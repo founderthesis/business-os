@@ -6,7 +6,7 @@
   "Claude note line (top): '2026-12-08: Richard (00:15Z) will share a bigger Navra story tomorrow; Zoya sent a thumbs-up (decision 404); setup-call pick still open (Zoya day 09:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (Rules for Zoya section 5, decision 404): an update that asks nothing, under 48 hours old, first on this thread in 7 days; no signature",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-08T00:52:59+00:00",
    "attempt": "att-mqszcqwgge",
+   "evidence": null,
    "owner": "cse_019pwcV1FuzpKogSbfNWCLXy",
-   "parts": {}
+   "parts": {},
+   "provider_id": "[Gmail]/Sent Mail:2210",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T00:52:59+00:00",
-  "attempt": "att-mqszcqwgge",
-  "owner": "cse_019pwcV1FuzpKogSbfNWCLXy"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 00:15 UTC, Richard Bagshaw wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thanks, Zoya. There's a much bigger story from NAVRA that aligns with your channel's narrative and what I think your audience will find interesting. I will share more details with you tomorrow as I know Mike will be keen to discuss. It also links into some of the subject matter you mentioned.</blockquote></div>",
   "subject": "Re: Re: Mike Cagney @ Figure",
@@ -54,6 +52,13 @@
    "attempt": "att-mqszcqwgge",
    "event": "claimed",
    "owner": "cse_019pwcV1FuzpKogSbfNWCLXy"
+  },
+  {
+   "at": "2026-12-08T00:53:45+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "[Gmail]/Sent Mail:2210",
+   "result": "accepted"
   }
  ],
  "id": "mike-richard-ack-20261208",
@@ -62,7 +67,7 @@
  "recipient_note": "Reply on Richard's 00:15Z mail (INBOX:1818): To Richard; Cc Melissa Howle (Figure) and Akshay, as on that message.",
  "rule_version": "zoya-day wake 8 Dec 09:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1818",
  "to_refs": [
   "people:3ee19a301a7f8165a8fcfdd1289d9d6c"
