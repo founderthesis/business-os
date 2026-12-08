@@ -1,0 +1,51 @@
+{
+ "action_key": "3f019a301a7f81c08f87ef4adba6e79e:reply:msg-CA+rqWOZoTDNA-LALmCeN4B71LQoQ7EGmSf8yOzffyJr7wYEDAw",
+ "after_send": [
+  "Activity 'Zoya sent: \ud83d\udc4d to Astha (precall booked 14 Dec)' (Kind Email out, Source Gmail, Engagement 3f019a301a7f81c08f87ef4adba6e79e, Action key)",
+  "Last activity: 8 Dec, Zoya to Astha: \ud83d\udc4d (precall 14 Dec 3 pm IST)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Decision 404 emoji acknowledgement: Astha's mail confirms a precall already booked via podm.in/30min (zcal invite on Akshay's calendar), no ask",
+  "evidence_ref": "notion:engagement:3f019a301a7f81c08f87ef4adba6e79e"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 06:30 UTC, Astha Sheel wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thank you for sharing the details. We appreciate the opportunity and look<br>forward to taking this conversation forward.<br><br>We have blocked *3:00 PM on 14 December* for the introductory interaction<br>between Mr. Pravesh Dudani and Mr. Akshay Dutt.<br><br>Looking forward to the interaction.</blockquote></div>",
+  "subject": "Re: Exploring a Podcast Conversation with Mr. Pravesh Dudani | Founder Thesis",
+  "text": "\ud83d\udc4d"
+ },
+ "engagement_ref": "3f019a301a7f81c08f87ef4adba6e79e",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81c08f87ef4adba6e79e",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T06:47:05+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pravesh-ack-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T06:45:00+00:00",
+ "recipient_note": "Reply on Astha's 8 Dec 06:30Z mail (INBOX:1830): To Zoya, Cc ad@. No signature by design (decision 404).",
+ "rule_version": "zoya-day wake 8 Dec 15:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1830",
+ "to_refs": [
+  "people:42b19a301a7f8159b034e1aef3b84a80"
+ ],
+ "voice": "zoya"
+}
