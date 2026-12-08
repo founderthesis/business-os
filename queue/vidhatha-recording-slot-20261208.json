@@ -17,8 +17,11 @@
   {
    "at": "2026-12-08T10:53:28+00:00",
    "attempt": "att-nxaydtwajj",
+   "evidence": "expect: Status is Booking, record expects Precall done",
    "owner": "cse_019pwcV2it1ABfTAiKp13RLe",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T10:53:28+00:00",
-  "attempt": "att-nxaydtwajj",
-  "owner": "cse_019pwcV2it1ABfTAiKp13RLe"
- },
  "content": {
   "html": "<p>hi Lavanya,</p><p>yes, the booking page is the way to do it. please book a 2 hour recording slot for Vidhatha here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>any open slot in the second week of December or after is fine on our side.</p><p>looking forward to the conversation.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 09:02 UTC, Nucleus PR wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay,<br>After your chat with Vidhatha you guys had decided to film the episode sometime in the second week of December. Just wanted to confirm your available slots for the same.<br><br>Should I use the website again to book a convenient slot for filming or is there another way to go about this?<br><br>Awaiting you response.<br><br>Warm Regards,<br>Lavanya Singh<br>Social Team<br>Nucleus Public Relations</blockquote></div>",
   "subject": "Re: Vidhatha Podcast Confirmation",
@@ -55,6 +53,13 @@
    "attempt": "att-nxaydtwajj",
    "event": "claimed",
    "owner": "cse_019pwcV2it1ABfTAiKp13RLe"
+  },
+  {
+   "at": "2026-12-08T10:53:40+00:00",
+   "event": "outcome",
+   "evidence": "expect: Status is Booking, record expects Precall done",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "vidhatha-recording-slot-20261208",
@@ -63,7 +68,7 @@
  "recipient_note": "Akshay's loop-in (INBOX:1839) To Nucleus PR and Zoya, Cc Khushboo: To Lavanya (social@ inbox), Cc Khushboo and Akshay; Zoya dropped.",
  "rule_version": "zoya-day wake 8 Dec 19:38 JST, release 7c40dd1, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:1839",
  "to_refs": [
   "people:40219a301a7f816cb29ccd709ecc977e"
