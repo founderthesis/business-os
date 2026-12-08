@@ -5,7 +5,9 @@
   "Last activity: 8 Dec, Zoya to Sai: \ud83d\udc4d (Anicut will write back when Bala is available)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-817e-b5d0-d185847b4fe8",
+  "at": "2026-12-08T08:49:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 404 emoji acknowledgement: an update with no ask gets only \ud83d\udc4d, no signature, once per thread per 7 days",
@@ -59,6 +61,11 @@
    "evidence": "sent via mcp emails",
    "provider_id": "962cd615-063e-455e-b71c-8a54512b8b7a",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-817e-b5d0-d185847b4fe8",
+   "at": "2026-12-08T08:49:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "anicut-ack-20261208",
