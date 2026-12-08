@@ -6,7 +6,7 @@
   "Claude note line (top): '2026-12-08: Zoya replied (Akbar asked for a number: Akshay's WhatsApp shared, fixed answer)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Fixed answer 'Someone needs a call or a number' (Rules for Zoya; decisions 543, 613, Akshay 6 Dec wording): share Akshay's WhatsApp with PR; never an Akshay ask",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-08T06:54:56+00:00",
    "attempt": "att-qcuytarhmt",
+   "evidence": "sent via mcp emails",
    "owner": "cse_019pwcV4Nd9sknWzLcGpeZ34",
-   "parts": {}
+   "parts": {},
+   "provider_id": "26022f45-2ee7-4804-b9ac-66214069160a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T06:54:56+00:00",
-  "attempt": "att-qcuytarhmt",
-  "owner": "cse_019pwcV4Nd9sknWzLcGpeZ34"
- },
  "content": {
   "html": "<p>hi Akbar,</p><p>Akshay handles all phone requests personally, so you can reach him directly on WhatsApp at {akshay_whatsapp}.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 06:26 UTC, Akbar Deft wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Thanks, Zoya, for your email.<br><br>May I request you to share your mobile number for quicker coordination so<br>that we can take this forward more efficiently?<br><br>Look forward to hearing from you.<br><br>Best regards,<br>Akbar</blockquote></div>",
   "subject": "Re: A gentle reminder- How a digital marketing agency makes money when AI does half the work: an episode idea with Priya Goutham",
@@ -53,6 +51,13 @@
    "attempt": "att-qcuytarhmt",
    "event": "claimed",
    "owner": "cse_019pwcV4Nd9sknWzLcGpeZ34"
+  },
+  {
+   "at": "2026-12-08T06:55:11+00:00",
+   "event": "outcome",
+   "evidence": "sent via mcp emails",
+   "provider_id": "26022f45-2ee7-4804-b9ac-66214069160a",
+   "result": "accepted"
   }
  ],
  "id": "bunjy-number-20261208",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on Akbar's 8 Dec 06:26Z mail (INBOX:1828); To Zoya, Cc ad@. Akbar is PR (Deft PR), so Akshay's number is allowed. {akshay_whatsapp} = Phone on Akshay's People row 40719a301a7f81229cebf6ae22bfed51.",
  "rule_version": "zoya-day wake 8 Dec 15:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1828",
  "to_refs": [
   "people:41719a301a7f81378cf8c98b8fbd32e5"
