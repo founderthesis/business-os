@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-08: Zoya sent Mail 5 (go live Fri 1 Jan) to Vishnupriya, Cc Akshay (decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81df-b905-e122d54c3284",
+  "at": "2026-12-08T08:50:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature: the LinkedIn collab', Mail 5 (decision 759, Akshay, 7 Dec: approved; rows that agreed to the old post count as confirmed); go-live date from Ranjita's publishing calendar (decision 758)",
@@ -77,6 +79,11 @@
    "evidence": "sent via MCP Emails, draft readback To and Cc matched",
    "provider_id": "91521d98-cdaa-4b54-8c64-2c5d877e0501",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81df-b905-e122d54c3284",
+   "at": "2026-12-08T08:50:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "optimized-collab-mail5-20261208-r",
