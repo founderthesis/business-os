@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted: morning brief to Akshay (Zoya group, 9 Dec)' (Source WhatsApp, linked to nothing)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya group morning brief (decision 304; Rules for Zoya section 6)",
@@ -15,16 +15,17 @@
    "at": "2026-12-08T23:53:02+00:00",
    "attempt": "att-dktwqwpdvt",
    "owner": "cse_019pwcV3iw1URPHHms3PHMHM",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-08T23:53:24+00:00",
+     "provider_id": "3EB0ACF9974507C0E8068D",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-08T23:53:02+00:00",
-  "attempt": "att-dktwqwpdvt",
-  "owner": "cse_019pwcV3iw1URPHHms3PHMHM"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-dktwqwpdvt",
    "event": "claimed",
    "owner": "cse_019pwcV3iw1URPHHms3PHMHM"
+  },
+  {
+   "at": "2026-12-08T23:53:24+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0ACF9974507C0E8068D",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-brief-9dec-morning",
@@ -54,7 +62,7 @@
  "recipient_note": "Zoya group (Akshay).",
  "rule_version": "zoya-day wake 9 Dec 07:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
