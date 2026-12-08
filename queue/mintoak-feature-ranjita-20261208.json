@@ -1,0 +1,50 @@
+{
+ "action_key": "41b19a301a7f81b1afe9cef66b25a76c:team:ranjita-feature-write:2026-12-08",
+ "after_send": [
+  "Activity WhatsApp 'Zoya to Ranjita: Raman Khanduja (Mintoak) feature to write from the 8 Dec call' (Engagement linked)",
+  "Claude note line 'YYYY-MM-DD: Ranjita told on WhatsApp to write the Raman Khanduja feature'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free written feature step 3 (decisions 636, 641, 645 in routines/zoya-day.md): after the feature call, Ranjita writes and publishes; Zoya WhatsApps her; collab agreed (decision 759, old post counts)",
+  "evidence_ref": "activity:43019a301a7f81ee98adf967378f4d4d"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 new feature for founderthesis.com: Raman Khanduja (Mintoak), from today's call with Akshay. call notes: https://docs.google.com/document/d/1Nxqu_jD3cXgqZGR6SgDEpkEpMffRb29zOZriVpiWtGY . Raman was on FT in Jan 2024, so this one covers Mintoak's latest developments. collab agreed. row: https://app.notion.com/p/41b19a301a7f81b1afe9cef66b25a76c"
+   }
+  ]
+ },
+ "engagement_ref": "41b19a301a7f81b1afe9cef66b25a76c",
+ "expect": [
+  {
+   "empty": true,
+   "page": "41b19a301a7f81b1afe9cef66b25a76c",
+   "property": "Your call"
+  }
+ ],
+ "expires": "2026-12-08T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T08:48:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mintoak-feature-ranjita-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T08:50:00+00:00",
+ "rule_version": "zoya-day wake 8 Dec 17:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
