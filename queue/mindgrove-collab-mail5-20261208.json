@@ -1,0 +1,57 @@
+{
+ "action_key": "3fe19a301a7f8198bfcdca8ab91c78e4:reply:msg-CAJKNSw3WzHAK-collab-mail5:2026-12-08T12:09:39+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: Mail 5 (collab confirmed, go live Thu 31 Dec) to Vishnupriya for Shashwath' (Kind Email out, Source Gmail, Engagement 3fe19a301a7f8198bfcdca8ab91c78e4, Action key)",
+  "Last activity: 8 Dec, Zoya to Vishnupriya: Mail 5, go live Thu 31 Dec",
+  "Claude note line (top): '2026-12-08: Zoya sent Mail 5 (go live Thu 31 Dec) to Vishnupriya, Cc Akshay (decision 759)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Wording page 'Free feature: the LinkedIn collab', Mail 5 (decision 759, Akshay, 7 Dec: approved); go-live date from Ranjita's publishing calendar (decision 758)",
+  "evidence_ref": "notion:engagement:3fe19a301a7f8198bfcdca8ab91c78e4"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks, Vishnupriya!</p><p>Shashwath's feature goes live on Thu 31 Dec. we'll share the link on this thread that day, and the collab request will come from Akshay's LinkedIn soon after.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 03:09 UTC, Vishnupriya Puthiyaveetil wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Sure, we can do that.<br><br>Best Regards,<br>Vishnupriya MP (VP)</blockquote></div>",
+  "subject": "Re: Guest suggestion for Founder Thesis: Shashwath TR, Mindgrove Technologies",
+  "text": "thanks, Vishnupriya!\n\nShashwath's feature goes live on Thu 31 Dec. we'll share the link on this thread that day, and the collab request will come from Akshay's LinkedIn soon after.\n\nbest,\nZoya \u2728\n\nOn Tue, 8 Dec 2026 at 03:09 UTC, Vishnupriya Puthiyaveetil wrote:\n> Hi Zoya,\n>\n> Sure, we can do that.\n>\n> Best Regards,\n> Vishnupriya MP (VP)"
+ },
+ "engagement_ref": "3fe19a301a7f8198bfcdca8ab91c78e4",
+ "expect": [
+  {
+   "equals": "Collab agreed",
+   "page": "3fe19a301a7f8198bfcdca8ab91c78e4",
+   "property": "Feature"
+  },
+  {
+   "equals": "Precall done",
+   "page": "3fe19a301a7f8198bfcdca8ab91c78e4",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T04:43:36+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mindgrove-collab-mail5-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T04:50:00+00:00",
+ "recipient_note": "Reply on Vishnupriya's 8 Dec 03:09Z mail (INBOX:1819), the thread's newest message; she wrote To Zoya only, so Akshay is added back in Cc (Rules for Zoya section 2, item 9). No one else on the thread.",
+ "rule_version": "zoya-day wake 8 Dec 13:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1819",
+ "to_refs": [
+  "people:3fa19a301a7f818b9677d7e8d080adcf"
+ ],
+ "voice": "zoya"
+}
