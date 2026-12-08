@@ -6,7 +6,7 @@
   "Last activity: '8 Dec, Zoya to Sourav: holding reply'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): Sourav's ask on Akshay's own 8 Dec mail needs Akshay (FAST STEP 1 b, decision 448); on Akshay's list",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-08T13:53:16+00:00",
    "attempt": "att-dnbvbbemmh",
+   "evidence": null,
    "owner": "cse_019pwcV13fYtrnMM7fX16wVi",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2249 5c316f30-0e09-4921-939d-8a8df808bfb7",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T13:53:16+00:00",
-  "attempt": "att-dnbvbbemmh",
-  "owner": "cse_019pwcV13fYtrnMM7fX16wVi"
- },
  "content": {
   "html": "<p>hi Sourav, will get back to you on this</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 11:16 UTC, Sourav Saha wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><div dir=\"auto\">Can you please add and share the required details in the NDA?\u00a0</div><div><br><div><div dir=\"ltr\">On Tue, 8 Dec 2026 at 4:08\u202fPM, Akshay Datt &lt;<a href=\"mailto:[email]\">[email]</a>&gt; wrote:<br></div><blockquote><div dir=\"ltr\"><div>works</div><div><div dir=\"ltr\"><div dir=\"ltr\"><br><div><div dir=\"ltr\"><b><i>Thanks &amp; Regards,</i></b></div><div dir=\"ltr\"><b><font>Akshay Datt</font></b></div></div></div></div></div><br></div><br><div><div dir=\"ltr\">On Tue, Dec 8, 2026 at 7:10\u202fPM Sourav Saha &lt;<a href=\"mailto:[email]\">[email]</a>&gt; wrote:<br></div><blockquote><div dir=\"ltr\">Hi Akshay &amp; team,<br><br>Attching the NDA draft for a quick review.<br><br>Regards,<br><div><br></div><div><div dir=\"ltr\"><div dir=\"ltr\"><table width=\"600\"><tbody><tr><td width=\"176\"><img width=\"200\" height=\"50\"><br><br>\u00a0 \u00a0 \u00a0\u00a0<a href=\"https://meetings-na2.hubspot.com/sourav-saha?uuid=0c600437-cc9d-459b-9a4f-9e6f2fa1b66f\">Book a meeting \u2192</a></td><td><div>Sourav Saha</div><div>Head Of Marketing</div><div>AI Video &amp; Hyper Personalisation at Scale</div><table><tbody><tr><td>Phone</td><td><a>[number]</a></td></tr><tr><td>Email</td><td><a href=\"mailto:[email]\">[email]</a></td></tr></tbody></table></td></tr><tr><td colspan=\"2\"><br></td></tr><tr><td colspan=\"2\"></td></tr></tbody></table>\u00a0<img width=\"420\" height=\"105\"><br></div></div></div></div><br><div><div dir=\"ltr\">On Mon, 7 Dec 2026 at 21:27, Akshay Datt &lt;<a href=\"mailto:[email]\">[email]</a>&gt; wrote:<br></div><blockquote><div dir=\"ltr\"><div>also - would love\u00a0to see the tech deck before we record - happy to sign an NDA.</div><div><div dir=\"ltr\"><div dir=\"ltr\"><br><div><div dir=\"ltr\"><b><i>Thanks &amp; Regards,</i></b></div><div dir=\"ltr\"><b><font>Akshay Datt</font></b></div></div></div></div></div><br></div><br><div><div dir=\"ltr\">On Mon, Dec 7, 2026 at 9:53\u202fPM Zoya &lt;<a href=\"mailto:[email]\">[email]</a>&gt; wrote:<br></div><blockquote><p>hi Sourav,</p><p>thanks for setting up the call with Nimish today. Akshay enjoyed it and would love to record the episode.</p><p>please book a 2 hour recording slot here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>looking forward to the conversation.</p><p>best,<br>Zoya \u2728</p><div>On Sun, 6 Dec 2026 at 15:02 UTC, Sourav Saha wrote:<br><blockquote>Hi Zoya,<br><br>I&#39;ve booked the 30-minute planning call with Akshay for tomorrow (Monday)<br>at 4 PM.<br><br>Looking forward to it!</blockquote></div></blockquote></div>\r\n</blockquote></div>\r\n</blockquote></div>\r\n</blockquote></div></div>\r\n</blockquote></div>",
   "subject": "Re: Nimish Goel of TrueFan AI for Founder Thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-dnbvbbemmh",
    "event": "claimed",
    "owner": "cse_019pwcV13fYtrnMM7fX16wVi"
+  },
+  {
+   "at": "2026-12-08T13:53:51+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2249 5c316f30-0e09-4921-939d-8a8df808bfb7",
+   "result": "accepted"
   }
  ],
  "id": "sourav-hold-20261208",
@@ -62,7 +67,7 @@
  "recipient_note": "Sourav's mail To Akshay, Cc Zoya, Sakshi: To Sourav, Cc Sakshi, Akshay; Zoya dropped",
  "rule_version": "zoya-day wake 8 Dec 21:38 JST, release 7c40dd1, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1845",
  "to_refs": [
   "people:41d19a301a7f81378f4fe6e088bd3229"
