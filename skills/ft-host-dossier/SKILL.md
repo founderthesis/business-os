@@ -217,3 +217,6 @@ Read each immediately before the matching task:
 - `references/dossier-structure.md` — section-by-section spec, dark mode, new section order (Stage 3)
 - `references/akshay-question-voice.md` — **his register, verbatim patterns, banned phrasings (Stage 3, before any question)**
 - `references/guest-prep-template.html` — visual base for the guest note (Stage 5)
+
+## Lessons
+- 8 Dec 2026 (Akshay, CTO chat): "I want the chat link in the dossier so that I can tweak it". End the privacy line with "To tweak it: open the chat that wrote it", linked to the Engagement's Claude chat (docs/dossier-notion-layout.md).
