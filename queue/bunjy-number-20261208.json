@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-08: Zoya replied (Akbar asked for a number: Akshay's WhatsApp shared, fixed answer)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81d0-bbdf-ca0152294998",
+  "at": "2026-12-08T08:49:40+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer 'Someone needs a call or a number' (Rules for Zoya; decisions 543, 613, Akshay 6 Dec wording): share Akshay's WhatsApp with PR; never an Akshay ask",
@@ -58,6 +60,11 @@
    "evidence": "sent via mcp emails",
    "provider_id": "26022f45-2ee7-4804-b9ac-66214069160a",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81d0-bbdf-ca0152294998",
+   "at": "2026-12-08T08:49:40+00:00",
+   "event": "applied"
   }
  ],
  "id": "bunjy-number-20261208",
