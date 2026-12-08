@@ -5,7 +5,9 @@
   "Next action: segment 'Ranjita: R.K. Patil's Riverside transcript (asked 3 Dec, chased 8 Dec)'; Ranjita in Waiting on; no further chase (one chase, then Akshay's list from 10 Dec)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81daa09cefae9e86d361",
+  "at": "2026-12-08T04:47:33+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Transcripts are Ranjita's (Rules for Zoya section 5, decisions 445, 644): one chase after 2 working days",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "true_919945217696c.us_3EB05A454EF332DBBA8711",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81daa09cefae9e86d361",
+   "at": "2026-12-08T04:47:33+00:00",
+   "event": "applied"
   }
  ],
  "id": "rkpatil-transcript-chase-ranjita-20261208",
