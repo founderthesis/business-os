@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent precall step 5 (peers: Vinod Murali (Alteria Capital), Apoorva Sharma (Stride Ventures) and Kannan Sitaram (Fireside Ventures)) to Sai'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81eb-9419-e64e4ef7caf7",
+  "at": "2026-12-08T06:49:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 1.5/2) peers mail (mail 4 wording, interest check per Akshay 3 Dec); peers from the Founder Thesis guests list; no reply since the 23 Nov step 4",
@@ -67,6 +69,11 @@
    "evidence": "sent 2026-12-08T04:54Z",
    "provider_id": "[Gmail]/Sent Mail:2227",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81eb-9419-e64e4ef7caf7",
+   "at": "2026-12-08T06:49:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "balamurugan-precall-step5-20261208-rq",
