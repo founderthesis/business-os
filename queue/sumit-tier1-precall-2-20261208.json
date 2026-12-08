@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent Tier 1 precall chase 2 to Sharjil (interest only, old lead, decision 569)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81f7998fdc28f9ad1136",
+  "at": "2026-12-08T04:47:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) chase 2, old lead so interest only with no link (decision 569); interest check wording per Akshay 3 Dec; no reply since 1 Dec",
@@ -70,6 +72,11 @@
    "evidence": null,
    "provider_id": "fa0058ed-dac6-4f2e-a5d9-31229e45be65",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81f7998fdc28f9ad1136",
+   "at": "2026-12-08T04:47:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "sumit-tier1-precall-2-20261208",
