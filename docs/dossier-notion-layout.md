@@ -6,7 +6,7 @@ Why: the first Notion dossier was "just a big block of text". This layout makes 
 
 ## Section order and elements
 
-1. **Privacy line.** A gray_bg callout with a lock icon: internal or host-only, never for the guest or PR, built date and skill.
+1. **Privacy line.** A gray_bg callout with a lock icon: internal or host-only, never for the guest or PR, built date and skill. On an internal page (Founder Thesis, never shared), end it with "To tweak it: open the chat that wrote it", linked to the Engagement's Claude chat (Akshay, 8 Dec: "I want the chat link in the dossier so that I can tweak it"). Leave it out of a page shared with a client host; the private prep entry carries it for every show.
 2. **Quick-scan card.** Two columns, about 58/42.
    - Left: the guest's name as an H1 with one emoji, a gray one-line role, a LinkedIn link, and a two-column table with a gray header column. The rows are recording slot, Via/PR, pre-call, who's not on the call, and set or logistics.
    - Right: three callouts, one per idea:
