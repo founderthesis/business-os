@@ -1,0 +1,45 @@
+{
+ "action_key": "3f019a301a7f81d7beffc35bc93cab2b:team-release-links-reask:2026-12-08",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: release links re-ask to Ranjita (Ryan Louvar un# 9 Dec, Hari Kiran FT 10 Dec, collab request)' (Source WhatsApp, Engagements 3f019a301a7f81d7beffc35bc93cab2b and 3ed19a301a7f810f9c50e3b2d2d38e24)",
+  "Claude note line on both rows: 'YYYY-MM-DD: release links re-asked of Ranjita in Zoya <> Team'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release steps (zoya-day Release 4 and 2; Release v3 and FT Release v2 on the wording page, 8 Dec collab change); team WhatsApp is Zoya's (Rules for Zoya section 6)",
+  "evidence_ref": "notion:engagement:3f019a301a7f81d7beffc35bc93cab2b"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Ranjita, a nudge on this morning's ask:\n1/ Ryan Louvar @ WisdomTree (un#) goes live tomorrow, Wed 9 Dec 12:30 IST. his Mail 2 waits for the unhashed.co short link and the guest posts doc. could you share both here today?\n2/ Hari Kiran Chereddi @ HRV Pharma (FT) goes live Thu 10 Dec. before his Mail 2 tomorrow: please send Hari the LinkedIn collab request from Akshay's post, and share the podm.in short link and the guest posts doc here"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f81d7beffc35bc93cab2b",
+ "expect": [],
+ "expires": "2026-12-08T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T08:47:59+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-ryan-hari-links-reask-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T08:50:00+00:00",
+ "recipient_note": "Zoya <> Team group; one re-ask of the 13:47 JST ask (no reply since).",
+ "rule_version": "zoya-day wake 8 Dec 17:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
