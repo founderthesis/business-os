@@ -5,7 +5,9 @@
   "Both rows: Claude note line '2026-12-08: release links asked of Ranjita in Zoya <> Team; Mail 2 held for her word'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f811f8764cde9388e93c8",
+  "at": "2026-12-08T04:47:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 4 (routines/zoya-day.md): ask Ranjita in Zoya <> Team for the short link and the host's LinkedIn post link; team WhatsApp is Zoya's (Rules for Zoya section 6)",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "true_120363432169138501g.us_3EB08F0AF5EFE22EB070FA_919560085085c.us",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f811f8764cde9388e93c8",
+   "at": "2026-12-08T04:47:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-ryan-hari-release-links-20261208",
