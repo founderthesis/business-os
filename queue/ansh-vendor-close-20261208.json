@@ -7,7 +7,9 @@
   "Claude note line (top): 'YYYY-MM-DD: Zoya sent the vendor close to Ansh (decision 705)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81b5-89fd-c9bd0de66574",
+  "at": "2026-12-08T10:55:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'drop' (8 Dec) on the Vendor row; close after a holding reply (decision 705: a vendor gets 'we're not taking on <what they offered> right now')",
@@ -59,6 +61,11 @@
    "evidence": "sent 10:53 UTC, Sent Mail:2244",
    "provider_id": "4bde8f09-6b55-405e-a86f-b4724ce6b3e5",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81b5-89fd-c9bd0de66574",
+   "at": "2026-12-08T10:55:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "ansh-vendor-close-20261208",
