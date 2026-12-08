@@ -37,6 +37,12 @@
   {
    "at": "2026-12-08T06:47:02+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T06:47:15+00:00",
+   "by": "cse_019pwcV4roZAZo43uuASvkSG",
+   "event": "cancelled",
+   "reason": "wording: quote does not show Chaandini's note; replaced by -r"
   }
  ],
  "id": "mohit-krish-ack-20261208",
@@ -45,7 +51,7 @@
  "recipient_note": "Reply on Mohit's 8 Dec 04:45Z mail (INBOX:1823). Latest message: From Mohit (SciFin, his People Email), To Chaandini and Krish, Cc Mohit's second SciFin address (on his People row's Other emails, line 'SciFin, Cc on his 8 Dec mail') and Zoya. So To Krish; Cc Mohit at BOTH SciFin addresses, Chaandini, Akshay.",
  "rule_version": "zoya-day wake 8 Dec 15:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1823",
  "to_refs": [
   "people:43019a301a7f813ab749d1de24f81584"
