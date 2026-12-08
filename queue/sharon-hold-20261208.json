@@ -7,7 +7,9 @@
   "Last activity: '8 Dec, Zoya to Sharon: holding reply'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-8140-9377-ee0b15dae6f6",
+  "at": "2026-12-08T14:47:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): Sharon's chase on a row waiting on Akshay's decision; queued by inbox actions 8 Dec",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "sent:2248 7bcb5775-8b5a-4be7-8ff6-fbe69366f9c8",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-8140-9377-ee0b15dae6f6",
+   "at": "2026-12-08T14:47:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "sharon-hold-20261208",
