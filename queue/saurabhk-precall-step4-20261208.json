@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent precall step 4 (peers: Wellversed, Kapiva, Nourish Organics) to Kanika; step 5 on 15 Dec (PR cadence)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81c0a879eaca8dd33ec1",
+  "at": "2026-12-08T04:47:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 peers mail (mail 4 wording, adapted to Kanika's 18 Nov 'November or by December' date); PR coordination gap 5 working days after the 1 Dec check-in; peers from the Founder Thesis guests list",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "cff7f2cd-396e-43fc-9ba1-0bd7c75afc10",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81c0a879eaca8dd33ec1",
+   "at": "2026-12-08T04:47:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "saurabhk-precall-step4-20261208",
