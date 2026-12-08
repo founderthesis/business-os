@@ -7,7 +7,9 @@
   "Claude note line (top): '2026-12-08: Zoya replied (Mike's broad themes from the prep note to Richard, Cc Melissa; decision 453) (Zoya day 07:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81739c59c751d19cc2da",
+  "at": "2026-12-08T00:47:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Themes on request (Rules for Zoya section 4, decision 453): the guest side asked for prep notes before the recording; broad themes from the row's Prep note, never a question list or the link (decision 143); un# show check passed against the un# pitch sheet",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "sent:568efa27-f842-44d3-a38a-c98e1c7fab81",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81739c59c751d19cc2da",
+   "at": "2026-12-08T00:47:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "mike-themes-20261208",
