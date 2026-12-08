@@ -5,7 +5,9 @@
   "Last activity: 8 Dec, Zoya to Astha: \ud83d\udc4d (precall 14 Dec 3 pm IST)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81a2-b7cf-ec3392730d9c",
+  "at": "2026-12-08T08:50:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 404 emoji acknowledgement: Astha's mail confirms a precall already booked via podm.in/30min (zcal invite on Akshay's calendar), no ask",
@@ -57,6 +59,11 @@
    "evidence": "sent via mcp emails",
    "provider_id": "aa1db58e-91ab-430e-b4af-041bffee79e9",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81a2-b7cf-ec3392730d9c",
+   "at": "2026-12-08T08:50:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "pravesh-ack-20261208",
