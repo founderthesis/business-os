@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent sponsored follow-up 2 (last) to Akbar (both paid options; Spotlight INR 30,000 holds for a December booking, INR 50,000 from 1 Jan, decision 749)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f815eb44dd4441a87b888",
+  "at": "2026-12-08T04:47:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1, section 5c follow-up 2 (last) after interest (Akbar's call with Akshay, 24 Nov); Spotlight December price line per decision 749",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "e657d21e-bcd3-4a5c-9fd8-7e3814233498",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f815eb44dd4441a87b888",
+   "at": "2026-12-08T04:47:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "bunjy-sponsored-fu2-20261208",
