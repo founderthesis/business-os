@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: Vivek's feature fix chase to Ranjita (description still carries the revenue figure)' (Source WhatsApp, Engagement 3f219a301a7f815e8d20d3583af31ee2, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81c4a911f19ad139c5bb",
+  "at": "2026-12-08T04:47:31+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature correction chase (decision 748): one DM a day at the first wake while a fix is missing, naming only what is still wrong",
@@ -60,6 +62,11 @@
    "part": 1,
    "provider_id": "true_919945217696c.us_3EB0B3874E22317F55DAC1",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81c4a911f19ad139c5bb",
+   "at": "2026-12-08T04:47:31+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261208",
