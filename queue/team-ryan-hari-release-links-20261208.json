@@ -5,7 +5,7 @@
   "Both rows: Claude note line '2026-12-08: release links asked of Ranjita in Zoya <> Team; Mail 2 held for her word'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release step 4 (routines/zoya-day.md): ask Ranjita in Zoya <> Team for the short link and the host's LinkedIn post link; team WhatsApp is Zoya's (Rules for Zoya section 6)",
@@ -16,16 +16,17 @@
    "at": "2026-12-08T04:01:47+00:00",
    "attempt": "att-czppqkwjbv",
    "owner": "cse_019pwcV2fTd5d3TK1uSd83d3",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-08T04:01:53+00:00",
+     "provider_id": "true_120363432169138501g.us_3EB08F0AF5EFE22EB070FA_919560085085c.us",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-08T04:01:47+00:00",
-  "attempt": "att-czppqkwjbv",
-  "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-czppqkwjbv",
    "event": "claimed",
    "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
+  },
+  {
+   "at": "2026-12-08T04:01:53+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "true_120363432169138501g.us_3EB08F0AF5EFE22EB070FA_919560085085c.us",
+   "result": "accepted"
   }
  ],
  "id": "team-ryan-hari-release-links-20261208",
@@ -54,7 +62,7 @@
  "not_before": "2026-12-08T03:30:00+00:00",
  "rule_version": "whatsapp one-shot of zoya-day wake 8 Dec 07:38 JST, release 1816f62, Rules for Zoya read in full (72014/72014), wording page fetched in full (94822), Cadences read (6834/6834)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
