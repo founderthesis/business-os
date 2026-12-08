@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent misc nudge 2 to Simrn (is Rahul interested in the call for the article); Akshay's call on 15 Dec if still silent'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81399513eb77bd06dc87",
+  "at": "2026-12-08T04:47:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 4 (misc chase) nudge 2 on Akshay's 23 Nov ask, Akshay in Cc; nothing from Simrn or Drishti since 23 Nov",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "76dd292b-83c2-48e2-be28-a1cd36db7fb3",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81399513eb77bd06dc87",
+   "at": "2026-12-08T04:47:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "namit-misc-nudge2-20261208",
