@@ -12,12 +12,24 @@
   "authority": "Calendar STEP 3b day-before note (decision 126, 462), wording 'Recording tomorrow: looking forward, prep note', prep note pasted in full in the third person (decision 143)",
   "evidence_ref": "notion:page:42319a301a7f81bca4e5dfd26c8f4524"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-08T03:53:25+00:00",
+   "attempt": "att-actqekcvnu",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f019a301a7f81668519cd79f38d93bd",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-08T03:53:25+00:00",
+  "attempt": "att-actqekcvnu",
+  "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
+ },
  "content": {
   "html": "<p>hey Mr. Bector,</p><p>Akshay&#x27;s looking forward to the conversation tomorrow on Founder Thesis.</p><p>The recording link is the same as in the calendar invite: podm.in/studio</p><p>here&#x27;s a short note to help you prepare.</p><p><b>Recording basics</b></p><ul><li>Show: Founder Thesis, hosted by Akshay Datt</li><li>Date and time: Wednesday 9 December 2026, 3:30 PM to 5:30 PM IST</li><li>Format: a remote audio and video recording. The link is in your calendar invite. We&#x27;ve held two hours so there&#x27;s room for the full conversation.</li></ul><p><b>About the show</b></p><p>Founder Thesis is a long-form interview show about how businesses actually get built. Akshay has recorded around 600 conversations with founders and operators, across food, consumer brands, technology and manufacturing. The audience includes founders, investors and curious people who are new to a field, so he&#x27;ll often ask you to explain things in plain words. That&#x27;s on purpose, and the conversation is free-flowing with light editing.</p><p><b>Themes we&#x27;ll cover</b></p><ul><li>How the sauces and condiments business works in India</li><li>Your early years building the family business</li><li>Supplying global restaurant chains</li><li>Starting again after the family business split</li><li>Building a food brand without outside capital</li><li>What&#x27;s next for Cremica, in India and abroad</li></ul><p><b>Practical</b></p><ul><li>Raise the laptop higher than feels natural so the camera is at eye level or a little above. A stack of books works well.</li><li>There is no background blur, so pick a background that looks good on camera: a bookshelf, plants, art, or a textured or coloured wall. Please avoid a plain white wall, which looks flat and tires viewers. The portrait you mentioned would work beautifully.</li><li>AirPods or any decent earphones are fine.</li><li>A quiet room and a stable internet connection make the biggest difference.</li></ul><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Thu, 3 Dec 2026 at 11:15 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Mr. Bector,<br><br>one change for your conversation with Akshay on Wed 9 Dec at 3:30 pm IST: we&#x27;ve moved our studio to Riverside, so the recording link is now podm.in/studio<br><br>the Zencastr link I sent earlier won&#x27;t be used. same tips as before: chrome on a laptop, headphones on, in a quiet room<br><br>the calendar invite has the new link too<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "RE: Exploring a Podcast Conversation with Mr. Akshay Bector, Chairman & Managing Director | Cremica Foods",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-07T22:57:23+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T03:53:25+00:00",
+   "attempt": "att-actqekcvnu",
+   "event": "claimed",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
   }
  ],
  "id": "bector-day-before-20261208",
@@ -44,7 +62,7 @@
  "recipient_note": "Reply on the thread's latest message, Zoya's 3 Dec Riverside note (Sent 2051). To Mr. Bector (guest), Cc Shoaib (PR) and Akshay. Neha and Sana were dropped from their side's latest message (12 Nov), so they stay off (decision 702).",
  "rule_version": "zoya-day wake 8 Dec 07:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2051",
  "to_refs": [
   "people:3f019a301a7f81eaab0af492a233d2c8"
