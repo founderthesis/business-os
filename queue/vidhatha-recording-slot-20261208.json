@@ -1,0 +1,54 @@
+{
+ "action_key": "40219a301a7f81748630fb58c879c687:reply:uid-zoya-INBOX-1839",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Lavanya: recording slot (podm.in/book) for Vidhatha' (Kind Email out, Source Gmail, Engagement 40219a301a7f81748630fb58c879c687, Action key)",
+  "Status: Booking; Waiting on: Guest or PR; Next action: 'Waiting on Lavanya (Nucleus PR): Vidhatha's 2 hour recording slot at podm.in/book (asked 8 Dec)'; Next date 13 Dec",
+  "Last activity: '8 Dec, Zoya to Lavanya: recording slot link'",
+  "Claude note line (top): 'YYYY-MM-DD: Lavanya asked for recording slots (Akshay looped Zoya in to respond); Zoya sent podm.in/book (Recording slot request)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's loop-in 8 Dec 18:11 JST (asking Zoya to look up the records and respond); his 19 Nov call 'happy to record in December after the new branch opening'; precall done 18 Nov; wording page 'Recording slot request'; slot asks are self-service (decision 425)",
+  "evidence_ref": "notion:engagement:40219a301a7f81748630fb58c879c687"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40219a301a7f81bc8738e3f86cb73a5e",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Lavanya,</p><p>yes, the booking page is the way to do it. please book a 2 hour recording slot for Vidhatha here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>any open slot in the second week of December or after is fine on our side.</p><p>looking forward to the conversation.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 09:02 UTC, Nucleus PR wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Akshay,<br>After your chat with Vidhatha you guys had decided to film the episode sometime in the second week of December. Just wanted to confirm your available slots for the same.<br><br>Should I use the website again to book a convenient slot for filming or is there another way to go about this?<br><br>Awaiting you response.<br><br>Warm Regards,<br>Lavanya Singh<br>Social Team<br>Nucleus Public Relations</blockquote></div>",
+  "subject": "Re: Vidhatha Podcast Confirmation",
+  "text": "hi Lavanya,\n\nyes, the booking page is the way to do it. please book a 2 hour recording slot for Vidhatha here: podm.in/book\n\nany open slot in the second week of December or after is fine on our side.\n\nlooking forward to the conversation.\n\nbest,\nZoya \u2728\n\nOn Tue, 8 Dec 2026 at 09:02 UTC, Nucleus PR wrote:\n> Hi Akshay,\n> After your chat with Vidhatha you guys had decided to film the episode sometime in the second week of December. Just wanted to confirm your available slots for the same.\n>\n> Should I use the website again to book a convenient slot for filming or is there another way to go about this?\n>\n> Awaiting you response.\n>\n> Warm Regards,\n> Lavanya Singh"
+ },
+ "engagement_ref": "40219a301a7f81748630fb58c879c687",
+ "expect": [
+  {
+   "equals": "Precall done",
+   "page": "40219a301a7f81748630fb58c879c687",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-09T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T10:42:04+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "vidhatha-recording-slot-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T10:45:00+00:00",
+ "recipient_note": "Akshay's loop-in (INBOX:1839) To Nucleus PR and Zoya, Cc Khushboo: To Lavanya (social@ inbox), Cc Khushboo and Akshay; Zoya dropped.",
+ "rule_version": "zoya-day wake 8 Dec 19:38 JST, release 7c40dd1, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1839",
+ "to_refs": [
+  "people:40219a301a7f816cb29ccd709ecc977e"
+ ],
+ "voice": "zoya"
+}
