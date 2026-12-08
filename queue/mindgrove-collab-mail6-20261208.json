@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-08: Zoya sent Mail 6 (LinkedIn collab ask) to Vishnupriya, Cc Akshay (decision 759); Chaser 1 on 11 Dec if no confirmation; no publish step until a collab agreed line (Zoya day 09:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81a2be25e37bc9d4d8b0",
+  "at": "2026-12-08T02:45:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature: the LinkedIn collab', Mail 6 (decision 759, Akshay, 7 Dec: approved); CTO carry from the 08:55 JST round (Codex finding 01 of 8 Dec): collab not yet agreed, Mail 6 to Vishnupriya",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2212",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81a2be25e37bc9d4d8b0",
+   "at": "2026-12-08T02:45:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "mindgrove-collab-mail6-20261208",
