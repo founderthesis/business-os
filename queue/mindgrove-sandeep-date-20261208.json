@@ -6,7 +6,9 @@
   "Claude note line (top) on 3fe19a301a7f8198bfcdca8ab91c78e4: '2026-12-08: Zoya replied (Sandeep's feature goes live Fri 1 Jan)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81fd-9254-ef1762eb77e9",
+  "at": "2026-12-08T08:49:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 758 timeline answer ('the article goes live on <Ddd D Mon>, we'll share the link ... that day'); Sandeep's Go live Fri 1 Jan on Ranjita's calendar (collab agreed)",
@@ -58,6 +60,11 @@
    "evidence": "sent via mcp emails",
    "provider_id": "1e5fc3ac-5de1-4e40-bd5b-da969622e6c5",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81fd-9254-ef1762eb77e9",
+   "at": "2026-12-08T08:49:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "mindgrove-sandeep-date-20261208",
