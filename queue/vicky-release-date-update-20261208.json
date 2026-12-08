@@ -7,7 +7,9 @@
   "Next action: in Neeti's segment, '5 Mar release' becomes '22 Mar release (tentative, told 8 Dec)'; nothing else changes"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-8140-b325-d92b69d56077",
+  "at": "2026-12-08T10:54:41+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "CTO carried item, 8 Dec 17:40 JST: release-date update under decision 676 (CTO moved 22 FT release dates 17:33 JST; told 1st week of March, Episode Planned release now 2027-03-22, checked 8 Dec 18:15 JST); wording page 'Release date (post-recording)' (decision 575), with 'now' added; recipients per Rules for Zoya section 2",
@@ -59,6 +61,11 @@
    "evidence": "sent 2026-12-08T09:56:00.475Z",
    "provider_id": "208d559b-ee11-490e-8163-67affe8a6455",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-8140-b325-d92b69d56077",
+   "at": "2026-12-08T10:54:41+00:00",
+   "event": "applied"
   }
  ],
  "id": "vicky-release-date-update-20261208",
