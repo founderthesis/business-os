@@ -20,19 +20,17 @@
   {
    "at": "2026-12-08T03:55:35+00:00",
    "attempt": "att-byqsycthvj",
+   "evidence": "recipient mismatch: People row address differs from the address on the thread's latest message (gmail vs company domain)",
    "owner": "cse_019pwcV2fTd5d3TK1uSd83d3",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T03:55:35+00:00",
-  "attempt": "att-byqsycthvj",
-  "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
- },
  "content": {
   "html": "<p>hi Suvidha,</p><p>conversations on the show include Rohan Mirchandani (Epigamia), Viraj Bahl (Veeba) and Abhishek Negi (Eggoz). would Neerja still like to share the Yakult Danone story with our audience? you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 23 Nov 2026 at 04:57 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Suvidha,<br><br>if now isn&#x27;t a good time for Neerja to do the prelim call, just tell us when works better and we&#x27;ll check back then. or you can book a 30-minute planning call with Akshay here: podm.in/30min<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Request for a Podcast opportunity on behalf of Yakult Danone India Pvt. Ltd",
@@ -62,6 +60,13 @@
    "attempt": "att-byqsycthvj",
    "event": "claimed",
    "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
+  },
+  {
+   "at": "2026-12-08T03:56:42+00:00",
+   "event": "outcome",
+   "evidence": "recipient mismatch: People row address differs from the address on the thread's latest message (gmail vs company domain)",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "neerja-precall-step5-20261208",
@@ -70,7 +75,7 @@
  "recipient_note": "Reply on Zoya's 23 Nov step 4 (latest on the thread, nothing from Suvidha since): To Suvidha, Cc Akshay, as on that message.",
  "rule_version": "zoya-slow composer 8 Dec 12:01 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:[Gmail]/Sent Mail:1577",
  "to_refs": [
   "people:3ed19a301a7f813790eac753de0db12e"
