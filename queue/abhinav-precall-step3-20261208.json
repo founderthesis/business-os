@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent precall step 3 to Shruti (interest only, no link, decision 569); step 4 on 18 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f819f8047c0329b51fe3f",
+  "at": "2026-12-08T04:47:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 step 3, old lead so interest only with no link until a yes (decision 569); no reply since 1 Dec",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "be2fb520-f898-4031-8da8-91f560c48c22",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f819f8047c0329b51fe3f",
+   "at": "2026-12-08T04:47:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "abhinav-precall-step3-20261208",
