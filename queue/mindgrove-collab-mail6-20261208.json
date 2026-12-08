@@ -1,0 +1,61 @@
+{
+ "action_key": "3fe19a301a7f8198bfcdca8ab91c78e4:decision:call-cto-codex-0801:2026-12-08T08:55:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: Mail 6 (LinkedIn collab ask) to Vishnupriya for Shashwath' (Kind Email out, Source Gmail, Engagement 3fe19a301a7f8198bfcdca8ab91c78e4, Action key)",
+  "Next action: replace 'Zoya: send Mail 6 (LinkedIn collab ask) to Vishnupriya for Shashwath; publish only after his confirmation (decision 759)' with 'Vishnupriya: confirm Shashwath accepts the LinkedIn collab (Mail 6 sent 8 Dec) | Zoya [followup collab-chaser-1 2026-12-11T00:00:00+09:00]: collab Chaser 1 on 11 Dec if no confirmation'",
+  "Waiting on: Guest or PR, Zoya",
+  "Zoya date: 2026-12-11",
+  "Feature: Collab asked (unchanged)",
+  "Last activity: 8 Dec, Zoya to Vishnupriya: Mail 6 collab ask",
+  "Claude note line (top): '2026-12-08: Zoya sent Mail 6 (LinkedIn collab ask) to Vishnupriya, Cc Akshay (decision 759); Chaser 1 on 11 Dec if no confirmation; no publish step until a collab agreed line (Zoya day 09:38)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Wording page 'Free feature: the LinkedIn collab', Mail 6 (decision 759, Akshay, 7 Dec: approved); CTO carry from the 08:55 JST round (Codex finding 01 of 8 Dec): collab not yet agreed, Mail 6 to Vishnupriya",
+  "evidence_ref": "notion:engagement:3fe19a301a7f8198bfcdca8ab91c78e4"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Vishnupriya,</p><p>a quick update on Shashwath's feature on founderthesis.com.</p><p>we're no longer asking Shashwath to write a LinkedIn post. instead, Akshay will share the article on his LinkedIn with Shashwath added as a collaborator.</p><p>could you confirm Shashwath will accept the collab request? once you do, we'll set the publishing date.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Mon, 30 Nov 2026 at 08:01 UTC, Vishnupriya Puthiyaveetil wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Sure, we will request Shashwath to share a post stating the same.<br><br>Best Regards,<br>Vishnupriya MP (VP)</blockquote></div>",
+  "subject": "Re: Guest suggestion for Founder Thesis: Shashwath TR, Mindgrove Technologies",
+  "text": "hi Vishnupriya,\n\na quick update on Shashwath's feature on founderthesis.com.\n\nwe're no longer asking Shashwath to write a LinkedIn post. instead, Akshay will share the article on his LinkedIn with Shashwath added as a collaborator.\n\ncould you confirm Shashwath will accept the collab request? once you do, we'll set the publishing date.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3fe19a301a7f8198bfcdca8ab91c78e4",
+ "expect": [
+  {
+   "equals": "Precall done",
+   "page": "3fe19a301a7f8198bfcdca8ab91c78e4",
+   "property": "Status"
+  },
+  {
+   "equals": "Collab asked",
+   "page": "3fe19a301a7f8198bfcdca8ab91c78e4",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-10T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T00:44:01+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mindgrove-collab-mail6-20261208",
+ "mode": "live",
+ "not_before": "2026-12-08T00:00:00+00:00",
+ "recipient_note": "Reply on Vishnupriya's 30 Nov 08:01Z mail (INBOX:1549), the thread's newest message; she wrote To Zoya only, so Akshay is added in Cc (Rules for Zoya section 2). No one else on the thread.",
+ "rule_version": "zoya-day wake 8 Dec 09:38 JST, release 1816f62, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1549",
+ "to_refs": [
+  "people:3fa19a301a7f818b9677d7e8d080adcf"
+ ],
+ "voice": "zoya"
+}
