@@ -7,7 +7,9 @@
   "Claude note line (top): 'YYYY-MM-DD: Lavanya asked for recording slots (Akshay looped Zoya in to respond); Zoya sent podm.in/book (Recording slot request)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f814c8b74d07b615d6868",
+  "at": "2026-12-08T12:53:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's loop-in 8 Dec 18:11 JST (asking Zoya to look up the records and respond); his 19 Nov call 'happy to record in December after the new branch opening'; precall done 18 Nov; wording page 'Recording slot request'; slot asks are self-service (decision 425)",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "sent-2246",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f814c8b74d07b615d6868",
+   "at": "2026-12-08T12:53:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "vidhatha-recording-slot-20261208-r",
