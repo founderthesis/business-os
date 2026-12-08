@@ -70,3 +70,6 @@ That is a coverage checklist, not a quota. Four intents served well beats eight 
 - **Every number in a title appears in the transcript.** Never round up, never borrow.
 - The **$10M / ~₹80cr bar** applies: no sub-threshold figure headlines a title.
 - **Accurate but generous.** FT hosted these founders. The title should be one they would find fair.
+
+## Lessons
+- 2026-12-08: un# has no title skill of its own; use this one for un# with the un# rules in thumbnail-copy (decision 688 vocabulary, and "we want to win search traffic", Akshay, Ryan Louvar copy doc chat). Front-load the phrase people type (stablecoin yield, GENIUS Act, tokenized money market funds, BlackRock BUIDL); the thumbnail carries the hook. Paired with the "Why Wall Street is moving onchain?" thumbnail: "Why Wall Street Is Moving Onchain | Ryan Louvar, WisdomTree".
