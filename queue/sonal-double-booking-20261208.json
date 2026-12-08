@@ -6,7 +6,9 @@
   "Claude note line '2026-12-08: calendar audit 1 9 Dec: double booking check sent to Sonal (9 and 11 Dec precalls)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-818b-bd3e-fd685e299b8b",
+  "at": "2026-12-08T10:54:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Double booking check (wording page, approved), calendar STEP 1b rule 1 (decisions 209, 229: Cc Akshay)",
@@ -59,6 +61,11 @@
    "evidence": "sent 09:51Z to Sonal, cc Akshay",
    "provider_id": "70b4df0d-2e64-415b-b839-a0e1bfb5d32c",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-818b-bd3e-fd685e299b8b",
+   "at": "2026-12-08T10:54:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "sonal-double-booking-20261208",
