@@ -6,7 +6,9 @@
   "Last activity: '8 Dec, Zoya to Hari: holding reply'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-8182-9fb9-ef471c6c2fd7",
+  "at": "2026-12-08T14:47:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): Hari's 8 Dec ask on Akshay's own Mail 1 needs Akshay (FAST STEP 1 b, decision 448); his ask is on Akshay's list",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "sent:2247 a84b73ee-f6f2-43c3-b19c-29b4ac679e73",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-8182-9fb9-ef471c6c2fd7",
+   "at": "2026-12-08T14:47:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "hari-hold-20261208",
