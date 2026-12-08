@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent sponsored follow-up 2 (last) to Anuradha (free feature still open)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f8156a1bec2c769945b23",
+  "at": "2026-12-08T04:47:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1 Mail 2 (last follow-up), section 5c, after Anuradha's commercials ask of 23 Nov (interest shown); Saurabh in Cc per decision 517",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "a6688f20-2383-4c9a-9844-36f693061ef5",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f8156a1bec2c769945b23",
+   "at": "2026-12-08T04:47:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "docpharma-sponsored-fu2-20261208",
