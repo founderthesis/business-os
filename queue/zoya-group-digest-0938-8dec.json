@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:digest:2026-12-08:0938",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest (Zoya group, 09:38 wake)' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-0938-8dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest (decision 304): a booking and a row newly Waiting on Akshay since the morning brief",
+  "evidence_ref": "routine:whatsapp:0c"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 08:53\n- Ankit Srivastava (EmailWish): booked his feature call himself, Wed 9 Dec 16:30 JST\n- new on your list: RSVP archiving in inbox capture, drop the step (recommended) or keep it via Gmail, steps on the row"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-08T05:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T00:52:20+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-0938-8dec",
+ "mode": "live",
+ "not_before": "2026-12-08T00:55:00+00:00",
+ "rule_version": "whatsapp one-shot of zoya-day wake 8 Dec 09:38 JST, release 1816f62",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
