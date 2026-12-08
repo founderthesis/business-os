@@ -11,9 +11,21 @@
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties; decision 746 Riverside line); scheduled ahead (Akshay, 28 Nov)",
   "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-08T04:01:23+00:00",
+   "attempt": "att-gwsdgnawkj",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-08T04:01:23+00:00",
+  "attempt": "att-gwsdgnawkj",
+  "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
+ },
  "content": {
   "parts": [
    {
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-07T08:42:42+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T04:01:23+00:00",
+   "attempt": "att-gwsdgnawkj",
+   "event": "claimed",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
   }
  ],
  "id": "krsnaa-transcript-ask-ranjita-20261208",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-08T03:30:00+00:00",
  "rule_version": "zoya-day wake 7 Dec 17:38 JST, release 1816f62, rules pages read in full (Rules for Zoya 72014/72014, wording 94261/94261, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
