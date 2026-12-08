@@ -32,6 +32,10 @@ Why: the first Notion dossier was "just a big block of text". This layout makes 
 
 Use dividers (---) between the top block, the business and founder block, the acts, and the flags. Keep paragraphs short. Use colour only to mean something (a section, a warning, a low point), never for decoration.
 
+## Variant: Pathfinders (Akshay, 7 and 8 Dec 2026)
+
+The Pathfinders dossier for Divir drops the four acts and keeps the page short. Its order: privacy line; guest photo top left beside the name (as in guest evals); hook and spine callouts; handle with care in one line; a full-width Career journey table (no At a glance stat table); a full-width table of the guest's 4 to 6 big ideas with quotes and links; then straight to the hot-take questions, each with a Context line, the Ask and follow-ups (no themes section); How they talk; and Fact flags, Past appearances, Benchmarks and Sources as collapsed toggles. Every table is as wide as the page. skills/pathfinders-host-dossier/SKILL.md has the details.
+
 ## Where it goes
 
 - Create the page under the guest's Engagement and set Dossier link (Prep doc link) to it. Internal FT dossiers stay unshared.
