@@ -7,7 +7,9 @@
   "Last activity: '8 Dec, Zoya to Palak: move the feature call via zcal or podm.in/ft-feature'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f8139bea4fbb5a3c8d658",
+  "at": "2026-12-08T12:53:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya section 4: a request for a new call date is routine, the booking link at once (Akshay, 23 Nov); feature calls book at podm.in/ft-feature (decision 743)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "sent-2245",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f8139bea4fbb5a3c8d658",
+   "at": "2026-12-08T12:53:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "ameet-reschedule-20261208-r2",
