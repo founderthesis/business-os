@@ -16,7 +16,14 @@
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) chase 2, old lead so interest only with no link (decision 569); interest check wording per Akshay 3 Dec; no reply since 1 Dec",
   "evidence_ref": "notion:engagement:3f019a301a7f8176b083da416ac23077"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-08T04:00:11+00:00",
+   "attempt": "att-dwgmchzwsu",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42919a301a7f819fb0e6fd45d4eb460f",
   "people:3ed19a301a7f81249c88e86f325ea266",
@@ -24,6 +31,11 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-08T04:00:11+00:00",
+  "attempt": "att-dwgmchzwsu",
+  "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
+ },
  "content": {
   "html": "<p>hey Sharjil,</p><p>checking in once more on Sumit: is Sumit still interested in sharing the CoinDCX journey with our audience? if the timing isn't right, just tell us a month and we'll come back then.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 1 Dec 2026 at 08:07 UTC, Zoya wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">hey Sharjil,<br><br>one more check on Sumit: would he like to come on Founder Thesis? if yes, we&#x27;ll set up a 30-minute call with Akshay.<br><br>best,<br>Zoya \u2728</blockquote></div>",
   "subject": "Re: Exploring Podcast for Sumit Gupta, Co Founder at CoinDCX",
@@ -47,6 +59,12 @@
   {
    "at": "2026-12-08T03:12:43+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T04:00:11+00:00",
+   "attempt": "att-dwgmchzwsu",
+   "event": "claimed",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
   }
  ],
  "id": "sumit-tier1-precall-2-20261208",
@@ -55,7 +73,7 @@
  "recipient_note": "Reply on Zoya's 1 Dec chase 1 (latest, nothing from CoinDCX since): To Sharjil, Cc Sevashree (CoinDCX), Kirty (Value360), Chaandini and Akshay, exactly as on that message.",
  "rule_version": "zoya-slow composer 8 Dec 12:01 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1950",
  "to_refs": [
   "people:42919a301a7f813188aeed23f33b2b73"
