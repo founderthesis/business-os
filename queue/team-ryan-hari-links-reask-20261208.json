@@ -5,7 +5,7 @@
   "Claude note line on both rows: 'YYYY-MM-DD: release links re-asked of Ranjita in Zoya <> Team'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release steps (zoya-day Release 4 and 2; Release v3 and FT Release v2 on the wording page, 8 Dec collab change); team WhatsApp is Zoya's (Rules for Zoya section 6)",
@@ -16,16 +16,17 @@
    "at": "2026-12-08T08:52:12+00:00",
    "attempt": "att-vmdrxcqejb",
    "owner": "cse_019pwcV1znSuHPY2ueL2f2gi",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-08T08:52:30+00:00",
+     "provider_id": "3EB0BE6396AE2A56E64577",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-08T08:52:12+00:00",
-  "attempt": "att-vmdrxcqejb",
-  "owner": "cse_019pwcV1znSuHPY2ueL2f2gi"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-vmdrxcqejb",
    "event": "claimed",
    "owner": "cse_019pwcV1znSuHPY2ueL2f2gi"
+  },
+  {
+   "at": "2026-12-08T08:52:30+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0BE6396AE2A56E64577",
+   "result": "accepted"
   }
  ],
  "id": "team-ryan-hari-links-reask-20261208",
@@ -55,7 +63,7 @@
  "recipient_note": "Zoya <> Team group; one re-ask of the 13:47 JST ask (no reply since).",
  "rule_version": "zoya-day wake 8 Dec 17:38 JST, release 1816f62, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
