@@ -12,11 +12,23 @@
   "authority": "Double booking check (wording page, approved), calendar STEP 1b rule 1 (decisions 209, 229: Cc Akshay)",
   "evidence_ref": "calendar:4lksguv69mh0e1ud8hq3vpe6bc+ho7i0d41h9h8q7telerubr3054"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-08T09:51:04+00:00",
+   "attempt": "att-gvfmkthzax",
+   "owner": "cse_019pwcV1xN6MDbuC9DpWjJvs",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-08T09:51:04+00:00",
+  "attempt": "att-gvfmkthzax",
+  "owner": "cse_019pwcV1xN6MDbuC9DpWjJvs"
+ },
  "content": {
   "html": "<p>hey Sonal!</p><p>looks like two calls with Akshay got booked from your side: Wed 9 Dec, 14:30 to 15:00 IST and Fri 11 Dec, 14:30 to 15:00 IST.</p><p>was that on purpose, or should we keep just one? let me know which one to keep, and you can cancel the other from the zcal confirmation mail.</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-08T08:58:03+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T09:51:04+00:00",
+   "attempt": "att-gvfmkthzax",
+   "event": "claimed",
+   "owner": "cse_019pwcV1xN6MDbuC9DpWjJvs"
   }
  ],
  "id": "sonal-double-booking-20261208",
@@ -44,7 +62,7 @@
  "recipient_note": "No thread with Sonal in either inbox (only her invite acceptance): new mail. To Sonal (booker, both invites), Cc Akshay (decision 229). No other attendee on either invite.",
  "rule_version": "calendar one-shot of the 17:38 JST wake, 8 Dec (release 1816f62); wording page read in full this run",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:42c19a301a7f81b9b67aea192935fd18"
  ],
