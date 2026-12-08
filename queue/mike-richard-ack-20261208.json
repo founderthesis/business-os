@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-08: Richard (00:15Z) will share a bigger Navra story tomorrow; Zoya sent a thumbs-up (decision 404); setup-call pick still open (Zoya day 09:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81c98790ef70c1ccd5c0",
+  "at": "2026-12-08T02:45:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (Rules for Zoya section 5, decision 404): an update that asks nothing, under 48 hours old, first on this thread in 7 days; no signature",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2210",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81c98790ef70c1ccd5c0",
+   "at": "2026-12-08T02:45:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "mike-richard-ack-20261208",
