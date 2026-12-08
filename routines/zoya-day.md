@@ -16,7 +16,7 @@ Sponsored + paid article (decision 736, Akshay, 5 Dec): Tier "Sponsored + paid a
 
 The routine prompts are release files. Read each one only with `git show RELEASE:docs/proposals/rulebook-r1/prompts/<file>`, where RELEASE is the commit on the line below; never read them from the working tree. The CTO changes that line only after a reviewed deploy, and checks each file's sha256 against manifest.json at that commit.
 
-RELEASE: 8a6894094b635bc45dfb34687a0e770e5358e8f1
+RELEASE: b6c2dd06c169b1140af509680b1c3d947ab2a210
 
 | Prompt file | Routine | Slots (JST) | Runs where |
 |---|---|---|---|
