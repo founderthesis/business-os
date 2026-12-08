@@ -6,7 +6,9 @@
   "Last activity: '8 Dec, Zoya to Sourav: holding reply'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81c0-8411-ea481aaef2e3",
+  "at": "2026-12-08T14:47:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): Sourav's ask on Akshay's own 8 Dec mail needs Akshay (FAST STEP 1 b, decision 448); on Akshay's list",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "sent:2249 5c316f30-0e09-4921-939d-8a8df808bfb7",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81c0-8411-ea481aaef2e3",
+   "at": "2026-12-08T14:47:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "sourav-hold-20261208",
