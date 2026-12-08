@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted: digest (Zoya group, 09:38 wake)' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-0938-8dec', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp STEP 0c b digest (decision 304): a booking and a row newly Waiting on Akshay since the morning brief",
@@ -15,16 +15,17 @@
    "at": "2026-12-08T01:51:07+00:00",
    "attempt": "att-gehhqpethe",
    "owner": "cse_019pwcV2eudg1fnVPdT7VAzi",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-08T01:51:23+00:00",
+     "provider_id": "3EB0529D1179AF1C409783",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-08T01:51:07+00:00",
-  "attempt": "att-gehhqpethe",
-  "owner": "cse_019pwcV2eudg1fnVPdT7VAzi"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-gehhqpethe",
    "event": "claimed",
    "owner": "cse_019pwcV2eudg1fnVPdT7VAzi"
+  },
+  {
+   "at": "2026-12-08T01:51:23+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0529D1179AF1C409783",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-digest-0938-8dec",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-08T00:55:00+00:00",
  "rule_version": "whatsapp one-shot of zoya-day wake 8 Dec 09:38 JST, release 1816f62",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
