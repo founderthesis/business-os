@@ -7,7 +7,7 @@
   "Next action, Waiting on, Zoya date and Next date unchanged"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "CTO carried item, 8 Dec 17:40 JST: release-date update under decision 676 (CTO moved 22 FT release dates 17:33 JST; told 1st week of February, Episode Planned release now 2027-01-25, checked 8 Dec 18:15 JST); wording page 'Release date (post-recording)' (decision 575), with 'now' added; recipients per Rules for Zoya section 2",
@@ -17,8 +17,11 @@
   {
    "at": "2026-12-08T09:53:34+00:00",
    "attempt": "att-uyekmjrecx",
+   "evidence": "sent 09:54Z",
    "owner": "cse_019pwcV1xN6MDbuC9DpWjJvs",
-   "parts": {}
+   "parts": {},
+   "provider_id": "50778151-2ce8-4140-91ee-f0e039a52401",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -28,11 +31,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T09:53:34+00:00",
-  "attempt": "att-uyekmjrecx",
-  "owner": "cse_019pwcV1xN6MDbuC9DpWjJvs"
- },
  "content": {
   "html": "<p>hi Sowmya,</p><p>just wanted to update you that we are now looking at releasing Ankit&#x27;s episode in the 4th week of January.</p><p>please treat this as tentative guidance, subject to changes. we will confirm the exact date about a week before release.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 17 Nov 2026 at 06:55 UTC, Sowmya Mani wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Thanks for the update. We look forward to the episode!<br><br>Regards,<br>Sowmya Mani<br>PR Manager</blockquote></div>",
   "subject": "Re: Next Steps | FT Podcast <> Ankit @ GyanDhan",
@@ -57,6 +55,13 @@
    "attempt": "att-uyekmjrecx",
    "event": "claimed",
    "owner": "cse_019pwcV1xN6MDbuC9DpWjJvs"
+  },
+  {
+   "at": "2026-12-08T09:54:46+00:00",
+   "event": "outcome",
+   "evidence": "sent 09:54Z",
+   "provider_id": "50778151-2ce8-4140-91ee-f0e039a52401",
+   "result": "accepted"
   }
  ],
  "id": "ankit-release-date-update-20261208",
@@ -65,7 +70,7 @@
  "recipient_note": "Sowmya's 17 Nov mail (To Zoya, Cc Ankit, Sarika, Ranjita, Mamatha, Akshay) is the latest; Mamatha dropped (long break), team members kept",
  "rule_version": "zoya-slow composer 8 Dec 18:07 JST, release 1816f62, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1112",
  "to_refs": [
   "people:3f019a301a7f81a68e56da9d91d96ba9"
