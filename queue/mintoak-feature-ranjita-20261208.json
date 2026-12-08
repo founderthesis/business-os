@@ -5,7 +5,9 @@
   "Claude note line 'YYYY-MM-DD: Ranjita told on WhatsApp to write the Raman Khanduja feature'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-8192-bedb-f9f25f006891",
+  "at": "2026-12-08T09:18:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free written feature step 3 (decisions 636, 641, 645 in routines/zoya-day.md): after the feature call, Ranjita writes and publishes; Zoya WhatsApps her; collab agreed (decision 759, old post counts)",
@@ -61,6 +63,11 @@
    "part": 1,
    "provider_id": "3EB01FE56D88A38C560597",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-8192-bedb-f9f25f006891",
+   "at": "2026-12-08T09:18:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "mintoak-feature-ranjita-20261208",
