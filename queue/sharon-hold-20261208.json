@@ -7,7 +7,7 @@
   "Last activity: '8 Dec, Zoya to Sharon: holding reply'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): Sharon's chase on a row waiting on Akshay's decision; queued by inbox actions 8 Dec",
@@ -17,19 +17,17 @@
   {
    "at": "2026-12-08T13:53:06+00:00",
    "attempt": "att-vapbrgmcgb",
+   "evidence": null,
    "owner": "cse_019pwcV13fYtrnMM7fX16wVi",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2248 7bcb5775-8b5a-4be7-8ff6-fbe69366f9c8",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T13:53:06+00:00",
-  "attempt": "att-vapbrgmcgb",
-  "owner": "cse_019pwcV13fYtrnMM7fX16wVi"
- },
  "content": {
   "html": "<p>hi Sharon, will get back to you on this</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 11:35 UTC, Sharon Lucas wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\"><div dir=\"ltr\"><div dir=\"ltr\"><div></div><div><div dir=\"ltr\"><div dir=\"ltr\"><div><div dir=\"ltr\"><p><font>Hello Akshay,</font></p><p><font>Sorry to bother you.</font></p><p><font>Just wanted to check if we could explore this opportunity. We could start with an initial relationship-building meeting, and based on how the conversation goes, you can decide whether you would like to take the final recording forward.</font></p><p><span><font>Let me know if this works for you.\u00a0</font><br></span><font><b><br>Thanks an</b><b>d Regards,</b></font></p><div><font>Sharon Lucas Nadar\u00a0</font></div><div><div><font>Clarity Comms</font></div><div><font>A Wing, Flat No. 6, 1st Floor,</font></div><div><font>Gyaneshwari Building, Peru Baug, Aarey Road,</font></div><div><font>Goregaon East, Mumbai -400063</font></div></div><div><span><font><a href=\"mailto:[email]\">[email]</a></font></span></div><p><font><span lang=\"EN-IN\"></span></font></p><div><font><a>[number]</a></font></div><div><font><br></font></div></div><div></div><div></div></div><div></div></div></div></div><br></div><br><div><div dir=\"ltr\">On Mon, 7 Dec 2026 at 12:53, Sharon Lucas &lt;<a href=\"mailto:[email]\">[email]</a>&gt; wrote:<br></div><blockquote><div dir=\"ltr\"><div><p><font>Hello Akshay,</font></p><p><font>Hope you are doing well.\u00a0</font></p><p><font>I wanted to explore a potential episode opportunity with <strong>Mr. Prashant Nagre, Managing Director, Fermenta Biotech Limited</strong>, for your Founder Thesis podcast.</font></p><p><font>With over 35 years of experience across pharmaceuticals, biotechnology, nutrition and international trade, Prashant brings an interesting perspective on building and scaling a science-led business in a highly regulated industry.</font></p><p><font>Since joining Fermenta in 2010, he has played a pivotal role in transforming the company into one of the world&#39;s top three Vitamin D3 manufacturers and India&#39;s sole producer, with a presence across 60+ countries and 650+ customers.</font></p><p><font>His recent appointment as <strong>Chairman of ASSOCHAM&#39;s Nutraceuticals Task Force</strong> also comes at an interesting time for India&#39;s growing nutraceuticals and preventive healthcare ecosystem.</font></p><p><font>We believe this could make for an engaging conversation around:</font></p><ul><li><p><font><strong>Building a global business from India:</strong> Fermenta&#39;s journey in establishing itself as a significant player in the global Vitamin D3 market.</font></p></li><li><p><font><strong>The business of preventive healthcare:</strong> Why nutrition, food fortification and science-backed nutraceuticals are becoming critical to the future of healthcare.</font></p></li><li><p><font><strong>Scaling in a regulated industry:</strong> The role of R&amp;D, backward integration, quality and innovation in building a sustainable pharmaceutical business.</font></p></li><li><p><font><strong>India&#39;s nutraceutical opportunity:</strong> What it will take for India to become a global manufacturing and innovation hub for the sector.</font></p></li><li><p><font><strong>Leadership lessons:</strong> Navigating business transformation, building teams and balancing long-term vision with execution.</font></p></li></ul><p><font>Given Founder Thesis&#39;s focus on candid conversations around business-building, scaling and industry disruption, we believe Prashant&#39;s experience could offer your listeners valuable insights into an industry that is often underrepresented in mainstream business conversations.</font></p><p><font>Would you be open to considering him for an upcoming episode?</font></p><p><font>Looking forward to hearing from you.\u00a0</font></p></div><div><div dir=\"ltr\"><div dir=\"ltr\"><div><div dir=\"ltr\"><p><font><b>Thanks an</b><b>d Regards,</b></font></p><div><font>Sharon Lucas Nadar\u00a0</font></div><div><div><font>Clarity Comms</font></div><div><font>A Wing, Flat No. 6, 1st Floor,</font></div><div><font>Gyaneshwari Building, Peru Baug, Aarey Road,</font></div><div><font>Goregaon East, Mumbai -400063</font></div></div><div><span><font><a href=\"mailto:[email]\">[email]</a></font></span></div><p><font><span lang=\"EN-IN\"></span></font></p><div><font><a>[number]</a></font></div><div><font><br></font></div></div><div></div><div></div></div><div></div></div></div></div></div>\r\n</blockquote></div>\r\n</div>\r\n</blockquote></div>",
   "subject": "Re: Podcast Opportunity | Prashant Nagre, MD, Fermenta Biotech \u2013 Founder Thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-vapbrgmcgb",
    "event": "claimed",
    "owner": "cse_019pwcV13fYtrnMM7fX16wVi"
+  },
+  {
+   "at": "2026-12-08T13:53:48+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2248 7bcb5775-8b5a-4be7-8ff6-fbe69366f9c8",
+   "result": "accepted"
   }
  ],
  "id": "sharon-hold-20261208",
@@ -62,7 +67,7 @@
  "recipient_note": "Sharon's mail To Akshay, Cc Zoya: To Sharon, Cc Akshay; Zoya dropped",
  "rule_version": "zoya-day wake 8 Dec 21:38 JST, release 7c40dd1, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1846",
  "to_refs": [
   "people:3ed19a301a7f8101a96fd5196bc518a6"
