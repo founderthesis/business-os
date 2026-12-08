@@ -7,7 +7,9 @@
   "Next action: 'Release planned 2nd week of February (tentative, told Erin 13 Nov)' becomes 'Release planned 2nd week of March (tentative, told Erin 8 Dec)'; the rest unchanged"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-8196-ac95-d6c5c22eff6d",
+  "at": "2026-12-08T10:54:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "CTO carried item, 8 Dec 17:40 JST: release-date update under decision 676 (CTO moved 22 FT release dates 17:33 JST; told 2nd week of February, Episode Planned release now 2027-03-08, checked 8 Dec 18:15 JST); wording page 'Release date (post-recording)' (decision 575), with 'now' added; recipients per Rules for Zoya section 2",
@@ -59,6 +61,11 @@
    "evidence": "sent 2026-12-08T09:55:06.526Z",
    "provider_id": "f55ab59b-609e-46c6-a9d8-bfecaaa5cd6c",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-8196-ac95-d6c5c22eff6d",
+   "at": "2026-12-08T10:54:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "anmol-release-date-update-20261208",
