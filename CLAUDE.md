@@ -95,6 +95,7 @@ GitHub is the one home of every skill: skills/<name>/SKILL.md. `.claude/skills` 
 - Notion has no row-level security. A filtered view hides nothing from anyone with access. Outsiders (hosts, clients) get separate synced pages.
 - Relations do not come from CSV import. Resolve an exact-match key in the script, then wire relations once.
 - Notion custom agents are credit-metered. Scheduled Claude routines do skill and email work.
+- Gmail search_threads drops the dots from email addresses in its results (dhriti.gulati shows as dhritigulati). Never take an address from it; read it from get_thread, get_message or the calendar invite (Krsnaa thank-you bounce, 9 Dec).
 - Zencastr has no export API. Transcripts are downloaded with Claude in Chrome on Akshay's Mac.
 - Meet transcripts are switched on per call, not by default.
 - A scheduled task prompt is capped at 65,536 bytes; the inbox prompt is close to it. Pull the repo file fresh, check its size, push it from the main session, and verify the live prompt against it.
