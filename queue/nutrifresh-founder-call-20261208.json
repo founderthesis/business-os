@@ -8,7 +8,9 @@
   "Last activity: '8 Dec, Zoya to Krutika: founder call ask'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f814e956adfce247b24b5",
+  "at": "2026-12-08T22:52:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's 29 Nov loop-in on this thread ('Adding Zoya to coordinate') for the founder call he asked for on 7 Nov (audition call before any recording); precall wording, podm.in/30min (decisions 425, 569)",
@@ -61,6 +63,11 @@
    "evidence": "sent from draft Drafts:2668; Sent copy Sent Mail:2250 To Krutika, Cc Nirali, ad@ match",
    "provider_id": "635df57d-7160-4148-aac5-6b5afe78ad97",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f814e956adfce247b24b5",
+   "at": "2026-12-08T22:52:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "nutrifresh-founder-call-20261208",
