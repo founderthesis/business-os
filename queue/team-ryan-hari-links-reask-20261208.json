@@ -5,7 +5,9 @@
   "Claude note line on both rows: 'YYYY-MM-DD: release links re-asked of Ranjita in Zoya <> Team'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-81a3-bd6e-d9698798b8cb",
+  "at": "2026-12-08T09:18:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release steps (zoya-day Release 4 and 2; Release v3 and FT Release v2 on the wording page, 8 Dec collab change); team WhatsApp is Zoya's (Rules for Zoya section 6)",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "3EB0BE6396AE2A56E64577",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-81a3-bd6e-d9698798b8cb",
+   "at": "2026-12-08T09:18:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-ryan-hari-links-reask-20261208",
