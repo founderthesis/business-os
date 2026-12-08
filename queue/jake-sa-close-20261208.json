@@ -9,7 +9,9 @@
   "Claude note line (top): '2026-12-08: Zoya sent the sponsored close note to Angie (decision 379, no free feature on Sponsored + paid article); PR said no, no revival (Zoya day 07:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f8157bcc8cb366234efaa",
+  "at": "2026-12-08T00:47:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Sponsored turned down: close note with the influencer line' (decision 379; decisions 196, 736: Sponsored + paid article gets no free feature line, so that bracket is left out)",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "sent:2208:e26307c0-7a13-44fc-b775-1d7217bb7f44",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f8157bcc8cb366234efaa",
+   "at": "2026-12-08T00:47:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "jake-sa-close-20261208",
