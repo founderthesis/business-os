@@ -46,6 +46,11 @@ RE_HANDLE = re.compile(r"(?<![\w.])@[A-Za-z][\w.]{1,30}")
 RE_DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 RE_URL = re.compile(r"(?:https?://|www\.)\S+|\b[\w-]+(?:\.[\w-]+)*\.(?:com|in|io|ai|co|app|link|fm|net|org)/\S*", re.I)
 RE_WA = re.compile(r"wa\.me/|api\.whatsapp\.com", re.I)
+# Decision 766: an email record holds only our own new text. The sender adds the
+# quoted chain at send time (routines/zoya-sender.md step 4d), so another
+# person's words (embargoed, confidential or just theirs) never enter git.
+RE_QUOTE_HTML = re.compile(r"gmail_quote|<blockquote", re.I)
+RE_QUOTE_TEXT = re.compile(r"^\s*(?:>|On .{3,200}wrote:\s*$)", re.M | re.I)
 
 REQUIRED = ["id", "action_key", "mode", "channel", "sender_identity", "voice", "to_refs",
             "content", "approval", "rule_version", "not_before", "expires"]
@@ -102,6 +107,8 @@ def validate(rec):
         for k in ("subject", "html", "text"):
             if not c.get(k):
                 errs.append(f"email content needs {k}")
+        if RE_QUOTE_HTML.search(c.get("html") or "") or RE_QUOTE_TEXT.search(c.get("text") or ""):
+            errs.append("email content carries a quoted chain: store only the new text; the sender adds the chain at send time (decision 766)")
         if not rec.get("thread_ref") and not c.get("new_thread"):
             errs.append("email needs thread_ref (exact message to reply on) or content.new_thread true")
     if rec.get("channel") == "whatsapp":

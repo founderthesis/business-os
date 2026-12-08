@@ -33,6 +33,17 @@ class T(unittest.TestCase):
         git("clone", "-q", self.remote, p)
         return p
 
+    def test_quoted_chain_refused(self):
+        # Decision 766: records hold only our own text; the sender adds the chain at send time.
+        for html, text in (('<p>hi</p><div class="gmail_quote">theirs</div>', "hi"),
+                           ("<p>hi</p><blockquote>theirs</blockquote>", "hi"),
+                           ("<p>hi</p>", "hi\n\nOn Tue, 8 Dec 2026 at 11:16 UTC, Sourav Saha wrote:\n\ntheirs"),
+                           ("<p>hi</p>", "hi\n> theirs")):
+            r = rec(content={"subject": "s", "html": html, "text": text})
+            self.assertTrue(any("quoted chain" in e for e in validate(r)), text)
+        ok = "we wrote this on Tuesday and you replied > yesterday"
+        self.assertEqual(validate(rec(content={"subject": "s", "html": "<p>" + ok + "</p>", "text": ok})), [])
+
     def test_privacy_blocks_contact_details(self):
         for bad in ("write to x.y@example.com", "call +91 98100 07690", "ping @kaustubh", "https://wa.me/9198"):
             r = rec(content={"subject": "s", "html": bad, "text": bad})

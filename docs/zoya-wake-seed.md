@@ -27,6 +27,7 @@ Do this once, then end:
    - holds a stable action_key (row id : step : date), and People row refs only for recipients;
    - thread_ref is the exact message id to reply on;
    - email content holds subject, html and text; WhatsApp content holds ordered parts;
+   - email content is only our own new text, never the quoted chain (no gmail_quote, no blockquote, no "On ... wrote:" or ">" lines): the sender adds the chain at send time, so the other side's words never enter the Outbox's git history (decision 766; the tool refuses a record that carries one);
    - approval cites the rule or decision, or Akshay's words (an Akshay-voice WhatsApp also needs covers_revision);
    - never holds an email address, phone number or handle. Use placeholders like {akshay_whatsapp}.
 5. Write your wake record, with a carry list naming every unfinished item one by one, and end.
