@@ -5,7 +5,9 @@
   "Next action: add 'Zoya: transcript from Ranjita (asked 8 Dec)'; Zoya date 10 Dec"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f8115bfb6f75525959c63",
+  "at": "2026-12-08T04:47:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties; decision 746 Riverside line); scheduled ahead (Akshay, 28 Nov)",
@@ -61,6 +63,11 @@
    "part": 1,
    "provider_id": "true_919945217696c.us_3EB0BB277DEF7A2733161C",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f8115bfb6f75525959c63",
+   "at": "2026-12-08T04:47:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "krsnaa-transcript-ask-ranjita-20261208",
