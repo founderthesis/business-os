@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent precall step 6 (timing angle, chain 1) to Deepika'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f812fad4be33d7ffd6495",
+  "at": "2026-12-08T04:47:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 mail 6 (timing), Tier 1 inbound weekly cadence to end of month 3 (decision 375); no reply since step 5 on 1 Dec",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "bf50f7ee-bcb7-4dd0-b6fc-041e4a969372",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f812fad4be33d7ffd6495",
+   "at": "2026-12-08T04:47:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "srikanth-precall-step6-20261208",
