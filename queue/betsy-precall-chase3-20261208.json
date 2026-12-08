@@ -10,7 +10,9 @@
   "Claude note line '2026-12-08: Zoya sent precall chase 3 (timing angle) to Lauren; chase 4 on 15 Dec (Tier 1 weekly)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a301a7f81aebadad6188c537d08",
+  "at": "2026-12-08T04:47:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) mail 6 wording (timing; no verified peer fit for a US board director), Tier 1 inbound weekly to end of month 3 (decision 375); no reply since chase 2 on 1 Dec",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "12dc5928-7f36-4914-b353-9dd2ec971fc3",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a301a7f81aebadad6188c537d08",
+   "at": "2026-12-08T04:47:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "betsy-precall-chase3-20261208",
