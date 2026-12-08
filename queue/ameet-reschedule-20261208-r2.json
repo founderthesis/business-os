@@ -13,11 +13,23 @@
   "authority": "Rules for Zoya section 4: a request for a new call date is routine, the booking link at once (Akshay, 23 Nov); feature calls book at podm.in/ft-feature (decision 743)",
   "evidence_ref": "notion:engagement:3f019a301a7f8171800cfa1e9f04b8d5"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-08T11:52:08+00:00",
+   "attempt": "att-cksrzrerzm",
+   "owner": "cse_019pwcV21kF51FuGMdJWP58A",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-08T11:52:08+00:00",
+  "attempt": "att-cksrzrerzm",
+  "owner": "cse_019pwcV21kF51FuGMdJWP58A"
+ },
  "content": {
   "html": "<p>hi Palak,</p><p>sure. Ameet can move it with the reschedule link in the zcal confirmation mail he got when he booked, or pick a new slot here: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a>. the invite updates for everyone either way.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Tue, 8 Dec 2026 at 07:30 UTC, Palak Gupta wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Hi Zoya,<br><br>Can we please change the time on calender?<br><br>On Mon, 7 Dec 2026 at 18:23, Zoya  wrote:<br><br>&gt; hi Palak,<br>&gt;<br>&gt; sure, here&#x27;s one we published this week:<br>&gt; founderthesis.com/p/ramakant-yadav-scalar-field-the-two<br>&gt; <br>&gt;<br>&gt; and one small change on our side: Ameet won&#x27;t need to write a post. when<br>&gt; the article goes live, Akshay will share it on his LinkedIn with Ameet<br>&gt; added as a collaborator, so Ameet just accepts the collab request.<br>&gt;<br>&gt; we&#x27;ll share the go-live date after the call.<br>&gt;<br>&gt; best,<br>&gt; Zoya \u2728<br>&gt; On Mon, 7 Dec 2026 at 11:07 UTC, Palak Gupta wrote:<br>&gt;<br>&gt; Can you please share some sample of any feature story.<br>&gt;<br>&gt;<br><br>-- <br>Palak Gupta<br><br>  Public relations  Manager<br>[number]<br>[email]<br>SCO 142\u2013144, Sector 17C, Chandigarh \u2013 160017<br><br><br>*www.one2en.com* <br><br><br>Free Download<br>Managing Reputation \u2014 The Complete Zero-to-One PR Handbook<br> \u2197<br><br><br><br>[image: LinkedIn]  [image:<br>Instagram] <br><br>This email is confidential and intended solely for the named recipient.<br>Unauthorised sharing is strictly prohibited. If received in error,<br>please notify the sender and delete immediately.<br></blockquote></div>",
   "subject": "Re: Ameet Padiyar <> Founder Thesis",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-08T10:52:07+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T11:52:08+00:00",
+   "attempt": "att-cksrzrerzm",
+   "event": "claimed",
+   "owner": "cse_019pwcV21kF51FuGMdJWP58A"
   }
  ],
  "id": "ameet-reschedule-20261208-r2",
@@ -44,7 +62,7 @@
  "recipient_note": "Reply on Palak's 8 Dec 07:30Z mail (INBOX:1836), Palak only on it; Akshay added in Cc.",
  "rule_version": "zoya-day wake 8 Dec 19:38 JST, release 7c40dd1, rules pages read in full; requeued after the sender blocked -r (Palak People row had no Email; Email now written from her 8 Dec mail)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1836",
  "to_refs": [
   "people:3f019a301a7f81a696a7f73df4b511b0"
