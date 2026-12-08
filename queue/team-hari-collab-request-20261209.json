@@ -1,0 +1,45 @@
+{
+ "action_key": "3ed19a301a7f810f9c50e3b2d2d38e24:team-collab-request:2026-12-09",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: collab request ask to Ranjita for Hari Kiran (release 10 Dec)' (Source WhatsApp, Engagement 3ed19a301a7f810f9c50e3b2d2d38e24)",
+  "Claude note line (top): 'YYYY-MM-DD: asked Ranjita in Zoya <> Team to send Hari the LinkedIn collab request today; Mail 2 waits for her word'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "FT Release v2, -1 day (zoya-day Release 4; Akshay, 8 Dec collab change); team WhatsApp is Zoya's (Rules for Zoya section 6)",
+  "evidence_ref": "notion:engagement:3ed19a301a7f810f9c50e3b2d2d38e24"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Ranjita, thanks for the HRV and WisdomTree links.\nHari Kiran Chereddi @ HRV Pharma (FT) goes live tomorrow, Thu 10 Dec. could you send Hari the LinkedIn collab request on Akshay's release post today, and tell me here once it's gone? his Mail 2 goes right after"
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f810f9c50e3b2d2d38e24",
+ "expect": [],
+ "expires": "2026-12-09T12:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-08T22:56:08+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-hari-collab-request-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T03:30:00+00:00",
+ "recipient_note": "Zoya <> Team group, team hours (09:00 IST).",
+ "rule_version": "zoya-day wake 9 Dec 07:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
