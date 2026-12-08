@@ -10,9 +10,21 @@
   "authority": "Feature correction chase (decision 748): one DM a day at the first wake while a fix is missing, naming only what is still wrong",
   "evidence_ref": "notion:3f219a301a7f815e8d20d3583af31ee2"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-08T04:01:32+00:00",
+   "attempt": "att-bnnjtfspuu",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-08T04:01:32+00:00",
+  "attempt": "att-bnnjtfspuu",
+  "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
+ },
  "content": {
   "parts": [
    {
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-07T23:04:27+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-08T04:01:32+00:00",
+   "attempt": "att-bnnjtfspuu",
+   "event": "claimed",
+   "owner": "cse_019pwcV2fTd5d3TK1uSd83d3"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261208",
@@ -41,7 +59,7 @@
  "not_before": "2026-12-08T03:30:00+00:00",
  "rule_version": "whatsapp one-shot of zoya-day wake 8 Dec 07:38 JST, release 1816f62, Rules for Zoya read in full (72014/72014), wording page fetched in full (94822), Cadences read (6834/6834)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
