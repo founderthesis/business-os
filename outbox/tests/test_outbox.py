@@ -115,6 +115,14 @@ class T(unittest.TestCase):
         ok, why = self.qa.pre_send_check("m1", "A", c["claim"]["attempt"])
         self.assertFalse(ok)
 
+    def test_wrong_attempt_value_is_named_not_lost_ownership(self):
+        self.qa.create(rec("m1"))
+        c = self.qa.claim("m1", "A")
+        ok, why = self.qa.pre_send_check("m1", "A", "1")
+        self.assertFalse(ok); self.assertTrue(why.startswith("bad attempt id"))
+        ok, why = self.qa.pre_send_check("m1", "A", c["claim"]["attempt"])
+        self.assertTrue(ok)
+
     def test_cancellation_after_claim_stops_send(self):
         self.qa.create(rec("m1"))
         c = self.qa.claim("m1", "A")

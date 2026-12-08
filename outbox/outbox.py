@@ -321,6 +321,9 @@ class Queue:
         """Call immediately before each provider call: still mine, not withdrawn, not expired."""
         self._sync()
         rec = self.read(rid)
+        if rec and rec["status"] == "claimed" and not str(attempt).startswith("att-"):
+            # 8 Dec 14:50 JST: a sender passed "--attempt 1" and read the refusal as lost ownership.
+            return False, "bad attempt id: pass the claim.attempt value your claim printed (att-...)"
         if not rec or rec.get("claim", {}).get("attempt") != attempt or rec["status"] != "claimed":
             return False, "lost ownership"
         if rec.get("withdraw_requested"):
