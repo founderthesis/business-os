@@ -8,7 +8,7 @@
   "Last activity: '8 Dec, Zoya to Krutika: founder call ask'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's 29 Nov loop-in on this thread ('Adding Zoya to coordinate') for the founder call he asked for on 7 Nov (audition call before any recording); precall wording, podm.in/30min (decisions 425, 569)",
@@ -18,8 +18,11 @@
   {
    "at": "2026-12-08T14:51:14+00:00",
    "attempt": "att-zvkegratws",
+   "evidence": "sent from draft Drafts:2668; Sent copy Sent Mail:2250 To Krutika, Cc Nirali, ad@ match",
    "owner": "cse_019pwcUziri5WcJ31MDYEG5i",
-   "parts": {}
+   "parts": {},
+   "provider_id": "635df57d-7160-4148-aac5-6b5afe78ad97",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-08T14:51:14+00:00",
-  "attempt": "att-zvkegratws",
-  "owner": "cse_019pwcUziri5WcJ31MDYEG5i"
- },
  "content": {
   "html": "<p>hi Krutika,</p><p>following up on Akshay's note. he would love a 30-minute call with Sanket before we plan the recording.</p><p>you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a>. just add Sanket's email when you book, so everyone gets the calendar invite.</p><p>best,<br>Zoya \u2728</p><div class=\"gmail_quote\">On Sun, 29 Nov 2026 at 03:13 UTC, Akshay Datt wrote:<br><blockquote style=\"margin:0 0 0 .8ex;border-left:1px solid #ccc;padding-left:1ex\">Adding Zoya to coordinate<br><br>Regards,<br>Akshay Datt</blockquote></div>",
   "subject": "Re: Podcast Feature Opportunity | Nutrifresh Farm Tech India Pvt. Ltd.",
@@ -56,6 +54,13 @@
    "attempt": "att-zvkegratws",
    "event": "claimed",
    "owner": "cse_019pwcUziri5WcJ31MDYEG5i"
+  },
+  {
+   "at": "2026-12-08T14:52:13+00:00",
+   "event": "outcome",
+   "evidence": "sent from draft Drafts:2668; Sent copy Sent Mail:2250 To Krutika, Cc Nirali, ad@ match",
+   "provider_id": "635df57d-7160-4148-aac5-6b5afe78ad97",
+   "result": "accepted"
   }
  ],
  "id": "nutrifresh-founder-call-20261208",
@@ -64,7 +69,7 @@
  "recipient_note": "Akshay's 29 Nov loop-in To Krutika, Cc Nirali, Zoya, ad@: To Krutika, Cc Nirali, Akshay (ad@); Zoya dropped, Akshay's other alias dropped",
  "rule_version": "zoya-day wake 8 Dec 23:38 JST, release 8a68940, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1519",
  "to_refs": [
   "people:40e19a301a7f810fba01e6fc9cede434"
