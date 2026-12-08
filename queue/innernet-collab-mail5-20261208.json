@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-08: Zoya sent Mail 5 (go live Tue 5 Jan) to Kanav, Cc Akshay (decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43019a30-1a7f-815f-a387-ce3eaeea44a6",
+  "at": "2026-12-08T08:49:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature: the LinkedIn collab', Mail 5 (decision 759, Akshay, 7 Dec); go-live from Ranjita's publishing calendar (decision 758, first free LinkedIn slot after 4 Jan)",
@@ -58,6 +60,11 @@
    "evidence": "sent via mcp emails",
    "provider_id": "9e5a7d5f-843f-44c3-af8b-4a153f1254b2",
    "result": "accepted"
+  },
+  {
+   "activity": "43019a30-1a7f-815f-a387-ce3eaeea44a6",
+   "at": "2026-12-08T08:49:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "innernet-collab-mail5-20261208",
