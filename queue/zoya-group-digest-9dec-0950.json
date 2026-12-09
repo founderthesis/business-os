@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:digest:2026-12-09T09:50",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-9dec-0950', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest of rows newly on or off Akshay's list (decision 304); composed by the WhatsApp one-shot of 9 Dec 09:45 JST",
+  "evidence_ref": "notion:activity:43119a301a7f8155a5f0ddeaa125cc5e"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 08:53\n- Hari Kiran (HRV): you answered his see-before ask on WhatsApp last night and sent the transcript. he's reviewing and says 'pretty much all the thunder was gone'. his go is due this morning, release Thu 10 Dec. off your list\n- Dhiraj (DotKonnekt): back in Singapore, wants to catch up today and asks for the deck. on your list"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-09T05:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T00:51:06+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-9dec-0950",
+ "mode": "live",
+ "not_before": "2026-12-09T00:50:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06, routines/zoya-day.md at origin claude/business-os-structure-k3sqo5",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
