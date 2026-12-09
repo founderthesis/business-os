@@ -1,0 +1,52 @@
+{
+ "action_key": "3f019a301a7f8131b6bbf367e9388b41:daybefore:cal-5jeugujp3qafonsk2cdrvcn0mc:2026-12-11T23:30:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: day-before note for Mike Cagney (5jeugujp3qafonsk2cdrvcn0mc)' (Kind Email out, Engagement linked, Action key, sent text in body)",
+  "Claude note line '2026-12-10: Zoya sent the un# day-before note with the prep note to Mike, Cc Richard, Melissa, Akshay (on the Mike Cagney @ Figure thread)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Calendar STEP 3b day-before note (decisions 126, 462, 497), un# show check against the un# pitch sheet (decision 306); prep note pasted (decision 143), sign-off line dropped",
+  "evidence_ref": "notion:engagement:3f019a301a7f8131b6bbf367e9388b41:Prep note link"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f8165a8fcfdd1289d9d6c",
+  "people:42f19a301a7f813bb105c6d0c3f4c364",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Mike!</p><p>Sri's looking forward to the conversation tomorrow on un#.</p><p>The recording link is the same as in the calendar invite: <a href=\"https://unhashed.co/studio\">unhashed.co/studio</a></p><p>here's a short note to help you prepare.</p><p>un# is a long-form conversation about onchain finance: how traditional finance is moving onto new rails. The audience runs from people building onchain markets to people who work in banks and funds and are new to them.</p><p><b>Who you'll be talking to</b></p><p>Sri Misra hosts the show. He's a second-time founder: he built Milk Mantra, a dairy business, and ran it for more than a decade before selling it. He's now building aarn\u00e2 Protocol and launching a regulated tokenization platform for Indian financial assets. So this is one operator talking to another, closer to a peer conversation than a press interview.</p><p><b>Recent guests</b></p><ul><li>Eric Saraniecki, Canton Network</li><li>Adrian Cachinero Vasiljevic, Steakhouse Financial</li><li>Marcos Viriato and Alex Buelau, Rayls</li><li>Arthur Hayes, Maelstrom</li></ul><p><b>What we'll cover</b></p><p>It opens on the present, on Navra and what you've been writing this year, rather than on your career. Your own story comes later, past the middle.</p><ul><li>Navra: why a wallet, and what onboarding looks like for someone who has never used one</li><li>How a home equity loan lives on Provenance, and the wider debate on how tokenized credit gets counted</li><li>What happens to the margin in lending when the intermediary toll goes, and why banks and credit unions are joining Figure Connect</li><li>YLDS, settlement and collateral that moves in real time</li><li>Equity onchain: FGRS, OPEN and the SEC's innovation exemption</li><li>Your own story, briefly: from trading and SoFi to the bet on a blockchain in 2018</li><li>AI agents that move money, and where that takes capital markets</li><li>A forward view to close, with numbers attached, so have a horizon in mind</li></ul><p><b>Format and logistics</b></p><ul><li>Friday 11 December 2026, 9:30 am New York time (10:30 pm Singapore time for Sri).</li><li>We record on the un# studio. The link is in the calendar invite, and we'll do a quick audio and video check at the top.</li><li>The conversation runs about an hour.</li><li>Sri records the introduction separately, so the conversation starts cold with a welcome.</li><li>Webcam at eye level or a little above, no background blur, and AirPods or any decent earphones. A light in front of you matters more than anything behind you, and a window behind you works against both.</li><li>Sri will restate things in plainer terms as you go, because the audience runs wider than people who already work onchain. It's there to help the listener keep up.</li><li>If anything is off the table, tell us before we record.</li></ul><p><b>Where it goes afterwards</b></p><p>The full episode goes out on YouTube, Spotify and the other podcast platforms, with a write-up in the un# newsletter and short clips on LinkedIn.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Re: Mike Cagney @ Figure",
+  "text": "hey Mike!\n\nSri's looking forward to the conversation tomorrow on un#.\n\nThe recording link is the same as in the calendar invite: unhashed.co/studio\n\nhere's a short note to help you prepare.\n\nun# is a long-form conversation about onchain finance: how traditional finance is moving onto new rails. The audience runs from people building onchain markets to people who work in banks and funds and are new to them.\n\nWho you'll be talking to\n\nSri Misra hosts the show. He's a second-time founder: he built Milk Mantra, a dairy business, and ran it for more than a decade before selling it. He's now building aarn\u00e2 Protocol and launching a regulated tokenization platform for Indian financial assets. So this is one operator talking to another, closer to a peer conversation than a press interview.\n\nRecent guests\n- Eric Saraniecki, Canton Network\n- Adrian Cachinero Vasiljevic, Steakhouse Financial\n- Marcos Viriato and Alex Buelau, Rayls\n- Arthur Hayes, Maelstrom\n\nWhat we'll cover\n\nIt opens on the present, on Navra and what you've been writing this year, rather than on your career. Your own story comes later, past the middle.\n- Navra: why a wallet, and what onboarding looks like for someone who has never used one\n- How a home equity loan lives on Provenance, and the wider debate on how tokenized credit gets counted\n- What happens to the margin in lending when the intermediary toll goes, and why banks and credit unions are joining Figure Connect\n- YLDS, settlement and collateral that moves in real time\n- Equity onchain: FGRS, OPEN and the SEC's innovation exemption\n- Your own story, briefly: from trading and SoFi to the bet on a blockchain in 2018\n- AI agents that move money, and where that takes capital markets\n- A forward view to close, with numbers attached, so have a horizon in mind\n\nFormat and logistics\n- Friday 11 December 2026, 9:30 am New York time (10:30 pm Singapore time for Sri).\n- We record on the un# studio. The link is in the calendar invite, and we'll do a quick audio and video check at the top.\n- The conversation runs about an hour.\n- Sri records the introduction separately, so the conversation starts cold with a welcome.\n- Webcam at eye level or a little above, no background blur, and AirPods or any decent earphones. A light in front of you matters more than anything behind you, and a window behind you works against both.\n- Sri will restate things in plainer terms as you go, because the audience runs wider than people who already work onchain. It's there to help the listener keep up.\n- If anything is off the table, tell us before we record.\n\nWhere it goes afterwards\n\nThe full episode goes out on YouTube, Spotify and the other podcast platforms, with a write-up in the un# newsletter and short clips on LinkedIn.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f8131b6bbf367e9388b41",
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "3f019a301a7f8131b6bbf367e9388b41",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T11:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T23:10:05+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mike-daybefore-20261210",
+ "mode": "live",
+ "not_before": "2026-12-09T23:45:00+00:00",
+ "rule_version": "zoya-day wake 10 Dec 07:38 JST (cse_019pwcV1MkF8AQvPC6C25p3q), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1902",
+ "to_refs": [
+  "people:3f019a301a7f8177bf06c3dcfd3efe9c"
+ ],
+ "voice": "zoya"
+}
