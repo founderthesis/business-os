@@ -31,6 +31,7 @@ Do this once, then end:
    - email content is only our own new text, never the quoted chain (no gmail_quote, no blockquote, no "On ... wrote:" or ">" lines): the sender adds the chain at send time, so the other side's words never enter the Outbox's git history (decision 766; the tool refuses a record that carries one);
    - approval cites the rule or decision, or Akshay's words (an Akshay-voice WhatsApp also needs covers_revision);
    - never holds an email address, phone number or handle. Use placeholders like {akshay_whatsapp}.
+   Engagement chats (new pitches, evals): add these to their extra_allowed_tools, after the list in routines/zoya-day.md: mcp__ScrapeCreators_MCP_Server__v1_linkedin_profile, mcp__ScrapeCreators_MCP_Server__v1_twitter_profile, mcp__ScrapeCreators_MCP_Server__v1_twitter_user_tweets, mcp__ScrapeCreators_MCP_Server__v1_youtube_search, mcp__ScrapeCreators_MCP_Server__v1_youtube_channel (Akshay, 10 Dec: evals take LinkedIn, X and YouTube data from Scrape Creators).
    During an outage, still do every step that doesn't need the broken connection: the full calendar pass, the RSS check, engagement chats for evals and dossiers (Nimish Goel's dossier is due), upkeep and Notion-only row work. An outage is a valid cause only for the steps that need that connection (decision 726); carrying the rest with no cause is a failure (CTO, 9 Dec, after the 19:38 wake carried them).
 5. Write your wake record, with a carry list naming every unfinished item one by one, and end.
 
