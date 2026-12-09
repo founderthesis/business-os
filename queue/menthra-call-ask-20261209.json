@@ -1,0 +1,54 @@
+{
+ "action_key": "42b19a301a7f81a79d26c1264385b908:reply:msg-INBOX-1872",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Ragini Singh: call with Akshay at podm.in/30min and his WhatsApp' (Kind Email out, Source Gmail, Engagement 42b19a301a7f81a79d26c1264385b908, Action key)",
+  "Next action: replace 'Waiting on PR: Ragini's reply on the two options (sent 5 Dec)' with 'Waiting on Ragini: book the call with Akshay at podm.in/30min (asked 9 Dec)'; drop the seq-1-1 interest-check segment (she replied); keep any other segment",
+  "Chase step 0; Last activity '9 Dec, Ragini asked for a call'",
+  "Claude note line (top): '2026-12-09: Ragini asked for a call to discuss the options; Zoya sent podm.in/30min and Akshay's WhatsApp (decision 432, number rule)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Sponsored lead asks for a call: podm.in/30min with Akshay (decision 432; slot asks are self-service, decision 425) and the fixed answer 'Someone needs a call or a number' (decisions 585, 613, 695)",
+  "evidence_ref": "zoya-inbox:INBOX:1872"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42b19a301a7f8115a985c92fdbbdfb74",
+  "people:42b19a301a7f811fa6b6fd268e95bc3a",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Ragini,</p><p>happy to. you can book a 30-minute call with Akshay here: podm.in/30min</p><p>Akshay handles all phone requests personally, so you can also reach him directly on WhatsApp at {akshay_whatsapp}.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Building a Support System for Mental Well-being - Menthra AI",
+  "text": "hey Ragini,\n\nhappy to. you can book a 30-minute call with Akshay here: podm.in/30min\n\nAkshay handles all phone requests personally, so you can also reach him directly on WhatsApp at {akshay_whatsapp}.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42b19a301a7f81a79d26c1264385b908",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "42b19a301a7f81a79d26c1264385b908",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T06:44:41+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "menthra-call-ask-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T06:45:00+00:00",
+ "rule_version": "zoya-day wake 9 Dec 15:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1872",
+ "to_refs": [
+  "people:3ee19a301a7f81bcb3f1d995cac69daf"
+ ],
+ "voice": "zoya"
+}
