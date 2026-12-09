@@ -16,19 +16,17 @@
   {
    "at": "2026-12-09T22:53:30+00:00",
    "attempt": "att-xhpsazzybn",
+   "evidence": "draft update failed",
    "owner": "cse_019pwcV3miwPbSeWyS3FYNsm",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T22:53:30+00:00",
-  "attempt": "att-xhpsazzybn",
-  "owner": "cse_019pwcV3miwPbSeWyS3FYNsm"
- },
  "content": {
   "html": "<p>hey Megha!</p><p>thanks for proposing Abhirup for Founder Thesis - Akshay loves what Abhirup is building at The Mirror Multiverse.</p><p>unfortunately we can't offer an organic slot on Founder Thesis right now. the only way we can feature Abhirup is through our sponsored route, with pricing starting at USD 250 (or INR 20,000).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Seeking Interview Opportunity | From a sentence written after rejection to an Amazon category bestseller: the story of an author who writes about the systems shaping our lives.",
@@ -53,6 +51,13 @@
    "attempt": "att-xhpsazzybn",
    "event": "claimed",
    "owner": "cse_019pwcV3miwPbSeWyS3FYNsm"
+  },
+  {
+   "at": "2026-12-09T22:54:43+00:00",
+   "event": "outcome",
+   "evidence": "draft update failed",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "abhirup-sa-offer-20261210",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-09T15:45:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:[Gmail]/Sent Mail:2181",
  "to_refs": [
   "people:42b19a301a7f8139829ad5ffe72d7544"
