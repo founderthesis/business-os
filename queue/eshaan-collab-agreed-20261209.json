@@ -11,13 +11,25 @@
   "authority": "Free feature: the LinkedIn collab, Mail 5 (decision 759); go-live from Ranjita's publishing calendar, first free slot after the last feature date (decision 758, row 43119a301a7f81dbb360d5f2a55d08f1)",
   "evidence_ref": "zoya-inbox:INBOX:1870"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-09T06:52:15+00:00",
+   "attempt": "att-psgcgqbwau",
+   "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42919a301a7f81c79fc2f9ad070c1fb4",
   "people:3f019a301a7f81739947f2465f724dcf",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-09T06:52:15+00:00",
+  "attempt": "att-psgcgqbwau",
+  "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ"
+ },
  "content": {
   "html": "<p>thanks, Priya!</p><p>Eshaan's feature goes live on Fri 8 Jan. we'll share the link on this thread that day, and the collab request will come from Akshay's LinkedIn soon after.</p><p>and if anything in it is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast opportunity For 021 Trade",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-09T06:44:39+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-09T06:52:15+00:00",
+   "attempt": "att-psgcgqbwau",
+   "event": "claimed",
+   "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ"
   }
  ],
  "id": "eshaan-collab-agreed-20261209",
@@ -43,7 +61,7 @@
  "not_before": "2026-12-09T06:45:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 15:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1870",
  "to_refs": [
   "people:3ee19a301a7f81b99cd2da81ceee9799"
