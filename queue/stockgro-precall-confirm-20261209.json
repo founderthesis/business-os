@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Zoya confirmed the precall for Sat 12 Dec 13:30 IST and asked for Ajay's email'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81ca89e7e7c1d62c21ba",
+  "at": "2026-12-09T15:20:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Calendar invites (decision 400) after the calendar check (decisions 406, 407): Renu proposed Sat 12 Dec 13:30 IST in writing for the precall Akshay offered; 17:00 JST is free on ad@ with 30 minutes clear; invite created, reply confirms the time in their zone",
@@ -58,6 +60,11 @@
    "evidence": "sent 2026-12-09T12:55:01.431Z",
    "provider_id": "08692a29-99f9-4728-83f0-5502500ef128",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81ca89e7e7c1d62c21ba",
+   "at": "2026-12-09T15:20:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "stockgro-precall-confirm-20261209",
