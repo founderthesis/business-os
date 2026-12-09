@@ -1,0 +1,51 @@
+{
+ "action_key": "3f019a301a7f81d7beffc35bc93cab2b:release-time-correction:2026-12-09",
+ "after_send": [
+  "Activity 'Zoya sent: release time correction to Ryan Louvar (5 pm IST, 6:30 am ET)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f81d7beffc35bc93cab2b, Episode 41d19a301a7f81e9ac6bc8f88dbb338c, Captured today)",
+  "Last activity = '9 Dec, Zoya to Ryan: release time is 5 pm IST / 6:30 am ET'",
+  "Claude note line (top): '2026-12-09: release time moved to 5 pm IST (Akshay); Zoya told Ryan with ET'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, 9 Dec, CTO chat: 'Ryan release time is 5pm ist, let him know, and give time in ET also'",
+  "evidence_ref": "notion:engagement:3f019a301a7f81d7beffc35bc93cab2b"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f81dfbb6fff367de581e6",
+  "people:3ee19a301a7f81b3880ce779126b3dd2",
+  "people:40b19a301a7f816aad95f57bea107a27",
+  "people:3ed19a301a7f81ef87e6fd27266ba298",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:42919a301a7f81378ee8e656d6b35885"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Ryan,</p><p>a small update on timing: your episode now goes live today, Wed 9 Dec, at 5:00 pm IST, which is 6:30 am ET.</p><p>the link stays the same: <a href=\"https://unhashed.co/ryan\">unhashed.co/ryan</a>, so any posts you've scheduled can just move to that time.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: WisdomTree Episode releasing Saturday, 5 Dec | un# pod",
+  "text": "hey Ryan,\n\na small update on timing: your episode now goes live today, Wed 9 Dec, at 5:00 pm IST, which is 6:30 am ET.\n\nthe link stays the same: unhashed.co/ryan, so any posts you've scheduled can just move to that time.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81d7beffc35bc93cab2b",
+ "expect": [],
+ "expires": "2026-12-09T11:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T08:56:31+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ryan-release-time-5pm-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T09:00:00+00:00",
+ "recipient_note": "Same thread and recipients as Mail 2 (ryan-release-mail2-20261209); only Ryan's out-of-office came after it",
+ "rule_version": "CTO chat 9 Dec 18:05 JST, one-off correction to Mail 2",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1752",
+ "to_refs": [
+  "people:3f019a301a7f81cf8b4dd2c1b0198877"
+ ],
+ "voice": "zoya"
+}
