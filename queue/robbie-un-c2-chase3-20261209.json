@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-09: Zoya sent C2 for un# chase 3 (themes offer) to Grace on the BlackRock <> un# Podcast thread; C24 one-liners every 6 to 8 weeks from 20 Jan (decision 540) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f8178885fe4b208d591d6",
+  "at": "2026-12-09T04:47:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Client show mails: 'C2 for un#' follow-up 3 (themes offer), approved by Akshay 10 Nov (decision 540); Akshay's 'yes chase' (22 Nov); show check against the un# sheet (Sri, un#; no past-guest names, never BlackRock as a past guest); 7-day and PR weekly limits clear (last mail 1 Dec)",
@@ -68,6 +70,11 @@
    "evidence": "sent via MCP Emails, To/Cc verified on Sent copy",
    "provider_id": "[Gmail]/Sent Mail:2255",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f8178885fe4b208d591d6",
+   "at": "2026-12-09T04:47:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "robbie-un-c2-chase3-20261209",
