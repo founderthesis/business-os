@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-09: Zoya sent release Mail 2 (Release v3, un#) to Ryan on release day, adapted to today: unhashed.co/ryan (Akshay ok 9 Dec) and the posts doc; Mail 3 once the episode and Sri's post are live (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f818bab88ec93acc8a53d",
+  "at": "2026-12-09T04:47:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release v3 Mail 2 (un#, decision 638), routine 6; Akshay's ok on unhashed.co/ryan in Your call (9 Dec, CTO chat: 'go ahead'); posts doc link approved in release mails (decision 666); 'tomorrow' adapted to 'today' (Mail 2 was blocked on the link on 8 Dec; release is today 12:30 IST, decision 152 adaptation)",
@@ -72,6 +74,11 @@
    "evidence": "sent via MCP Emails",
    "provider_id": "[Gmail]/Sent Mail:2256",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f818bab88ec93acc8a53d",
+   "at": "2026-12-09T04:47:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "ryan-release-mail2-20261209",
