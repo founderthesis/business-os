@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Ryan asked about the blurred word (EXXXHP) in the thumbnail; holding reply sent; on Akshay's list (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f8184bb13ee512753eb22",
+  "at": "2026-12-09T15:19:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 571, 707): Ryan asks about a blurred word in the episode thumbnail he reads as a product ticker; no standard answer, so it goes on Akshay's list the same wake",
@@ -63,6 +65,11 @@
    "evidence": "sent 2026-12-09T12:54:44.488Z",
    "provider_id": "23b7a358-86df-44b9-977a-2d5aa0005028",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f8184bb13ee512753eb22",
+   "at": "2026-12-09T15:19:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "ryan-thumbnail-holding-20261209",
