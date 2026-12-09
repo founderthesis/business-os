@@ -5,7 +5,9 @@
   "Claude note line (top): 'YYYY-MM-DD: asked Ranjita in Zoya <> Team to send Hari the LinkedIn collab request today; Mail 2 waits for her word'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81c8a672e76eef23445c",
+  "at": "2026-12-09T04:47:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2, -1 day (zoya-day Release 4; Akshay, 8 Dec collab change); team WhatsApp is Zoya's (Rules for Zoya section 6)",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "3EB09798FCE39FF55BE281",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81c8a672e76eef23445c",
+   "at": "2026-12-09T04:47:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-hari-collab-request-20261209",
