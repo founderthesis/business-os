@@ -6,7 +6,7 @@
   "Claude note line (top): '2026-12-09: Zoya confirmed the precall for Sat 12 Dec 13:30 IST and asked for Ajay's email'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Calendar invites (decision 400) after the calendar check (decisions 406, 407): Renu proposed Sat 12 Dec 13:30 IST in writing for the precall Akshay offered; 17:00 JST is free on ad@ with 30 minutes clear; invite created, reply confirms the time in their zone",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-09T12:54:48+00:00",
    "attempt": "att-epcdjjdzwu",
+   "evidence": "sent 2026-12-09T12:55:01.431Z",
    "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN",
-   "parts": {}
+   "parts": {},
+   "provider_id": "08692a29-99f9-4728-83f0-5502500ef128",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T12:54:48+00:00",
-  "attempt": "att-epcdjjdzwu",
-  "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN"
- },
  "content": {
   "html": "<p>hi Renu,</p><p>thanks, Saturday works. invite sent for Sat 12 Dec, 1:30 pm IST, to you for now.</p><p>could you share Ajay's email so I can add him to it?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Discussing the possibility of considering Ajay Lakhotia, Founder & CEO of StockGro in the The Founder Thesis podcast",
@@ -53,6 +51,13 @@
    "attempt": "att-epcdjjdzwu",
    "event": "claimed",
    "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN"
+  },
+  {
+   "at": "2026-12-09T12:55:03+00:00",
+   "event": "outcome",
+   "evidence": "sent 2026-12-09T12:55:01.431Z",
+   "provider_id": "08692a29-99f9-4728-83f0-5502500ef128",
+   "result": "accepted"
   }
  ],
  "id": "stockgro-precall-confirm-20261209",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-09T12:45:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 21:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1881",
  "to_refs": [
   "people:41e19a301a7f819babd6d7f4f6949163"
