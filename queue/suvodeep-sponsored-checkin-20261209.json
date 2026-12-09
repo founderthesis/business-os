@@ -10,7 +10,9 @@
   "Claude note line (top): '2026-12-09: Zoya sent the one warm check-in on the sponsored appearance (30 days after his 9 Nov comparing-offers mail, 5c, decision 625), podm.in/why-sponsor; no reply by 16 Dec: the free feature offer once (the 8 Nov offer didn't name it) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81aaa1add7176a9c15f0",
+  "at": "2026-12-09T04:47:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya: follow-ups 5c pause table ('will revert after comparing some other offers', 9 Nov: money pending, nothing for 30 days, then at most one short warm check-in on the primary thread, decision 625); routine 1; second and last chase on the thread (step 1 went 16 Nov); podm.in/why-sponsor for follow-ups (approved links)",
@@ -67,6 +69,11 @@
    "evidence": "sent via MCP Emails",
    "provider_id": "[Gmail]/Sent Mail:2257",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81aaa1add7176a9c15f0",
+   "at": "2026-12-09T04:47:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "suvodeep-sponsored-checkin-20261209",
