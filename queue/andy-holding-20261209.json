@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Zoya sent the holding reply to Andy's agent (format, windows, no-fee confirmation); his ask added to Akshay's decision (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f819faffaf40d53a0c058",
+  "at": "2026-12-09T04:47:05+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707; FAST STEP 1 c): the pitch waits on Akshay's decision, so format, windows and the no-fee question can't be answered yet (wording page, Commercials asked before the precall: holding answer before Akshay has decided, decision 723)",
@@ -58,6 +60,11 @@
    "evidence": "sent 2026-12-09T02:52:19Z, Sent copy Sent Mail:2254, To andy, Cc ad@ match",
    "provider_id": "sent-copy-Gmail-Sent-Mail-2254",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f819faffaf40d53a0c058",
+   "at": "2026-12-09T04:47:05+00:00",
+   "event": "applied"
   }
  ],
  "id": "andy-holding-20261209",
