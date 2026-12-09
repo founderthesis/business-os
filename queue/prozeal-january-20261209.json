@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Zoya replied: noted January, podm.in/30min open'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81e29133fbcae94e6162",
+  "at": "2026-12-09T15:19:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply on the thread: a 'later' moves the next mail to their date (Rules for Zoya 5, 'A reply is handled by what it says'); booking link per decision 425",
@@ -58,6 +60,11 @@
    "evidence": "sent 2026-12-09T12:54:00.278Z",
    "provider_id": "202cc8ec-2172-41a6-9834-e23aabee4a0c",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81e29133fbcae94e6162",
+   "at": "2026-12-09T15:19:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "prozeal-january-20261209",
