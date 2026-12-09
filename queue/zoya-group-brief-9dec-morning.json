@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: morning brief to Akshay (Zoya group, 9 Dec)' (Source WhatsApp, linked to nothing)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f813c9106fe5f7f92ab3d",
+  "at": "2026-12-09T00:44:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya group morning brief (decision 304; Rules for Zoya section 6)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0ACF9974507C0E8068D",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f813c9106fe5f7f92ab3d",
+   "at": "2026-12-09T00:44:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-brief-9dec-morning",
