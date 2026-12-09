@@ -1,0 +1,45 @@
+{
+ "action_key": "42319a301a7f81318452c7481f94d993:kirti-already-set:2026-12-10",
+ "after_send": [
+  "Activity 'Zoya sent: Mohit already set, to Kirti (Kommune), Upasana in Cc' (Kind Email out, Engagement linked, Action key)",
+  "Claude note line '2026-12-10: Zoya told Kirti (Kommune) Mohit is already set via Upasana (Akshay: yes)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Your call 'yes to all' (9 Dec): Zoya tells Kirti it's set, Upasana in Cc",
+  "evidence_ref": "notion:engagement:42319a301a7f81318452c7481f94d993:Your call 'yes to all'"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42319a301a7f8113b0cee0a7a7e3a99d",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Kirti,</p><p>thanks for sharing this. Mohit's episode is already set up with Upasana from the InMobi team (copied here), so we're all set on our side.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Podcast Pitch Note | Mohit Saxena, Co-Founder of InMobi & Glance, on Building Global Tech Companies from India and Reimagining Consumer Experiences with AI",
+  "text": "hi Kirti,\n\nthanks for sharing this. Mohit's episode is already set up with Upasana from the InMobi team (copied here), so we're all set on our side.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42319a301a7f81318452c7481f94d993",
+ "expect": [],
+ "expires": "2026-12-11T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T14:45:00+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mohit-kirti-set-20261210",
+ "mode": "live",
+ "not_before": "2026-12-09T15:45:00+00:00",
+ "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1805",
+ "to_refs": [
+  "people:42f19a301a7f812ba9e6f1014fe7b4bb"
+ ],
+ "voice": "zoya"
+}
