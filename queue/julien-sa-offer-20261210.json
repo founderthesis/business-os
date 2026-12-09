@@ -1,0 +1,51 @@
+{
+ "action_key": "42f19a301a7f81ceb770cae12ba44cdf:tier-sa-offer:2026-12-10",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored + paid article offer to Julien Sicard' (Kind Email out, Engagement linked, Action key)",
+  "Row: Status Sponsored offered, Waiting on Guest or PR, Next date and Zoya date 2026-12-17, Next action 'Waiting on Julien: reply to the sponsored offer (sent 10 Dec); silent by 17 Dec: close as They declined, no mail (no free feature on this tier)'",
+  "Claude note line '2026-12-10: Zoya sent the sponsored + paid article offer (Akshay's Tier pick), on Akshay's 7 Dec loop-in thread'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Tier pick Sponsored + paid article (decision 738); wording 'Sponsored + paid article: no organic slot (founder wrote directly)' (decision 736); USD first, Estonia-based",
+  "evidence_ref": "notion:engagement:42f19a301a7f81ceb770cae12ba44cdf:Tier"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Julien!</p><p>thanks for writing in - Akshay loves what you're building at Euro Remote Talent.</p><p>unfortunately we can't offer an organic slot on Founder Thesis right now. the only way we can feature you is through our sponsored route, with pricing starting at USD 250 (or INR 20,000).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Your episode with Shailesh Dhuri",
+  "text": "hey Julien!\n\nthanks for writing in - Akshay loves what you're building at Euro Remote Talent.\n\nunfortunately we can't offer an organic slot on Founder Thesis right now. the only way we can feature you is through our sponsored route, with pricing starting at USD 250 (or INR 20,000).\n\nwould that be of interest?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42f19a301a7f81ceb770cae12ba44cdf",
+ "expect": [
+  {
+   "equals": "Sponsored + paid article",
+   "page": "42f19a301a7f81ceb770cae12ba44cdf",
+   "property": "Tier"
+  }
+ ],
+ "expires": "2026-12-11T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T14:44:56+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "julien-sa-offer-20261210",
+ "mode": "live",
+ "not_before": "2026-12-09T15:45:00+00:00",
+ "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1792",
+ "to_refs": [
+  "people:42f19a301a7f81c48479e932531fa17e"
+ ],
+ "voice": "zoya"
+}
