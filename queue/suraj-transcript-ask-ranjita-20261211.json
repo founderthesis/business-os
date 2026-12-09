@@ -1,0 +1,50 @@
+{
+ "action_key": "3f119a301a7f816fa863ed28c9273c9f:transcript-ask:2026-12-11",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: recording-day transcript ask to Ranjita for Suraj Dodeja (11 Dec)' linked to the row",
+  "Next action: add 'Zoya: transcript from Ranjita (asked 11 Dec)'; Zoya date 15 Dec"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties; decision 746 Riverside line); scheduled ahead (Akshay, 28 Nov)",
+  "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Suraj Dodeja @ Vashi Integrated Solutions (Founder Thesis) recording expected today at 10 am IST on Riverside. please confirm tomorrow that the Riverside file is there, and send me the transcript once done"
+   }
+  ]
+ },
+ "engagement_ref": "3f119a301a7f816fa863ed28c9273c9f",
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "3f119a301a7f816fa863ed28c9273c9f",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T04:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T23:03:36+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "suraj-transcript-ask-ranjita-20261211",
+ "mode": "live",
+ "not_before": "2026-12-10T23:00:00+00:00",
+ "rule_version": "zoya-day wake 10 Dec 07:38 JST (cse_019pwcV1MkF8AQvPC6C25p3q), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
