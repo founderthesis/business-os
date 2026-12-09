@@ -1,0 +1,48 @@
+{
+ "action_key": "3f819a301a7f8182b7aafacb6430deb6:team:call-3f819a301a7f8182b7aafacb6430deb6:2026-12-07T00:00:00+09:00",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: chase to Ranjita on Ramakant's collab post' (Source WhatsApp, Engagement 3f819a301a7f8182b7aafacb6430deb6, Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Team deliverable chase (Rules for Zoya, asks of the team: Ranjita chased once after 2 days, decisions 646, 759); composed by zoya-slow 9 Dec (Row change 43119a301a7f81fc8910f8552c38107e)",
+  "evidence_ref": "notion:engagement:3f819a301a7f8182b7aafacb6430deb6"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, is the LinkedIn collab post for Ramakant Yadav (Scalar Field) up on Akshay's profile now, with the fund managers edit? once it is, I'll send Chirag the feature link"
+   }
+  ]
+ },
+ "engagement_ref": "3f819a301a7f8182b7aafacb6430deb6",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "3f819a301a7f8182b7aafacb6430deb6",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-09T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T03:31:34+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-ramakant-collab-chase-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T00:00:00+00:00",
+ "rule_version": "zoya-day wake 9 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
