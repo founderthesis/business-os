@@ -34,6 +34,12 @@
   {
    "at": "2026-12-09T03:17:15+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-09T03:23:37+00:00",
+   "by": "cto",
+   "event": "cancelled",
+   "reason": "Akshay 9 Dec: stop sending release date updates; calendar link is self service"
   }
  ],
  "id": "krsnaa-release-date-sarika-20261209",
@@ -41,7 +47,7 @@
  "not_before": "2026-12-09T00:00:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "group:Zoya <> Team"
  ],
