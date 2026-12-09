@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: Zoya sent the sponsored + paid article offer (Akshay's Tier pick), on Akshay's 7 Dec loop-in thread'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f8112b56dd25ce1ea9e94",
+  "at": "2026-12-09T23:01:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored + paid article (decision 738); wording 'Sponsored + paid article: no organic slot (founder wrote directly)' (decision 736); USD first, Estonia-based",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "7bfcbceb-9a6c-41d6-8c51-660a82fe4679",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f8112b56dd25ce1ea9e94",
+   "at": "2026-12-09T23:01:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "julien-sa-offer-20261210",
