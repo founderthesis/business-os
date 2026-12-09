@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Paritosh chased (which format?); holding reply sent; chase added to Akshay's ask (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81f5a724f4d7cd7f6a5d",
+  "at": "2026-12-09T15:19:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply when someone chases a row waiting on Akshay (decisions 390, 571, 707); the row is already on his list (Decision pending, Waiting on Akshay); no holding reply on this thread yet",
@@ -58,6 +60,11 @@
    "evidence": "sent 2026-12-09T12:54:23.624Z",
    "provider_id": "b4ff6144-bd3d-45e4-accb-841dfc5847ac",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81f5a724f4d7cd7f6a5d",
+   "at": "2026-12-09T15:19:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "emiza-holding-20261209",
