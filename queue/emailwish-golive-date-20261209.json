@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Zoya sent Ankit the go-live date (Mon 11 Jan), as Akshay promised on the call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81d7ab86c562c2c47e71",
+  "at": "2026-12-09T15:19:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 5 wording (decision 759; collab counts as confirmed from Ankit's 30 Nov post agreement) with the go-live date from Ranjita's publishing calendar (decision 758); Akshay promised this mail on the 9 Dec call (Gemini notes)",
@@ -58,6 +60,11 @@
    "evidence": "sent 2026-12-09T12:56:00.108Z",
    "provider_id": "b0559f73-2b3b-42c8-b2c3-2e3f70879cf4",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81d7ab86c562c2c47e71",
+   "at": "2026-12-09T15:19:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "emailwish-golive-date-20261209",
