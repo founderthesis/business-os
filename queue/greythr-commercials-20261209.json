@@ -7,7 +7,9 @@
   "Claude note line (top): '2026-12-09: Ritu (INBOX 1879) asked if it is fully organic with no paid association; Zoya sent the commercials-before-precall answer; PR chase moved to 16 Dec (Tier 1 inbound weekly)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81dfb93ae245939646d9",
+  "at": "2026-12-09T15:19:36+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer 'Commercials asked before the precall' (decision 396; full answer, precall already on offer, Status Precall requested, Tier 1); never an Akshay ask (decisions 434, 585). Mamatha dropped from Cc (Rules for Zoya 2.1: on a long break)",
@@ -59,6 +61,11 @@
    "evidence": "sent 12:52Z, Sent copy 2263 to and cc match",
    "provider_id": "eb8b49cb-0a3d-4bb7-a2ab-8a455ccf90ef",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81dfb93ae245939646d9",
+   "at": "2026-12-09T15:19:36+00:00",
+   "event": "applied"
   }
  ],
  "id": "greythr-commercials-20261209",
