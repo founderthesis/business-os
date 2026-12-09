@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: Zoya told Upasana a team member can take the planning call (Akshay: yes) and asked again for Mohit's and his EA's emails'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f817e8440dfece144ed81",
+  "at": "2026-12-09T23:01:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'yes to all' (9 Dec) on his recommendation: a team member takes the planning call; the emails ask is the open step on the row",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "983e2137-2ff9-4f0b-a7dc-03b7704c9d25",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f817e8440dfece144ed81",
+   "at": "2026-12-09T23:01:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohit-teamcall-yes-20261210",
