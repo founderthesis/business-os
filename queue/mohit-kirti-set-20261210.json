@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: Zoya told Kirti (Kommune) Mohit is already set via Upasana (Akshay: yes)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f815597c8cb02c19c957b",
+  "at": "2026-12-09T23:01:47+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'yes to all' (9 Dec): Zoya tells Kirti it's set, Upasana in Cc",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "c254fba4-661c-46eb-af39-ed0c5d896a66",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f815597c8cb02c19c957b",
+   "at": "2026-12-09T23:01:47+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohit-kirti-set-20261210",
