@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: Zoya sent the precall invite to Sharon (Akshay: precall, Tier 2)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f817495fdc84a3ad8ecc2",
+  "at": "2026-12-09T23:01:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'precall' with Tier 2 (decision 738); wording 'FT precall invite to PR', Tier 2 line; answers Sharon's 8 Dec ask for an initial meeting after our holding reply",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "d4976a3d-80ad-4e75-ae8d-83a129dc578e",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f817495fdc84a3ad8ecc2",
+   "at": "2026-12-09T23:01:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "fermenta-precall-invite-20261210",
