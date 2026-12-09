@@ -10,7 +10,7 @@
   "Claude note line (top): '2026-12-09: Zoya sent C2 for un# chase 3 (themes offer) to Grace on the BlackRock <> un# Podcast thread; C24 one-liners every 6 to 8 weeks from 20 Jan (decision 540) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Client show mails: 'C2 for un#' follow-up 3 (themes offer), approved by Akshay 10 Nov (decision 540); Akshay's 'yes chase' (22 Nov); show check against the un# sheet (Sri, un#; no past-guest names, never BlackRock as a past guest); 7-day and PR weekly limits clear (last mail 1 Dec)",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-09T03:53:27+00:00",
    "attempt": "att-rabbgebfqj",
+   "evidence": "sent via MCP Emails, To/Cc verified on Sent copy",
    "owner": "cse_019pwcV1VtdR7tC193A5CDU8",
-   "parts": {}
+   "parts": {},
+   "provider_id": "[Gmail]/Sent Mail:2255",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -29,11 +32,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T03:53:27+00:00",
-  "attempt": "att-rabbgebfqj",
-  "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
- },
  "content": {
   "html": "<p>hi Grace,</p><p>happy to send over the themes Sri would like to explore with Robbie, if that would help him decide.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: BlackRock <> un# Podcast",
@@ -63,6 +61,13 @@
    "attempt": "att-rabbgebfqj",
    "event": "claimed",
    "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
+  },
+  {
+   "at": "2026-12-09T03:54:14+00:00",
+   "event": "outcome",
+   "evidence": "sent via MCP Emails, To/Cc verified on Sent copy",
+   "provider_id": "[Gmail]/Sent Mail:2255",
+   "result": "accepted"
   }
  ],
  "id": "robbie-un-c2-chase3-20261209",
@@ -71,7 +76,7 @@
  "recipient_note": "Thread 'BlackRock <> un# Podcast'; latest message is Zoya's 1 Dec C2 chase 2 (To Grace, Cc Claire McCall, Akshay); nothing from BlackRock since in either inbox",
  "rule_version": "zoya-slow composer 9 Dec 12:18 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1945",
  "to_refs": [
   "people:42919a301a7f813380e2c661092b9f56"
