@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: Zoya sent the sponsored + paid article offer (Akshay's Tier pick), on Akshay's 5 Dec loop-in thread'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f818894a6cd8354d33fb5",
+  "at": "2026-12-09T23:01:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored + paid article (decision 738); wording 'Sponsored + paid article: no organic slot (founder wrote directly)' (decision 736)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "94bfab01-60fc-4571-bd86-9106e36ab5ed",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f818894a6cd8354d33fb5",
+   "at": "2026-12-09T23:01:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "edify-sa-offer-20261210",
