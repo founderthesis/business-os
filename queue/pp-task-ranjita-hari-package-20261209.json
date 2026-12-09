@@ -1,0 +1,50 @@
+{
+ "action_key": "43019a301a7f81949d5ed67ed426f728:pp-task-msg:2026-12-09",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: task message to Ranjita: Final package: episode, intro, thumbnails: Hari Kiran Chered' (Source WhatsApp, Source ID 'outbox:pp-task-ranjita-hari-package-20261209', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Post-production task messages, decision 763 (team call 8 Dec: one message per task, first wake after 09:00 IST on a weekday); team WhatsApp is Zoya's (Rules for Zoya section 6)",
+  "evidence_ref": "notion:team-task:43019a301a7f81949d5ed67ed426f728"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Ranjita: Final package: episode, intro, thumbnails: Hari Kiran Chereddi @ HRV Pharma (Founder Thesis), overdue since 8 Dec (release Thu 10 Dec). Reply done when it's finished, or start with Zoya to change the date."
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [
+  {
+   "empty": true,
+   "page": "43019a301a7f81949d5ed67ed426f728",
+   "property": "Task status"
+  }
+ ],
+ "expires": "2026-12-09T12:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T02:59:17+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pp-task-ranjita-hari-package-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T03:30:00+00:00",
+ "recipient_note": "Zoya <> Team group, for Ranjita; team hours (after 09:00 IST).",
+ "rule_version": "whatsapp.txt at b6c2dd06, routines/zoya-day.md Video Team duty (decision 763), WhatsApp one-shot 9 Dec 11:54 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
