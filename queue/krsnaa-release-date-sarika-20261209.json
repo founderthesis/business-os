@@ -1,0 +1,49 @@
+{
+ "action_key": "43119a301a7f812284a9c48310ab4095:release-date-set:2027-05-03",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: Krsnaa release date to Sarika' (Source WhatsApp, Source ID 'outbox:43119a301a7f812284a9c48310ab4095:release-date-set:2027-05-03', Engagement 3f019a301a7f81149283e54f0390a198, Captured today)",
+  "Claude note line (top) on Engagement 3f019a301a7f81149283e54f0390a198: '2026-12-09: release date set Mon 3 May 2027 (Tier 2 Monday slot, decision 763); Sarika told in Zoya <> Team'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release step 1 (decision 698): Zoya sets the FT release date by the slot rules and tells Sarika in Zoya <> Team",
+  "evidence_ref": "notion:episode:43119a301a7f812284a9c48310ab4095"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Sarika: new episode Krsnaa Mehta @ India Circus, given release date Mon 3 May 2027. Change it on the Episode if needed."
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f81149283e54f0390a198",
+ "expect": [
+  {
+   "equals": "2027-05-03",
+   "page": "43119a301a7f812284a9c48310ab4095",
+   "property": "Planned release"
+  }
+ ],
+ "expires": "2026-12-10T12:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T03:17:15+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "krsnaa-release-date-sarika-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T00:00:00+00:00",
+ "rule_version": "zoya-day wake 9 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
