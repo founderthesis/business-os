@@ -11,9 +11,21 @@
   "authority": "FT Release v2, -1 day (zoya-day Release 4; Akshay, 8 Dec collab change); team WhatsApp is Zoya's (Rules for Zoya section 6)",
   "evidence_ref": "notion:engagement:3ed19a301a7f810f9c50e3b2d2d38e24"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-09T03:52:33+00:00",
+   "attempt": "att-pbdegwewpf",
+   "owner": "cse_019pwcV1VtdR7tC193A5CDU8",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-09T03:52:33+00:00",
+  "attempt": "att-pbdegwewpf",
+  "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
+ },
  "content": {
   "parts": [
    {
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-08T22:56:08+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-09T03:52:33+00:00",
+   "attempt": "att-pbdegwewpf",
+   "event": "claimed",
+   "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
   }
  ],
  "id": "team-hari-collab-request-20261209",
@@ -37,7 +55,7 @@
  "recipient_note": "Zoya <> Team group, team hours (09:00 IST).",
  "rule_version": "zoya-day wake 9 Dec 07:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
