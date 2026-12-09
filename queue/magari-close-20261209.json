@@ -8,7 +8,9 @@
   "Claude note line (top): '2026-12-09: Melissa (INBOX 1877) declined paid and asked for an editorial feature on founderthesis.com; Tier Sponsored + paid article gets no free feature (decision 736): close note sent, row closed They declined, no revival (PR no, decision 379)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f815fb2e7e309fe97e12b",
+  "at": "2026-12-09T15:19:47+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Close note after a no to paying (decisions 196, 379; wording 'Sponsored turned down: close note'); Tier Sponsored + paid article never gets a free feature offer (decision 736), so the feature line is left out and their editorial-feature ask is answered no",
@@ -61,6 +63,11 @@
    "evidence": "sent 2026-12-09T12:53:42.455Z",
    "provider_id": "2a38f74e-5958-4234-82bc-7ddd587fe960",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f815fb2e7e309fe97e12b",
+   "at": "2026-12-09T15:19:47+00:00",
+   "event": "applied"
   }
  ],
  "id": "magari-close-20261209",
