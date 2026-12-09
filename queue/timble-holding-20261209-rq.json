@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Dhananjay replied to the loop-in (pre-call any weekday, January recording, headshot and slides ready); holding reply sent; his reply added to Akshay's decision (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f815c9327ea371854b950",
+  "at": "2026-12-09T12:43:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 437, 571, 707; FAST STEP 1 c): he answered Akshay's loop-in and waits for next steps, and the pitch waits on Akshay's decision (already on his list). Requeued 17:38 JST wake after the 15:52 block: the second Cc address on INBOX 1873 is Dhananjay Goel himself (his People row 43019a301a7f81feae57cc1923c2e5c6, Other emails), so to_refs already covers him; no other person on that message is missing",
@@ -81,6 +83,11 @@
    "evidence": "sent via draft send; Sent copy Gmail Sent Mail 2262",
    "provider_id": "sent:2262",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f815c9327ea371854b950",
+   "at": "2026-12-09T12:43:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "timble-holding-20261209-rq",
