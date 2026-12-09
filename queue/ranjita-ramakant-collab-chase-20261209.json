@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: chase to Ranjita on Ramakant's collab post' (Source WhatsApp, Engagement 3f819a301a7f8182b7aafacb6430deb6, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f817abcfddabcc740d936",
+  "at": "2026-12-09T04:47:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Team deliverable chase (Rules for Zoya, asks of the team: Ranjita chased once after 2 days, decisions 646, 759); composed by zoya-slow 9 Dec (Row change 43119a301a7f81fc8910f8552c38107e)",
@@ -59,6 +61,11 @@
    "part": 1,
    "provider_id": "3EB0436A332BF55E992948",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f817abcfddabcc740d936",
+   "at": "2026-12-09T04:47:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-ramakant-collab-chase-20261209",
