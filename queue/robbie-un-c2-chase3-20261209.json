@@ -1,0 +1,62 @@
+{
+ "action_key": "3f119a301a7f81018735ed9be408e9e1:nurture:seq-7-3:2026-12-09T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: nurture 3 to Grace Emery (C2 for un# chase 3, themes offer)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f119a301a7f81018735ed9be408e9e1:nurture:seq-7-3:2026-12-09T00:00:00+09:00, Engagement 3f119a301a7f81018735ed9be408e9e1, Captured today, sent plain text in the body)",
+  "Last activity = '9 Dec, Zoya to Grace: C2 chase 3 on Robbie (themes offer)'",
+  "Chase step = 3",
+  "Next action on 3f119a301a7f81018735ed9be408e9e1: replace 'Zoya [nurture seq-7-3 2026-12-09T00:00:00+09:00]: C2 for un# chase 3 (themes offer) to Grace on 9 Dec' with 'Zoya [nurture seq-7-4 2027-01-20T00:00:00+09:00]: C24 L1 to Grace on 20 Jan'; rewrite 'Waiting on Grace Emery (BlackRock): ...' to '(chase 3 sent 9 Dec ...)'",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Zoya date = 2027-01-20; Next date unchanged",
+  "Claude note line (top): '2026-12-09: Zoya sent C2 for un# chase 3 (themes offer) to Grace on the BlackRock <> un# Podcast thread; C24 one-liners every 6 to 8 weeks from 20 Jan (decision 540) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Client show mails: 'C2 for un#' follow-up 3 (themes offer), approved by Akshay 10 Nov (decision 540); Akshay's 'yes chase' (22 Nov); show check against the un# sheet (Sri, un#; no past-guest names, never BlackRock as a past guest); 7-day and PR weekly limits clear (last mail 1 Dec)",
+  "evidence_ref": "notion:engagement:3f119a301a7f81018735ed9be408e9e1"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f81d2b65dd9ce6e474859",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Grace,</p><p>happy to send over the themes Sri would like to explore with Robbie, if that would help him decide.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: BlackRock <> un# Podcast",
+  "text": "hi Grace,\n\nhappy to send over the themes Sri would like to explore with Robbie, if that would help him decide.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f119a301a7f81018735ed9be408e9e1",
+ "expect": [
+  {
+   "equals": "LT chase",
+   "page": "3f119a301a7f81018735ed9be408e9e1",
+   "property": "Status"
+  },
+  {
+   "equals": 2,
+   "page": "3f119a301a7f81018735ed9be408e9e1",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-10T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T03:28:40+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "robbie-un-c2-chase3-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T03:40:00+00:00",
+ "recipient_note": "Thread 'BlackRock <> un# Podcast'; latest message is Zoya's 1 Dec C2 chase 2 (To Grace, Cc Claire McCall, Akshay); nothing from BlackRock since in either inbox",
+ "rule_version": "zoya-slow composer 9 Dec 12:18 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1945",
+ "to_refs": [
+  "people:42919a301a7f813380e2c661092b9f56"
+ ],
+ "voice": "zoya"
+}
