@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Vaibhav sent Manan's and Shobit's emails and media profiles (INBOX 1874); Zoya asked him to confirm Sat 12 Dec 13:30 IST'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f8133b66eef964fefb86b",
+  "at": "2026-12-09T08:39:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply on the thread (FAST STEP 1 b, decision 400 invites once a time is agreed in writing); slot 13:30 IST Sat 12 Dec was offered by Zoya on Akshay's ok (6 Dec) and checked free on his calendar 9 Dec (decision 406)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "2aec47fc-e585-4d73-b476-baa65c945bdc",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f8133b66eef964fefb86b",
+   "at": "2026-12-09T08:39:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "prozeal-confirm-slot-20261209",
