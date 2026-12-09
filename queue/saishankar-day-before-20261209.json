@@ -6,7 +6,9 @@
   "Last activity: '9 Dec, Zoya to Col. Sai: day-before note with the prep themes'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f813192bbed284fc5e972",
+  "at": "2026-12-09T00:44:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Day-before note with the prep themes (decisions 126, 235; wording page 'Recording tomorrow: looking forward, prep note'); prep note 40419a301a7f81418b98deb3c37f21eb adapted to the 10 Dec date and Riverside, third person",
@@ -60,6 +62,11 @@
    "evidence": "sent via MCP Emails draft send, Sent Mail:2251",
    "provider_id": "14bdbf07-e37d-4a79-93f7-87f9d5c82a73",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f813192bbed284fc5e972",
+   "at": "2026-12-09T00:44:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "saishankar-day-before-20261209",
