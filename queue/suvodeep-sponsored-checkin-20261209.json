@@ -16,11 +16,23 @@
   "authority": "Rules for Zoya: follow-ups 5c pause table ('will revert after comparing some other offers', 9 Nov: money pending, nothing for 30 days, then at most one short warm check-in on the primary thread, decision 625); routine 1; second and last chase on the thread (step 1 went 16 Nov); podm.in/why-sponsor for follow-ups (approved links)",
   "evidence_ref": "notion:engagement:41219a301a7f81e8a56ee8982b9e7fd6"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-09T03:55:25+00:00",
+   "attempt": "att-pmqdfqachj",
+   "owner": "cse_019pwcV1VtdR7tC193A5CDU8",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-09T03:55:25+00:00",
+  "attempt": "att-pmqdfqachj",
+  "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
+ },
  "content": {
   "html": "<p>hey Suvodeep,</p><p>hope you're well. checking in on the sponsored appearance on the pod, in case you've had a chance to compare the options. the details are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Guest Collaboration Proposal | INDIA ASCENDANT \u2013 India's Economic Transformation",
@@ -44,6 +56,12 @@
   {
    "at": "2026-12-09T03:26:54+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-09T03:55:25+00:00",
+   "attempt": "att-pmqdfqachj",
+   "event": "claimed",
+   "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
   }
  ],
  "id": "suvodeep-sponsored-checkin-20261209",
@@ -52,7 +70,7 @@
  "recipient_note": "Thread 'Podcast Guest Collaboration Proposal | INDIA ASCENDANT'; latest message is Zoya's 16 Nov sponsored step 1 (To Suvodeep, Cc Akshay); Suvodeep's last word 9 Nov 02:14Z 'will revert after comparing some other offers'; nothing from him since in either inbox",
  "rule_version": "zoya-slow composer 9 Dec 12:18 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:1334",
  "to_refs": [
   "people:41219a301a7f81e0b7a3c0d54f2fa555"
