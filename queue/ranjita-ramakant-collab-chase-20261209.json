@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent: chase to Ranjita on Ramakant's collab post' (Source WhatsApp, Engagement 3f819a301a7f8182b7aafacb6430deb6, Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Team deliverable chase (Rules for Zoya, asks of the team: Ranjita chased once after 2 days, decisions 646, 759); composed by zoya-slow 9 Dec (Row change 43119a301a7f81fc8910f8552c38107e)",
@@ -15,15 +15,16 @@
    "at": "2026-12-09T03:51:16+00:00",
    "attempt": "att-mchgnapcja",
    "owner": "cse_019pwcV1VtdR7tC193A5CDU8",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-09T03:51:40+00:00",
+     "provider_id": "3EB0436A332BF55E992948",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-09T03:51:16+00:00",
-  "attempt": "att-mchgnapcja",
-  "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
- },
  "content": {
   "parts": [
    {
@@ -51,6 +52,13 @@
    "attempt": "att-mchgnapcja",
    "event": "claimed",
    "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
+  },
+  {
+   "at": "2026-12-09T03:51:40+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0436A332BF55E992948",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-ramakant-collab-chase-20261209",
@@ -58,7 +66,7 @@
  "not_before": "2026-12-09T00:00:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
