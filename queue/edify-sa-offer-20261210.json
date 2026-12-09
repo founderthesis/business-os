@@ -1,0 +1,51 @@
+{
+ "action_key": "42e19a301a7f81b48805f39710d58c68:tier-sa-offer:2026-12-10",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored + paid article offer to Aman (Edify)' (Kind Email out, Engagement linked, Action key)",
+  "Row: Status Sponsored offered, Waiting on Guest or PR, Next date and Zoya date 2026-12-17, Next action 'Waiting on Aman: reply to the sponsored offer (sent 10 Dec); silent by 17 Dec: close as They declined, no mail (no free feature on this tier)'",
+  "Claude note line '2026-12-10: Zoya sent the sponsored + paid article offer (Akshay's Tier pick), on Akshay's 5 Dec loop-in thread'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Tier pick Sponsored + paid article (decision 738); wording 'Sponsored + paid article: no organic slot (founder wrote directly)' (decision 736)",
+  "evidence_ref": "notion:engagement:42e19a301a7f81b48805f39710d58c68:Tier"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Aman!</p><p>thanks for writing in - Akshay loves what you're building at Edify.</p><p>unfortunately we can't offer an organic slot on Founder Thesis right now. the only way we can feature Edify is through our sponsored route, with pricing starting at INR 20,000 (or USD 250).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Guest idea for Founder Thesis: refurbished laptops in India",
+  "text": "hey Aman!\n\nthanks for writing in - Akshay loves what you're building at Edify.\n\nunfortunately we can't offer an organic slot on Founder Thesis right now. the only way we can feature Edify is through our sponsored route, with pricing starting at INR 20,000 (or USD 250).\n\nwould that be of interest?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42e19a301a7f81b48805f39710d58c68",
+ "expect": [
+  {
+   "equals": "Sponsored + paid article",
+   "page": "42e19a301a7f81b48805f39710d58c68",
+   "property": "Tier"
+  }
+ ],
+ "expires": "2026-12-11T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T14:44:52+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "edify-sa-offer-20261210",
+ "mode": "live",
+ "not_before": "2026-12-09T15:45:00+00:00",
+ "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1759",
+ "to_refs": [
+  "people:42e19a301a7f8189bb9ee43c49e03270"
+ ],
+ "voice": "zoya"
+}
