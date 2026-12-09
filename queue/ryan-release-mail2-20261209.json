@@ -10,7 +10,7 @@
   "Claude note line (top): '2026-12-09: Zoya sent release Mail 2 (Release v3, un#) to Ryan on release day, adapted to today: unhashed.co/ryan (Akshay ok 9 Dec) and the posts doc; Mail 3 once the episode and Sri's post are live (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release v3 Mail 2 (un#, decision 638), routine 6; Akshay's ok on unhashed.co/ryan in Your call (9 Dec, CTO chat: 'go ahead'); posts doc link approved in release mails (decision 666); 'tomorrow' adapted to 'today' (Mail 2 was blocked on the link on 8 Dec; release is today 12:30 IST, decision 152 adaptation)",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-09T03:54:41+00:00",
    "attempt": "att-wxssdzdnrw",
+   "evidence": "sent via MCP Emails",
    "owner": "cse_019pwcV1VtdR7tC193A5CDU8",
-   "parts": {}
+   "parts": {},
+   "provider_id": "[Gmail]/Sent Mail:2256",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -33,11 +36,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T03:54:41+00:00",
-  "attempt": "att-wxssdzdnrw",
-  "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
- },
  "content": {
   "html": "<p>hey Ryan,</p><p>as Akshay shared, your episode goes live today, Wed 9 Dec, at 12:30 pm IST.</p><p>here's the episode link you can share on your handles: <a href=\"https://unhashed.co/ryan\">unhashed.co/ryan</a> (it goes live once the episode is published, so you can schedule your posts in advance).</p><p>a post in the first hour helps most, so here are some post options: <a href=\"https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit\">https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: WisdomTree Episode releasing Saturday, 5 Dec | un# pod",
@@ -67,6 +65,13 @@
    "attempt": "att-wxssdzdnrw",
    "event": "claimed",
    "owner": "cse_019pwcV1VtdR7tC193A5CDU8"
+  },
+  {
+   "at": "2026-12-09T03:55:12+00:00",
+   "event": "outcome",
+   "evidence": "sent via MCP Emails",
+   "provider_id": "[Gmail]/Sent Mail:2256",
+   "result": "accepted"
   }
  ],
  "id": "ryan-release-mail2-20261209",
@@ -75,7 +80,7 @@
  "recipient_note": "Thread 'WisdomTree Episode releasing Saturday, 5 Dec | un# pod'; latest message is Akshay's 5 Dec 18:28Z (To Matthew, Cc Ryan, Taylor, Ava, Sri, Zoya, team@): team wrote last, so their side goes in To/Cc and Akshay in Cc; Release v3 Mail 2 is To the guest; Sri stays (on the latest message, RECIPIENTS 1)",
  "rule_version": "zoya-slow composer 9 Dec 12:18 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1752",
  "to_refs": [
   "people:3f019a301a7f81cf8b4dd2c1b0198877"
