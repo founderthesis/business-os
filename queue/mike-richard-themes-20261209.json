@@ -7,7 +7,9 @@
   "Next action: drop 'Also reply to Richard on themes yourself...' from Akshay's segment; his question on taking Richard's Thu 07:00 JST call stays first"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81eab405ec27ad8ee8c1",
+  "at": "2026-12-09T02:53:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Themes on request (Rules for Zoya section 4, decision 453) with a holding line on the prep call (decision 571); CTO order 9 Dec 09:05 JST: the reply to Richard is Zoya's, our own text only (decision 766)",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "a61d9464-2e09-4ecf-84d4-36baf7e3683f",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81eab405ec27ad8ee8c1",
+   "at": "2026-12-09T02:53:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "mike-richard-themes-20261209",
