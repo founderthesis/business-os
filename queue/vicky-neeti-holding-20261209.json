@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-09: Zoya sent the holding reply to Neeti; firm date on Akshay's list'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81eab372d3e5d389fecc",
+  "at": "2026-12-09T02:53:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571; FAST STEP 1 c): a firm release date waits on Akshay (Rules for Zoya, release-date table); the ask goes on his list the same wake (decision 707). Mamatha dropped (on a long break, Rules for Zoya section 2)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "930cfbcb-526c-4f57-b2f4-fbf38e5f3aec",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81eab372d3e5d389fecc",
+   "at": "2026-12-09T02:53:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "vicky-neeti-holding-20261209",
