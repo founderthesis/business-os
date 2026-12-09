@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: Ajay and Sunidhi added to the invite, to Renu (StockGro)' (Kind Email out, Engagement linked, Action key)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Admin confirmation (Rules for Zoya section 1: admin confirmations are Zoya's; decision 577 attendee adds)",
@@ -14,19 +14,17 @@
   {
    "at": "2026-12-09T22:57:02+00:00",
    "attempt": "att-ajqhucfapf",
+   "evidence": null,
    "owner": "cse_019pwcV3miwPbSeWyS3FYNsm",
-   "parts": {}
+   "parts": {},
+   "provider_id": "3a0f6f63-810a-484a-9e81-df30216d00a3",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T22:57:02+00:00",
-  "attempt": "att-ajqhucfapf",
-  "owner": "cse_019pwcV3miwPbSeWyS3FYNsm"
- },
  "content": {
   "html": "<p>hi Renu,</p><p>thanks, Ajay and Sunidhi are both on Saturday's invite now.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Discussing the possibility of considering Ajay Lakhotia, Founder & CEO of StockGro in the The Founder Thesis podcast",
@@ -45,6 +43,13 @@
    "attempt": "att-ajqhucfapf",
    "event": "claimed",
    "owner": "cse_019pwcV3miwPbSeWyS3FYNsm"
+  },
+  {
+   "at": "2026-12-09T22:57:17+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "3a0f6f63-810a-484a-9e81-df30216d00a3",
+   "result": "accepted"
   }
  ],
  "id": "stockgro-invite-added-20261210",
@@ -52,7 +57,7 @@
  "not_before": "2026-12-09T15:45:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1885",
  "to_refs": [
   "people:41e19a301a7f819babd6d7f4f6949163"
