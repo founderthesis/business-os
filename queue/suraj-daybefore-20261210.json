@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: Zoya sent the day-before note with the prep note to Suraj (new mail, Cc Pitchfork and Vashi stakeholders, Akshay)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f812e833ecac0c5f750d9",
+  "at": "2026-12-09T23:02:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Calendar STEP 3b day-before note (decisions 126, 462); wording 'Recording tomorrow: looking forward, prep note'; new mail because every thread with the guest is a calendar-invitation thread (decision 624)",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "cd39c1c0-104e-4d93-8e42-4a5f3016575a",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f812e833ecac0c5f750d9",
+   "at": "2026-12-09T23:02:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-daybefore-20261210",
