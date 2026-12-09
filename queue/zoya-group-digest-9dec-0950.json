@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c b digest of rows newly on or off Akshay's list (decision 304); composed by the WhatsApp one-shot of 9 Dec 09:45 JST",
   "evidence_ref": "notion:activity:43119a301a7f8155a5f0ddeaa125cc5e"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-09T00:54:06+00:00",
+   "attempt": "att-fnmzzjjzfn",
+   "owner": "cse_019pwcV2zbZcuQMEwa3n1YWu",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-09T00:54:06+00:00",
+  "attempt": "att-fnmzzjjzfn",
+  "owner": "cse_019pwcV2zbZcuQMEwa3n1YWu"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-09T00:51:06+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-09T00:54:06+00:00",
+   "attempt": "att-fnmzzjjzfn",
+   "event": "claimed",
+   "owner": "cse_019pwcV2zbZcuQMEwa3n1YWu"
   }
  ],
  "id": "zoya-group-digest-9dec-0950",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-09T00:50:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06, routines/zoya-day.md at origin claude/business-os-structure-k3sqo5",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
