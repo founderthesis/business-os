@@ -16,8 +16,11 @@
   {
    "at": "2026-12-09T22:53:09+00:00",
    "attempt": "att-yqetavnmfs",
+   "evidence": "unresolved ref: role:team-inbox is not a People row",
    "owner": "cse_019pwcV3miwPbSeWyS3FYNsm",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "role:team-inbox"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T22:53:09+00:00",
-  "attempt": "att-yqetavnmfs",
-  "owner": "cse_019pwcV3miwPbSeWyS3FYNsm"
- },
  "content": {
   "html": "<p>Dear Gaurav!</p><p>Thank you so much for recording with me. I loved the conversation!</p><p>Episodes that are jointly promoted get 5x more views and engagement. Here's how you can help the episode do well when it's out:</p><p>1/ Publish a personal post on LinkedIn/ X plugging the episode<br>2/ Publish posts from PierSight's pages (we'll share the copy)<br>3/ Ask your team to watch, like and comment<br>4/ Repost my posts about the episode</p><p>One more thing, no pressure at all: Founder Thesis earns very little from ads. Some guests become patrons and cover their episode's production cost. Patron episodes go live in 3 to 4 weeks instead of the usual 3-4 months. Let me know if interested.</p><p>We will share the episode transcript for your review shortly.</p><p>Regards,<br>Akshay</p>",
   "new_thread": true,
@@ -57,6 +55,13 @@
    "attempt": "att-yqetavnmfs",
    "event": "claimed",
    "owner": "cse_019pwcV3miwPbSeWyS3FYNsm"
+  },
+  {
+   "at": "2026-12-09T22:53:13+00:00",
+   "event": "outcome",
+   "evidence": "unresolved ref: role:team-inbox is not a People row",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "piersight-thankyou-r1-20261210",
@@ -64,7 +69,7 @@
  "not_before": "2026-12-09T15:45:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": null,
  "to_refs": [
   "people:41b19a301a7f81c28f40e238333c4e1a"
