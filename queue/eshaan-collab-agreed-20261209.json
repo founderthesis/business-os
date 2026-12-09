@@ -5,7 +5,7 @@
   "Claude note line (top): '2026-12-09: Zoya sent Mail 5 to Priya: go live Fri 8 Jan (decision 759)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 5 (decision 759); go-live from Ranjita's publishing calendar, first free slot after the last feature date (decision 758, row 43119a301a7f81dbb360d5f2a55d08f1)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-09T06:52:15+00:00",
    "attempt": "att-psgcgqbwau",
+   "evidence": null,
    "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "ca5d8374-795e-4327-a24b-ee83ca3d6614",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T06:52:15+00:00",
-  "attempt": "att-psgcgqbwau",
-  "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ"
- },
  "content": {
   "html": "<p>thanks, Priya!</p><p>Eshaan's feature goes live on Fri 8 Jan. we'll share the link on this thread that day, and the collab request will come from Akshay's LinkedIn soon after.</p><p>and if anything in it is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast opportunity For 021 Trade",
@@ -54,6 +52,13 @@
    "attempt": "att-psgcgqbwau",
    "event": "claimed",
    "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ"
+  },
+  {
+   "at": "2026-12-09T06:53:45+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "ca5d8374-795e-4327-a24b-ee83ca3d6614",
+   "result": "accepted"
   }
  ],
  "id": "eshaan-collab-agreed-20261209",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-09T06:45:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 15:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1870",
  "to_refs": [
   "people:3ee19a301a7f81b99cd2da81ceee9799"
