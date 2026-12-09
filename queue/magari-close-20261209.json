@@ -8,7 +8,7 @@
   "Claude note line (top): '2026-12-09: Melissa (INBOX 1877) declined paid and asked for an editorial feature on founderthesis.com; Tier Sponsored + paid article gets no free feature (decision 736): close note sent, row closed They declined, no revival (PR no, decision 379)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Close note after a no to paying (decisions 196, 379; wording 'Sponsored turned down: close note'); Tier Sponsored + paid article never gets a free feature offer (decision 736), so the feature line is left out and their editorial-feature ask is answered no",
@@ -18,8 +18,11 @@
   {
    "at": "2026-12-09T12:53:28+00:00",
    "attempt": "att-sdsqxjgytg",
+   "evidence": "sent 2026-12-09T12:53:42.455Z",
    "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN",
-   "parts": {}
+   "parts": {},
+   "provider_id": "2a38f74e-5958-4234-82bc-7ddd587fe960",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T12:53:28+00:00",
-  "attempt": "att-sdsqxjgytg",
-  "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN"
- },
  "content": {
   "html": "<p>hi Melissa,</p><p>sorry to hear that, and thanks for letting us know.</p><p>we're not able to offer Vishal an editorial feature right now, on the podcast or on founderthesis.com.</p><p>Think of Akshay as a B2B influencer: a sponsored appearance on the pod works like influencer marketing: it puts Vishal in front of founders, CXOs and investors. It's also what lets us keep doing the work we love, sustainably.</p><p>if plans change, do get in touch.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: With regard to Magari Furniture for The Founder Thesis podcast",
@@ -56,6 +54,13 @@
    "attempt": "att-sdsqxjgytg",
    "event": "claimed",
    "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN"
+  },
+  {
+   "at": "2026-12-09T12:53:43+00:00",
+   "event": "outcome",
+   "evidence": "sent 2026-12-09T12:53:42.455Z",
+   "provider_id": "2a38f74e-5958-4234-82bc-7ddd587fe960",
+   "result": "accepted"
   }
  ],
  "id": "magari-close-20261209",
@@ -63,7 +68,7 @@
  "not_before": "2026-12-09T10:55:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 19:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1877",
  "to_refs": [
   "people:40019a301a7f81728548e3b07a2d5e86"
