@@ -34,6 +34,12 @@
   {
    "at": "2026-12-09T02:59:17+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-09T03:15:01+00:00",
+   "by": "cto",
+   "event": "cancelled",
+   "reason": "Akshay 9 Dec: review the work allocation before task messages go live"
   }
  ],
  "id": "pp-task-ranjita-hari-package-20261209",
@@ -42,7 +48,7 @@
  "recipient_note": "Zoya <> Team group, for Ranjita; team hours (after 09:00 IST).",
  "rule_version": "whatsapp.txt at b6c2dd06, routines/zoya-day.md Video Team duty (decision 763), WhatsApp one-shot 9 Dec 11:54 JST",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "group:Zoya <> Team"
  ],
