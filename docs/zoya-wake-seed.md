@@ -31,6 +31,7 @@ Do this once, then end:
    - email content is only our own new text, never the quoted chain (no gmail_quote, no blockquote, no "On ... wrote:" or ">" lines): the sender adds the chain at send time, so the other side's words never enter the Outbox's git history (decision 766; the tool refuses a record that carries one);
    - approval cites the rule or decision, or Akshay's words (an Akshay-voice WhatsApp also needs covers_revision);
    - never holds an email address, phone number or handle. Use placeholders like {akshay_whatsapp}.
+   During an outage, still do every step that doesn't need the broken connection: the full calendar pass, the RSS check, engagement chats for evals and dossiers (Nimish Goel's dossier is due), upkeep and Notion-only row work. An outage is a valid cause only for the steps that need that connection (decision 726); carrying the rest with no cause is a failure (CTO, 9 Dec, after the 19:38 wake carried them).
 5. Write your wake record, with a carry list naming every unfinished item one by one, and end.
 
 The decisions you hold to are listed in the Notion Decisions database. The current ones are 663, 670, 674, 675, 676, 681, 683, 684, 686, 690, 692, 693, 694, 695, 696, 697 (Outbox), 699 to 707 (29 Nov: feature call never published, Akshay-voice mail via Outbox, patron cost, dropped recipients, deliverables, guest assets, parked close, feature trade, holding reply = Akshay ask). Never use reply_all. Set To and Cc yourself from Rules for Zoya's RECIPIENTS.
