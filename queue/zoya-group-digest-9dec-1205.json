@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:digest:2026-12-09T12:05",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-9dec-1205', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest (decision 304); composed by the WhatsApp one-shot of 9 Dec 11:54 JST",
+  "evidence_ref": "notion:engagement:41119a301a7f8149924ac9f02464c6aa"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 09:54\n- Anand (Clairva): the buyer wants 350 hours with transcripts by end of this week, recent preferred. pick the set and who preps it. on your list\n- Dhiraj (DotKonnekt): you sent the deck, he'll discuss with Chandan and revert. off your list\n- Rahul Gupta (Avanti): left the FT Community by mistake this morning and asks to be added back. marked Left for now"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-09T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T02:59:29+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-9dec-1205",
+ "mode": "live",
+ "not_before": "2026-12-09T03:00:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
