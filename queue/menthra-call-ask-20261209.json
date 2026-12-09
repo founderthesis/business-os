@@ -7,7 +7,9 @@
   "Claude note line (top): '2026-12-09: Ragini asked for a call to discuss the options; Zoya sent podm.in/30min and Akshay's WhatsApp (decision 432, number rule)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f8183b069da22f9a87f52",
+  "at": "2026-12-09T08:39:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored lead asks for a call: podm.in/30min with Akshay (decision 432; slot asks are self-service, decision 425) and the fixed answer 'Someone needs a call or a number' (decisions 585, 613, 695)",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "e42f9006-ea3a-42c2-acc6-51562a0ef5e9",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f8183b069da22f9a87f52",
+   "at": "2026-12-09T08:39:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "menthra-call-ask-20261209",
