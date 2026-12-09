@@ -1,0 +1,52 @@
+{
+ "action_key": "3f019a301a7f81fd8d79f05e74dc61bc:reply:msg-INBOX-1879",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Ritu Rapria (80 DB): no commercials if it's a fit (greytHR)' (Kind Email out, Source Gmail, Engagement 3f019a301a7f81fd8d79f05e74dc61bc, Action key)",
+  "Next action: 'Waiting on Ritu (80 DB): greytHR books the 30-min call with Akshay at podm.in/30min (commercials answered 9 Dec) | Zoya [followup seq-2-pr 2026-12-16T00:00:00+09:00]: PR coordination chase to Ritu on 16 Dec if no booking'; Zoya date 2026-12-16; Next date 2026-12-16",
+  "Last activity: '9 Dec, Zoya to Ritu: commercials answer (free if it's a fit)'",
+  "Claude note line (top): '2026-12-09: Ritu (INBOX 1879) asked if it is fully organic with no paid association; Zoya sent the commercials-before-precall answer; PR chase moved to 16 Dec (Tier 1 inbound weekly)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Fixed answer 'Commercials asked before the precall' (decision 396; full answer, precall already on offer, Status Precall requested, Tier 1); never an Akshay ask (decisions 434, 585). Mamatha dropped from Cc (Rules for Zoya 2.1: on a long break)",
+  "evidence_ref": "zoya-inbox:INBOX:1879"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Ritu,</p><p>thanks for asking. the preliminary call is 30 minutes with Akshay. he hears Girish's story and checks that it fits what our audience of founders and CXOs comes to us for.</p><p>1/ if it's a fit, the episode is free. there are no commercials at all.</p><p>2/ if it isn't a fit, we'll tell you. Girish can still get a free written feature on founderthesis.com (300k+ Google search impressions a month), built from the same call, or come on through a sponsored appearance on the pod, which is purely optional.</p><p>you can pick any slot available on this link: podm.in/30min</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Re: Request to be part of The Podium Podcast: Girish Rowjee, Co-founder & CEO, greytHR",
+  "text": "hey Ritu,\n\nthanks for asking. the preliminary call is 30 minutes with Akshay. he hears Girish's story and checks that it fits what our audience of founders and CXOs comes to us for.\n\n1/ if it's a fit, the episode is free. there are no commercials at all.\n\n2/ if it isn't a fit, we'll tell you. Girish can still get a free written feature on founderthesis.com (300k+ Google search impressions a month), built from the same call, or come on through a sponsored appearance on the pod, which is purely optional.\n\nyou can pick any slot available on this link: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81fd8d79f05e74dc61bc",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81fd8d79f05e74dc61bc",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T10:42:10+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "greythr-commercials-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T10:55:00+00:00",
+ "rule_version": "zoya-day wake 9 Dec 19:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1879",
+ "to_refs": [
+  "people:3f019a301a7f81e4b8c4ff40fd624454"
+ ],
+ "voice": "zoya"
+}
