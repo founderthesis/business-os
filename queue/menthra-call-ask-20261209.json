@@ -7,7 +7,7 @@
   "Claude note line (top): '2026-12-09: Ragini asked for a call to discuss the options; Zoya sent podm.in/30min and Akshay's WhatsApp (decision 432, number rule)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Sponsored lead asks for a call: podm.in/30min with Akshay (decision 432; slot asks are self-service, decision 425) and the fixed answer 'Someone needs a call or a number' (decisions 585, 613, 695)",
@@ -17,8 +17,11 @@
   {
    "at": "2026-12-09T06:52:17+00:00",
    "attempt": "att-waskjyfczv",
+   "evidence": null,
    "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "e42f9006-ea3a-42c2-acc6-51562a0ef5e9",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-09T06:52:17+00:00",
-  "attempt": "att-waskjyfczv",
-  "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ"
- },
  "content": {
   "html": "<p>hey Ragini,</p><p>happy to. you can book a 30-minute call with Akshay here: podm.in/30min</p><p>Akshay handles all phone requests personally, so you can also reach him directly on WhatsApp at {akshay_whatsapp}.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Building a Support System for Mental Well-being - Menthra AI",
@@ -56,6 +54,13 @@
    "attempt": "att-waskjyfczv",
    "event": "claimed",
    "owner": "cse_019pwcV4knR3TVwcxyh3XmNQ"
+  },
+  {
+   "at": "2026-12-09T06:54:15+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "e42f9006-ea3a-42c2-acc6-51562a0ef5e9",
+   "result": "accepted"
   }
  ],
  "id": "menthra-call-ask-20261209",
@@ -63,7 +68,7 @@
  "not_before": "2026-12-09T06:45:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 15:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1872",
  "to_refs": [
   "people:3ee19a301a7f81bcb3f1d995cac69daf"
