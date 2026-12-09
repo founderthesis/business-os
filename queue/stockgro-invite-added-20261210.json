@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: Ajay and Sunidhi added to the invite, to Renu (StockGro)' (Kind Email out, Engagement linked, Action key)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43119a301a7f81c4926affea241c92c1",
+  "at": "2026-12-09T23:01:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Admin confirmation (Rules for Zoya section 1: admin confirmations are Zoya's; decision 577 attendee adds)",
@@ -50,6 +52,11 @@
    "evidence": null,
    "provider_id": "3a0f6f63-810a-484a-9e81-df30216d00a3",
    "result": "accepted"
+  },
+  {
+   "activity": "43119a301a7f81c4926affea241c92c1",
+   "at": "2026-12-09T23:01:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "stockgro-invite-added-20261210",
