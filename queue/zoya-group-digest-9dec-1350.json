@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:digest:2026-12-09T13:50",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-9dec-1350', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest (decision 304); composed by the WhatsApp one-shot of 9 Dec 13:38 JST",
+  "evidence_ref": "notion:engagement:41219a301a7f81ffa50ac8406a0b3d72"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 12:52\n- Rahul Gupta (Avanti): rejoined the FT Community through the link you sent. back to Added, nothing for you\n- Sahi (Dale Vaz): Saurabh sent Draft 2 of the deck. on your list to review before it goes to Dale"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-09T10:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T04:51:53+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-9dec-1350",
+ "mode": "live",
+ "not_before": "2026-12-09T04:55:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
