@@ -1,0 +1,44 @@
+{
+ "action_key": "42319a301a7f81318452c7481f94d993:planning-call-team:2026-12-10",
+ "after_send": [
+  "Activity 'Zoya sent: planning call with Mohit's team ok, emails ask, to Upasana (InMobi)' (Kind Email out, Engagement linked, Action key)",
+  "Claude note line '2026-12-10: Zoya told Upasana a team member can take the planning call (Akshay: yes) and asked again for Mohit's and his EA's emails'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Your call 'yes to all' (9 Dec) on his recommendation: a team member takes the planning call; the emails ask is the open step on the row",
+  "evidence_ref": "notion:engagement:42319a301a7f81318452c7481f94d993:Your call 'yes to all'"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Upasana,</p><p>1/ yes, that's fine: someone from Mohit's team can take the planning call with Akshay. they can pick a 30-minute slot here: podm.in/30min</p><p>2/ for Saturday's recording, could you share Mohit's and his EA's emails so we can send the invite?</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Founder Thesis guest idea: Building world-class technology from India, before anyone believed it could be done",
+  "text": "hi Upasana,\n\n1/ yes, that's fine: someone from Mohit's team can take the planning call with Akshay. they can pick a 30-minute slot here: podm.in/30min\n\n2/ for Saturday's recording, could you share Mohit's and his EA's emails so we can send the invite?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42319a301a7f81318452c7481f94d993",
+ "expect": [],
+ "expires": "2026-12-11T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T14:45:02+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mohit-teamcall-yes-20261210",
+ "mode": "live",
+ "not_before": "2026-12-09T15:45:00+00:00",
+ "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2185",
+ "to_refs": [
+  "people:42319a301a7f8113b0cee0a7a7e3a99d"
+ ],
+ "voice": "zoya"
+}
