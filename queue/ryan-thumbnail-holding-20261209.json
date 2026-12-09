@@ -12,7 +12,14 @@
   "authority": "Holding reply (decisions 571, 707): Ryan asks about a blurred word in the episode thumbnail he reads as a product ticker; no standard answer, so it goes on Akshay's list the same wake",
   "evidence_ref": "zoya-inbox:INBOX:1884"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-09T12:54:27+00:00",
+   "attempt": "att-trgyucnwsu",
+   "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42919a301a7f81dfbb6fff367de581e6",
   "people:3ee19a301a7f81b3880ce779126b3dd2",
@@ -22,6 +29,11 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-09T12:54:27+00:00",
+  "attempt": "att-trgyucnwsu",
+  "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN"
+ },
  "content": {
   "html": "<p>hi Ryan, will get back to you on this</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: WisdomTree Episode releasing Saturday, 5 Dec | un# pod",
@@ -40,6 +52,12 @@
   {
    "at": "2026-12-09T12:41:31+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-09T12:54:27+00:00",
+   "attempt": "att-trgyucnwsu",
+   "event": "claimed",
+   "owner": "cse_019pwcV1kB7VET3Aeg9dXcgN"
   }
  ],
  "id": "ryan-thumbnail-holding-20261209",
@@ -47,7 +65,7 @@
  "not_before": "2026-12-09T12:45:00+00:00",
  "rule_version": "zoya-day wake 9 Dec 21:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1884",
  "to_refs": [
   "people:3f019a301a7f81cf8b4dd2c1b0198877"
