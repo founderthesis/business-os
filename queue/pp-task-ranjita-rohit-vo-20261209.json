@@ -1,0 +1,50 @@
+{
+ "action_key": "43019a301a7f816ea160e47cf7859149:pp-task-msg:2026-12-09",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: task message to Ranjita: Intro VO recorded: Rohit Manglik @ InfoBay.AI (Founder Thesi' (Source WhatsApp, Source ID 'outbox:pp-task-ranjita-rohit-vo-20261209', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Post-production task messages, decision 763 (team call 8 Dec: one message per task, first wake after 09:00 IST on a weekday); team WhatsApp is Zoya's (Rules for Zoya section 6)",
+  "evidence_ref": "notion:team-task:43019a301a7f816ea160e47cf7859149"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Ranjita: Intro VO recorded: Rohit Manglik @ InfoBay.AI (Founder Thesis), overdue since 8 Dec (release Mon 14 Dec). Reply done when it's finished, or start with Zoya to change the date."
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [
+  {
+   "empty": true,
+   "page": "43019a301a7f816ea160e47cf7859149",
+   "property": "Task status"
+  }
+ ],
+ "expires": "2026-12-09T12:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-09T02:59:19+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pp-task-ranjita-rohit-vo-20261209",
+ "mode": "live",
+ "not_before": "2026-12-09T03:30:00+00:00",
+ "recipient_note": "Zoya <> Team group, for Ranjita; team hours (after 09:00 IST).",
+ "rule_version": "whatsapp.txt at b6c2dd06, routines/zoya-day.md Video Team duty (decision 763), WhatsApp one-shot 9 Dec 11:54 JST",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
