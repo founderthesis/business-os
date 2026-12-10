@@ -6,7 +6,7 @@
   "Last activity '10 Dec, Priya: checking the collab with Satya'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement of an update with no ask (decision 404); FAST STEP 1 reply",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-10T13:51:18+00:00",
    "attempt": "att-kyjadmauqg",
+   "evidence": null,
    "owner": "cse_019pwcV4nmDkzDWwFi34gQvN",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:7b7599e2-9ef1-400d-88f9-170d92a64540",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T13:51:18+00:00",
-  "attempt": "att-kyjadmauqg",
-  "owner": "cse_019pwcV4nmDkzDWwFi34gQvN"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: Founder Thesis guest idea: the decisions behind building ePlane",
@@ -53,6 +51,13 @@
    "attempt": "att-kyjadmauqg",
    "event": "claimed",
    "owner": "cse_019pwcV4nmDkzDWwFi34gQvN"
+  },
+  {
+   "at": "2026-12-10T13:54:34+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:7b7599e2-9ef1-400d-88f9-170d92a64540",
+   "result": "accepted"
   }
  ],
  "id": "eplane-priya-thumbs-20261210",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on Priya's 10 Dec 11:27Z mail (INBOX:1930): To Priya, Cc Akshay; no signature (decision 404).",
  "rule_version": "zoya-day wake 10 Dec 21:38 JST (cse_019pwcV3qGWPeAKC81QtxzoZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1930",
  "to_refs": [
   "people:41019a301a7f8193bb4ae9d69cc9dce9"
