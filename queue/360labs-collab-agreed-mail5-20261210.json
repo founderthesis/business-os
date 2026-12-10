@@ -1,0 +1,56 @@
+{
+ "action_key": "41b19a301a7f8161910fd2e5e11666e0:reply:msg-INBOX-1929",
+ "after_send": [
+  "Activity 'Zoya sent: feature collab Mail 5 to Prithvi Raj Agrawal (go live Wed 13 Jan)' (Kind Email out, Source Gmail, Engagement 41b19a301a7f8161910fd2e5e11666e0, Action key)",
+  "Feature: Collab agreed (same write as the Claude note line)",
+  "Claude note line '2026-12-10: collab agreed: \"Yes that should be fine, our team will accept the request.\" (Prithvi, 10 Dec 11:11Z); go live Wed 13 Jan on Ranjita's publishing calendar (decisions 758, 759)'",
+  "Next action: drop the Amit collab segment and the Zoya feature-c2 chaser segment; Ranjita segment becomes 'Ranjita: write and publish Prithvi's founderthesis.com feature from the 27 Nov call (go live Wed 13 Jan)'",
+  "Waiting on: Ranjita (Guest or PR and Zoya off); Zoya date cleared; Last activity '10 Dec, Prithvi confirmed the LinkedIn collab; go live 13 Jan'",
+  "Team tasks row '\ud83d\udcdd Prithvi Raj Agrawal' (Owner Ranjita, Task type Publish, Post '\ud83d\udcdd Feature + LinkedIn collab', Task due date 2027-01-13, Engagement 41b19a301a7f8161910fd2e5e11666e0, Source ID cal:feature:41b19a301a7f8161910fd2e5e11666e0)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn collab, Mail 5 (decision 759); FAST STEP 1 reply",
+  "evidence_ref": "notion:3fa19a301a7f81b6a807d0f01847dae7"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f81858d5deaaa9100f729",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks, Prithvi!</p><p>your feature goes live on Wed 13 Jan. we'll share the link on this thread that day, and the collab request will come from Akshay's LinkedIn soon after.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Guest idea for Founder Thesis: building a private-AI company",
+  "text": "thanks, Prithvi!\n\nyour feature goes live on Wed 13 Jan. we'll share the link on this thread that day, and the collab request will come from Akshay's LinkedIn soon after.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41b19a301a7f8161910fd2e5e11666e0",
+ "expect": [
+  {
+   "equals": "Precall done",
+   "page": "41b19a301a7f8161910fd2e5e11666e0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T12:47:52+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "360labs-collab-agreed-mail5-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T13:00:00+00:00",
+ "recipient_note": "Reply on Prithvi's 10 Dec 11:11Z mail (INBOX:1929): To Prithvi, Cc partnerships@ (Amit) and Akshay, as on that message.",
+ "rule_version": "zoya-day wake 10 Dec 21:38 JST (cse_019pwcV3qGWPeAKC81QtxzoZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1929",
+ "to_refs": [
+  "people:41b19a301a7f8119b263e56db9c7e748"
+ ],
+ "voice": "zoya"
+}
