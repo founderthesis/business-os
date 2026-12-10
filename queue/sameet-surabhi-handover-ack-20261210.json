@@ -17,8 +17,11 @@
   {
    "at": "2026-12-10T11:54:25+00:00",
    "attempt": "att-yvntgghrtc",
+   "evidence": "recipient: Dhruv Jha's 10 Dec 10:05Z mail hands the thread to Surabhi ('adding Surabhi to take this ahead'); Rules for Zoya RECIPIENTS 1/8 remove someone who handed over, but cc_refs still holds Dhruv (people:3ee19a301a7f81c0849bc3273a69a251). Wake chat to recompose without Dhruv",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
@@ -28,11 +31,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T11:54:25+00:00",
-  "attempt": "att-yvntgghrtc",
-  "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
- },
  "content": {
   "html": "<p>thanks Dhruv, and hi Surabhi, nice to e-meet you!</p><p>the one thing pending for Sameet's episode is the guest form with some key info and assets we need for the release: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a>. let us know once done!</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Next Steps | Sameet Gupte @ EvoluteIQ <> Founder Thesis",
@@ -57,6 +55,13 @@
    "attempt": "att-yvntgghrtc",
    "event": "claimed",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+  },
+  {
+   "at": "2026-12-10T11:54:35+00:00",
+   "event": "outcome",
+   "evidence": "recipient: Dhruv Jha's 10 Dec 10:05Z mail hands the thread to Surabhi ('adding Surabhi to take this ahead'); Rules for Zoya RECIPIENTS 1/8 remove someone who handed over, but cc_refs still holds Dhruv (people:3ee19a301a7f81c0849bc3273a69a251). Wake chat to recompose without Dhruv",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "sameet-surabhi-handover-ack-20261210",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Dhruv's 10 Dec 10:05Z handover (INBOX:1926): To Surabhi (EvoluteIQ, takes it ahead); Cc Dhruv, Himanshu, Sameet and Akshay, as on that message.",
  "rule_version": "zoya-day wake 10 Dec 19:38 JST (cse_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:1926",
  "to_refs": [
   "people:3ee19a301a7f813ea5b2fc565afa36d9"
