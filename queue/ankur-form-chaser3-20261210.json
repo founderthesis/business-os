@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent form chaser 3 (team version, photo offer) to Melissa; chaser 4 on 17 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8111-9861-d2a9288b39f9",
+  "at": "2026-12-10T10:57:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 mail 3 (team version, word for word), 7 days after chaser 2 went (3 Dec) (decision 523); release 8 Apr 2027, more than two weeks away",
@@ -66,6 +68,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2305 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8111-9861-d2a9288b39f9",
+   "at": "2026-12-10T10:57:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "ankur-form-chaser3-20261210",
