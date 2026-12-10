@@ -1,0 +1,57 @@
+{
+ "action_key": "41b19a301a7f81019d86d67675ca59af:team:transcript-chase-ep-42b19a301a7f816498afebb94d11dec4",
+ "after_send": [
+  "Activity 'Zoya sent: transcript chase to Ranjita for Gaurav Seth' (Kind WhatsApp, Engagement 41b19a301a7f81019d86d67675ca59af, action key in body)",
+  "Next action: the Ranjita segment becomes 'Ranjita: Gaurav's transcript (asked 3 Dec; tracks recovered 8 Dec; chased 10 Dec)'",
+  "Claude note line '2026-12-10: transcript chased with Ranjita on WhatsApp (asked 3 Dec); no further chase, Akshay's list from 14 Dec if still missing (zoya-slow)'",
+  "Zoya date = 2026-12-14",
+  "Row change 43219a301a7f8168bea7c3d45bfbe9bb: Summary 'Row change applied: ...'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Team asks: Ranjita's transcript chase, once after 2 days (Rules for Zoya, 'Asks of the team'; decision 644); SLOW Row change 43219a301a7f8168bea7c3d45bfbe9bb",
+  "evidence_ref": "notion:activity:43219a301a7f8168bea7c3d45bfbe9bb"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Gaurav Seth @ PierSight (Founder Thesis) recorded 2 Dec; Akshay recovered his tracks on 8 Dec"
+   },
+   {
+    "seq": 2,
+    "text": "could you get the transcript from those files and attach it to the Episode's Transcript file? Akshay's thank-you went this morning, so the transcript mail to Gaurav waits on it"
+   }
+  ]
+ },
+ "engagement_ref": "41b19a301a7f81019d86d67675ca59af",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "41b19a301a7f81019d86d67675ca59af",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T03:17:58+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "gaurav-transcript-chase-ranjita-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T03:30:00+00:00",
+ "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
