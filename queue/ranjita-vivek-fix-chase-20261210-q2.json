@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: Ranjita chased (decision 748): description still carries the revenue line'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8175-af99-c8bf3788b327",
+  "at": "2026-12-10T12:53:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature correction chase (decision 748): one DM a day while a fix is missing, naming only what is still wrong; checked live 10 Dec 02:5xZ; rechecked live 10 Dec 11:0xZ: meta, og and twitter descriptions and structured data still carry the line",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "3EB09DEA274455BD3731EE",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8175-af99-c8bf3788b327",
+   "at": "2026-12-10T12:53:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261210-q2",
