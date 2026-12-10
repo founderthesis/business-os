@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 2 (wedding wishes, planning call link) to Divyanshi; step 3 on 17 Dec, 5 working days (PR coordination) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-81ff-8661-d860e883794d",
+  "at": "2026-12-10T10:57:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) step 2, adapted to the thread; PR coordination: 5 working days after Divyanshi's 3 Dec mail, and her 'next week' (week of 7 Dec) has passed with no slots; interest check, no promise (Akshay, 3 Dec); call named per decision 569",
@@ -64,6 +66,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2315 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-81ff-8661-d860e883794d",
+   "at": "2026-12-10T10:57:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "siddharth-precall-step2-20261210",
