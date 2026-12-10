@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:done:AC2E37961684F97B817503A4CAE68F4F",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: done' (Source WhatsApp, Source ID 'done:AC2E37961684F97B817503A4CAE68F4F', Engagement 3f019a301a7f81149283e54f0390a198, Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0a2 done report (decisions 315, 330)",
+  "evidence_ref": "notion:page:3f019a301a7f81149283e54f0390a198"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 handed over: Krsnaa Mehta @ India Circus: Ranjita checks Riverside for his upload, then I mail Dhriti. no need to answer my yes or no"
+   }
+  ]
+ },
+ "engagement_ref": "notion:page:3f019a301a7f81149283e54f0390a198",
+ "expect": [],
+ "expires": "2026-12-11T02:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T23:04:21+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-done-krsnaa-11dec",
+ "mode": "live",
+ "not_before": "2026-12-10T23:05:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot from cursor 2026-12-10T14:55Z (11 Dec 08:00 JST)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
