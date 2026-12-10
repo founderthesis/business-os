@@ -5,7 +5,9 @@
   "Last activity: 10 Dec, Zoya to Dakshita: thumbs-up"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f815ba141e46e1f690c64",
+  "at": "2026-12-10T08:47:47+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (Rules for Zoya section 5, decision 404): Dakshita's 10 Dec 04:44Z update (founders' availability by EOD) asks nothing; first emoji on this thread in 7 days; no signature",
@@ -59,6 +61,11 @@
    "evidence": "sent 07:53Z",
    "provider_id": "b930ed7e-f284-493d-a682-4fd61d96bc3c",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f815ba141e46e1f690c64",
+   "at": "2026-12-10T08:47:47+00:00",
+   "event": "applied"
   }
  ],
  "id": "minimines-dakshita-ack-20261210",
