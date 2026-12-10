@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 3 (who listens, podm.in/note) to Sanah; step 4 on 17 Dec (chain day 25 is 13 Dec, 7-day rule) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8143-99f1-ca41d39f36db",
+  "at": "2026-12-10T10:58:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 1.5) step 3 'who listens', adapted to an interest check (Akshay, 3 Dec); 7 days after step 2 (3 Dec); Sanah's PR weekly limit: no other mail to her in the last 7 days; call named per decision 569",
@@ -64,6 +66,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2317 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8143-99f1-ca41d39f36db",
+   "at": "2026-12-10T10:58:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "yashwanth-precall-step3-20261210",
