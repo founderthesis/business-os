@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent form chaser 1 (team version) to Marylou, Sparshy and Harsh, Cc R.K.; chaser 2 on 17 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-81ee-89d2-dc1e487ffb18",
+  "at": "2026-12-10T10:57:40+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 mail 1 (team version, word for word), 7 days after Akshay's 3 Dec thank-you, which asked the PR team for the form (decision 523); release Mon 19 Apr 2027",
@@ -65,6 +67,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2312 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-81ee-89d2-dc1e487ffb18",
+   "at": "2026-12-10T10:57:40+00:00",
+   "event": "applied"
   }
  ],
  "id": "rkpatil-form-chaser1-20261210",
