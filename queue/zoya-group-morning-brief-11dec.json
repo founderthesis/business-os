@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:morning-brief:2026-12-11",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: morning brief' (Source WhatsApp, Source ID 'outbox:zoya-group-morning-brief-11dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c a morning brief (decision 304)",
+  "evidence_ref": "notion:page:43219a301a7f811a96e3f1118fe1acbc"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 morning brief\n- on your list: 46 (27 FT, 8 un#, 1 B2S, 4 PaaS, 6 AD tasks), oldest first:\n- Luca Prosperi (un#): Lauren has waited on slots since 12 Nov\n- Dilip Kumar (IndiFrame): your December reconnect is due\n- Anil Kumar (Redseer): send Aanshul the written-format link\n- Todd McDonald (un#): keep Todd and ask Sri for December slots?\n- Satya Chakravarthy (ePlane): nudge Nithyashree for the photos, or ok mine\n- R.K. Patil (Vayavya): still no transcript for the 3 Dec recording\n- new since last night: Sri's three Slack asks to answer; un# pitches Joe Sticco and Preston Van Loon (Taylor Handler, via Sri) and Rob Eijgenraam (TokenPros), evals running; Menthra: Ragini says they want the free feature now\n- sent since the evening brief: 1 mail by Zoya (Dhriti holding reply), 9 by your account (Ankita x2, Simran, Abiram, Ansh, Sri, 3 loop-ins)\n- coming back in 2 days: Ajay Jain (SilverX) today, Alex Cutler (un#) 12 Dec\n- FT Community: 7 said yes and wait to be added (Pratham Shankar, Gaurav Seth, Siddharth Chaturvedi, Ajit Vaze, Shubham Jhuria, Eshaan Lazarus, Shruti Mehrotra), 8 still to invite\n- Ankit Srivastava (EmailWish): invite to the community? reply 'invite Ankit'\n- nothing stuck: inbox ran at 07:51"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-11T02:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T23:04:18+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-morning-brief-11dec",
+ "mode": "live",
+ "not_before": "2026-12-10T23:05:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot from cursor 2026-12-10T14:55Z (11 Dec 08:00 JST)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
