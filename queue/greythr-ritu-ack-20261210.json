@@ -6,7 +6,9 @@
   "Last activity: 10 Dec, Zoya to Ritu: noted"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8183-b37b-f0bb8f499340",
+  "at": "2026-12-10T12:53:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (Rules for Zoya section 4, decision 200) of Ritu's update; Tier 1 row (Akshay, 9 Dec: warm, settled invitation); comms-first call matches the approved 'FT precall, PR wants to talk first' wording",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "64c18698-0105-43a0-883d-ecfaad293f54",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8183-b37b-f0bb8f499340",
+   "at": "2026-12-10T12:53:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "greythr-ritu-ack-20261210",
