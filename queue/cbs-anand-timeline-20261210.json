@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: Zoya replied to Anand (next step and go-live Tue 22 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81b3972acbaf674654c9",
+  "at": "2026-12-10T08:47:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya section 4 routine reply; zoya-day publishing calendar (decision 758): a timeline ask from the guest's side gets the Go live date in its approved line; Feature Collab agreed (old post trade counts, decision 759)",
@@ -58,6 +60,11 @@
    "evidence": "sent 07:52Z",
    "provider_id": "bec58daf-43a2-44cd-9671-e83914554fa9",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81b3972acbaf674654c9",
+   "at": "2026-12-10T08:47:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "cbs-anand-timeline-20261210",
