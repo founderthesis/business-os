@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c a evening brief (decision 304)",
   "evidence_ref": "notion:activity:43219a301a7f8104b629f75c201a2b34"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T13:51:26+00:00",
+   "attempt": "att-zypdehnttt",
+   "owner": "cse_019pwcV4nmDkzDWwFi34gQvN",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T13:51:26+00:00",
+  "attempt": "att-zypdehnttt",
+  "owner": "cse_019pwcV4nmDkzDWwFi34gQvN"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-10T12:59:17+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T13:51:26+00:00",
+   "attempt": "att-zypdehnttt",
+   "event": "claimed",
+   "owner": "cse_019pwcV4nmDkzDWwFi34gQvN"
   }
  ],
  "id": "zoya-group-evening-brief-10dec",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-10T13:05:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot for the 19:45 to 21:45 JST slots of 10 Dec (session_019pwcV3qGWPeAKC81QtxzoZ wake)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
