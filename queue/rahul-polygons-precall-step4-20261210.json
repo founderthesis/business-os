@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 4 (timing angle; no verified peers for Polygons, so peers not used) to Radhika; step 5 on 18 Dec (chain day 40) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8106-8fc7-f5f8d5abed21",
+  "at": "2026-12-10T10:57:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) step 4; the peers angle had no verified fit for Polygons Design (routine 2: 'no verified fit: use another mail's angle'), so mail 5's timing angle; 7 days after step 3 (3 Dec); interest check (Akshay, 3 Dec); call named per decision 569",
@@ -64,6 +66,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2311 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8106-8fc7-f5f8d5abed21",
+   "at": "2026-12-10T10:57:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "rahul-polygons-precall-step4-20261210",
