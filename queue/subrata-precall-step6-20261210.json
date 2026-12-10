@@ -16,11 +16,23 @@
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) step 6; Tier 1 inbound weekly to the end of month 3 (decision 375); interest check (Akshay, 3 Dec); no reply to the 3 Dec 'do you still represent' mail, so the chase stays with Aniket; no booking",
   "evidence_ref": "notion:engagement:3f019a301a7f81f39c35e0469c6541ce"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T04:00:15+00:00",
+   "attempt": "att-dmgqpuqyht",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T04:00:15+00:00",
+  "attempt": "att-dmgqpuqyht",
+  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+ },
  "content": {
   "html": "<p>hi Aniket,</p><p>checking in on Subrata. would he still like to share his story with our audience? whenever it suits him, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Re: Veteran Investor Subrata Mitra : The Man Who Backed Flipkart at Day Zero, Has a Story Worth Telling",
@@ -44,6 +56,12 @@
   {
    "at": "2026-12-10T03:14:19+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T04:00:15+00:00",
+   "attempt": "att-dmgqpuqyht",
+   "event": "claimed",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
   }
  ],
  "id": "subrata-precall-step6-20261210",
@@ -52,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 3 Dec step 5 (latest on the thread): To Aniket, Cc Akshay, as on that message.",
  "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2024",
  "to_refs": [
   "people:3ed19a301a7f81a0a8a6d78ed308128a"
