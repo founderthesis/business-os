@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: holding reply sent to Dhriti (she asks whether Krsnaa's Riverside upload is reflecting at our end); Akshay's ask on the row (decisions 448, 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-819d-a33f-e6f310d9595e",
+  "at": "2026-12-10T22:57:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply on a reply to Akshay's own mail that asks something (decisions 390, 448, 571, 707); FAST STEP 1 b",
@@ -59,6 +61,11 @@
    "evidence": "sent 2026-12-10T14:52:09Z via draft Drafts:2811; Sent Mail:2325",
    "provider_id": "mcpemails-b7a66451-2aae-4cc7-9e82-6561f95206b7",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-819d-a33f-e6f310d9595e",
+   "at": "2026-12-10T22:57:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "krsnaa-dhriti-holding-20261210",
