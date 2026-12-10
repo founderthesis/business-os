@@ -5,7 +5,9 @@
   "Next action: transcript segment becomes 'Zoya: transcript from Ranjita after the 13 Dec recording (ask on the day)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8180-90d3-f2f72acf67c0",
+  "at": "2026-12-10T12:53:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties): correcting today's ask after the recording moved on Akshay's calendar to Sun 13 Dec 18:30 JST; team WhatsApp from Zoya (Rules for Zoya section 6)",
@@ -61,6 +63,11 @@
    "part": 1,
    "provider_id": "3EB0CC5431CC93F256404F",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8180-90d3-f2f72acf67c0",
+   "at": "2026-12-10T12:53:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "saishankar-moved-ranjita-wa-20261210",
