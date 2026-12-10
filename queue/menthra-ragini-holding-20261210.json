@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: holding reply sent to Ragini; Akshay's ask on the row (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8177-acfd-c992e73d1ea1",
+  "at": "2026-12-10T14:49:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply on a reply to Akshay's own mail that asks something (decisions 390, 448, 571, 707); FAST STEP 1 b",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "mcpemails:f69a2735-2fc4-4c6e-8118-8c5e49d0c9ca",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8177-acfd-c992e73d1ea1",
+   "at": "2026-12-10T14:49:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "menthra-ragini-holding-20261210",
