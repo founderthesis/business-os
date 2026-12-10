@@ -11,9 +11,21 @@
   "authority": "Feature correction chase (decision 748): one DM a day while a fix is missing, naming only what is still wrong; checked live 10 Dec 02:5xZ",
   "evidence_ref": "notion:3f219a301a7f815e8d20d3583af31ee2"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T03:53:48+00:00",
+   "attempt": "att-uhmeurnazz",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T03:53:48+00:00",
+  "attempt": "att-uhmeurnazz",
+  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+ },
  "content": {
   "parts": [
    {
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-10T02:50:33+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T03:53:48+00:00",
+   "attempt": "att-uhmeurnazz",
+   "event": "claimed",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261210",
@@ -36,7 +54,7 @@
  "not_before": "2026-12-10T03:00:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot of the 10 Dec 11:38 JST wake; Rules for Zoya and wording page read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
