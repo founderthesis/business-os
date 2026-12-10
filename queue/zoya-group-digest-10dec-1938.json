@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:digest:2026-12-10T19:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-10dec-1938', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest (decision 304); composed by the WhatsApp one-shot of the 10 Dec 19:38 JST wake",
+  "evidence_ref": "notion:activity:43219a301a7f812285ebf5dd69194ea1"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 12:54\n- Suraj Dodeja (Vashi): tomorrow's recording is off, he picked January (on leave 18 Dec to 2 Jan). I'll clear the calendar and ask Pitchfork for a January slot\n- Col. Sai Shankar: now Sun 13 Dec 3 pm IST, Ranjita has the new date\n- Bennet (Hissa): today's call moved to tomorrow's first half. reply with a time and I'll send the invite to him and Srihari\n- noted what you told Ranjita: you see each feature link before it goes to the guest. passing it to the CTO to make it a rule"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-10T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T11:04:57+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-10dec-1938",
+ "mode": "live",
+ "not_before": "2026-12-10T11:05:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot of the 10 Dec 19:38 JST wake (session_019pwcV1VKuCX7gCPNkKmmb6)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
