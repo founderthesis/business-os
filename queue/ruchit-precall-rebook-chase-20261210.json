@@ -10,7 +10,7 @@
   "Claude note line '2026-12-10: Zoya sent a rebook chase to Riya (still interested? podm.in/30min); next 17 Dec, 5 working days (PR coordination) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2), PR COORDINATION gap: 5 working days after our 3 Dec rebook reply to Riya's reschedule; no booking on Akshay's calendar and nothing from their side since; carried from the 9 Dec 17:42 run (ad@ outage)",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-10T03:58:57+00:00",
    "attempt": "att-jcexqknahc",
+   "evidence": null,
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {},
+   "provider_id": "3fdbf88d-bc4d-4c2f-932d-27ce890eb34b",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T03:58:57+00:00",
-  "attempt": "att-jcexqknahc",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "html": "<p>hi Riya,</p><p>hope things are settled at Ruchit's end. is he still interested in the prelim call? whenever it suits him, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Founder Thesis: what changes when the customer",
@@ -59,6 +57,13 @@
    "attempt": "att-jcexqknahc",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T04:01:09+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "3fdbf88d-bc4d-4c2f-932d-27ce890eb34b",
+   "result": "accepted"
   }
  ],
  "id": "ruchit-precall-rebook-chase-20261210",
@@ -67,7 +72,7 @@
  "recipient_note": "Reply on Zoya's 3 Dec rebook reply (latest on the thread): To Riya, Cc Ruchit, Swati and Akshay, as on that message.",
  "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2055",
  "to_refs": [
   "people:41e19a301a7f8176a865ffd8c0acbdc2"
