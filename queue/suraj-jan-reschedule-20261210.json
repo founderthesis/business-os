@@ -7,7 +7,9 @@
   "Claude note line '2026-12-10: Zoya told Vibhuti the 11 Dec recording moves to January and asked for a January slot (podm.in/book)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-818f-a60f-fce92d96d025",
+  "at": "2026-12-10T12:53:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Guest side can't make a booked call (Rules for Zoya section 5, decision 398): Zoya replies and asks for a fresh slot at podm.in/book; Suraj moved the 11 Dec recording to January in writing on WhatsApp to Akshay (10 Dec 10:50Z) after Akshay asked to postpone; wording adapted from 'Reschedule after guest cancels'",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "5301404d-6a6c-4dad-a6eb-200bdc440fc7",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-818f-a60f-fce92d96d025",
+   "at": "2026-12-10T12:53:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-jan-reschedule-20261210",
