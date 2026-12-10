@@ -1,0 +1,52 @@
+{
+ "action_key": "41d19a301a7f81ad88a7d3e4e7fc2882:reply:msg-INBOX-1911",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Anand: next step and go-live date (Tue 22 Dec) for Sanjay's feature' (Kind Email out, Source Gmail, Engagement 41d19a301a7f81ad88a7d3e4e7fc2882, Action key, sent text in body)",
+  "Last activity: 10 Dec, Zoya to Anand: go-live date",
+  "Claude note line '2026-12-10: Zoya replied to Anand (next step and go-live Tue 22 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Rules for Zoya section 4 routine reply; zoya-day publishing calendar (decision 758): a timeline ask from the guest's side gets the Go live date in its approved line; Feature Collab agreed (old post trade counts, decision 759)",
+  "evidence_ref": "notion:engagement:41d19a301a7f81ad88a7d3e4e7fc2882"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Anand,</p><p>thanks! the next step is on our side: we're writing Sanjay's feature from the call.</p><p>the article goes live on Tue 22 Dec, we'll share the link on this thread that day.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Industry deep-dive idea: oil purification and transformer protection",
+  "text": "hi Anand,\n\nthanks! the next step is on our side: we're writing Sanjay's feature from the call.\n\nthe article goes live on Tue 22 Dec, we'll share the link on this thread that day.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41d19a301a7f81ad88a7d3e4e7fc2882",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "41d19a301a7f81ad88a7d3e4e7fc2882",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T06:47:28+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "cbs-anand-timeline-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T06:55:00+00:00",
+ "recipient_note": "Reply on Anand's 04:49Z mail (INBOX:1911): To Anand; Cc Akshay, as on that message.",
+ "rule_version": "zoya-day wake 10 Dec 15:38 JST (cse_019pwcV1vawK4vCHEitwKtFq), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1911",
+ "to_refs": [
+  "people:41d19a301a7f811281e9c5fe7bef42f1"
+ ],
+ "voice": "zoya"
+}
