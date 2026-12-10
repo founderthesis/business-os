@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: Zoya sent the un# day-before note with the prep note to Mike, Cc Richard, Melissa, Akshay (on the Mike Cagney @ Figure thread)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f811d90d2d5b22a4caf2d",
+  "at": "2026-12-10T00:49:05+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Calendar STEP 3b day-before note (decisions 126, 462, 497), un# show check against the un# pitch sheet (decision 306); prep note pasted (decision 143), sign-off line dropped",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "zoya-sent:2282",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f811d90d2d5b22a4caf2d",
+   "at": "2026-12-10T00:49:05+00:00",
+   "event": "applied"
   }
  ],
  "id": "mike-daybefore-20261210",
