@@ -5,7 +5,9 @@
   "Next action: add 'Zoya: transcript from Ranjita (asked 10 Dec)'; Zoya date 14 Dec"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f8191a262da8e54973da4",
+  "at": "2026-12-10T09:08:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties; decision 746 Riverside line); CTO one-off 10 Dec: send by mail from Zoya's inbox while Blueticks is down, same wording; team mail, no Akshay (decision 592)",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "sent a14b9370-01e8-485d-a309-16bb585e59db",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f8191a262da8e54973da4",
+   "at": "2026-12-10T09:08:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "saishankar-transcript-ask-ranjita-mail-20261210",
