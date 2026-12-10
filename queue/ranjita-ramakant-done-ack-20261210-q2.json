@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya acked Ranjita: Ramakant collab post up' (Source WhatsApp, Source ID 'wa-ack:ranjita-ramakant-20261209', Engagement 3f819a301a7f8182b7aafacb6430deb6, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8169-a04b-c5f343153393",
+  "at": "2026-12-10T12:53:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "whatsapp.txt STEP 0, REPLIES TO ZOYA'S ASKS (Akshay, 27 Nov): one short ack when a whitelisted person answers Zoya's ask; rechecked: Mail 8 to Chirag already sent, wording updated",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0D776F9CB0D7ECF5D5F",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8169-a04b-c5f343153393",
+   "at": "2026-12-10T12:53:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-ramakant-done-ack-20261210-q2",
