@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: WhatsApp sent from Akshay's number on his ask (10:00 IST)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81cca1baec34ed7121a4",
+  "at": "2026-12-10T08:47:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -88,6 +90,11 @@
    "part": 1,
    "provider_id": "3EB0AE6C8C1A9DDC08DB46",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81cca1baec34ed7121a4",
+   "at": "2026-12-10T08:47:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "puneet-damsun-wa-20261210",
