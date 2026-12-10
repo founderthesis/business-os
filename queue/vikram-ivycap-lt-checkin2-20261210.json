@@ -16,11 +16,23 @@
   "authority": "Zoya SLOW routine 7 LT check-in 2 on their date: Kritika (16 Oct) offered to work out a recording date in 10 to 15 Dec and Akshay agreed in writing ('Yes that should work'), so the recording link is his own call (decision 654 exception); a date they name wins over the nurture schedule; Akshay in Cc (routine 7)",
   "evidence_ref": "notion:engagement:3f019a301a7f8144ac1ee04eeedf217a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T09:53:43+00:00",
+   "attempt": "att-rpahapmkau",
+   "owner": "cse_019pwcV1FQFA7DvYen83da76",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T09:53:43+00:00",
+  "attempt": "att-rpahapmkau",
+  "owner": "cse_019pwcV1FQFA7DvYen83da76"
+ },
  "content": {
   "html": "<p>hi Kritika,</p><p>hope you&#x27;re well. in October you mentioned you&#x27;d try to work out a date for Vikram between 10 and 15 Dec. does a slot in that window still suit him? you can pick a 2-hour recording slot here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Founder Thesis Podcast Invitation",
@@ -44,6 +56,12 @@
   {
    "at": "2026-12-10T09:06:01+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T09:53:43+00:00",
+   "attempt": "att-rpahapmkau",
+   "event": "claimed",
+   "owner": "cse_019pwcV1FQFA7DvYen83da76"
   }
  ],
  "id": "vikram-ivycap-lt-checkin2-20261210",
@@ -52,7 +70,7 @@
  "recipient_note": "Reply on Akshay's 16 Oct 'yes that should work' (latest on the thread: From ad@, To Kritika, Cc Zoya): To Kritika, Cc Akshay.",
  "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:193",
  "to_refs": [
   "people:3f019a301a7f8168b65eda3195928e53"
