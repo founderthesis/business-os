@@ -15,12 +15,24 @@
   "authority": "Free feature: the LinkedIn collab (decision 759), Chaser 1 three days after Mail 6 (7 Dec), adapted to Prithvi's 8 Dec thumbs-up reaction (a reaction is not a written confirmation); wording page text kept within the 40% adaptation",
   "evidence_ref": "notion:engagement:41b19a301a7f8161910fd2e5e11666e0"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T09:54:09+00:00",
+   "attempt": "att-gscpxwvvfn",
+   "owner": "cse_019pwcV1FQFA7DvYen83da76",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42919a301a7f81858d5deaaa9100f729",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T09:54:09+00:00",
+  "attempt": "att-gscpxwvvfn",
+  "owner": "cse_019pwcV1FQFA7DvYen83da76"
+ },
  "content": {
   "html": "<p>hi Prithvi,</p><p>thanks for the \ud83d\udc4d. just to be sure: you&#x27;ll accept the LinkedIn collab request from Akshay when the article goes live? we&#x27;ll set the publishing date once you confirm.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest idea for Founder Thesis: building a private-AI company",
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-10T09:04:59+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T09:54:09+00:00",
+   "attempt": "att-gscpxwvvfn",
+   "event": "claimed",
+   "owner": "cse_019pwcV1FQFA7DvYen83da76"
   }
  ],
  "id": "360labs-collab-chaser1-20261210",
@@ -47,7 +65,7 @@
  "recipient_note": "Reply on Prithvi's 8 Dec thumbs-up reaction to Mail 6 (latest: From Prithvi, To Zoya, Cc 360Labs partnerships and ad@): To Prithvi, Cc Amit (partnerships) and Akshay.",
  "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1829",
  "to_refs": [
   "people:41b19a301a7f8119b263e56db9c7e748"
