@@ -5,7 +5,9 @@
   "Last activity: 10 Dec, Zoya to Upasana: January is fine"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f816aa3cace7b92f06c69",
+  "at": "2026-12-10T08:47:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya: a reply is handled by what it says ('Later' moves the next step to their date); wording 'Reschedule after guest cancels' adapted, no booking link since they will come back with dates; Tier 1 warm wording (Akshay, 9 Dec)",
@@ -57,6 +59,11 @@
    "evidence": "sent 07:53Z",
    "provider_id": "b7a2a457-b7af-4f44-8922-6df403b5b42a",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f816aa3cace7b92f06c69",
+   "at": "2026-12-10T08:47:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "mohit-january-ack-20261210",
