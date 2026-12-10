@@ -1,0 +1,43 @@
+{
+ "action_key": "3f819a301a7f8182b7aafacb6430deb6:wa-ack:ranjita-done-2026-12-09",
+ "after_send": [
+  "Activity WhatsApp 'Zoya acked Ranjita: Ramakant collab post up' (Source WhatsApp, Source ID 'wa-ack:ranjita-ramakant-20261209', Engagement 3f819a301a7f8182b7aafacb6430deb6, Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "whatsapp.txt STEP 0, REPLIES TO ZOYA'S ASKS (Akshay, 27 Nov): one short ack when a whitelisted person answers Zoya's ask; rechecked: Mail 8 to Chirag already sent, wording updated",
+  "evidence_ref": "notion:3f819a301a7f8182b7aafacb6430deb6"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 got it, thanks Ranjita. Ramakant's collab post is up, and Chirag has the feature link"
+   }
+  ]
+ },
+ "engagement_ref": "3f819a301a7f8182b7aafacb6430deb6",
+ "expect": [],
+ "expires": "2026-12-10T14:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T11:02:28+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-ramakant-done-ack-20261210-q2",
+ "mode": "live",
+ "not_before": "2026-12-10T11:05:00+00:00",
+ "rule_version": "WhatsApp one-shot of the 10 Dec 19:38 JST wake (session_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0; whatsapp.txt and zoya-day duties read; requeued after the 12:53 JST block",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
