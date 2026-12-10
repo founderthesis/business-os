@@ -10,7 +10,7 @@
   "Claude note line '2026-12-10: Zoya sent sponsored step 2 (last, sponsored only, decision 715); no reply by 17 Dec: They declined (decision 664) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 1, sponsored table 5c: interest shown ('Share proposal', 25 Nov), follow-up 2 of 2, 7 days after follow-up 1 (3 Dec); sponsored only, no free feature (Akshay, decision 715); no reply since",
@@ -29,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T09:56:29+00:00",
-  "attempt": "att-ddzbcgscpc",
-  "owner": "cse_019pwcV1FQFA7DvYen83da76"
- },
  "content": {
   "html": "<p>hey Kuntal,</p><p>just following up one last time on the sponsored appearance on the pod. would you like to go ahead? all the details are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re:",
@@ -63,6 +58,13 @@
    "attempt": "att-ddzbcgscpc",
    "event": "claimed",
    "owner": "cse_019pwcV1FQFA7DvYen83da76"
+  },
+  {
+   "at": "2026-12-10T10:40:58+00:00",
+   "by": "cto",
+   "event": "reconciled",
+   "evidence": "Zoya Sent folder item 2308 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
+   "result": "accepted"
   }
  ],
  "id": "kuntal-sponsored-fu2-20261210",
@@ -71,7 +73,7 @@
  "recipient_note": "Reply on Zoya's 3 Dec follow-up 1 (latest real message; Kuntal's 3 Dec 04:08Z mail is an auto-reply): To Kuntal, Cc the Le-Vanshi info inbox and Akshay, as on that message.",
  "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2014",
  "to_refs": [
   "people:42219a301a7f8184b251d414d74021f2"
