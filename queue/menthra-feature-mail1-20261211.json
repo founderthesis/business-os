@@ -7,7 +7,7 @@
   "Next action: 'Guest or PR: Dinakara to book the feature call (podm.in/ft-feature) and confirm the LinkedIn collab (asked 11 Dec)'; Waiting on: Guest or PR (Akshay off); Zoya date 2026-12-14 (collab Chaser 1); Your call cleared"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay: 'ok: send feature Mail 1 to Ragini now' (CTO chat, 11 Dec 01:20 JST), Your call on the Menthra row; wording 'Free feature: the LinkedIn collab' Mail 1 (decision 759)",
@@ -17,8 +17,11 @@
   {
    "at": "2026-12-10T22:53:00+00:00",
    "attempt": "att-tftefdexvr",
+   "evidence": null,
    "owner": "cse_019pwcV3oMRABzvdeauZkjkT",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent-2326-41e34d10-c3d2-48a2-8b5a-cece5b0f6a89",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -28,11 +31,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T22:53:00+00:00",
-  "attempt": "att-tftefdexvr",
-  "owner": "cse_019pwcV3oMRABzvdeauZkjkT"
- },
  "content": {
   "html": "<p>great, thanks Ragini!</p><p>we write every feature from a 45-minute conversation between Akshay and Dinakara, so the call comes first. could Dinakara pick a slot here: podm.in/ft-feature? it's one-on-one, just the two of them.</p><p>when the article goes live, Akshay will share it on his LinkedIn with Dinakara added as a collaborator, so it shows on both profiles.</p><p>could you confirm Dinakara will accept the collab request when it comes in? that's the only thing we ask in return.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Building a Support System for Mental Well-being - Menthra AI",
@@ -57,6 +55,13 @@
    "attempt": "att-tftefdexvr",
    "event": "claimed",
    "owner": "cse_019pwcV3oMRABzvdeauZkjkT"
+  },
+  {
+   "at": "2026-12-10T22:54:22+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent-2326-41e34d10-c3d2-48a2-8b5a-cece5b0f6a89",
+   "result": "accepted"
   }
  ],
  "id": "menthra-feature-mail1-20261211",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Ragini's 10 Dec 12:28Z mail (INBOX:1932), where Zoya's holding reply went: To Ragini; Cc Supriya, Nasreen, Sheetal (Value360) and Akshay, as on that message.",
  "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 97371/97371, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1932",
  "to_refs": [
   "people:3ee19a301a7f81bcb3f1d995cac69daf"
