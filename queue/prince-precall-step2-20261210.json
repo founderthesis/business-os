@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 2 (interest check) to Akshay Chandra; step 3 on 17 Dec (7-day rule) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8107-b587-f6951c84a380",
+  "at": "2026-12-10T10:57:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) step 2, adapted ('circling back' dropped, plain English decision 392); 7 days after step 1 (3 Dec); interest check, no promise (Akshay, 3 Dec); call named per decision 569; no reply since 23 Nov",
@@ -64,6 +66,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2310 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8107-b587-f6951c84a380",
+   "at": "2026-12-10T10:57:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "prince-precall-step2-20261210",
