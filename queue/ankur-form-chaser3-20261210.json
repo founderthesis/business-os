@@ -10,7 +10,7 @@
   "Claude note line '2026-12-10: Zoya sent form chaser 3 (team version, photo offer) to Melissa; chaser 4 on 17 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 mail 3 (team version, word for word), 7 days after chaser 2 went (3 Dec) (decision 523); release 8 Apr 2027, more than two weeks away",
@@ -30,11 +30,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T09:55:45+00:00",
-  "attempt": "att-qfmkkdyuyp",
-  "owner": "cse_019pwcV1FQFA7DvYen83da76"
- },
  "content": {
   "html": "<p>hi Melissa,</p><p>I can fill in the info and assets for Ankur&#x27;s episode on your behalf. just reply with a hi-res photo of Ankur (at least 1000 px wide, face clearly visible) and I&#x27;ll take the rest from Ankur&#x27;s LinkedIn and Rio Health&#x27;s site.</p><p>or if you&#x27;d prefer to fill it in yourself: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Gratitude! | Ankur @ Rio Health <> Founder Thesis",
@@ -64,6 +59,13 @@
    "attempt": "att-qfmkkdyuyp",
    "event": "claimed",
    "owner": "cse_019pwcV1FQFA7DvYen83da76"
+  },
+  {
+   "at": "2026-12-10T10:40:51+00:00",
+   "by": "cto",
+   "event": "reconciled",
+   "evidence": "Zoya Sent folder item 2305 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
+   "result": "accepted"
   }
  ],
  "id": "ankur-form-chaser3-20261210",
@@ -72,7 +74,7 @@
  "recipient_note": "Reply on Zoya's 3 Dec chaser 2 (latest on the thank-you thread, nothing from their side since Melissa's 25 Nov note): To Melissa, Cc Ankur, Siddharth (Alphabet Media) and Akshay.",
  "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2009",
  "to_refs": [
   "people:40019a301a7f81728548e3b07a2d5e86"
