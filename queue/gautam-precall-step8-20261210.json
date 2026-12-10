@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 8 (interest check) to Debanjali, Cc Dhruvi; step 9 on 17 Dec, weekly (Tier 1 inbound to 5 Jan) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f819d8c9beadf96e64261",
+  "at": "2026-12-10T04:44:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) step 8; Tier 1 inbound weekly to the end of month 3 (decision 375); interest check, no promise (Akshay, 3 Dec); peers angle used in step 7 so not repeated; no reply since step 7 on 3 Dec, no booking",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "92c61770-81f4-463d-88de-75cc475e2a30",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f819d8c9beadf96e64261",
+   "at": "2026-12-10T04:44:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "gautam-precall-step8-20261210",
