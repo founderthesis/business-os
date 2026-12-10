@@ -8,7 +8,7 @@
   "Last activity '10 Dec, Maurya: post up, asks for investor intros'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Holding reply on an ask only Akshay can answer (decisions 390, 571, 707); FAST STEP 1 c",
@@ -18,8 +18,11 @@
   {
    "at": "2026-12-10T13:51:23+00:00",
    "attempt": "att-mxfrccpxar",
+   "evidence": null,
    "owner": "cse_019pwcV4nmDkzDWwFi34gQvN",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:a800a9af-d2bd-44bb-8cf2-fc77f162ad2c",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -28,11 +31,6 @@
   "people:42419a301a7f8111b1fed5bb94c5324a"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T13:51:23+00:00",
-  "attempt": "att-mxfrccpxar",
-  "owner": "cse_019pwcV4nmDkzDWwFi34gQvN"
- },
  "content": {
   "html": "<p>hi Maurya, will get back to you on this</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Founder Thesis guest pitch: Shruti Mehrotra, Mihuru",
@@ -57,6 +55,13 @@
    "attempt": "att-mxfrccpxar",
    "event": "claimed",
    "owner": "cse_019pwcV4nmDkzDWwFi34gQvN"
+  },
+  {
+   "at": "2026-12-10T13:54:39+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:a800a9af-d2bd-44bb-8cf2-fc77f162ad2c",
+   "result": "accepted"
   }
  ],
  "id": "mihuru-intros-holding-20261210",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Maurya's 10 Dec 11:37Z mail (INBOX:1931): To Maurya; Cc Akshay, Ranjita, Shruti, as on that message.",
  "rule_version": "zoya-day wake 10 Dec 21:38 JST (cse_019pwcV3qGWPeAKC81QtxzoZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1931",
  "to_refs": [
   "people:42419a301a7f812c9ae9c7cb2d6d1a65"
