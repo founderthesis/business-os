@@ -6,7 +6,9 @@
   "Claude note line (top): '2026-12-10: Zoya sent Mail 8 (feature live, collab post up) to Chirag, Ranjita and Akshay in Cc; nothing follows (decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f8195a4fccf21d0a34204",
+  "at": "2026-12-10T04:44:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording 'Free feature: the LinkedIn collab', Mail 8 (decision 759), with its bracketed line for a row that agreed to the old post (Chirag 6 Dec 'Yes, works'); Ranjita confirmed the collab post is up ('Done', 9 Dec 05:07Z)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "c84eb7f9-29af-4b4f-b578-e717ac0b9b1d",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f8195a4fccf21d0a34204",
+   "at": "2026-12-10T04:44:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "ramakant-mail8-20261210",
