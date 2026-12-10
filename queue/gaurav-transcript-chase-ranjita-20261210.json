@@ -14,9 +14,21 @@
   "authority": "Team asks: Ranjita's transcript chase, once after 2 days (Rules for Zoya, 'Asks of the team'; decision 644); SLOW Row change 43219a301a7f8168bea7c3d45bfbe9bb",
   "evidence_ref": "notion:activity:43219a301a7f8168bea7c3d45bfbe9bb"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T03:53:52+00:00",
+   "attempt": "att-pgvnvmekyr",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T03:53:52+00:00",
+  "attempt": "att-pgvnvmekyr",
+  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+ },
  "content": {
   "parts": [
    {
@@ -42,6 +54,12 @@
   {
    "at": "2026-12-10T03:17:58+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T03:53:52+00:00",
+   "attempt": "att-pgvnvmekyr",
+   "event": "claimed",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
   }
  ],
  "id": "gaurav-transcript-chase-ranjita-20261210",
@@ -49,7 +67,7 @@
  "not_before": "2026-12-10T03:30:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
