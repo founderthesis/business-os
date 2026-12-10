@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: Tanishq said no to paying (offered a free episode pack and cross-promotion instead); Zoya sent the close note (decision 379), They declined'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81f5b444f61bb14dee78",
+  "at": "2026-12-10T02:43:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya 'A no to paying' (decision 379) and wording 'Sponsored turned down: close note with the influencer line' (decision 196); free feature line left out, Tier Sponsored + paid article never gets one (decision 736)",
@@ -58,6 +60,11 @@
    "evidence": "sent 2026-12-10T00:52:18Z, Sent copy 2283, To tanishq, Cc ad@, no difference",
    "provider_id": "send:c29cf265-eb2c-4bba-9a9d-446bebc30ebc",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81f5b444f61bb14dee78",
+   "at": "2026-12-10T02:43:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "tanishq-close-20261210",
