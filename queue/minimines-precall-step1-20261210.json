@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 1 (chain 2) to Dakshita: any update on the founders' time; next 17 Dec, 5 working days (PR coordination) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f816f943efe9637d4e9d7",
+  "at": "2026-12-10T04:44:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) mail 1, PR COORDINATION gap (5 working days after Dakshita's 1 Dec 'will coordinate and send a time slot'; nothing since in either inbox); carried from the 9 Dec 17:42 run (ad@ outage)",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "d9b5473a-7cae-43e4-94f2-58a58f23ef39",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f816f943efe9637d4e9d7",
+   "at": "2026-12-10T04:44:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "minimines-precall-step1-20261210",
