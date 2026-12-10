@@ -16,13 +16,25 @@
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) mail 1; Tier 1 inbound PR coordination: 3 working days after the last exchange (Deepa's 6 Dec 'will come back with dates shortly'), which beats the 7-day limit (decision 375); no booking on Akshay's calendar; carried from the 9 Dec 17:42 run (ad@ outage)",
   "evidence_ref": "notion:engagement:42919a301a7f81eca19ce3e4461c7ddc"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T03:59:47+00:00",
+   "attempt": "att-utwfeaafzp",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42b19a301a7f81c89dd4fd00b9466cc3",
   "people:42b19a301a7f8139829ad5ffe72d7544",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T03:59:47+00:00",
+  "attempt": "att-utwfeaafzp",
+  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+ },
  "content": {
   "html": "<p>hi Deepa,</p><p>any update on dates for Neetish's pre-recording planning call? it's 30 minutes with Akshay to shape the conversation before we record, and you can book it here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Feature Opportunity | Smartworks \u2013 The Business of Building at Scale",
@@ -41,6 +53,12 @@
   {
    "at": "2026-12-10T03:09:18+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T03:59:47+00:00",
+   "attempt": "att-utwfeaafzp",
+   "event": "claimed",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
   }
  ],
  "id": "smartworks-precall-step1-20261210",
@@ -49,7 +67,7 @@
  "recipient_note": "Reply on Zoya's 6 Dec reply to Deepa (latest on the thread): To Deepa, Cc Pooja, Megha (Kommune) and Akshay, as on that message.",
  "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2163",
  "to_refs": [
   "people:42919a301a7f81d98eb6cf86562112a1"
