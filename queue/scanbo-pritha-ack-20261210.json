@@ -5,7 +5,9 @@
   "Last activity: 10 Dec, Zoya to Pritha: thumbs-up"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81608b1af24be851933d",
+  "at": "2026-12-10T06:49:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (Rules for Zoya section 5, decision 404): Pritha's 10 Dec 04:24Z update (Ashissh books the feature call in 2 to 3 days) asks nothing; first emoji on this thread in 7 days; no signature",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent-2294-86109d62-9063-40f2-9996-1647e5809ede",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81608b1af24be851933d",
+   "at": "2026-12-10T06:49:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "scanbo-pritha-ack-20261210",
