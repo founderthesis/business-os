@@ -9,7 +9,9 @@
   "Claude note line '2026-12-10: Zoya sent feature collab chaser 1 (3 days after Mail 6, 7 Dec); chaser 2 on 17 Dec, then Akshay's list 4 days later (decision 759) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-81b0-9a05-f8ff1ecf5164",
+  "at": "2026-12-10T10:57:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab (decision 759), Chaser 1 word for word, three days after Mail 6 (7 Dec)",
@@ -59,6 +61,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2307 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-81b0-9a05-f8ff1ecf5164",
+   "at": "2026-12-10T10:57:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "inductus-collab-chaser1-20261210",
