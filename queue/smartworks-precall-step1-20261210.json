@@ -1,0 +1,58 @@
+{
+ "action_key": "42919a301a7f81eca19ce3e4461c7ddc:followup:seq-2-1:2026-12-09T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 1 to Deepa (Neetish Sarda, Smartworks)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 42919a301a7f81eca19ce3e4461c7ddc:followup:seq-2-1:2026-12-09T00:00:00+09:00, Engagement 42919a301a7f81eca19ce3e4461c7ddc, body the sent plain text)",
+  "Next action: add the segment 'Zoya [followup seq-2-2 2026-12-15T00:00:00+09:00]: precall step 2 to Deepa on 15 Dec' (the Deepa segment stays)",
+  "Zoya date = 2026-12-15",
+  "Chase step = 1",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '10 Dec, Zoya to Deepa: precall step 1 (dates for Neetish's planning call)'",
+  "Claude note line '2026-12-10: Zoya sent precall step 1 (chain 1, Tier 1) to Deepa: dates for Neetish's planning call; next 15 Dec, 3 working days (Tier 1 inbound, decision 375) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) mail 1; Tier 1 inbound PR coordination: 3 working days after the last exchange (Deepa's 6 Dec 'will come back with dates shortly'), which beats the 7-day limit (decision 375); no booking on Akshay's calendar; carried from the 9 Dec 17:42 run (ad@ outage)",
+  "evidence_ref": "notion:engagement:42919a301a7f81eca19ce3e4461c7ddc"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42b19a301a7f81c89dd4fd00b9466cc3",
+  "people:42b19a301a7f8139829ad5ffe72d7544",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Deepa,</p><p>any update on dates for Neetish's pre-recording planning call? it's 30 minutes with Akshay to shape the conversation before we record, and you can book it here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Podcast Feature Opportunity | Smartworks \u2013 The Business of Building at Scale",
+  "text": "hi Deepa,\n\nany update on dates for Neetish's pre-recording planning call? it's 30 minutes with Akshay to shape the conversation before we record, and you can book it here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42919a301a7f81eca19ce3e4461c7ddc",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "42919a301a7f81eca19ce3e4461c7ddc",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T03:09:18+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "smartworks-precall-step1-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T03:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 6 Dec reply to Deepa (latest on the thread): To Deepa, Cc Pooja, Megha (Kommune) and Akshay, as on that message.",
+ "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2163",
+ "to_refs": [
+  "people:42919a301a7f81d98eb6cf86562112a1"
+ ],
+ "voice": "zoya"
+}
