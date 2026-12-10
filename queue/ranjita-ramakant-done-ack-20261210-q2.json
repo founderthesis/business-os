@@ -10,9 +10,21 @@
   "authority": "whatsapp.txt STEP 0, REPLIES TO ZOYA'S ASKS (Akshay, 27 Nov): one short ack when a whitelisted person answers Zoya's ask; rechecked: Mail 8 to Chirag already sent, wording updated",
   "evidence_ref": "notion:3f819a301a7f8182b7aafacb6430deb6"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T11:53:13+00:00",
+   "attempt": "att-evvjasccvj",
+   "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T11:53:13+00:00",
+  "attempt": "att-evvjasccvj",
+  "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-10T11:02:28+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T11:53:13+00:00",
+   "attempt": "att-evvjasccvj",
+   "event": "claimed",
+   "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
   }
  ],
  "id": "ranjita-ramakant-done-ack-20261210-q2",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-10T11:05:00+00:00",
  "rule_version": "WhatsApp one-shot of the 10 Dec 19:38 JST wake (session_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0; whatsapp.txt and zoya-day duties read; requeued after the 12:53 JST block",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
