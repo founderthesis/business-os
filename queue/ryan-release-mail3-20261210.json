@@ -9,7 +9,9 @@
   "Claude note line (top): '2026-12-10: Zoya sent release Mail 3 (un#) a day late with the note that the thumbnail is fixed (Vanshika replaced it 9 Dec 15:17Z); +24h check today, +72h 12 Dec (zoya-day 11:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81719f53da52b46b9c5e",
+  "at": "2026-12-10T04:44:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release v3 Mail 3 (un#, decision 638) adapted a day late (decision 152): live link unhashed.co/ryan (Akshay ok 9 Dec), Sri's LinkedIn post (host's release post, decision 666) and the posts doc (decision 666); plus the promised note that the thumbnail is fixed (Akshay's mail 9 Dec 15:10Z; Vanshika replaced it 9 Dec 15:17Z, per Zoya <> Team)",
@@ -66,6 +68,11 @@
    "evidence": null,
    "provider_id": "aeb180cf-54c4-47ed-9e57-478727bd1c55",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81719f53da52b46b9c5e",
+   "at": "2026-12-10T04:44:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "ryan-release-mail3-20261210",
