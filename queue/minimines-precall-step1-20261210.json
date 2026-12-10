@@ -10,7 +10,7 @@
   "Claude note line '2026-12-10: Zoya sent precall step 1 (chain 2) to Dakshita: any update on the founders' time; next 17 Dec, 5 working days (PR coordination) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) mail 1, PR COORDINATION gap (5 working days after Dakshita's 1 Dec 'will coordinate and send a time slot'; nothing since in either inbox); carried from the 9 Dec 17:42 run (ad@ outage)",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-10T03:58:30+00:00",
    "attempt": "att-uutasfjerf",
+   "evidence": null,
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {},
+   "provider_id": "d9b5473a-7cae-43e4-94f2-58a58f23ef39",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T03:58:30+00:00",
-  "attempt": "att-uutasfjerf",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "html": "<p>hi Dakshita,</p><p>any update from the MiniMines founders on a time for the prelim call? you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: MiniMines <> Founder Thesis",
@@ -59,6 +57,13 @@
    "attempt": "att-uutasfjerf",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T03:58:44+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "d9b5473a-7cae-43e4-94f2-58a58f23ef39",
+   "result": "accepted"
   }
  ],
  "id": "minimines-precall-step1-20261210",
@@ -67,7 +72,7 @@
  "recipient_note": "Reply on Zoya's 1 Dec reply to Dakshita (latest on the thread): To Dakshita, Cc Aashi, the One Source MiniMines team inbox and Akshay, as on that message.",
  "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1966",
  "to_refs": [
   "people:3ee19a301a7f818a9607c18c256acad9"
