@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: holding reply to Jamura on the intro-call times ask; the ask waits on Akshay's decision (decisions 707, 723)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f8134bef1fd73be56c4dc",
+  "at": "2026-12-10T00:49:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply while the ask waits on Akshay's decision (decisions 390, 571, 707; zoya-fast STEP 1 c): no call before Akshay decides on a new pitch (decision 723)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "zoya-sent:2281",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f8134bef1fd73be56c4dc",
+   "at": "2026-12-10T00:49:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "yusuf-hold-20261210",
