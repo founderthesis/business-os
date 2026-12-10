@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya acked Ranjita: Ramakant collab post up' (Source WhatsApp, Source ID 'wa-ack:ranjita-ramakant-20261209', Engagement 3f819a301a7f8182b7aafacb6430deb6, Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "whatsapp.txt STEP 0, REPLIES TO ZOYA'S ASKS (Akshay, 27 Nov): one short ack when a whitelisted person answers Zoya's ask; rechecked: Mail 8 to Chirag already sent, wording updated",
@@ -15,16 +15,17 @@
    "at": "2026-12-10T11:53:13+00:00",
    "attempt": "att-evvjasccvj",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T11:53:18+00:00",
+     "provider_id": "3EB0D776F9CB0D7ECF5D5F",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-10T11:53:13+00:00",
-  "attempt": "att-evvjasccvj",
-  "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-evvjasccvj",
    "event": "claimed",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+  },
+  {
+   "at": "2026-12-10T11:53:18+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0D776F9CB0D7ECF5D5F",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-ramakant-done-ack-20261210-q2",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-10T11:05:00+00:00",
  "rule_version": "WhatsApp one-shot of the 10 Dec 19:38 JST wake (session_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0; whatsapp.txt and zoya-day duties read; requeued after the 12:53 JST block",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
