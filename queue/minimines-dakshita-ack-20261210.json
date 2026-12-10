@@ -5,7 +5,7 @@
   "Last activity: 10 Dec, Zoya to Dakshita: thumbs-up"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (Rules for Zoya section 5, decision 404): Dakshita's 10 Dec 04:44Z update (founders' availability by EOD) asks nothing; first emoji on this thread in 7 days; no signature",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-10T07:51:36+00:00",
    "attempt": "att-dxzcxagdwj",
+   "evidence": "sent 07:53Z",
    "owner": "cse_019pwcV1wSHZsdTKVdZuqKU6",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b930ed7e-f284-493d-a682-4fd61d96bc3c",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T07:51:36+00:00",
-  "attempt": "att-dxzcxagdwj",
-  "owner": "cse_019pwcV1wSHZsdTKVdZuqKU6"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: MiniMines <> Founder Thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-dxzcxagdwj",
    "event": "claimed",
    "owner": "cse_019pwcV1wSHZsdTKVdZuqKU6"
+  },
+  {
+   "at": "2026-12-10T07:53:25+00:00",
+   "event": "outcome",
+   "evidence": "sent 07:53Z",
+   "provider_id": "b930ed7e-f284-493d-a682-4fd61d96bc3c",
+   "result": "accepted"
   }
  ],
  "id": "minimines-dakshita-ack-20261210",
@@ -62,7 +67,7 @@
  "recipient_note": "Reply on Dakshita's 04:44Z mail (INBOX:1910): To Dakshita; Cc Aashi, Team MiniMines and Akshay, as on that message.",
  "rule_version": "zoya-day wake 10 Dec 15:38 JST (cse_019pwcV1vawK4vCHEitwKtFq), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1910",
  "to_refs": [
   "people:3ee19a301a7f818a9607c18c256acad9"
