@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: Zoya told Palak the go-live date, Tue 12 Jan (Mail 5, decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f819ba6feff15f47fa95e",
+  "at": "2026-12-10T09:08:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 5 (decision 759): collab already agreed 7 Dec, call held 10 Dec (Gemini notes), so the row joins Ranjita's calendar and the mail gives its date; publishing calendar first free LinkedIn slot (decisions 758, 760)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent:2300 e1befcca-916a-4129-a4a2-7b4707e25ce9",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f819ba6feff15f47fa95e",
+   "at": "2026-12-10T09:08:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "ameet-golive-date-20261210",
