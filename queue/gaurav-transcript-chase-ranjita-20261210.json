@@ -18,17 +18,15 @@
   {
    "at": "2026-12-10T03:53:52+00:00",
    "attempt": "att-pgvnvmekyr",
+   "evidence": "superseded by newer message: Ranjita wrote in the DM 10 Dec 03:28Z and 03:34Z after the record was composed (03:17Z)",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-10T03:53:52+00:00",
-  "attempt": "att-pgvnvmekyr",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "parts": [
    {
@@ -60,6 +58,13 @@
    "attempt": "att-pgvnvmekyr",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T03:53:54+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita wrote in the DM 10 Dec 03:28Z and 03:34Z after the record was composed (03:17Z)",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "gaurav-transcript-chase-ranjita-20261210",
@@ -67,7 +72,7 @@
  "not_before": "2026-12-10T03:30:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
