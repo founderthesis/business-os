@@ -6,7 +6,9 @@
   "Last activity: 10 Dec, Zoya to Dishi: receipt, looping in Akshay"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81f4b0fac37daad9bb2c",
+  "at": "2026-12-10T09:08:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fresh pitch receipt to Zoya (decisions 188, 584, 632): ad@ not on the inbound's From, To or Cc (checked)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent 2585680f-8b10-4d29-97d8-0d045bf4a952",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81f4b0fac37daad9bb2c",
+   "at": "2026-12-10T09:08:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "nito-dishi-receipt-20261210",
