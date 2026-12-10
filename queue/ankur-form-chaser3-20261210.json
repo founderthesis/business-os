@@ -1,0 +1,63 @@
+{
+ "action_key": "3fa19a301a7f8101b864ce345874e561:followup:seq-5-3:2026-12-10T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: form chaser 3 to Melissa (Ankur Agrawal)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3fa19a301a7f8101b864ce345874e561:followup:seq-5-3:2026-12-10T00:00:00+09:00, Engagement 3fa19a301a7f8101b864ce345874e561, Episode 41c19a301a7f81918834c83bb088ceb6, body the sent plain text)",
+  "Next action: replace only 'Zoya [followup seq-5-3 2026-12-10T00:00:00+09:00]: form chaser 3 on 10 Dec' with 'Zoya [followup seq-5-4 2026-12-17T00:00:00+09:00]: form chaser 4 on 17 Dec' (other segments stay)",
+  "Zoya date = 2026-12-17",
+  "Chase step = 3",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Last activity = '10 Dec, Zoya to Melissa (Ankur Agrawal): form chaser 3'",
+  "Claude note line '2026-12-10: Zoya sent form chaser 3 (team version, photo offer) to Melissa; chaser 4 on 17 Dec (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 5 mail 3 (team version, word for word), 7 days after chaser 2 went (3 Dec) (decision 523); release 8 Apr 2027, more than two weeks away",
+  "evidence_ref": "notion:engagement:3fa19a301a7f8101b864ce345874e561"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3fa19a301a7f817e9f7cfc727563a9c7",
+  "people:3fa19a301a7f81d0ba1ce6a02381c019",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Melissa,</p><p>I can fill in the info and assets for Ankur&#x27;s episode on your behalf. just reply with a hi-res photo of Ankur (at least 1000 px wide, face clearly visible) and I&#x27;ll take the rest from Ankur&#x27;s LinkedIn and Rio Health&#x27;s site.</p><p>or if you&#x27;d prefer to fill it in yourself: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Gratitude! | Ankur @ Rio Health <> Founder Thesis",
+  "text": "hi Melissa,\n\nI can fill in the info and assets for Ankur's episode on your behalf. just reply with a hi-res photo of Ankur (at least 1000 px wide, face clearly visible) and I'll take the rest from Ankur's LinkedIn and Rio Health's site.\n\nor if you'd prefer to fill it in yourself: podm.in/thank-you\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3fa19a301a7f8101b864ce345874e561",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3fa19a301a7f8101b864ce345874e561",
+   "property": "Status"
+  },
+  {
+   "equals": "2",
+   "page": "3fa19a301a7f8101b864ce345874e561",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T09:01:33+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ankur-form-chaser3-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T09:20:00+00:00",
+ "recipient_note": "Reply on Zoya's 3 Dec chaser 2 (latest on the thank-you thread, nothing from their side since Melissa's 25 Nov note): To Melissa, Cc Ankur, Siddharth (Alphabet Media) and Akshay.",
+ "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2009",
+ "to_refs": [
+  "people:40019a301a7f81728548e3b07a2d5e86"
+ ],
+ "voice": "zoya"
+}
