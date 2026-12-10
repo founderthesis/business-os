@@ -1,0 +1,54 @@
+{
+ "action_key": "3f019a301a7f8171800cfa1e9f04b8d5:team:newfeature-ranjita:2026-12-10",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: WhatsApp to Ranjita: new feature Ameet Padiyar (Skyljo)' (Source WhatsApp, Engagement 3f019a301a7f8171800cfa1e9f04b8d5, Captured today)",
+  "Claude note line '2026-12-10: Zoya WhatsApped Ranjita the new feature (go live Tue 12 Jan)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free written feature hand-off to Ranjita (decisions 636, 641, 645; routines/zoya-day.md duty 3/: WhatsApp her the new feature); carried from the 17:38 wake",
+  "evidence_ref": "notion:3f019a301a7f8171800cfa1e9f04b8d5"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 new feature for founderthesis.com: Ameet Padiyar (Skyljo), from today's call with Akshay. call notes are on the Engagement: https://app.notion.com/p/3f019a301a7f8171800cfa1e9f04b8d5"
+   },
+   {
+    "seq": 2,
+    "text": "it's on your publishing calendar for Tue 12 Jan, and Palak has been told that date"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f8171800cfa1e9f04b8d5",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "3f019a301a7f8171800cfa1e9f04b8d5",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T04:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T11:02:32+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ameet-newfeature-ranjita-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T11:05:00+00:00",
+ "rule_version": "WhatsApp one-shot of the 10 Dec 19:38 JST wake (session_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0; whatsapp.txt and zoya-day duties read; requeued after the 12:53 JST block",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
