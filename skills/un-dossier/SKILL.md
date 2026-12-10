@@ -1,6 +1,6 @@
 ---
 name: "un-dossier"
-description: "Build the pre-interview prep pack for a guest going on un# (Unhashed), Sri Misra's onchain finance podcast. Trigger on \"un-dossier\" plus a guest name, LinkedIn URL, company or backgrounder. Two phases with a hard STOP for Grok research, then a dark host dossier published as a page with a markdown copy Sri can mark up, and a link-only guest prep note carrying a conversation outline. Ends by logging the Dossier link on the guest's Engagement in the Business OS (Notion)."
+description: "Build the pre-interview prep pack for a guest going on un# (Unhashed), Sri Misra's onchain finance podcast. Trigger on \"un-dossier\" plus a guest name, LinkedIn URL, company or backgrounder. Research in one run (web, full video transcripts, the guest's own X and LinkedIn posts), then a dark host dossier published as an artifact with a markdown copy Sri can mark up, and a link-only guest prep note carrying a conversation outline. Ends by logging the Dossier link on the guest's Engagement in the Business OS (Notion)."
 ---
 
 # un-dossier
@@ -41,7 +41,7 @@ Extract every name, URL, role, number and date before doing anything else. Pre-c
 
 ## Outputs
 
-> **Notion standard (decision 677, Akshay, 25 Nov 2026): this overrides the output format below.** The host dossier is a Notion page under the guest's Engagement, laid out exactly as docs/dossier-notion-layout.md says (model: the Akshay Bector FT dossier). Do not build or publish the dossier as HTML or an artifact. Everything below still governs research, content, voice, section substance and questions; only the format and delivery change. The guest prep note is unchanged.
+> **un# dossiers are artifacts (decision 773, Akshay, 10 Dec 2026: "un# dossiers to always be artefacts"; for un# this replaces decision 677's Notion pages).** Build the host dossier as the dark artifact described below, ship the markdown copy with it, and set Dossier link on the Engagement to the artifact URL. No Notion dossier page. The guest prep note is unchanged. Model: the Mike Cagney dossier (https://claude.ai/artifact/AqBp2YZBBYbKgBCfqFbcYr).
 
 
 Two published pages and one markdown file. The two documents have different readers and different jobs, so they ship differently.
@@ -64,7 +64,7 @@ Two parallel jobs. Never skip either.
 
 ## 1a. Web search, immediately
 
-Do not wait for Grok. Run these:
+Run these first:
 
 1. `"<Guest>" <Company>` for role and recent press
 2. `"<Guest>" linkedin` for the profile if not supplied
@@ -77,89 +77,27 @@ Do not wait for Grok. Run these:
 
 `web_fetch` two or three substantive pieces: the most recent long interview, the most recent thesis post, any live incident. Skip the company's own marketing pages.
 
-## 1b. Emit the Grok prompt, then STOP
+## 1b. The social and long-form pass (no Grok, no stop)
 
-Grok has live X access and is materially better than Claude at recent-post mining, which is the exact gap this skill exists to close. Output this in a copyable code block, filled in:
+Akshay, 10 Dec 2026: "kill the grok pass" (decision 774). Do this yourself in the same run; never stop to ask for outside research. It is long, so hand each source to a background agent and keep working on the web search while they run. Save every raw transcript and post file in the scratchpad so quotes can be checked.
 
-```
-Deep research on [GUEST FULL NAME], [ROLE] at [COMPANY]. X handle [@HANDLE].
-I am preparing interview questions for a recording on [DATE]. I need what a
-profile-scroll would surface and a press summary would not. The conversation
-is a peer-to-peer founder conversation, not a prosecution, so I need the
-evidence for what is working as seriously as the evidence against.
+1. **Video.** Every long-form appearance in the last 12 months: podcasts, TV, panels, AMAs. PR often sends the recent ones when asked for the guest's video setup; use them. Pull the full transcript of each with Scrape Creators (`youtube_video_transcript`; `youtube_search` to find them), Apify's YouTube transcript actors as the fallback. Never quote from AI transcript-summary sites.
+2. **X.** The guest's own posts and quote posts for the last 90 days, and the company's. Scrape Creators `twitter_user_tweets` returns only the most popular ~100, so add `twitter_search_posts` with "from:<handle> <topic>" queries (Google-indexed, several pages), and an Apify tweet scraper with a date floor where credits allow. Say what coverage you got.
+3. **LinkedIn.** The guest's posts with Reach `list_user_posts` (account 374, read only). Company pages with Scrape Creators `linkedin_company_posts`. Resolve the company page's address first (Reach `scrape_company` or a web search): the obvious vanity is often someone else's ("figure" is an accounting firm; Figure is "figuretechnologies").
+4. **Pushback.** Replies and quote posts against the guest, and analysts who cover the company.
 
-1. RECENT POSTS. Everything [@HANDLE] has posted or quote-tweeted in the last
-   60 days that states a position, announces something, picks a fight, or puts
-   a number in public. Give me the VERBATIM text of each, the date, and the
-   link. Prioritise: posts that contradict something they said earlier; posts
-   where they argue with a named person; posts with a metric in them. Do not
-   summarise. I need their exact words.
-   On coverage: a from:handle search usually returns a capped sample rather
-   than the full timeline. Supplement it with topic searches on the company
-   and product names, and TELL ME what your coverage actually was and what
-   you may have missed. Extend past 60 days wherever a named incident,
-   reversal or announcement sits just outside the window, and label anything
-   you pull from outside it.
+Mine the haul for the eight areas below, and check every quote against its raw file before it goes in, including what the guest was talking about at the time:
 
-2. WHAT IS ACTUALLY WORKING. The case FOR this company, in evidence rather
-   than marketing. What have they shipped in the last 12 months that landed?
-   What do customers, partners or competitors say is genuinely good? Which
-   metric is growing and on what basis? What did they get right early that
-   others missed? If a respected person in the sector has praised them
-   publicly, quote it with a date. I need this to build the parts of the
-   conversation that are not a challenge.
+1. Recent posts that state a position, announce something, pick a fight or put a number in public, verbatim, dated, linked
+2. What is actually working: the case FOR the company, in evidence
+3. Live incidents in the last 6 months, dated, with older ones listed apart
+4. Their own numbers, and any that changed between statements or stayed frozen when they should have moved
+5. Sector numbers, current and sourced
+6. Disagreements: who disputes them, and how
+7. The unanswered question: what they were asked and did not answer cleanly, with the nearest thing to an answer
+8. Recent long-form: what they said there that they have not said elsewhere
 
-3. LIVE INCIDENTS. Anything that has happened TO the company or that the
-   company has had to DECIDE in the last 6 months: an exploit, a freeze, a
-   depeg, a governance vote, an outage, a rug by a partner, a regulatory
-   action, a public dispute, a product pulled, a term-of-service rewrite.
-   For each: what happened, the exact date, what the company chose to do, who
-   made the call, and who publicly criticised it. Separate anything older than
-   12 months into its own list and label it clearly, so I do not confuse an
-   old incident with the current one.
-
-4. THEIR OWN NUMBERS. Every figure this person has stated publicly in the last
-   12 months about their company: TVL, volume, users, revenue, AUM, valuation.
-   Give date and source for each. Flag any figure that CHANGED between two
-   statements, and quote both. Also flag any figure that has NOT changed when
-   it should have, for example a headline number repeated unchanged for
-   months alongside claims of fast growth. Say plainly where a figure's
-   measurement basis is undefined in public.
-
-5. SECTOR NUMBERS. The current figures for the category this company sits in,
-   as of this month: total market size, the comparable metric for the two or
-   three nearest competitors, the going rate or fee or yield in this segment,
-   and the direction of travel over the last year. I use these to frame
-   questions, so they must be current and sourced. A stale sector number is
-   worse than none.
-
-6. DISAGREEMENTS. Where has this person publicly taken a position that others
-   in the space dispute? Who disputes it and what is their argument? Include
-   replies and quote-tweets against them.
-
-7. THE UNANSWERED QUESTION. Business and product questions this person has
-   been asked directly and has not answered cleanly, on X or on a podcast.
-   Quote the question, name who asked it, link it, and say what the nearest
-   thing to an answer was. Skip personal, political and lifestyle material,
-   which I will not use.
-
-8. RECENT LONG-FORM. Podcasts, panels, AMAs, Spaces in the last 6 months. For
-   each: date, where, and the two or three things they said there that they
-   have not said elsewhere.
-
-Rules: date-stamp everything. Link everything. Quote verbatim rather than
-paraphrasing, and never format a paraphrase as a quotation. If you cannot
-verify something, say so rather than asserting it. If I have named a specific
-figure, quote or event in this prompt and you cannot find it, say so
-explicitly and do not assume I am right. Distinguish the company's own claims
-from independently reported facts.
-```
-
-Then close with exactly this line and stop:
-
-> **Run this in Grok with Deep Research, paste the output back here, and I'll generate the prep files. STOPPING for Grok research.**
-
-Generate nothing else. If Akshay comes back with "just generate it" or something that is clearly not Grok output, proceed but write "(no Grok pass, recent-post signals may be incomplete)" into the dossier header.
+Rules: date-stamp everything, link everything, verbatim inside quote marks only, and distinguish the company's claims from independent facts. Write the coverage you got (and what you missed) into the dossier header.
 
 ---
 
@@ -175,7 +113,7 @@ Before any theme is written:
 - Every claim about what the company does gets checked against a primary source, not a press summary
 - Anything you cannot verify either gets left out or gets hedged inside the sentence ("reported at", "he has put it as high as")
 - **A quote block contains verbatim text only.** If you are summarising, write it as prose. A paraphrase formatted as a quote is a fabrication, and it is worse here than usual because Sri will read it out
-- **A figure nobody can source gets dropped, not hedged.** If the Grok pass reports that a number cannot be found, it does not go in the dossier in any form, and no theme is built on it. This has already happened once: a Pathy dossier built a whole theme on a "$12B annualized volume" post that does not appear to exist, while the company's own comms had been repeating $5B unchanged for six months. The unchanged number was the better question. When a claimed figure evaporates, look at what the surviving numbers actually say
+- **A figure nobody can source gets dropped, not hedged.** If the research pass reports that a number cannot be found, it does not go in the dossier in any form, and no theme is built on it. This has already happened once: a Pathy dossier built a whole theme on a "$12B annualized volume" post that does not appear to exist, while the company's own comms had been repeating $5B unchanged for six months. The unchanged number was the better question. When a claimed figure evaporates, look at what the surviving numbers actually say
 
 ## Sri's brief format (Sri, Arthur Hayes brief, 25 Nov 2026; supersedes "Dossier structure" below where they differ)
 
@@ -268,7 +206,7 @@ Each theme is self-contained and carries five parts, in this order.
 
 Order the themes in a logical arc and number them. The default arc runs credibility, then thesis, then live proof, then why it holds, then why it might not, then frontier, then zoom-out. **Treat it as a default you may break.** When the guest does not fit it, break it and say why in one line under the theme index. A regulator, a protocol founder and a sector analyst do not share one shape. An arbitrary pile drew the "the flow seems a bit random" critique; a forced arc produces a dumb dossier. Order it deliberately and defend the order.
 
-**At least two themes must come from the case FOR the company**, built off section 2 of the Grok pass. The live-proof and why-it-holds slots are not filler. A dossier where every theme is a challenge has turned Sri into a prosecutor, which is the same failure as writing journalist questions, wearing different clothes.
+**At least two themes must come from the case FOR the company**, built off area 2 of the social and long-form pass. The live-proof and why-it-holds slots are not filler. A dossier where every theme is a challenge has turned Sri into a prosecutor, which is the same failure as writing journalist questions, wearing different clothes.
 
 Flag the **spine** (the sharpest tension) and any **breaking** theme. Place breaking where it fits the arc, not forced to the front. The tag lets Sri open cold on it if he wants.
 
@@ -290,7 +228,7 @@ The long form carries, in order: his own read on the situation, at least one num
 
 > "in terms of the whole ecosystem, there's around, I think 11 billion circulation. If you take DAI, 4 billion, along with 7 billion of USDS. Roughly around three and a half goes through Sparks allocation. Who are the other two?"
 
-**Write the preamble.** Do not write a bare question and assume he will build the runway. Supplying the runway, with a checked number in it, is most of the value. Section 5 of the Grok pass exists to feed exactly this, so use those figures rather than reaching for whatever is nearest.
+**Write the preamble.** Do not write a bare question and assume he will build the runway. Supplying the runway, with a checked number in it, is most of the value. Area 5 of the social and long-form pass exists to feed exactly this, so use those figures rather than reaching for whatever is nearest.
 
 ## The crystallisation, built to be corrected
 
@@ -338,7 +276,7 @@ But he is not avoiding controversy. He spent 20 minutes with Goldfeder on the Ke
 
 So: take the ugly thing, and ask what it reveals about how the system should be designed. "Is my money still mine" is an accusation. "What does custody actually mean in a business that takes stablecoin balances, and where did you land on it" is the same territory, and he will actually ask it.
 
-**Supply ammunition for the second press.** He presses withheld facts well and folds on contested opinions immediately, announcing the retreat out loud ("I'll let that pass"). The only thing that reliably gets him a second push on an opinion is an on-record contradiction from the guest's own past words. Section 7 of the Grok pass is built to find these. Put one in the press ladder.
+**Supply ammunition for the second press.** He presses withheld facts well and folds on contested opinions immediately, announcing the retreat out loud ("I'll let that pass"). The only thing that reliably gets him a second push on an opinion is an on-record contradiction from the guest's own past words. Area 7 of the social and long-form pass is built to find these. Put one in the press ladder.
 
 ## What to route toward
 
@@ -566,7 +504,7 @@ No em-dashes, no markdown, no unexplained jargon. This is read aloud.
 
 Each of these is a real failure, not a hypothetical.
 
-- **Don't skip Phase 1b.** Even with good web results, the Grok prompt and the stop are mandatory. Skipping it is the failure this skill exists to fix
+- **Don't skip Phase 1b.** Even with good web results, the transcripts and the guest's own posts are mandatory. Sri's best segments come from what the guest said and posted, never from a press summary. Skipping it is the failure this skill exists to fix
 - **Don't write clean journalist questions.** Sharp, short, single-clause and adversarial is the wrong host. Preamble plus his own number plus the ask
 - **Don't open Theme 1 on backstory.** It is the single most common structural error. Backstory goes at 70 to 85%
 - **Don't write an emotional origin question.** No hardest month, no low point, no childhood
@@ -590,7 +528,7 @@ Each of these is a real failure, not a hypothetical.
 - **Don't put a question in the guest outline.** Territory only, no question marks. A guest who can rehearse an answer gives a worse one
 - **Don't use stale guest names as social proof.** Pull them from the current roster, pick for relevance to this guest, and drop anything older than about six months
 - **Don't put reach numbers in the guest note.** This is a prep note. Numbers belong to `guest-note`, which is the document that wins the booking
-- **Don't build the dossier only from the adversarial half of the research.** Two themes minimum come from section 2 of the Grok pass. A dossier where every theme is a challenge is the wrong host again, in different clothes
+- **Don't build the dossier only from the adversarial half of the research.** Two themes minimum come from area 2 of the social and long-form pass. A dossier where every theme is a challenge is the wrong host again, in different clothes
 - **Don't ship without the polish pass.** Gate two is not optional and it is not a formatting check. Negative parallelism in particular survives every other review because it reads like insight
 - **Don't load the background block with filing detail.** Registration numbers, CNPJs and entity names belong in the theme that needs them, or nowhere. Sri reads that block in fifteen seconds
 - **Don't polish the questions.** They are supposed to be long, hedged and full of "sort of". Gate two applies to the dossier's own prose only
@@ -619,3 +557,4 @@ A dossier that only helps two insiders enjoy themselves has failed. Every theme 
 - 2026-11-25: our Arthur Hayes dossier "read as a good research piece but not as talking points" and missed out-of-the-box topics like agentic commerce (Sri, after the recording; meeting notes 42319a301a7f802e94c2c9f494f0348c). Fixed by "Sri's brief format" above.
 - 2026-11-27: build every brief in Sri's format from his Arthur Hayes brief on Slack (#unhashed_podcast, 25 Nov), and in the decision 688 vocabulary (Akshay).
 - 2026-12-08: Sri likes what we build; his only feedback was on the questions, and his Arthur brief builds on our research rather than replacing it (Akshay, CTO chat: "overall he likes what we build, his feedback was only on questions. his version does not have much research because he got it from our version. See his work as building on what we submitted"). Kept the research sections; added "Provocative questions" and the conviction close.
+- 2026-12-10: "kill the grok pass" and "un# dossiers to always be artefacts" (Akshay, Mike Cagney engagement chat). The Grok prompt and STOP are gone; the social and long-form pass in 1b replaces them (decision 774), and the dossier ships as an artifact again (decision 773).

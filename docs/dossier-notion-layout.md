@@ -1,5 +1,7 @@
 # Host dossier on Notion: the standard layout (decision 677)
 
+un# is the exception (decision 773, Akshay, 10 Dec 2026): un# dossiers are claude.ai artifacts built by skills/un-dossier, not Notion pages.
+
 Akshay, 25 Nov 2026: "make this the standard - dossiers on Notion". Every host dossier, on every show, is a Notion page under the guest's Engagement. No artifact, no Eval slot. The model page is Akshay Bector's FT dossier (https://app.notion.com/p/42319a301a7f81e581adf70d773483f3). Copy its structure and styling; the show's own dossier skill still decides the content, the voice and the questions.
 
 Why: the first Notion dossier was "just a big block of text". This layout makes it scannable in a minute, with depth behind toggles. Write it in Notion-flavored Markdown (read notion://docs/notion-flavored-markdown-spec first). Never more than two columns side by side (Akshay, 9 Oct).

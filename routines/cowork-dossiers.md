@@ -16,7 +16,7 @@ Also, every Founder Thesis Engagement with Status Booked, Next date from now to 
 STEP 2. BUILD, ONE ROW AT A TIME
 a. Read the Engagement, its Guest People row (LinkedIn), its page body (the eval sections, any earlier dossier notes), Scheduling, and the pitch thread in Gmail (Source ID "gmail:<thread id>").
 b. Run the show's dossier skill with the Skill tool: Founder Thesis "ft-host-dossier", un# "un-dossier", Built to Share "bts-host-dossier", Human by Design "hbd-host-dossier". Give it the guest's name, company, LinkedIn, the eval text and anything from the pitch thread. Follow the skill in full; it produces the host dossier and the guest prep note.
-c. Prep doc link (decision 677, Akshay, 25 Nov): the dossier's Notion page under the Engagement, built in the layout of docs/dossier-notion-layout.md. Never an artifact, a chat link or a session URL. Dossiers made before 25 Nov keep their artifact links.
+c. Prep doc link (decision 677, Akshay, 25 Nov): the dossier's Notion page under the Engagement, built in the layout of docs/dossier-notion-layout.md. Never an artifact, a chat link or a session URL. Exception, un# (decision 773, Akshay, 10 Dec): the dossier is the claude.ai artifact skills/un-dossier builds, and Prep doc link is its URL. Dossiers made before 25 Nov keep their artifact links.
 c2. Do not copy dossiers into Notion pages (Akshay, 11 Oct; this replaces decision 129). The calendar routine sends the host a "Podcast prep" invite with the Claude dossier link.
 PREP NOTE RULES (decision 147, Akshay, 12 Oct; Founder Thesis guest notes, which the calendar routine pastes into the day-before mail):
 - Sections: a two-line intro, Recording basics (show, date and time, format), About the show (one short paragraph), Themes we'll cover, Practical.
