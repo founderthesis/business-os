@@ -35,6 +35,12 @@
   {
    "at": "2026-12-09T23:03:36+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T11:00:43+00:00",
+   "by": "whatsapp-oneshot 10 Dec 20:00 JST",
+   "event": "cancelled",
+   "reason": "Suraj moved the 11 Dec recording to January on WhatsApp (10 Dec 10:50Z, 'Let's do it in Jan')"
   }
  ],
  "id": "suraj-transcript-ask-ranjita-20261211",
@@ -42,7 +48,7 @@
  "not_before": "2026-12-10T23:00:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 07:38 JST (cse_019pwcV1MkF8AQvPC6C25p3q), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
