@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 6 (interest check) to Aniket; no reply to the 3 Dec bypass mail; step 7 on 17 Dec, weekly (Tier 1 inbound to 5 Jan) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81338149c64a7e3b4b58",
+  "at": "2026-12-10T04:44:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) step 6; Tier 1 inbound weekly to the end of month 3 (decision 375); interest check (Akshay, 3 Dec); no reply to the 3 Dec 'do you still represent' mail, so the chase stays with Aniket; no booking",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "3c562caf-554c-4ff6-8366-9fa4cf81316f",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81338149c64a7e3b4b58",
+   "at": "2026-12-10T04:44:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "subrata-precall-step6-20261210",
