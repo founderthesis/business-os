@@ -1,0 +1,50 @@
+{
+ "action_key": "3f019a301a7f81149283e54f0390a198:riverside-check:2026-12-11",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: Riverside check ask to Ranjita for Krsnaa Mehta' (Source WhatsApp, Engagement 3f019a301a7f81149283e54f0390a198, Captured today)",
+  "Claude note line '2026-12-11: asked Ranjita to confirm Krsnaa's Riverside upload (decision 746); Zoya mails Dhriti once she answers'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Inbox actions 11 Dec on Akshay's Your call (Zoya updates them by mail): Ranjita checks Riverside and tells Zoya (decision 746: Riverside file proof is Ranjita's)",
+  "evidence_ref": "notion:3f019a301a7f81149283e54f0390a198"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, could you check Riverside for Krsnaa Mehta's (India Circus) Founder Thesis recording? Dhriti (his team) says Krsnaa uploaded his side on 8 Dec and asks if it reached us. please reply here whether the file is there, so I can tell them. and the transcript once you have it"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f81149283e54f0390a198",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3f019a301a7f81149283e54f0390a198",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T22:56:57+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-krsnaa-riverside-check-20261211",
+ "mode": "live",
+ "not_before": "2026-12-11T03:30:00+00:00",
+ "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
