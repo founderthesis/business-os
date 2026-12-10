@@ -142,7 +142,7 @@ Hard on ideas, inventions and incentives; never an accusation of the person. "Di
 - "In the chair": 2 or 3 lines of host craft for this guest (lead with a provocative premise, listen, press on the implication; treat follow-ups as options, not a checklist; protect the final act from a long detour).
 
 **Each act, one page.** Act number, minutes, a title and a three-to-five-word tagline. Then:
-- **Opening / Main question:** written out in full in Sri's spoken voice, long and conversational, with the current hook in it. This is the line he actually says.
+- **Opening / Main question:** the line he actually says, written out in full: 40 to 70 words, one provocation, his spoken voice, the current hook in it. Keep the research out of it: the numbers, dates and sources that power it go in a one-line **Context** note directly under it (Sri's Arthur brief). A main question that carries several figures or runs past about 70 words is a research paragraph, not a talking point.
 - **Named follow-up angles:** 3 to 5 short labelled blocks ("FOLLOW THE IDEA", "HIS OWN LEGACY", "INCENTIVE DESIGN", "VALUE ACCRUAL", "INSTITUTIONAL CAPTURE"), each one or two questions.
 - **"DO NOT SKIP"** on the one question the act exists for, when there is one.
 - **Host lens / Host note:** one or two lines on what to listen for, what to avoid, or how to use an example ("use the India example as an illustration, not a company pitch").
@@ -159,7 +159,7 @@ Hard on ideas, inventions and incentives; never an accusation of the person. "Di
 
 **Host card, last page:** ten questions to keep in front of him, one per line, each with a two-to-four-word label, ending on "What is the one thing about the next decade most intelligent people are getting wrong?" and the final follow-up "What is the biggest thing you yourself could be wrong about?"
 
-The theme spec, question grammar, crystallisation and press ladder below still apply inside each act: they are how the questions get written. The intro VO still ships at the end.
+The theme spec, question grammar, crystallisation and press ladder below still apply inside each act: they are how the questions get written, not labels on the page. On the page, merge the crystallisation and the press ladder into one short **If he goes vague:** line per act, and never print the name of the move used ("Move: counterfactual"): Sri's brief carries no scaffolding. The long preamble-plus-number shape in "Sri's question grammar" is how he speaks live; the written main question stays short and the numbers sit in Context. Two to three acts should be big-idea questions about the field (Arthur: "Has crypto failed?", "Is that crypto winning, or traditional finance absorbing crypto?"), not only the guest's company mechanics. The intro VO still ships at the end.
 
 ## Dossier structure
 
@@ -558,3 +558,4 @@ A dossier that only helps two insiders enjoy themselves has failed. Every theme 
 - 2026-11-27: build every brief in Sri's format from his Arthur Hayes brief on Slack (#unhashed_podcast, 25 Nov), and in the decision 688 vocabulary (Akshay).
 - 2026-12-08: Sri likes what we build; his only feedback was on the questions, and his Arthur brief builds on our research rather than replacing it (Akshay, CTO chat: "overall he likes what we build, his feedback was only on questions. his version does not have much research because he got it from our version. See his work as building on what we submitted"). Kept the research sections; added "Provocative questions" and the conviction close.
 - 2026-12-10: "kill the grok pass" and "un# dossiers to always be artefacts" (Akshay, Mike Cagney engagement chat). The Grok prompt and STOP are gone; the social and long-form pass in 1b replaces them (decision 774), and the dossier ships as an artifact again (decision 773).
+- 2026-12-10: the Mike Cagney dossier repeated the Arthur failure inside the questions: openers of 130 to 200 words stuffed with figures, and "Move:" labels on the page. Akshay: "have we learnt from that feedback and built a better dossier this time?" Fixed: openers 40 to 70 words with a Context line below, one "If he goes vague" line per act, no scaffolding labels, and two or three big-idea acts (model: Sri's Arthur brief PDF on Slack, #unhashed_podcast, 25 Nov).
