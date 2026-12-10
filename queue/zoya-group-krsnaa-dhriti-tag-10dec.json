@@ -15,7 +15,13 @@
    "at": "2026-12-10T22:51:06+00:00",
    "attempt": "att-gdngeqckdn",
    "owner": "cse_019pwcV3oMRABzvdeauZkjkT",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T22:51:21+00:00",
+     "provider_id": "3EB0F8A34DD1CB395DE8F2",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -50,6 +56,13 @@
    "attempt": "att-gdngeqckdn",
    "event": "claimed",
    "owner": "cse_019pwcV3oMRABzvdeauZkjkT"
+  },
+  {
+   "at": "2026-12-10T22:51:21+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0F8A34DD1CB395DE8F2",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-krsnaa-dhriti-tag-10dec",
