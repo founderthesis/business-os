@@ -9,7 +9,7 @@
   "Claude note line '2026-12-10: Zoya sent misc nudge 1 to Pritha: book Ashissh's 45-minute feature call at podm.in/ft-feature (decision 743); nudge 2 on 17 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Routine 4 misc chase nudge 1 (7 days after our 1 Dec ask to book the feature call, nothing booked or received since); feature calls book at podm.in/ft-feature, 45 minutes (decision 743); carried from the 9 Dec 17:42 run (ad@ outage)",
@@ -19,19 +19,17 @@
   {
    "at": "2026-12-10T03:59:19+00:00",
    "attempt": "att-fyjvbnwakk",
+   "evidence": null,
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b6fe5f06-92a4-4d65-95c6-44702aa88941",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T03:59:19+00:00",
-  "attempt": "att-fyjvbnwakk",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "html": "<p>hey Pritha,</p><p>following up on Ashissh's feature call with Akshay. could you share when he'll be able to book it? it's a 45-minute call, and he can pick a slot here: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Ashissh Raichura, Founder & CEO, Scanbo | Building the clinical intelligence layer for AI-led healthcare",
@@ -56,6 +54,13 @@
    "attempt": "att-fyjvbnwakk",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T03:59:38+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "b6fe5f06-92a4-4d65-95c6-44702aa88941",
+   "result": "accepted"
   }
  ],
  "id": "scanbo-feature-call-nudge1-20261210",
@@ -64,7 +69,7 @@
  "recipient_note": "Reply on Zoya's 1 Dec mail (latest on the thread): To Pritha, Cc Akshay, as on that message (Ashissh has no address).",
  "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1984",
  "to_refs": [
   "people:3ee19a301a7f81a39089c9ba0338a894"
