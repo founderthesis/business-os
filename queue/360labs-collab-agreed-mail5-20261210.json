@@ -9,7 +9,7 @@
   "Team tasks row '\ud83d\udcdd Prithvi Raj Agrawal' (Owner Ranjita, Task type Publish, Post '\ud83d\udcdd Feature + LinkedIn collab', Task due date 2027-01-13, Engagement 41b19a301a7f8161910fd2e5e11666e0, Source ID cal:feature:41b19a301a7f8161910fd2e5e11666e0)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 5 (decision 759); FAST STEP 1 reply",
@@ -19,8 +19,11 @@
   {
    "at": "2026-12-10T13:51:15+00:00",
    "attempt": "att-xdjnbmsprg",
+   "evidence": null,
    "owner": "cse_019pwcV4nmDkzDWwFi34gQvN",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:cc1c260e-f02e-4d94-a930-f8b06be155b5",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -28,11 +31,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T13:51:15+00:00",
-  "attempt": "att-xdjnbmsprg",
-  "owner": "cse_019pwcV4nmDkzDWwFi34gQvN"
- },
  "content": {
   "html": "<p>thanks, Prithvi!</p><p>your feature goes live on Wed 13 Jan. we'll share the link on this thread that day, and the collab request will come from Akshay's LinkedIn soon after.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest idea for Founder Thesis: building a private-AI company",
@@ -57,6 +55,13 @@
    "attempt": "att-xdjnbmsprg",
    "event": "claimed",
    "owner": "cse_019pwcV4nmDkzDWwFi34gQvN"
+  },
+  {
+   "at": "2026-12-10T13:54:32+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:cc1c260e-f02e-4d94-a930-f8b06be155b5",
+   "result": "accepted"
   }
  ],
  "id": "360labs-collab-agreed-mail5-20261210",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Prithvi's 10 Dec 11:11Z mail (INBOX:1929): To Prithvi, Cc partnerships@ (Amit) and Akshay, as on that message.",
  "rule_version": "zoya-day wake 10 Dec 21:38 JST (cse_019pwcV3qGWPeAKC81QtxzoZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1929",
  "to_refs": [
   "people:41b19a301a7f8119b263e56db9c7e748"
