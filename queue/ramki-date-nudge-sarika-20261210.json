@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: Sarika nudged in Zoya <> Team on Ramki's 17 Dec date (asked 7 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f8108913efe302d53230e",
+  "at": "2026-12-10T04:44:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 2 (routines/zoya-day.md; Sarika confirms the date 10 days out); team ask nudge after 2 working days (Rules for Zoya 'Team deliverables'); SLOW Row change 43219a301a7f81178e63e5dd2e879d33",
@@ -61,6 +63,11 @@
    "part": 1,
    "provider_id": "3EB091EE8BBABDEA158E87",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f8108913efe302d53230e",
+   "at": "2026-12-10T04:44:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "ramki-date-nudge-sarika-20261210",
