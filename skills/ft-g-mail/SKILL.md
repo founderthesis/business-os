@@ -93,7 +93,7 @@ the kind of story our audience wants to hear."
 
 You'll be in good company on the Founder Thesis podcast (500+ episodes published since 2020).
 
-We've built a serious audience of startup enthusiasts (280k followers on LinkedIn, 1mn+ views on
+We've built a serious audience of startup enthusiasts (285k+ followers on LinkedIn, 1.25mn views on
 our YouTube channel) and have interviewed the who's who of the Indian startup ecosystem (Sanjeev
 Bhikchandani, Manish Sabharwal, Amit Jain and many more incredible founders).
 
@@ -185,3 +185,6 @@ and every fixed line matches the template exactly.
 - Never state anything the guest already knows about themselves or their company.
 - Verified figures only. No invented numbers, no invented guest names, no invented episode links.
 - Guests are never called clients.
+
+## Lessons
+- 2026-12-11 (CTO round, from the Zoya wake's flag): audience numbers in the initial match the wording page's approved rounded figures, 285k+ LinkedIn followers and 1.25mn YouTube views (decision 395). Follow-up 3's "1.5 mn views" is with Akshay to confirm before any follow-up 3 goes out.
