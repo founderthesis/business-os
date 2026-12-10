@@ -11,9 +11,21 @@
   "authority": "Release step 2 (routines/zoya-day.md; Sarika confirms the date 10 days out); team ask nudge after 2 working days (Rules for Zoya 'Team deliverables'); SLOW Row change 43219a301a7f81178e63e5dd2e879d33",
   "evidence_ref": "notion:activity:43219a301a7f81178e63e5dd2e879d33"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T03:54:09+00:00",
+   "attempt": "att-xvmmndxxwk",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T03:54:09+00:00",
+  "attempt": "att-xvmmndxxwk",
+  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+ },
  "content": {
   "parts": [
    {
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-10T03:18:00+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T03:54:09+00:00",
+   "attempt": "att-xvmmndxxwk",
+   "event": "claimed",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
   }
  ],
  "id": "ramki-date-nudge-sarika-20261210",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-10T03:30:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
