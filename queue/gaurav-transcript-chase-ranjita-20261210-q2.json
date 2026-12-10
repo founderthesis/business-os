@@ -8,7 +8,9 @@
   "Row change 43219a301a7f8168bea7c3d45bfbe9bb: Summary 'Row change applied: ...'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-814b-92da-fb2422d8ebaf",
+  "at": "2026-12-10T12:53:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Team asks: Ranjita's transcript chase, once after 2 days (Rules for Zoya, 'Asks of the team'; decision 644); SLOW Row change 43219a301a7f8168bea7c3d45bfbe9bb; rechecked 10 Dec 11:0xZ: Transcript file still empty, Status Recorded",
@@ -80,6 +82,11 @@
    "part": 2,
    "provider_id": "3EB0230C91EB3E8ABDE806",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-814b-92da-fb2422d8ebaf",
+   "at": "2026-12-10T12:53:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "gaurav-transcript-chase-ranjita-20261210-q2",
