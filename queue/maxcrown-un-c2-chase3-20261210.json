@@ -10,7 +10,7 @@
   "Claude note line '2026-12-10: Zoya sent C2 for un# chase 3 (themes offer) to Alex, Cc Daria; C24 one-liners from 21 Jan (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Client show mails 'C2 for un#' follow-up 3 (approved 10 Nov, decision 540): C2 wording unchanged, follow-up 3 offers Sri's themes; nurture gap 14 days since chase 2 on 26 Nov; show check: un# sheet only (Sri named, no other show's words, no link)",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-10T03:58:05+00:00",
    "attempt": "att-bacvwbmamc",
+   "evidence": null,
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {},
+   "provider_id": "481d31b5-ea3d-4a93-8d08-bf397559108d",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -29,11 +32,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T03:58:05+00:00",
-  "attempt": "att-bacvwbmamc",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "html": "<p>hi Alex,</p><p>happy to send over the themes Sri would like to explore with Max, if that would help him decide.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Max Crown's appearance on the un# podcast",
@@ -63,6 +61,13 @@
    "attempt": "att-bacvwbmamc",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T03:58:21+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "481d31b5-ea3d-4a93-8d08-bf397559108d",
+   "result": "accepted"
   }
  ],
  "id": "maxcrown-un-c2-chase3-20261210",
@@ -71,7 +76,7 @@
  "recipient_note": "Reply on Zoya's 26 Nov chase 2 (latest on the thread, nothing from Alex since): To Alex, Cc Daria and Akshay, as on that message.",
  "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:1760",
  "to_refs": [
   "people:3ee19a301a7f81a88b37f22ffae18f74"
