@@ -32,6 +32,7 @@ Each run:
       - `unknown`: timeout or error after the call left you, or no id came back. Never resend an unknown record; the monitor and CTO reconcile it from Sent or the chat.
       - `failed_retryable`: refused before acceptance, for example a 4xx with nothing created.
       - `blocked`: a check failed.
+      - Then confirm it landed (CTO, 10 Dec: the 18:50 run reported 15 sent but no outcome reached origin/zoya-outbox, leaving them claimed): `git fetch origin zoya-outbox` and read the record from FETCH_HEAD. Its status must equal the outcome you recorded. If not, run `outcome` once more with the same attempt; still not there, count it as "outcome not saved: <id>" in your final line, never as sent.
 4. One final summary line in the run itself: sent, blocked (why), unknown, and the oldest due age. No messages to other sessions.
 
 You never retry an `unknown` record. You never reclaim a `claimed` record, whatever its age. Only `reconcile` by the CTO or the monitor moves those, after the provider is checked. No exactly-once promise: a provider that accepted the message but returned nothing can, in the worst case, need a human to look.
