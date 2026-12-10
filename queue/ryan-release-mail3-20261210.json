@@ -15,7 +15,14 @@
   "authority": "Release v3 Mail 3 (un#, decision 638) adapted a day late (decision 152): live link unhashed.co/ryan (Akshay ok 9 Dec), Sri's LinkedIn post (host's release post, decision 666) and the posts doc (decision 666); plus the promised note that the thumbnail is fixed (Akshay's mail 9 Dec 15:10Z; Vanshika replaced it 9 Dec 15:17Z, per Zoya <> Team)",
   "evidence_ref": "notion:engagement:3f019a301a7f81d7beffc35bc93cab2b"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T03:56:54+00:00",
+   "attempt": "att-wjwuejupuk",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42919a301a7f81dfbb6fff367de581e6",
   "people:3ee19a301a7f81b3880ce779126b3dd2",
@@ -25,6 +32,11 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T03:56:54+00:00",
+  "attempt": "att-wjwuejupuk",
+  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+ },
  "content": {
   "html": "<p>hey Ryan,</p><p>the thumbnail is updated now, so the letters in the blurred word can't be read any more.</p><p>and the episode is live: <a href=\"https://unhashed.co/ryan\">unhashed.co/ryan</a></p><p>Sri's post: <a href=\"https://lnkd.in/p/gNzJvmYC\">https://lnkd.in/p/gNzJvmYC</a></p><p>1/ a repost of Sri's post makes the biggest difference in the first few days</p><p>2/ your own post, post options here: <a href=\"https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit\">https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit</a></p><p>3/ if your team can engage with it, even better</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: WisdomTree Episode releasing Saturday, 5 Dec | un# pod",
@@ -43,6 +55,12 @@
   {
    "at": "2026-12-10T02:53:00+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T03:56:54+00:00",
+   "attempt": "att-wjwuejupuk",
+   "event": "claimed",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
   }
  ],
  "id": "ryan-release-mail3-20261210",
@@ -51,7 +69,7 @@
  "recipient_note": "Thread latest: Akshay's 9 Dec 15:10Z (To Zoya; Cc Ryan, Matthew, Taylor, Ava, Sri, team@): team wrote last, so their side in To/Cc, Akshay in Cc; Mail 3 To the guest; Sri stays (on the latest message); same recipients as Mail 2",
  "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1894",
  "to_refs": [
   "people:3f019a301a7f81cf8b4dd2c1b0198877"
