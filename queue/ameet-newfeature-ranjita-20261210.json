@@ -16,7 +16,13 @@
    "at": "2026-12-10T11:52:46+00:00",
    "attempt": "att-jwdxadkrdg",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T11:52:53+00:00",
+     "provider_id": "3EB04EDA722860D6E4B4CC",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -57,6 +63,13 @@
    "attempt": "att-jwdxadkrdg",
    "event": "claimed",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+  },
+  {
+   "at": "2026-12-10T11:52:53+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB04EDA722860D6E4B4CC",
+   "result": "accepted"
   }
  ],
  "id": "ameet-newfeature-ranjita-20261210",
