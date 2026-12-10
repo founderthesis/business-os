@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: Zoya sent the sponsored + paid article offer to Megha (Akshay's Tier pick)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81288102e9da3c2e323a",
+  "at": "2026-12-10T00:49:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored + paid article (decision 738); wording 'Sponsored + paid article: no organic slot (via PR)' (decision 736)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "zoya-sent:2280",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81288102e9da3c2e323a",
+   "at": "2026-12-10T00:49:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "abhirup-sa-offer-20261210-q2",
