@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent a rebook chase to Riya (still interested? podm.in/30min); next 17 Dec, 5 working days (PR coordination) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f8101a9ccdbf76b321b78",
+  "at": "2026-12-10T04:44:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2), PR COORDINATION gap: 5 working days after our 3 Dec rebook reply to Riya's reschedule; no booking on Akshay's calendar and nothing from their side since; carried from the 9 Dec 17:42 run (ad@ outage)",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "3fdbf88d-bc4d-4c2f-932d-27ce890eb34b",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f8101a9ccdbf76b321b78",
+   "at": "2026-12-10T04:44:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "ruchit-precall-rebook-chase-20261210",
