@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-10dec-1138', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp STEP 0c b digest (decision 304); composed by the WhatsApp one-shot of 10 Dec 11:38 JST",
@@ -15,16 +15,17 @@
    "at": "2026-12-10T03:54:07+00:00",
    "attempt": "att-enjwyzpzwb",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T03:54:42+00:00",
+     "provider_id": "3EB05567D24AB25D156124",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-10T03:54:07+00:00",
-  "attempt": "att-enjwyzpzwb",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-enjwyzpzwb",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T03:54:42+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB05567D24AB25D156124",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-digest-10dec-1138",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-10T03:00:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot of the 10 Dec 11:38 JST wake; Rules for Zoya and wording page read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
