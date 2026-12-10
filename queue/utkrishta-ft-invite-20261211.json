@@ -1,0 +1,52 @@
+{
+ "action_key": "43219a301a7f81cdb38deca2fe530f81:ft-invite:2026-12-11",
+ "after_send": [
+  "Activity 'Zoya sent: FT guest invite to Utkrishta Kumar (Oolka)' (Kind Email out, Source Gmail, Engagement 43219a301a7f81cdb38deca2fe530f81, Action key)",
+  "Status Contacted; Chase step 0; Waiting on Guest or PR; Next action 'Guest or PR: Utkrishta to reply to the FT invite (sent 11 Dec)'; Zoya date 2026-12-14 (follow-up 1); Your call cleared",
+  "Claude note line '2026-12-11: FT invite sent to Utkrishta on Akshay's ask (ft-g-mail r1); follow-ups from the page body draft'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's ask in the Zoya group, 10 Dec: 'Invite to founder thesis podcast as a guest' (Your call on the row); ft-g-mail initial, r1 drafted by the engagement chat",
+  "evidence_ref": "notion:43219a301a7f81cdb38deca2fe530f81"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>Hi Utkrishta,</p><p>writing on behalf of Akshay Datt, host of Founder Thesis.</p><p>From Hopscotch to Meesho and now Oolka, you&#x27;ve spent over a decade building for the Indian consumer: first as a shopper, then as a seller, now as a borrower. That&#x27;s exactly the kind of story our audience wants to hear.</p><p>You&#x27;ll be in good company on the Founder Thesis podcast (500+ episodes published since 2020).</p><p>We&#x27;ve built a serious audience of startup enthusiasts (280k followers on LinkedIn, 1mn+ views on our YouTube channel) and have interviewed the who&#x27;s who of the Indian startup ecosystem (Sanjeev Bhikchandani, Manish Sabharwal, Amit Jain and many more incredible founders).</p><p>It&#x27;s a 2-hour conversation, completely unscripted, recorded remotely.</p><p>Interested?</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "We want to interview you! (Founder Thesis podcast)",
+  "text": "Hi Utkrishta,\n\nwriting on behalf of Akshay Datt, host of Founder Thesis.\n\nFrom Hopscotch to Meesho and now Oolka, you've spent over a decade building for the Indian consumer: first as a shopper, then as a seller, now as a borrower. That's exactly the kind of story our audience wants to hear.\n\nYou'll be in good company on the Founder Thesis podcast (500+ episodes published since 2020).\n\nWe've built a serious audience of startup enthusiasts (280k followers on LinkedIn, 1mn+ views on our YouTube channel) and have interviewed the who's who of the Indian startup ecosystem (Sanjeev Bhikchandani, Manish Sabharwal, Amit Jain and many more incredible founders).\n\nIt's a 2-hour conversation, completely unscripted, recorded remotely.\n\nInterested?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "43219a301a7f81cdb38deca2fe530f81",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "43219a301a7f81cdb38deca2fe530f81",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T22:50:44+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "utkrishta-ft-invite-20261211",
+ "mode": "live",
+ "not_before": "2026-12-11T04:30:00+00:00",
+ "recipient_note": "Fresh mail (no earlier thread with Utkrishta in either inbox): To Utkrishta, Cc Akshay, as the engagement chat's draft says.",
+ "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "to_refs": [
+  "people:43219a301a7f81c798eff66e28b91a71"
+ ],
+ "voice": "zoya"
+}
