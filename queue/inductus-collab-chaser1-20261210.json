@@ -1,0 +1,56 @@
+{
+ "action_key": "3f019a301a7f81dfbf03e2afa5999b1e:followup:feature-c1:2026-12-10T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: feature collab chaser 1 to Anand (Inductus) (Alouk Kumar)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a301a7f81dfbf03e2afa5999b1e:followup:feature-c1:2026-12-10T00:00:00+09:00, Engagement 3f019a301a7f81dfbf03e2afa5999b1e, body the sent plain text)",
+  "Next action: keep the existing 'Anand: confirm ...' segment; add ' | Zoya [followup feature-c2 2026-12-17T00:00:00+09:00]: feature collab chaser 2 to Anand on 17 Dec if no confirmation'",
+  "Zoya date = 2026-12-17",
+  "Waiting on: Guest or PR stays; add Zoya",
+  "Last activity = '10 Dec, Zoya to Anand: feature collab chaser 1 (Alouk Kumar)'",
+  "Claude note line '2026-12-10: Zoya sent feature collab chaser 1 (3 days after Mail 6, 7 Dec); chaser 2 on 17 Dec, then Akshay's list 4 days later (decision 759) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn collab (decision 759), Chaser 1 word for word, three days after Mail 6 (7 Dec)",
+  "evidence_ref": "notion:engagement:3f019a301a7f81dfbf03e2afa5999b1e"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f81e4b1cff2db52ddbf80",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Anand, a gentle nudge on Alouk&#x27;s feature.</p><p>could you confirm Alouk will accept the LinkedIn collab request from Akshay when the article goes live? we&#x27;ll set the publishing date once you do.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Re: Organic Podcast Guest Suggestion: Visionary Entrepreneur & Author Mr. Alouk Kumar",
+  "text": "hi Anand, a gentle nudge on Alouk's feature.\n\ncould you confirm Alouk will accept the LinkedIn collab request from Akshay when the article goes live? we'll set the publishing date once you do.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81dfbf03e2afa5999b1e",
+ "expect": [
+  {
+   "equals": "Collab asked",
+   "page": "3f019a301a7f81dfbf03e2afa5999b1e",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T09:05:04+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "inductus-collab-chaser1-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T09:20:00+00:00",
+ "recipient_note": "Reply on Zoya's 7 Dec Mail 6 (latest on the thread, nothing from Inductus since): To Anand, Cc Krishna and Akshay, as on that message.",
+ "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2199",
+ "to_refs": [
+  "people:3f119a301a7f81af9731e8a99c29f177"
+ ],
+ "voice": "zoya"
+}
