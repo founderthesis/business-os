@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:digest:2026-12-10T11:38",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-10dec-1138', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b digest (decision 304); composed by the WhatsApp one-shot of 10 Dec 11:38 JST",
+  "evidence_ref": "notion:activity:43219a301a7f815f89cafd87da12e175"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 14:51 yesterday (WhatsApp was down, caught up now)\n- Hari Kiran (HRV): release of today cancelled, Hari wants to record afresh. Mangesh books a new slot via podm.in/book. nothing for you\n- Akshay Bector (Cremica): yesterday's recording off, rebooked Thu 17 Dec 3:30 pm IST. thank-you waits for that one\n- Rashi (Pathfinders mock): Sun 13 Dec 12 noon at FieldAssist's office, Divir arranging the kit\n- Ramakant (Scalar Field): Ranjita's collab post is up, Chirag gets the feature link\n- Skilljo call today 12:30 pm IST: Palak is in hospital, Karishma coordinates. no row or invite for it in the system"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-10T12:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T02:50:36+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-10dec-1138",
+ "mode": "live",
+ "not_before": "2026-12-10T03:00:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot of the 10 Dec 11:38 JST wake; Rules for Zoya and wording page read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
