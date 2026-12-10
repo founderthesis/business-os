@@ -1,0 +1,50 @@
+{
+ "action_key": "3f019a301a7f81929414d3601e5595e0:transcript-ask-correction:2026-12-10",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: transcript ask correction to Ranjita (Sai Shankar recording moved to 13 Dec)' linked to the row",
+  "Next action: transcript segment becomes 'Zoya: transcript from Ranjita after the 13 Dec recording (ask on the day)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties): correcting today's ask after the recording moved on Akshay's calendar to Sun 13 Dec 18:30 JST; team WhatsApp from Zoya (Rules for Zoya section 6)",
+  "evidence_ref": "Akshay calendar event gj6ujoiu6c0d8829ovpncb8c8s (now 13 Dec 18:30 JST)"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, a correction to my mail this afternoon: Col. Sai Shankar P @ QClairvoyance Quantum Labs (Founder Thesis) recording moved to Sun 13 Dec, 3 pm IST, on Riverside. no transcript today, I'll remind you on the day"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f81929414d3601e5595e0",
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "3f019a301a7f81929414d3601e5595e0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T14:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T10:54:51+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "saishankar-moved-ranjita-wa-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T10:55:00+00:00",
+ "rule_version": "zoya-day wake 10 Dec 19:38 JST (cse_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
