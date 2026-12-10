@@ -5,7 +5,7 @@
   "Next action: add 'Zoya: transcript from Ranjita (asked 11 Dec)'; Zoya date 15 Dec"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties); scheduled ahead (Akshay, 28 Nov)",
@@ -16,16 +16,17 @@
    "at": "2026-12-10T23:52:20+00:00",
    "attempt": "att-fjnmmerjca",
    "owner": "cse_019pwcUzhweGpyQdzomVrpxh",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T23:52:38+00:00",
+     "provider_id": "3EB0B163738A6660D14816",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-10T23:52:20+00:00",
-  "attempt": "att-fjnmmerjca",
-  "owner": "cse_019pwcUzhweGpyQdzomVrpxh"
- },
  "content": {
   "parts": [
    {
@@ -53,6 +54,13 @@
    "attempt": "att-fjnmmerjca",
    "event": "claimed",
    "owner": "cse_019pwcUzhweGpyQdzomVrpxh"
+  },
+  {
+   "at": "2026-12-10T23:52:38+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0B163738A6660D14816",
+   "result": "accepted"
   }
  ],
  "id": "mike-transcript-ask-ranjita-20261211",
@@ -60,7 +68,7 @@
  "not_before": "2026-12-10T23:00:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 21:38 JST (cse_019pwcV3qGWPeAKC81QtxzoZ), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
