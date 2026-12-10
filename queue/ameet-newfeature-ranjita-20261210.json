@@ -5,7 +5,9 @@
   "Claude note line '2026-12-10: Zoya WhatsApped Ranjita the new feature (go live Tue 12 Jan)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-81cd-b228-f1142a198253",
+  "at": "2026-12-10T12:52:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free written feature hand-off to Ranjita (decisions 636, 641, 645; routines/zoya-day.md duty 3/: WhatsApp her the new feature); carried from the 17:38 wake",
@@ -77,6 +79,11 @@
    "part": 2,
    "provider_id": "3EB01C8A4B716CB53CFCD6",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-81cd-b228-f1142a198253",
+   "at": "2026-12-10T12:52:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "ameet-newfeature-ranjita-20261210",
