@@ -8,7 +8,9 @@
   "Last activity '10 Dec, Maurya: post up, asks for investor intros'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8178-a730-f6bbfbad5f71",
+  "at": "2026-12-10T14:49:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply on an ask only Akshay can answer (decisions 390, 571, 707); FAST STEP 1 c",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:a800a9af-d2bd-44bb-8cf2-fc77f162ad2c",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8178-a730-f6bbfbad5f71",
+   "at": "2026-12-10T14:49:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "mihuru-intros-holding-20261210",
