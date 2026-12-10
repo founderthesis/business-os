@@ -11,9 +11,21 @@
   "authority": "Free written feature hand-off to Ranjita (decisions 636, 641, 645; routines/zoya-day.md duty 3/: WhatsApp her the new feature); carried from the 17:38 wake",
   "evidence_ref": "notion:3f019a301a7f8171800cfa1e9f04b8d5"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T11:52:46+00:00",
+   "attempt": "att-jwdxadkrdg",
+   "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T11:52:46+00:00",
+  "attempt": "att-jwdxadkrdg",
+  "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+ },
  "content": {
   "parts": [
    {
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-10T11:02:32+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T11:52:46+00:00",
+   "attempt": "att-jwdxadkrdg",
+   "event": "claimed",
+   "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
   }
  ],
  "id": "ameet-newfeature-ranjita-20261210",
@@ -46,7 +64,7 @@
  "not_before": "2026-12-10T11:05:00+00:00",
  "rule_version": "WhatsApp one-shot of the 10 Dec 19:38 JST wake (session_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0; whatsapp.txt and zoya-day duties read; requeued after the 12:53 JST block",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
