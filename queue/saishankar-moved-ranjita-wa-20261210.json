@@ -5,7 +5,7 @@
   "Next action: transcript segment becomes 'Zoya: transcript from Ranjita after the 13 Dec recording (ask on the day)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties): correcting today's ask after the recording moved on Akshay's calendar to Sun 13 Dec 18:30 JST; team WhatsApp from Zoya (Rules for Zoya section 6)",
@@ -16,16 +16,17 @@
    "at": "2026-12-10T11:52:18+00:00",
    "attempt": "att-azvveagcjv",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T11:52:35+00:00",
+     "provider_id": "3EB0CC5431CC93F256404F",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-10T11:52:18+00:00",
-  "attempt": "att-azvveagcjv",
-  "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
- },
  "content": {
   "parts": [
    {
@@ -53,6 +54,13 @@
    "attempt": "att-azvveagcjv",
    "event": "claimed",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+  },
+  {
+   "at": "2026-12-10T11:52:35+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0CC5431CC93F256404F",
+   "result": "accepted"
   }
  ],
  "id": "saishankar-moved-ranjita-wa-20261210",
@@ -60,7 +68,7 @@
  "not_before": "2026-12-10T10:55:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 19:38 JST (cse_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
