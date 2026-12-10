@@ -1,0 +1,49 @@
+{
+ "action_key": "3f019a301a7f81929414d3601e5595e0:transcript-ask:2026-12-10",
+ "after_send": [
+  "Activity Email out 'Zoya sent: recording-day transcript ask to Ranjita for Col. Sai Shankar P (10 Dec, by mail, WhatsApp down)' linked to the row",
+  "Next action: add 'Zoya: transcript from Ranjita (asked 10 Dec)'; Zoya date 14 Dec"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties; decision 746 Riverside line); CTO one-off 10 Dec: send by mail from Zoya's inbox while Blueticks is down, same wording; team mail, no Akshay (decision 592)",
+  "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask; wake seed 10 Dec 17:38 JST ONE-OFF"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Ranjita,</p><p>Col. Sai Shankar P @ QClairvoyance Quantum Labs (Founder Thesis) recording expected today at 3 pm IST on Riverside. please confirm tomorrow that the Riverside file is there, and send me the transcript once done.</p><p>(sending this by mail as WhatsApp is down on our side today)</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "Transcript: Col. Sai Shankar P @ QClairvoyance (Founder Thesis), recording today",
+  "text": "hi Ranjita,\n\nCol. Sai Shankar P @ QClairvoyance Quantum Labs (Founder Thesis) recording expected today at 3 pm IST on Riverside. please confirm tomorrow that the Riverside file is there, and send me the transcript once done.\n\n(sending this by mail as WhatsApp is down on our side today)\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81929414d3601e5595e0",
+ "expect": [
+  {
+   "equals": "Booked",
+   "page": "3f019a301a7f81929414d3601e5595e0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T09:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T08:40:32+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "saishankar-transcript-ask-ranjita-mail-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T08:45:00+00:00",
+ "recipient_note": "Team-only mail to Ranjita (decision 592: team only, never Akshay). Replaces the blocked WhatsApp record saishankar-transcript-ask-ranjita-20261210 (never reached a provider, same action key).",
+ "rule_version": "zoya-day wake 10 Dec 17:38 JST (cse_019pwcUzxhQi8sB8WpdrHEUD), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
