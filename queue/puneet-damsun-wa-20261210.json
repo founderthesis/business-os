@@ -13,9 +13,21 @@
   "covers_revision": "WhatsApp draft on the row: 'hello sir'",
   "evidence_ref": "notion:41119a301a7f81c58ddefb8c2ed6f16a:Your call 'send WA tomorrow morning at 10 am' (9 Dec)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T04:51:41+00:00",
+   "attempt": "att-mdabhugcxd",
+   "owner": "cse_019pwcUzUCumGrm4DcvCJQmf",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T04:51:41+00:00",
+  "attempt": "att-mdabhugcxd",
+  "owner": "cse_019pwcUzUCumGrm4DcvCJQmf"
+ },
  "content": {
   "parts": [
    {
@@ -37,6 +49,12 @@
   {
    "at": "2026-12-09T14:45:08+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T04:51:41+00:00",
+   "attempt": "att-mdabhugcxd",
+   "event": "claimed",
+   "owner": "cse_019pwcUzUCumGrm4DcvCJQmf"
   }
  ],
  "id": "puneet-damsun-wa-20261210",
@@ -45,7 +63,7 @@
  "recipient_note": "Akshay's own chat with Puneet; read 9 Dec 15:0xZ: last message Akshay's 11 Nov ('Sounds good!'), nothing since. 10:00 IST read as the morning send time for an India recipient.",
  "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f019a301a7f817d8ef8e1b55345103a"
  ],
