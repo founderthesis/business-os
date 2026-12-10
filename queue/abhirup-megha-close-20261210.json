@@ -1,0 +1,52 @@
+{
+ "action_key": "42f19a301a7f81108fe1cb2463d24c4e:reply:msg-INBOX-1913",
+ "after_send": [
+  "Activity 'Zoya sent: close note to Megha (Kommune) for Abhirup Dutta (organic only)' (Kind Email out, Source Gmail, Engagement 42f19a301a7f81108fe1cb2463d24c4e, Action key, sent text in body)",
+  "Row: Status They declined, Waiting on Guest or PR, Next action 'Closed: Megha (Kommune) wants organic only (10 Dec); close note sent; no chase or revival (no came from a PR, decision 379)', Next date and Zoya date cleared",
+  "Claude note line '2026-12-10: Megha (Kommune) said they want organic only; Zoya sent the close note (decision 379), They declined'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Rules for Zoya 'A no to paying' (decision 379) and wording 'Sponsored turned down: close note with the influencer line' (decision 196); free feature line left out, Tier Sponsored + paid article never gets one (decision 736); the no came from a PR, so no revival",
+  "evidence_ref": "notion:engagement:42f19a301a7f81108fe1cb2463d24c4e"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Megha,</p><p>sorry to hear that, and thanks for letting us know.</p><p>think of Akshay as a B2B influencer: a sponsored appearance on the pod works like influencer marketing, it puts Abhirup in front of founders, CXOs and investors. It's also what lets us keep doing the work we love, sustainably.</p><p>if plans change, do get in touch.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "RE: Seeking Interview Opportunity | From a sentence written after rejection to an Amazon category bestseller: the story of an author who writes about the systems shaping our lives.",
+  "text": "hi Megha,\n\nsorry to hear that, and thanks for letting us know.\n\nthink of Akshay as a B2B influencer: a sponsored appearance on the pod works like influencer marketing, it puts Abhirup in front of founders, CXOs and investors. It's also what lets us keep doing the work we love, sustainably.\n\nif plans change, do get in touch.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42f19a301a7f81108fe1cb2463d24c4e",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "42f19a301a7f81108fe1cb2463d24c4e",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T06:47:26+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "abhirup-megha-close-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T06:55:00+00:00",
+ "recipient_note": "Reply on Megha's 05:40Z mail (INBOX:1913): To Megha; Cc Akshay, as on that message.",
+ "rule_version": "zoya-day wake 10 Dec 15:38 JST (cse_019pwcV1vawK4vCHEitwKtFq), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1913",
+ "to_refs": [
+  "people:42b19a301a7f8139829ad5ffe72d7544"
+ ],
+ "voice": "zoya"
+}
