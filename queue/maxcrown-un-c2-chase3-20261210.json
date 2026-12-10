@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent C2 for un# chase 3 (themes offer) to Alex, Cc Daria; C24 one-liners from 21 Jan (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81108199ec298c2861cf",
+  "at": "2026-12-10T04:44:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Client show mails 'C2 for un#' follow-up 3 (approved 10 Nov, decision 540): C2 wording unchanged, follow-up 3 offers Sri's themes; nurture gap 14 days since chase 2 on 26 Nov; show check: un# sheet only (Sri named, no other show's words, no link)",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "481d31b5-ea3d-4a93-8d08-bf397559108d",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81108199ec298c2861cf",
+   "at": "2026-12-10T04:44:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "maxcrown-un-c2-chase3-20261210",
