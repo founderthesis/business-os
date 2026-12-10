@@ -19,7 +19,13 @@
    "at": "2026-12-10T11:53:00+00:00",
    "attempt": "att-ygexbhdrga",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T11:53:06+00:00",
+     "provider_id": "3EB08500F9E7352F434D35",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -60,6 +66,13 @@
    "attempt": "att-ygexbhdrga",
    "event": "claimed",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+  },
+  {
+   "at": "2026-12-10T11:53:06+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB08500F9E7352F434D35",
+   "result": "accepted"
   }
  ],
  "id": "gaurav-transcript-chase-ranjita-20261210-q2",
