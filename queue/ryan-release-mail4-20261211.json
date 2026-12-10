@@ -7,7 +7,7 @@
   "Next action: 'Zoya: release check +72h (12 Dec 17:00 IST)'; Zoya date 2026-12-12"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release v3 Mail 4, +24h nudge, nothing found (decisions 601, 638); LinkedIn check 10 Dec 22:5xZ found no post",
@@ -17,8 +17,11 @@
   {
    "at": "2026-12-10T22:54:31+00:00",
    "attempt": "att-mpexvazrda",
+   "evidence": null,
    "owner": "cse_019pwcV3oMRABzvdeauZkjkT",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent-2327-6e2df952-fe19-4704-a9c7-375150a397bf",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T22:54:31+00:00",
-  "attempt": "att-mpexvazrda",
-  "owner": "cse_019pwcV3oMRABzvdeauZkjkT"
- },
  "content": {
   "html": "<p>hey Ryan,</p><p>in case it slipped through, the post options to boost engagement on the episode are here:<br><a href=\"https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit\">https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit</a></p><p>link: <a href=\"https://unhashed.co/ryan\">unhashed.co/ryan</a></p><p>or a quick repost of Sri's post works too: <a href=\"https://lnkd.in/p/gNzJvmYC\">https://lnkd.in/p/gNzJvmYC</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: WisdomTree Episode releasing Saturday, 5 Dec | un# pod",
@@ -59,6 +57,13 @@
    "attempt": "att-mpexvazrda",
    "event": "claimed",
    "owner": "cse_019pwcV3oMRABzvdeauZkjkT"
+  },
+  {
+   "at": "2026-12-10T22:54:58+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent-2327-6e2df952-fe19-4704-a9c7-375150a397bf",
+   "result": "accepted"
   }
  ],
  "id": "ryan-release-mail4-20261211",
@@ -67,7 +72,7 @@
  "recipient_note": "Release thread, latest message still Akshay's 9 Dec 15:10Z (INBOX:1894); nothing from their side since Mail 3 (10 Dec 03:56Z). Same recipients as Mails 2 and 3.",
  "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1894",
  "to_refs": [
   "people:3f019a301a7f81cf8b4dd2c1b0198877"
