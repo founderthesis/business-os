@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 1 (chain 1, Tier 1) to Deepa: dates for Neetish's planning call; next 15 Dec, 3 working days (Tier 1 inbound, decision 375) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81e08264fdbb7474f6a6",
+  "at": "2026-12-10T04:44:28+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) mail 1; Tier 1 inbound PR coordination: 3 working days after the last exchange (Deepa's 6 Dec 'will come back with dates shortly'), which beats the 7-day limit (decision 375); no booking on Akshay's calendar; carried from the 9 Dec 17:42 run (ad@ outage)",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "5ff2d468-7a6d-42e1-b102-be3d136d9beb",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81e08264fdbb7474f6a6",
+   "at": "2026-12-10T04:44:28+00:00",
+   "event": "applied"
   }
  ],
  "id": "smartworks-precall-step1-20261210",
