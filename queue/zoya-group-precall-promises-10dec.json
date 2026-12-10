@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: precall promises (Ankit Srivastava, Nimish Goel, Raman Khanduja, Anil Kumar, Ameet Padiyar)' (Source WhatsApp, Source ID 'outbox:zoya-group-precall-promises-10dec', Captured today); the promises:<event id> Activities are already written"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8133-a24b-eccd14e56810",
+  "at": "2026-12-10T14:49:41+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0b precall promises (decisions 360, 409)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "wa:3EB0B3E55D5026C31009E7",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8133-a24b-eccd14e56810",
+   "at": "2026-12-10T14:49:41+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-precall-promises-10dec",
