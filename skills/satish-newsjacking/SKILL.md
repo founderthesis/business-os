@@ -1,6 +1,6 @@
 ---
 name: satish-newsjacking
-description: Run the Built to Share / Hissa newsjacking workflow for Satish Mugulavalli — find recent ESOP, secondary, employee-liquidity, equity-comp, and startup-talent news he can post a take on, dedup it against what he has already published, and build a prep sheet. Trigger on "/satishnewsjacking", "/satishnewsjaking", "newsjacking for Satish", "Satish newsjacking", "find news for Satish", "what can Satish post about", or "Hissa newsjacking". Three gated phases with hard STOPs. Phase 1 emits two ready-to-run research prompts (Grok and Perplexity) and stops. Phase 2 takes the pasted-back results, dedups every candidate against Satish's last ~50 posts using the OPEN/CONTESTED/COVERED system, ranks survivors, and stops for Akshay to pick. Phase 3 web-verifies the chosen story against primary sources and builds an HTML prep-sheet artifact with all source links, what is happening, and what Satish needs to know, angle left open for him to write. Use whenever Akshay starts a newsjacking cycle even if he does not say "skill".
+description: Run the Built to Share / Hissa newsjacking workflow for Satish Mugulavalli — find recent ESOP, secondary, employee-liquidity, equity-comp, and startup-talent news he can post a take on, dedup it against what he has already published, and build a prep sheet. Trigger on "/satishnewsjacking", "/satishnewsjaking", "newsjacking for Satish", "Satish newsjacking", "find news for Satish", "what can Satish post about", or "Hissa newsjacking". Three gated phases with hard STOPs. Phase 1 runs its own X scan (Scrape Creators and Apify; no Grok) and emits a ready-to-run Perplexity prompt, then stops. Phase 2 takes the pasted-back results, dedups every candidate against Satish's last ~50 posts using the OPEN/CONTESTED/COVERED system, ranks survivors, and stops for Akshay to pick. Phase 3 web-verifies the chosen story against primary sources and builds an HTML prep-sheet artifact with all source links, what is happening, and what Satish needs to know, angle left open for him to write. Use whenever Akshay starts a newsjacking cycle even if he does not say "skill".
 ---
 
 # Satish Newsjacking
@@ -13,20 +13,20 @@ The single most important thing this skill does is **dedup before it recommends*
 
 Phases are sequential and gated. Never skip a phase. Never build the prep sheet before a story is finalized.
 
-### Phase 1 — Emit the two research prompts
+### Phase 1 — Run the X scan, emit the Perplexity prompt
 
-On trigger, read `references/research-prompts.md`. Output, with almost no preamble:
+No Grok (decision 775, Akshay, 10 Dec 2026: "kill it there too"). On trigger, read `references/research-prompts.md`, then:
 
-1. A one-line note that Grok is the stronger of the two because Satish catches most of this on X anyway, but both should be run so Perplexity can lock the filings and exact numbers.
-2. The **Grok prompt** in its own code block, with today's date filled in.
+1. **Run the X scan yourself**, in the same run, from the X scan brief in that file (hand it to a background agent if it runs long). Use Scrape Creators `twitter_search_posts` (Google-indexed X: several queries per beat, last 7 days, more than one page) and an Apify tweet scraper with a date floor where credits allow. Every item carries its post link and date; X-only claims with no primary source are marked UNVERIFIED. Save the raw results in the scratchpad.
+2. Output, with almost no preamble: the X scan results in the brief's output format, with one line on the coverage you got.
 3. The **Perplexity prompt** in its own code block, with today's date filled in.
-4. A closing line telling Akshay to run both and paste the results back, and reminding him newsjacking runs Monday and Thursday with a minimum three-day gap.
+4. A closing line telling Akshay to run Perplexity and paste the results back, and reminding him newsjacking runs Monday and Thursday with a minimum three-day gap.
 
-Then **STOP**. Do not invent news yourself. Do not pre-guess what will come back. Wait for the pasted results.
+Then **STOP**. Report only what the scan found; do not invent or pre-guess news. Wait for the pasted Perplexity results.
 
 ### Phase 2 — Dedup and rank
 
-Akshay has pasted back the Grok and/or Perplexity output. This is the editorial gate.
+You have the X scan from Phase 1 and the Perplexity output Akshay pasted back. This is the editorial gate.
 
 Read `references/beat-and-dedup.md` if not already loaded. Then, for **every** candidate item in the pasted results:
 
@@ -74,10 +74,13 @@ Save to `/mnt/user-data/outputs/<slug>-newsjacking-prep.html` (slug is 2-4 lower
 
 ## Reference files
 
-- **`references/research-prompts.md`** — The two ready-to-run prompts (Grok and Perplexity). Read in Phase 1. Contains both prompts in full plus the date-handling note and the split-rationale line.
+- **`references/research-prompts.md`** — The X scan brief Claude runs itself, and the ready-to-run Perplexity prompt. Read in Phase 1. Contains both in full plus the date-handling note.
 - **`references/beat-and-dedup.md`** — Satish's beat definition, the OPEN/CONTESTED/COVERED status system, the standing-thesis list, the factual-discipline and sensitive-topic rules, and the content/voice constraints (podcast link in comments, no quote cards, numbers-on-thumbnails verification). Read in Phase 2.
 - **`references/prep-sheet-template.html`** — The canonical prep-sheet HTML (the Built to Share navy editorial one-pager). Read in Phase 3. Copy the CSS verbatim and follow the structure element-for-element.
 
 ## The standard, restated
 
 Satish should be able to open the prep sheet on his phone, read what happened and what the non-obvious angle is, form his own view, and write the post. Every number in it survives a check against a primary source. Nothing in it repeats what he already published. And nothing in it puts words in his mouth.
+
+## Lessons
+- 2026-12-10: "kill it there too" (Akshay, Mike Cagney engagement chat, after the Grok pass left un-dossier). Phase 1 runs its own X scan; Grok is gone (decision 775).

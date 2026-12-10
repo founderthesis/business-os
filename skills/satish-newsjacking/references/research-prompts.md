@@ -1,12 +1,12 @@
 # Research prompts (Phase 1)
 
-Emit both prompts. Fill `{{TODAY}}` with the actual current date (e.g. "12 June 2026") and set the look-back window relative to it. Grok uses a 7-day window, Perplexity a 10-day window.
+No Grok (decision 775). Claude runs the X scan brief below itself in Phase 1, with Scrape Creators `twitter_search_posts` and an Apify tweet scraper, and shows the results; it never hands the brief to Akshay to run. Then it emits the Perplexity prompt. Fill `{{TODAY}}` with the actual current date (e.g. "12 June 2026") and set the look-back window relative to it: the X scan uses a 7-day window, Perplexity a 10-day window.
 
-Lead with one line: Grok is the stronger of the two because Satish catches most of this on X anyway, but run both so Perplexity can lock the filings and exact numbers. Close by telling Akshay to paste the results back, and that newsjacking runs Monday and Thursday with a minimum three-day gap between runs.
+Close by telling Akshay to paste the Perplexity results back, and that newsjacking runs Monday and Thursday with a minimum three-day gap between runs.
 
 ---
 
-## Grok prompt (live X scanning, trending discourse, who is saying what)
+## X scan brief (Claude runs it in Phase 1: live X, trending discourse, who is saying what)
 
 ```
 You are a research assistant for Satish Mugulavalli, founder of Hissa Fund (India's first SEBI-registered ESOP liquidity fund) and host of the Built to Share podcast. He writes sharp, operator-voice LinkedIn posts that react to fresh news with a contrarian, non-obvious take. Scan X (Twitter) for what's being discussed RIGHT NOW (last 7 days, today is {{TODAY}}) that he could credibly jump on.
