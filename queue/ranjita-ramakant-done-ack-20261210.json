@@ -14,17 +14,15 @@
   {
    "at": "2026-12-10T03:53:44+00:00",
    "attempt": "att-ketaqhxzqg",
+   "evidence": "superseded by newer message: Ranjita wrote in the DM 10 Dec 03:15Z, 03:28Z, 03:34Z after the record was composed (02:50Z)",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-10T03:53:44+00:00",
-  "attempt": "att-ketaqhxzqg",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +44,13 @@
    "attempt": "att-ketaqhxzqg",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T03:53:46+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita wrote in the DM 10 Dec 03:15Z, 03:28Z, 03:34Z after the record was composed (02:50Z)",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "ranjita-ramakant-done-ack-20261210",
@@ -53,7 +58,7 @@
  "not_before": "2026-12-10T03:00:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot of the 10 Dec 11:38 JST wake; Rules for Zoya and wording page read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
