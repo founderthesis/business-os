@@ -1,0 +1,47 @@
+{
+ "action_key": "zoya-group:wa:AC2E37961684F97B817503A4CAE68F4F",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: Krsnaa upload question (from your chat with Dhriti)' (Source WhatsApp, Source ID 'outbox:zoya-group-krsnaa-dhriti-tag-10dec', Engagement 3f019a301a7f81149283e54f0390a198, Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0z answer in the Zoya group for Akshay's Zoya tag in an outsider chat (decisions 673, 686)",
+  "evidence_ref": "notion:page:3f019a301a7f81149283e54f0390a198"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 noted, on it"
+   },
+   {
+    "seq": 2,
+    "text": "Zoya \u2728 from your chat with Dhriti Gulati PR Agency: Krsnaa's row has your 'will update you via mail' in Your call. I can't see Riverside: is his upload in? reply yes or no and I'll mail Dhriti"
+   }
+  ]
+ },
+ "engagement_ref": "notion:page:3f019a301a7f81149283e54f0390a198",
+ "expect": [],
+ "expires": "2026-12-11T01:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T14:54:48+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-krsnaa-dhriti-tag-10dec",
+ "mode": "live",
+ "not_before": "2026-12-10T15:00:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot for the 22:45 JST slot of 10 Dec (session_019pwcV1dexAEXqxGiVguq2w, wake session_019pwcV1Zn36yUuSu8pMxzs9)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
