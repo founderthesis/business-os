@@ -16,13 +16,25 @@
   "authority": "Zoya SLOW routine 5 mail 3 (team version, word for word), 7 days after chaser 2 went (3 Dec) (decision 523); release Thu 1 Apr 2027, more than two weeks away",
   "evidence_ref": "notion:engagement:3f019a301a7f81b68a3ccac523059a12"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T09:58:02+00:00",
+   "attempt": "att-nwdkvzmhmh",
+   "owner": "cse_019pwcV1FQFA7DvYen83da76",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f119a301a7f81679e81c949753b9a1e",
   "people:3f019a301a7f81459960ce7b86a33782",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T09:58:02+00:00",
+  "attempt": "att-nwdkvzmhmh",
+  "owner": "cse_019pwcV1FQFA7DvYen83da76"
+ },
  "content": {
   "html": "<p>hi Dhruv,</p><p>I can fill in the info and assets for Sameet&#x27;s episode on your behalf. just reply with a hi-res photo of Sameet (at least 1000 px wide, face clearly visible) and I&#x27;ll take the rest from Sameet&#x27;s LinkedIn and EvoluteIQ&#x27;s site.</p><p>or if you&#x27;d prefer to fill it in yourself: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Next Steps | Sameet Gupte @ EvoluteIQ <> Founder Thesis",
@@ -46,6 +58,12 @@
   {
    "at": "2026-12-10T09:01:35+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T09:58:02+00:00",
+   "attempt": "att-nwdkvzmhmh",
+   "event": "claimed",
+   "owner": "cse_019pwcV1FQFA7DvYen83da76"
   }
  ],
  "id": "sameet-form-chaser3-20261210",
@@ -54,7 +72,7 @@
  "recipient_note": "Reply on Zoya's 3 Dec chaser 2 (latest on the thank-you thread, nothing from their side since): To Dhruv, Cc Himanshu, Sameet and Akshay, as on that message.",
  "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2022",
  "to_refs": [
   "people:3ee19a301a7f81c0849bc3273a69a251"
