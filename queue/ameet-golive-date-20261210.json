@@ -6,7 +6,7 @@
   "Claude note line '2026-12-10: Zoya told Palak the go-live date, Tue 12 Jan (Mail 5, decision 759)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 5 (decision 759): collab already agreed 7 Dec, call held 10 Dec (Gemini notes), so the row joins Ranjita's calendar and the mail gives its date; publishing calendar first free LinkedIn slot (decisions 758, 760)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-10T08:51:26+00:00",
    "attempt": "att-qxahgaeycb",
+   "evidence": null,
    "owner": "cse_019pwcV4wsf9zLHpjYqA4Jr8",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2300 e1befcca-916a-4129-a4a2-7b4707e25ce9",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T08:51:26+00:00",
-  "attempt": "att-qxahgaeycb",
-  "owner": "cse_019pwcV4wsf9zLHpjYqA4Jr8"
- },
  "content": {
   "html": "<p>hi Palak,</p><p>thanks for setting up Ameet's call with Akshay today, he really enjoyed it.</p><p>Ameet's feature goes live on Tue 12 Jan. we'll share the link on this thread that day, and the collab request will come from Akshay's LinkedIn soon after.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Ameet Padiyar <> Founder Thesis",
@@ -53,6 +51,13 @@
    "attempt": "att-qxahgaeycb",
    "event": "claimed",
    "owner": "cse_019pwcV4wsf9zLHpjYqA4Jr8"
+  },
+  {
+   "at": "2026-12-10T08:52:52+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2300 e1befcca-916a-4129-a4a2-7b4707e25ce9",
+   "result": "accepted"
   }
  ],
  "id": "ameet-golive-date-20261210",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on Zoya's latest message on the thread (Sent 2245, 8 Dec), To Palak, Cc Akshay, as on that message. No mail from their side since.",
  "rule_version": "zoya-day wake 10 Dec 17:38 JST (cse_019pwcUzxhQi8sB8WpdrHEUD), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2245",
  "to_refs": [
   "people:3f019a301a7f81a696a7f73df4b511b0"
