@@ -5,7 +5,9 @@
   "Row: drop the Akshay thank-you segment and take Akshay off Waiting on; Claude note line '2026-12-10: thank-you r1 sent from ad@ on Akshay's ok'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f813c92fad768478627c6",
+  "at": "2026-12-10T00:49:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "gmail:1a25d3bd24481ff8",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f813c92fad768478627c6",
+   "at": "2026-12-10T00:49:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "piersight-thankyou-r1-20261210-q2",
