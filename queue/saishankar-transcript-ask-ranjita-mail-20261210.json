@@ -11,9 +11,21 @@
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties; decision 746 Riverside line); CTO one-off 10 Dec: send by mail from Zoya's inbox while Blueticks is down, same wording; team mail, no Akshay (decision 592)",
   "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask; wake seed 10 Dec 17:38 JST ONE-OFF"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T08:53:31+00:00",
+   "attempt": "att-vaqtagjghm",
+   "owner": "cse_019pwcV4wsf9zLHpjYqA4Jr8",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T08:53:31+00:00",
+  "attempt": "att-vaqtagjghm",
+  "owner": "cse_019pwcV4wsf9zLHpjYqA4Jr8"
+ },
  "content": {
   "html": "<p>hi Ranjita,</p><p>Col. Sai Shankar P @ QClairvoyance Quantum Labs (Founder Thesis) recording expected today at 3 pm IST on Riverside. please confirm tomorrow that the Riverside file is there, and send me the transcript once done.</p><p>(sending this by mail as WhatsApp is down on our side today)</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -33,6 +45,12 @@
   {
    "at": "2026-12-10T08:40:32+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T08:53:31+00:00",
+   "attempt": "att-vaqtagjghm",
+   "event": "claimed",
+   "owner": "cse_019pwcV4wsf9zLHpjYqA4Jr8"
   }
  ],
  "id": "saishankar-transcript-ask-ranjita-mail-20261210",
@@ -41,7 +59,7 @@
  "recipient_note": "Team-only mail to Ranjita (decision 592: team only, never Akshay). Replaces the blocked WhatsApp record saishankar-transcript-ask-ranjita-20261210 (never reached a provider, same action key).",
  "rule_version": "zoya-day wake 10 Dec 17:38 JST (cse_019pwcUzxhQi8sB8WpdrHEUD), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
