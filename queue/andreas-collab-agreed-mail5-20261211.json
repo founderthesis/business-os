@@ -13,11 +13,23 @@
   "authority": "Free feature: the LinkedIn collab, Mail 5, before the call (decision 759); FAST STEP 1 reply",
   "evidence_ref": "notion:3fa19a301a7f81b6a807d0f01847dae7"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T23:51:27+00:00",
+   "attempt": "att-udwmupcech",
+   "owner": "cse_019pwcUzhweGpyQdzomVrpxh",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T23:51:27+00:00",
+  "attempt": "att-udwmupcech",
+  "owner": "cse_019pwcUzhweGpyQdzomVrpxh"
+ },
  "content": {
   "html": "<p>thanks, Andreas!</p><p>we'll share the go-live date after the call. talk in February.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest idea for Founder Thesis: what a founder knows and cannot hand over",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-10T22:56:40+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T23:51:27+00:00",
+   "attempt": "att-udwmupcech",
+   "event": "claimed",
+   "owner": "cse_019pwcUzhweGpyQdzomVrpxh"
   }
  ],
  "id": "andreas-collab-agreed-mail5-20261211",
@@ -44,7 +62,7 @@
  "recipient_note": "Reply on Andreas's 10 Dec 17:58Z mail (INBOX:1941, To Zoya only): To Andreas, Cc Akshay (collab mails carry Akshay in Cc).",
  "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1941",
  "to_refs": [
   "people:41719a301a7f818cbe37df05a1b36b8f"
