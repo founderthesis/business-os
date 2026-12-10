@@ -1,0 +1,63 @@
+{
+ "action_key": "40519a301a7f817c9709c431a8e46176:team:seq-pay1-2:2026-12-01T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: payment reminder 2 to Nikki (Dr. Chithra Kannan, invoice 1)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 40519a301a7f817c9709c431a8e46176:team:seq-pay1-2:2026-12-01T00:00:00+09:00, Engagement 40519a301a7f817c9709c431a8e46176, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [team seq-pay1-2 2026-12-01T00:00:00+09:00]: payment reminder 2 to Nikki on invoice 1 on 10 Dec' with 'Zoya [team seq-pay1-3 2026-12-17T00:00:00+09:00]: payment reminder 3 (last) to Nikki on invoice 1 on 17 Dec' (other segments stay)",
+  "Zoya date = 2026-12-17",
+  "Chase step: unchanged (payment reminders are keyed, not a routine step)",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Last activity = '10 Dec, Zoya to Nikki: payment reminder 2 on invoice 1'",
+  "Claude note line '2026-12-10: Zoya sent payment reminder 2 on invoice 1 (sent 21 Nov) to Nikki; reminder 3 (last, working day 14) on 17 Dec, 7 days after this one (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Payment reminder (wording page, approved, decision 227); Cadences payment reminders working days 3, 7 and 14 after the invoice; reminder 1 went 3 Dec, nothing from Nikki since",
+  "evidence_ref": "notion:engagement:40519a301a7f817c9709c431a8e46176"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:3f219a301a7f81e9b73bd96ddcc60514",
+  "people:3ee19a301a7f818a989af9ecb090d680"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Nikki,</p><p>following up on invoice 1 for Dr. Chithra's Founder Thesis feature, sent 21 Nov. could you share when it's likely to be processed?</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Dr. Chithra Kannan for Founder Thesis",
+  "text": "hey Nikki,\n\nfollowing up on invoice 1 for Dr. Chithra's Founder Thesis feature, sent 21 Nov. could you share when it's likely to be processed?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "40519a301a7f817c9709c431a8e46176",
+ "expect": [
+  {
+   "equals": "Invoice 1 sent",
+   "page": "40519a301a7f817c9709c431a8e46176",
+   "property": "Payment"
+  },
+  {
+   "equals": "2",
+   "page": "40519a301a7f817c9709c431a8e46176",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T03:04:18+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "chithra-payreminder2-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T03:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 3 Dec reminder 1 (latest on the thread, nothing from Nikki since): To Nikki, Cc Akshay, Jaya, Sarika, as on that message (revenue mail).",
+ "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2010",
+ "to_refs": [
+  "people:40519a301a7f81a784fcea014496377e"
+ ],
+ "voice": "zoya"
+}
