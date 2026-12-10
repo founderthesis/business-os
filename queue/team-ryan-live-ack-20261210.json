@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya answered Ranjita in Zoya <> Team: Ryan live link noted' (Source WhatsApp, Source ID 'wa-ack:team-ryan-live-20261209', Engagement 3f019a301a7f81d7beffc35bc93cab2b, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81d3902dd2214148c86c",
+  "at": "2026-12-10T04:44:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "zoya-day Duties, Zoya <> Team group: one reply per ask, naming the person and the guest (Ranjita's tagged ask, 9 Dec 11:39Z)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB05760D682346722B3AA",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81d3902dd2214148c86c",
+   "at": "2026-12-10T04:44:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-ryan-live-ack-20261210",
