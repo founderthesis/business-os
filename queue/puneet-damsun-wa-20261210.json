@@ -25,10 +25,21 @@
      "result": "failed_retryable"
     }
    }
+  },
+  {
+   "at": "2026-12-10T06:51:31+00:00",
+   "attempt": "att-sakmygkbpj",
+   "owner": "cse_019pwcV1cv4VpPSjxLTCrSRi",
+   "parts": {}
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T06:51:31+00:00",
+  "attempt": "att-sakmygkbpj",
+  "owner": "cse_019pwcV1cv4VpPSjxLTCrSRi"
+ },
  "content": {
   "parts": [
    {
@@ -63,6 +74,12 @@
    "part": 1,
    "provider_id": null,
    "result": "failed_retryable"
+  },
+  {
+   "at": "2026-12-10T06:51:31+00:00",
+   "attempt": "att-sakmygkbpj",
+   "event": "claimed",
+   "owner": "cse_019pwcV1cv4VpPSjxLTCrSRi"
   }
  ],
  "id": "puneet-damsun-wa-20261210",
@@ -71,7 +88,7 @@
  "recipient_note": "Akshay's own chat with Puneet; read 9 Dec 15:0xZ: last message Akshay's 11 Nov ('Sounds good!'), nothing since. 10:00 IST read as the morning send time for an India recipient.",
  "rule_version": "zoya-day wake 9 Dec 23:38 JST (cse_019pwcV1no8A5gWXaxWsBvMZ), release b6c2dd0, rules pages read in full (Rules for Zoya 72014/72014, wording 96036/96036, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f019a301a7f817d8ef8e1b55345103a"
  ],
