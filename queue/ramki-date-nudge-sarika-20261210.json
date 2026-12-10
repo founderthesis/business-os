@@ -1,0 +1,50 @@
+{
+ "action_key": "3ed19a301a7f8140bbb6f52a26e3f74c:team:release-date-confirm-nudge:2026-12-10",
+ "after_send": [
+  "Activity 'Zoya sent: release date nudge to Sarika for Ramki Gaddipati' (Kind WhatsApp, Engagement 3ed19a301a7f8140bbb6f52a26e3f74c)",
+  "Claude note line '2026-12-10: Sarika nudged in Zoya <> Team on Ramki's 17 Dec date (asked 7 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release step 2 (routines/zoya-day.md; Sarika confirms the date 10 days out); team ask nudge after 2 working days (Rules for Zoya 'Team deliverables'); SLOW Row change 43219a301a7f81178e63e5dd2e879d33",
+  "evidence_ref": "notion:activity:43219a301a7f81178e63e5dd2e879d33"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Sarika, ok to confirm Ramki Gaddipati's (Zeta) release for Thu 17 Dec? Akshay's Mail 1 to him is due today"
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f8140bbb6f52a26e3f74c",
+ "expect": [
+  {
+   "equals": "2026-12-17",
+   "page": "3ed19a301a7f8128bfa2fbdebde5f28a",
+   "property": "Planned release"
+  }
+ ],
+ "expires": "2026-12-10T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T03:18:00+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ramki-date-nudge-sarika-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T03:30:00+00:00",
+ "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
