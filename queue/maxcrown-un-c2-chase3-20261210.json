@@ -1,0 +1,62 @@
+{
+ "action_key": "3f119a301a7f81fab167ce651141974d:nurture:seq-7-3:2026-12-04T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: un# C2 chase 3 (themes offer) to Alex (Max Crown, TON Foundation)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f119a301a7f81fab167ce651141974d:nurture:seq-7-3:2026-12-04T00:00:00+09:00, Engagement 3f119a301a7f81fab167ce651141974d, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [nurture seq-7-3 2026-12-04T00:00:00+09:00]: C2 for un# chase 3 (themes offer) to Alex on 10 Dec, Cc Daria' with 'Zoya [nurture seq-7-4 2027-01-21T00:00:00+09:00]: un# C24 L1 to Alex on 21 Jan, Cc Daria' (Alex's waiting segment stays)",
+  "Zoya date = 2027-01-21 (C24: every 6 to 8 weeks after C2 mail 3)",
+  "Chase step = 3",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Last activity = '10 Dec, Zoya to Alex: un# C2 chase 3, offered Sri's themes for Max'",
+  "Claude note line '2026-12-10: Zoya sent C2 for un# chase 3 (themes offer) to Alex, Cc Daria; C24 one-liners from 21 Jan (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Client show mails 'C2 for un#' follow-up 3 (approved 10 Nov, decision 540): C2 wording unchanged, follow-up 3 offers Sri's themes; nurture gap 14 days since chase 2 on 26 Nov; show check: un# sheet only (Sri named, no other show's words, no link)",
+  "evidence_ref": "notion:engagement:3f119a301a7f81fab167ce651141974d"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:41c19a301a7f8183b039ca7d1573c5e7",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Alex,</p><p>happy to send over the themes Sri would like to explore with Max, if that would help him decide.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Max Crown's appearance on the un# podcast",
+  "text": "hi Alex,\n\nhappy to send over the themes Sri would like to explore with Max, if that would help him decide.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f119a301a7f81fab167ce651141974d",
+ "expect": [
+  {
+   "equals": "LT chase",
+   "page": "3f119a301a7f81fab167ce651141974d",
+   "property": "Status"
+  },
+  {
+   "equals": "2",
+   "page": "3f119a301a7f81fab167ce651141974d",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T03:13:01+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "maxcrown-un-c2-chase3-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T03:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 26 Nov chase 2 (latest on the thread, nothing from Alex since): To Alex, Cc Daria and Akshay, as on that message.",
+ "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1760",
+ "to_refs": [
+  "people:3ee19a301a7f81a88b37f22ffae18f74"
+ ],
+ "voice": "zoya"
+}
