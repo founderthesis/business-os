@@ -1,0 +1,58 @@
+{
+ "action_key": "42819a301a7f81a19ecedeb3d54332d8:followup:seq-2-1:2026-11-30T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 1 to Dakshita (MiniMines founders)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 42819a301a7f81a19ecedeb3d54332d8:followup:seq-2-1:2026-11-30T00:00:00+09:00, Engagement 42819a301a7f81a19ecedeb3d54332d8, body the sent plain text)",
+  "Next action: add the segment 'Zoya [followup seq-2-2 2026-12-17T00:00:00+09:00]: precall step 2 to Dakshita on 17 Dec' (other segments stay)",
+  "Zoya date = 2026-12-17",
+  "Chase step = 1",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '10 Dec, Zoya to Dakshita: precall step 1 (any update on the founders' time)'",
+  "Claude note line '2026-12-10: Zoya sent precall step 1 (chain 2) to Dakshita: any update on the founders' time; next 17 Dec, 5 working days (PR coordination) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) mail 1, PR COORDINATION gap (5 working days after Dakshita's 1 Dec 'will coordinate and send a time slot'; nothing since in either inbox); carried from the 9 Dec 17:42 run (ad@ outage)",
+  "evidence_ref": "notion:engagement:42819a301a7f81a19ecedeb3d54332d8"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ed19a301a7f8119aeedd26bf6a40e7d",
+  "people:42919a301a7f81938f4adbfc32cf68ac",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Dakshita,</p><p>any update from the MiniMines founders on a time for the prelim call? you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: MiniMines <> Founder Thesis",
+  "text": "hi Dakshita,\n\nany update from the MiniMines founders on a time for the prelim call? you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42819a301a7f81a19ecedeb3d54332d8",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "42819a301a7f81a19ecedeb3d54332d8",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T03:05:44+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "minimines-precall-step1-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T03:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 1 Dec reply to Dakshita (latest on the thread): To Dakshita, Cc Aashi, the One Source MiniMines team inbox and Akshay, as on that message.",
+ "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:1966",
+ "to_refs": [
+  "people:3ee19a301a7f818a9607c18c256acad9"
+ ],
+ "voice": "zoya"
+}
