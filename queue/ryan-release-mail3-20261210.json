@@ -1,0 +1,60 @@
+{
+ "action_key": "3f019a301a7f81d7beffc35bc93cab2b:followup:seq-6-3:2026-12-09T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: release step 3 to Ryan Louvar (and thumbnail fixed)' (Kind Email out, Engagement 3f019a301a7f81d7beffc35bc93cab2b, Episode 41d19a301a7f81e9ac6bc8f88dbb338c, Action key, sent text in body)",
+  "Chase step = 3",
+  "Next action on 3f019a301a7f81d7beffc35bc93cab2b: remove 'Zoya [followup seq-6-3 ...]: release Mail 3 ...' and 'Zoya: tell Ryan once the tweaked thumbnail is live'; remove 'Ranjita: tweak Ryan's un# thumbnail ...' (done by Vanshika 9 Dec 15:17Z); add 'Zoya: release check +72h (12 Dec 17:00 IST)'; keep 'Waiting on Matthew: ...'",
+  "Waiting on: remove Ranjita; Zoya and Guest or PR stay",
+  "Zoya date = 2026-12-12",
+  "Claude note line (top): '2026-12-10: Zoya sent release Mail 3 (un#) a day late with the note that the thumbnail is fixed (Vanshika replaced it 9 Dec 15:17Z); +24h check today, +72h 12 Dec (zoya-day 11:38)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release v3 Mail 3 (un#, decision 638) adapted a day late (decision 152): live link unhashed.co/ryan (Akshay ok 9 Dec), Sri's LinkedIn post (host's release post, decision 666) and the posts doc (decision 666); plus the promised note that the thumbnail is fixed (Akshay's mail 9 Dec 15:10Z; Vanshika replaced it 9 Dec 15:17Z, per Zoya <> Team)",
+  "evidence_ref": "notion:engagement:3f019a301a7f81d7beffc35bc93cab2b"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f81dfbb6fff367de581e6",
+  "people:3ee19a301a7f81b3880ce779126b3dd2",
+  "people:40b19a301a7f816aad95f57bea107a27",
+  "people:3ed19a301a7f81ef87e6fd27266ba298",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:42919a301a7f81378ee8e656d6b35885"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Ryan,</p><p>the thumbnail is updated now, so the letters in the blurred word can't be read any more.</p><p>and the episode is live: <a href=\"https://unhashed.co/ryan\">unhashed.co/ryan</a></p><p>Sri's post: <a href=\"https://lnkd.in/p/gNzJvmYC\">https://lnkd.in/p/gNzJvmYC</a></p><p>1/ a repost of Sri's post makes the biggest difference in the first few days</p><p>2/ your own post, post options here: <a href=\"https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit\">https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit</a></p><p>3/ if your team can engage with it, even better</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: WisdomTree Episode releasing Saturday, 5 Dec | un# pod",
+  "text": "hey Ryan,\n\nthe thumbnail is updated now, so the letters in the blurred word can't be read any more.\n\nand the episode is live: unhashed.co/ryan\n\nSri's post: https://lnkd.in/p/gNzJvmYC\n\n1/ a repost of Sri's post makes the biggest difference in the first few days\n\n2/ your own post, post options here: https://docs.google.com/document/d/1n0WJzvqXpZdlPZphWzoTkYRX0_BGZvqQuUA25uZTfmE/edit\n\n3/ if your team can engage with it, even better\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81d7beffc35bc93cab2b",
+ "expect": [
+  {
+   "equals": "Form filled",
+   "page": "3f019a301a7f81d7beffc35bc93cab2b",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-11T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T02:53:00+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ryan-release-mail3-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T02:55:00+00:00",
+ "recipient_note": "Thread latest: Akshay's 9 Dec 15:10Z (To Zoya; Cc Ryan, Matthew, Taylor, Ava, Sri, team@): team wrote last, so their side in To/Cc, Akshay in Cc; Mail 3 To the guest; Sri stays (on the latest message); same recipients as Mail 2",
+ "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1894",
+ "to_refs": [
+  "people:3f019a301a7f81cf8b4dd2c1b0198877"
+ ],
+ "voice": "zoya"
+}
