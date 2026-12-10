@@ -7,7 +7,9 @@
   "Last activity: 10 Dec, Zoya to Surabhi: welcome, guest form link"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8118-980e-edbf76cab588",
+  "at": "2026-12-10T12:54:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement of a handover (Rules for Zoya section 4, decision 200) plus the open guest-form ask restated to the new contact (share the link again, decision 666); FAST STEP 1 reply",
@@ -61,6 +63,11 @@
    "evidence": "sent 12:52:05Z, Sent copy 2320",
    "provider_id": "ef24f5d1-9a40-4650-b368-d4c3056c1a3d",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8118-980e-edbf76cab588",
+   "at": "2026-12-10T12:54:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "sameet-surabhi-handover-ack-20261210-q2",
