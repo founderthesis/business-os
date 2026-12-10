@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:evening-brief:2026-12-10",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: evening brief' (Source WhatsApp, Source ID 'outbox:zoya-group-evening-brief-10dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c a evening brief (decision 304)",
+  "evidence_ref": "notion:activity:43219a301a7f8104b629f75c201a2b34"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 evening brief\n- on your list: 43 (28 FT, 4 un#, 1 B2S, 4 PaaS, 6 AD tasks), oldest first:\n- Luca Prosperi (un#): Lauren has waited on slots since 12 Nov\n- Ankush Tiwari (pi-labs): Simran wants his feature out before she leaves, calendar says Wed 16 Dec\n- Dilip Kumar (IndiFrame): your reconnect with Sharon is due\n- Anil Kumar (Redseer): send Aanshul the written-format link\n- Todd McDonald (un#): keep Todd and ask Sri for December slots?\n- Satya Chakravarthy (ePlane): nudge Nithyashree for the photos, or ok mine\n- new since the 9 Dec morning brief: pitches with evals done: Arokiaswamy Velumani (Thyrocare) and Nitish Mittersain (Nazara) say book Tier 1, Satish Kannan (MediBuddy) Tier 1.5; Sangeet Kumar, Hitaysh Dhingraa, Abhijeet Rege, Yusuf Hasan, Rupesh Kuche, Steven Haggerty, Andy Pandharikar, Barry Coziahr say decline or sponsored. evals running: Dhruv Arora, Vidya Venkataram. thank-you asks: Akshay Bector, Col. Sai Shankar\n- Divir (FieldAssist) wants a short call tomorrow at 9:30 with Ankita, you said you'd send the invite. the next wake sends it for 9:30 IST (13:00 JST) unless you say otherwise\n- sent since the 9 Dec morning brief: 67 mails by Zoya, 1 by your account (PierSight thank-you)\n- coming back in 2 days: Ajay Jain (SilverX) 11 Dec, Alex Cutler (un#) 12 Dec\n- FT Community: 7 said yes and wait to be added (Pratham Shankar, Gaurav Seth, Siddharth Chaturvedi, Ajit Vaze, Shubham Jhuria, Eshaan Lazarus, Shruti Mehrotra), 8 still to invite\n- nothing stuck: inbox ran at 21:46"
+   }
+  ]
+ },
+ "engagement_ref": null,
+ "expect": [],
+ "expires": "2026-12-10T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T12:59:17+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-evening-brief-10dec",
+ "mode": "live",
+ "not_before": "2026-12-10T13:05:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot for the 19:45 to 21:45 JST slots of 10 Dec (session_019pwcV3qGWPeAKC81QtxzoZ wake)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
