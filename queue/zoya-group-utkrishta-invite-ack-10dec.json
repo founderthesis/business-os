@@ -15,7 +15,13 @@
    "at": "2026-12-10T22:51:33+00:00",
    "attempt": "att-nuhyhagdvv",
    "owner": "cse_019pwcV3oMRABzvdeauZkjkT",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T22:51:43+00:00",
+     "provider_id": "3EB0D10B154D9DEE089957",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -50,6 +56,13 @@
    "attempt": "att-nuhyhagdvv",
    "event": "claimed",
    "owner": "cse_019pwcV3oMRABzvdeauZkjkT"
+  },
+  {
+   "at": "2026-12-10T22:51:43+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0D10B154D9DEE089957",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-utkrishta-invite-ack-10dec",
