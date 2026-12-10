@@ -1,0 +1,56 @@
+{
+ "action_key": "41b19a301a7f8161910fd2e5e11666e0:followup:feature-c1:2026-12-10T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: feature collab chaser 1 to Prithvi (Prithvi Raj Agrawal)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 41b19a301a7f8161910fd2e5e11666e0:followup:feature-c1:2026-12-10T00:00:00+09:00, Engagement 41b19a301a7f8161910fd2e5e11666e0, body the sent plain text)",
+  "Next action: keep the existing 'Prithvi: confirm ...' segment; add ' | Zoya [followup feature-c2 2026-12-17T00:00:00+09:00]: feature collab chaser 2 to Prithvi on 17 Dec if no confirmation'",
+  "Zoya date = 2026-12-17",
+  "Waiting on: Guest or PR stays; add Zoya",
+  "Last activity = '10 Dec, Zoya to Prithvi: feature collab chaser 1 (Prithvi Raj Agrawal)'",
+  "Claude note line '2026-12-10: Zoya sent feature collab chaser 1 (3 days after Mail 6, 7 Dec); chaser 2 on 17 Dec, then Akshay's list 4 days later (decision 759) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn collab (decision 759), Chaser 1 three days after Mail 6 (7 Dec), adapted to Prithvi's 8 Dec thumbs-up reaction (a reaction is not a written confirmation); wording page text kept within the 40% adaptation",
+  "evidence_ref": "notion:engagement:41b19a301a7f8161910fd2e5e11666e0"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f81858d5deaaa9100f729",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Prithvi,</p><p>thanks for the \ud83d\udc4d. just to be sure: you&#x27;ll accept the LinkedIn collab request from Akshay when the article goes live? we&#x27;ll set the publishing date once you confirm.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Guest idea for Founder Thesis: building a private-AI company",
+  "text": "hi Prithvi,\n\nthanks for the \ud83d\udc4d. just to be sure: you'll accept the LinkedIn collab request from Akshay when the article goes live? we'll set the publishing date once you confirm.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41b19a301a7f8161910fd2e5e11666e0",
+ "expect": [
+  {
+   "equals": "Collab asked",
+   "page": "41b19a301a7f8161910fd2e5e11666e0",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T09:04:59+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "360labs-collab-chaser1-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T09:20:00+00:00",
+ "recipient_note": "Reply on Prithvi's 8 Dec thumbs-up reaction to Mail 6 (latest: From Prithvi, To Zoya, Cc 360Labs partnerships and ad@): To Prithvi, Cc Amit (partnerships) and Akshay.",
+ "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1829",
+ "to_refs": [
+  "people:41b19a301a7f8119b263e56db9c7e748"
+ ],
+ "voice": "zoya"
+}
