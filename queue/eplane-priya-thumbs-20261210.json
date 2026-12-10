@@ -6,7 +6,9 @@
   "Last activity '10 Dec, Priya: checking the collab with Satya'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-81bd-97eb-ffdd8f7479cb",
+  "at": "2026-12-10T14:49:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of an update with no ask (decision 404); FAST STEP 1 reply",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:7b7599e2-9ef1-400d-88f9-170d92a64540",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-81bd-97eb-ffdd8f7479cb",
+   "at": "2026-12-10T14:49:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "eplane-priya-thumbs-20261210",
