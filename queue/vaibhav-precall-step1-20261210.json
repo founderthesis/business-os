@@ -16,11 +16,23 @@
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) mail 1; held 7 Dec for the 7-day rule after Zoya's 3 Dec link to Pratibha; nothing from Pratibha and no booking on Akshay's calendar since her 3 Dec 'will do the needful at the earliest'",
   "evidence_ref": "notion:engagement:41e19a301a7f810aa1e7d8b7fafc7ca5"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T03:53:40+00:00",
+   "attempt": "att-gpfdhukdtt",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-10T03:53:40+00:00",
+  "attempt": "att-gpfdhukdtt",
+  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+ },
  "content": {
   "html": "<p>hi Pratibha,</p><p>any update on a prelim call with Vaibhav? you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Opportunity | Instawork \u2013 Sumir Meghani, Co-Founder, CEO,",
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-10T03:13:25+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T03:53:40+00:00",
+   "attempt": "att-gpfdhukdtt",
+   "event": "claimed",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
   }
  ],
  "id": "vaibhav-precall-step1-20261210",
@@ -47,7 +65,7 @@
  "recipient_note": "Reply on Zoya's 3 Dec reply (latest on the thread): To Pratibha, Cc Akshay, as on that message.",
  "rule_version": "zoya-slow composer 10 Dec 11:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2037",
  "to_refs": [
   "people:3ee19a301a7f81b99cd2da81ceee9799"
