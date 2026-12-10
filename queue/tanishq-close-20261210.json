@@ -6,7 +6,7 @@
   "Claude note line '2026-12-10: Tanishq said no to paying (offered a free episode pack and cross-promotion instead); Zoya sent the close note (decision 379), They declined'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Rules for Zoya 'A no to paying' (decision 379) and wording 'Sponsored turned down: close note with the influencer line' (decision 196); free feature line left out, Tier Sponsored + paid article never gets one (decision 736)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-10T00:51:25+00:00",
    "attempt": "att-vfezwrgkkv",
+   "evidence": "sent 2026-12-10T00:52:18Z, Sent copy 2283, To tanishq, Cc ad@, no difference",
    "owner": "cse_019pwcV4ssoZS2xFbfqAG1gY",
-   "parts": {}
+   "parts": {},
+   "provider_id": "send:c29cf265-eb2c-4bba-9a9d-446bebc30ebc",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T00:51:25+00:00",
-  "attempt": "att-vfezwrgkkv",
-  "owner": "cse_019pwcV4ssoZS2xFbfqAG1gY"
- },
  "content": {
   "html": "<p>hi Tanishq,</p><p>sorry to hear that, and thanks for letting us know.</p><p>think of Akshay as a B2B influencer: a sponsored appearance on the pod works like influencer marketing, it puts you in front of founders, CXOs and investors. It's also what lets us keep doing the work we love, sustainably.</p><p>if plans change, do get in touch.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Re: Re: Judged on results, in public: a founder story from Hazaribagh for Founder Thesis",
@@ -53,6 +51,13 @@
    "attempt": "att-vfezwrgkkv",
    "event": "claimed",
    "owner": "cse_019pwcV4ssoZS2xFbfqAG1gY"
+  },
+  {
+   "at": "2026-12-10T00:52:29+00:00",
+   "event": "outcome",
+   "evidence": "sent 2026-12-10T00:52:18Z, Sent copy 2283, To tanishq, Cc ad@, no difference",
+   "provider_id": "send:c29cf265-eb2c-4bba-9a9d-446bebc30ebc",
+   "result": "accepted"
   }
  ],
  "id": "tanishq-close-20261210",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-10T00:50:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 09:38 JST (cse_019pwcV2nKsutD1iLyAWtuJS), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1904",
  "to_refs": [
   "people:42f19a301a7f817f9e87e0db3920b770"
