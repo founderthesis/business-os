@@ -9,7 +9,9 @@
   "Claude note line '2026-12-10: Zoya sent misc nudge 1 to Pritha: book Ashissh's 45-minute feature call at podm.in/ft-feature (decision 743); nudge 2 on 17 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f813bb9ead0837bc0b956",
+  "at": "2026-12-10T04:44:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 4 misc chase nudge 1 (7 days after our 1 Dec ask to book the feature call, nothing booked or received since); feature calls book at podm.in/ft-feature, 45 minutes (decision 743); carried from the 9 Dec 17:42 run (ad@ outage)",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "b6fe5f06-92a4-4d65-95c6-44702aa88941",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f813bb9ead0837bc0b956",
+   "at": "2026-12-10T04:44:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "scanbo-feature-call-nudge1-20261210",
