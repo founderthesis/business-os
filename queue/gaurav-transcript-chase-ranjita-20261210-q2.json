@@ -14,9 +14,21 @@
   "authority": "Team asks: Ranjita's transcript chase, once after 2 days (Rules for Zoya, 'Asks of the team'; decision 644); SLOW Row change 43219a301a7f8168bea7c3d45bfbe9bb; rechecked 10 Dec 11:0xZ: Transcript file still empty, Status Recorded",
   "evidence_ref": "notion:activity:43219a301a7f8168bea7c3d45bfbe9bb"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T11:53:00+00:00",
+   "attempt": "att-ygexbhdrga",
+   "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T11:53:00+00:00",
+  "attempt": "att-ygexbhdrga",
+  "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+ },
  "content": {
   "parts": [
    {
@@ -42,6 +54,12 @@
   {
    "at": "2026-12-10T11:02:25+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T11:53:00+00:00",
+   "attempt": "att-ygexbhdrga",
+   "event": "claimed",
+   "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
   }
  ],
  "id": "gaurav-transcript-chase-ranjita-20261210-q2",
@@ -49,7 +67,7 @@
  "not_before": "2026-12-10T11:05:00+00:00",
  "rule_version": "WhatsApp one-shot of the 10 Dec 19:38 JST wake (session_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0; whatsapp.txt and zoya-day duties read; requeued after the 12:53 JST block",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
