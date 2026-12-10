@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 1 (chain 2) to Pratibha for Vaibhav; next 17 Dec, 5 working days (PR coordination) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81b99d25d62fee6a6b1f",
+  "at": "2026-12-10T06:49:31+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) mail 1; held 7 Dec for the 7-day rule after Zoya's 3 Dec link to Pratibha; nothing from Pratibha and no booking on Akshay's calendar since her 3 Dec 'will do the needful at the earliest'",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "sent-3fe9984a-6fbb-436c-9185-3213424e2114",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81b99d25d62fee6a6b1f",
+   "at": "2026-12-10T06:49:31+00:00",
+   "event": "applied"
   }
  ],
  "id": "vaibhav-precall-step1-20261210b",
