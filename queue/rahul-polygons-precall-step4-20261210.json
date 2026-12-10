@@ -1,0 +1,61 @@
+{
+ "action_key": "41119a301a7f81278098c7f5a4743ee9:followup:seq-2-4:2026-12-10T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 4 to Radhika (Rahul Agrawal)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 41119a301a7f81278098c7f5a4743ee9:followup:seq-2-4:2026-12-10T00:00:00+09:00, Engagement 41119a301a7f81278098c7f5a4743ee9, body the sent plain text)",
+  "Next action: replace only 'Zoya [followup seq-2-4 2026-12-10T00:00:00+09:00]: precall step 4 to Radhika on 10 Dec' with 'Zoya [followup seq-2-5 2026-12-18T00:00:00+09:00]: precall step 5 to Radhika on 18 Dec' (Radhika's segment stays)",
+  "Zoya date = 2026-12-18",
+  "Chase step = 4",
+  "Waiting on: Zoya and Guest or PR stay",
+  "Last activity = '10 Dec, Zoya to Radhika: precall step 4 (Rahul Agrawal)'",
+  "Claude note line '2026-12-10: Zoya sent precall step 4 (timing angle; no verified peers for Polygons, so peers not used) to Radhika; step 5 on 18 Dec (chain day 40) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 2 (Tier 2) step 4; the peers angle had no verified fit for Polygons Design (routine 2: 'no verified fit: use another mail's angle'), so mail 5's timing angle; 7 days after step 3 (3 Dec); interest check (Akshay, 3 Dec); call named per decision 569",
+  "evidence_ref": "notion:engagement:41119a301a7f81278098c7f5a4743ee9"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Radhika,</p><p>if now isn&#x27;t a good time for Rahul, just tell us when suits better and we&#x27;ll check back then. or whenever he&#x27;d like to share his story with our audience, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Founder Thesis \u2013 Rahul Agrawal | The Business Behind Reinventing a Spoon",
+  "text": "hi Radhika,\n\nif now isn't a good time for Rahul, just tell us when suits better and we'll check back then. or whenever he'd like to share his story with our audience, you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41119a301a7f81278098c7f5a4743ee9",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "41119a301a7f81278098c7f5a4743ee9",
+   "property": "Status"
+  },
+  {
+   "equals": "3",
+   "page": "41119a301a7f81278098c7f5a4743ee9",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T08:59:08+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "rahul-polygons-precall-step4-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T09:20:00+00:00",
+ "recipient_note": "Reply on Zoya's 3 Dec step 3 (latest on the thread; nothing from Radhika since 6 Nov): To Radhika, Cc Akshay.",
+ "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2020",
+ "to_refs": [
+  "people:41119a301a7f816eb7f8d2837a9b4c13"
+ ],
+ "voice": "zoya"
+}
