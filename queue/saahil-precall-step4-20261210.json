@@ -1,0 +1,62 @@
+{
+ "action_key": "3f019a301a7f81a9bf29f07073ca768a:followup:seq-2-4:2026-12-10T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 4 to Saahil Goel' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a301a7f81a9bf29f07073ca768a:followup:seq-2-4:2026-12-10T00:00:00+09:00, Engagement 3f019a301a7f81a9bf29f07073ca768a, body the sent plain text)",
+  "Next action: replace only 'Zoya [followup seq-2-4 2026-12-10T00:00:00+09:00]: precall step 4 to Saahil (Muskaan in Cc) on 10 Dec' with 'Zoya [followup seq-2-5 2026-12-17T00:00:00+09:00]: precall step 5 to Saahil (Muskaan in Cc) on 17 Dec'",
+  "Zoya date = 2026-12-17",
+  "Chase step = 4",
+  "Waiting on: Zoya and Guest or PR stay",
+  "Last activity = '10 Dec, Zoya sent precall step 4 to Saahil'",
+  "Claude note line '2026-12-10: Zoya sent precall step 4 to Saahil, Cc Muskaan (listing angle; Tier 1 inbound weekly to 5 Jan, next 17 Dec; step 5, the bypass mail, is skipped as there is no PR now) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) step 4, one public detail (Shiprocket's Aug 2026 listing, from the eval); Tier 1 inbound weekly to the end of month 3 (decision 375); Tier 1 reads as a warm, settled invitation (Akshay, 9 Dec); call named per decision 569",
+  "evidence_ref": "notion:engagement:3f019a301a7f81a9bf29f07073ca768a"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42b19a301a7f81628145ebfedc9c4afc",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Saahil,</p><p>Shiprocket&#x27;s first few months as a listed company would make a great conversation, and Akshay would love to hear the full story from you. whenever it suits, you can book a 30-minute planning call with him here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Saahil Goel <> Founder Thesis",
+  "text": "hi Saahil,\n\nShiprocket's first few months as a listed company would make a great conversation, and Akshay would love to hear the full story from you. whenever it suits, you can book a 30-minute planning call with him here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81a9bf29f07073ca768a",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81a9bf29f07073ca768a",
+   "property": "Status"
+  },
+  {
+   "equals": "3",
+   "page": "3f019a301a7f81a9bf29f07073ca768a",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T08:59:41+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "saahil-precall-step4-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T09:20:00+00:00",
+ "recipient_note": "Reply on Zoya's 3 Dec step 3 (latest on the thread, no reply from Shiprocket): To Saahil, Cc Muskaan Tandon and Akshay, as on that message.",
+ "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2043",
+ "to_refs": [
+  "people:3f019a301a7f810bbe73c0a49f4b27b2"
+ ],
+ "voice": "zoya"
+}
