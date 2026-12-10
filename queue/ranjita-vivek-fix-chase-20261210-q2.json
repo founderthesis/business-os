@@ -11,9 +11,21 @@
   "authority": "Feature correction chase (decision 748): one DM a day while a fix is missing, naming only what is still wrong; checked live 10 Dec 02:5xZ; rechecked live 10 Dec 11:0xZ: meta, og and twitter descriptions and structured data still carry the line",
   "evidence_ref": "notion:3f219a301a7f815e8d20d3583af31ee2"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T11:53:20+00:00",
+   "attempt": "att-hmhpbferpd",
+   "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T11:53:20+00:00",
+  "attempt": "att-hmhpbferpd",
+  "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+ },
  "content": {
   "parts": [
    {
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-10T11:02:30+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T11:53:20+00:00",
+   "attempt": "att-hmhpbferpd",
+   "event": "claimed",
+   "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261210-q2",
@@ -36,7 +54,7 @@
  "not_before": "2026-12-10T11:05:00+00:00",
  "rule_version": "WhatsApp one-shot of the 10 Dec 19:38 JST wake (session_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0; whatsapp.txt and zoya-day duties read; requeued after the 12:53 JST block",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
