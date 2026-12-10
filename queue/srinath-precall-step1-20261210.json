@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 1 (rebook nudge, 3 working days after the 6 Dec ask, Tier 1 inbound) to Srinath, Cc Vishnupriya; step 2 on 15 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-816e-b437-f80bbbf742cf",
+  "at": "2026-12-10T10:58:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) step 1 after Akshay's 6 Dec call 'ask again to book a precall, remain polite' (rebook ask sent 6 Dec JST); Tier 1 inbound: 3 working days after our last ask until a month after Captured (23 Nov) (decision 375); warm, short, no pressure (Akshay, 9 Dec Tier 1 rule); call named per decision 569",
@@ -65,6 +67,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2316 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-816e-b437-f80bbbf742cf",
+   "at": "2026-12-10T10:58:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "srinath-precall-step1-20261210",
