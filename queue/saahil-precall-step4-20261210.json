@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent precall step 4 to Saahil, Cc Muskaan (listing angle; Tier 1 inbound weekly to 5 Jan, next 17 Dec; step 5, the bypass mail, is skipped as there is no PR now) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-8188-91c1-ec97be236997",
+  "at": "2026-12-10T10:57:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 1 (Tier 1) step 4, one public detail (Shiprocket's Aug 2026 listing, from the eval); Tier 1 inbound weekly to the end of month 3 (decision 375); Tier 1 reads as a warm, settled invitation (Akshay, 9 Dec); call named per decision 569",
@@ -65,6 +67,11 @@
    "event": "reconciled",
    "evidence": "Zoya Sent folder item 2313 (sent 10 Dec 09:54-09:59Z), one copy; sender run cse_019pwcV1FQFA7DvYen83da76 left no outcome commit",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-8188-91c1-ec97be236997",
+   "at": "2026-12-10T10:57:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "saahil-precall-step4-20261210",
