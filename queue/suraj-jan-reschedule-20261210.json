@@ -7,7 +7,7 @@
   "Claude note line '2026-12-10: Zoya told Vibhuti the 11 Dec recording moves to January and asked for a January slot (podm.in/book)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Guest side can't make a booked call (Rules for Zoya section 5, decision 398): Zoya replies and asks for a fresh slot at podm.in/book; Suraj moved the 11 Dec recording to January in writing on WhatsApp to Akshay (10 Dec 10:50Z) after Akshay asked to postpone; wording adapted from 'Reschedule after guest cancels'",
@@ -17,8 +17,11 @@
   {
    "at": "2026-12-10T11:54:29+00:00",
    "attempt": "att-kvppzkhzgy",
+   "evidence": null,
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "5301404d-6a6c-4dad-a6eb-200bdc440fc7",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T11:54:29+00:00",
-  "attempt": "att-kvppzkhzgy",
-  "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
- },
  "content": {
   "html": "<p>hi Vibhuti,</p><p>as Suraj and Akshay discussed on WhatsApp today, we're moving tomorrow's recording to January, since Suraj is on leave until 2 Jan. we're taking the 11 Dec slot off the calendar.</p><p>whenever convenient, you can book a 2-hour recording slot in January here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Suraj Dodeja <> Founder Thesis",
@@ -59,6 +57,13 @@
    "attempt": "att-kvppzkhzgy",
    "event": "claimed",
    "owner": "cse_019pwcV317aQJAnfH8bM1XjJ"
+  },
+  {
+   "at": "2026-12-10T11:56:23+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "5301404d-6a6c-4dad-a6eb-200bdc440fc7",
+   "result": "accepted"
   }
  ],
  "id": "suraj-jan-reschedule-20261210",
@@ -67,7 +72,7 @@
  "recipient_note": "Reply on our 9 Dec day-before note thread (Suraj Dodeja <> Founder Thesis, Sent 2278), the newest guest thread: To Vibhuti (Pitchfork, who books); Cc Suraj and everyone on that note, and Akshay.",
  "rule_version": "zoya-day wake 10 Dec 19:38 JST (cse_019pwcV1VKuCX7gCPNkKmmb6), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2278",
  "to_refs": [
   "people:3f019a301a7f81a88f34c99a8a6b8b9b"
