@@ -1,0 +1,63 @@
+{
+ "action_key": "3f019a301a7f81b68a3ccac523059a12:followup:seq-5-3:2026-12-10T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: form chaser 3 to Dhruv (Sameet Gupte)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a301a7f81b68a3ccac523059a12:followup:seq-5-3:2026-12-10T00:00:00+09:00, Engagement 3f019a301a7f81b68a3ccac523059a12, Episode 40d19a301a7f8104b2d4d1322f8323d9, body the sent plain text)",
+  "Next action: replace only 'Zoya [followup seq-5-3 2026-12-10T00:00:00+09:00]: form chaser 3 on 10 Dec, to Dhruv, Sameet in Cc' with 'Zoya [followup seq-5-4 2026-12-17T00:00:00+09:00]: form chaser 4 on 17 Dec, to Dhruv, Sameet in Cc' (other segments stay)",
+  "Zoya date = 2026-12-17",
+  "Chase step = 3",
+  "Waiting on: Zoya and Guest or PR stay",
+  "Last activity = '10 Dec, Zoya to Dhruv (Sameet Gupte): form chaser 3'",
+  "Claude note line '2026-12-10: Zoya sent form chaser 3 (team version, photo offer) to Dhruv, Cc Himanshu and Sameet; chaser 4 on 17 Dec (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Zoya SLOW routine 5 mail 3 (team version, word for word), 7 days after chaser 2 went (3 Dec) (decision 523); release Thu 1 Apr 2027, more than two weeks away",
+  "evidence_ref": "notion:engagement:3f019a301a7f81b68a3ccac523059a12"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f119a301a7f81679e81c949753b9a1e",
+  "people:3f019a301a7f81459960ce7b86a33782",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Dhruv,</p><p>I can fill in the info and assets for Sameet&#x27;s episode on your behalf. just reply with a hi-res photo of Sameet (at least 1000 px wide, face clearly visible) and I&#x27;ll take the rest from Sameet&#x27;s LinkedIn and EvoluteIQ&#x27;s site.</p><p>or if you&#x27;d prefer to fill it in yourself: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Next Steps | Sameet Gupte @ EvoluteIQ <> Founder Thesis",
+  "text": "hi Dhruv,\n\nI can fill in the info and assets for Sameet's episode on your behalf. just reply with a hi-res photo of Sameet (at least 1000 px wide, face clearly visible) and I'll take the rest from Sameet's LinkedIn and EvoluteIQ's site.\n\nor if you'd prefer to fill it in yourself: podm.in/thank-you\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81b68a3ccac523059a12",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3f019a301a7f81b68a3ccac523059a12",
+   "property": "Status"
+  },
+  {
+   "equals": "2",
+   "page": "3f019a301a7f81b68a3ccac523059a12",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-10T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-10T09:01:35+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "sameet-form-chaser3-20261210",
+ "mode": "live",
+ "not_before": "2026-12-10T09:20:00+00:00",
+ "recipient_note": "Reply on Zoya's 3 Dec chaser 2 (latest on the thank-you thread, nothing from their side since): To Dhruv, Cc Himanshu, Sameet and Akshay, as on that message.",
+ "rule_version": "zoya-slow composer 10 Dec 17:49 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2022",
+ "to_refs": [
+  "people:3ee19a301a7f81c0849bc3273a69a251"
+ ],
+ "voice": "zoya"
+}
