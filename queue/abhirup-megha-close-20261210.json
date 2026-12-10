@@ -6,7 +6,9 @@
   "Claude note line '2026-12-10: Megha (Kommune) said they want organic only; Zoya sent the close note (decision 379), They declined'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a301a7f81dd993bd800f9de88ac",
+  "at": "2026-12-10T08:47:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya 'A no to paying' (decision 379) and wording 'Sponsored turned down: close note with the influencer line' (decision 196); free feature line left out, Tier Sponsored + paid article never gets one (decision 736); the no came from a PR, so no revival",
@@ -58,6 +60,11 @@
    "evidence": "Sent Mail:2296 To Megha, Cc ad@",
    "provider_id": "7c0ea237-03e3-4134-8865-7f884a61ef92",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a301a7f81dd993bd800f9de88ac",
+   "at": "2026-12-10T08:47:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "abhirup-megha-close-20261210",
