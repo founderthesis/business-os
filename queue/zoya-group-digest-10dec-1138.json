@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0c b digest (decision 304); composed by the WhatsApp one-shot of 10 Dec 11:38 JST",
   "evidence_ref": "notion:activity:43219a301a7f815f89cafd87da12e175"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-10T03:54:07+00:00",
+   "attempt": "att-enjwyzpzwb",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-10T03:54:07+00:00",
+  "attempt": "att-enjwyzpzwb",
+  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-10T02:50:36+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-10T03:54:07+00:00",
+   "attempt": "att-enjwyzpzwb",
+   "event": "claimed",
+   "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
   }
  ],
  "id": "zoya-group-digest-10dec-1138",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-10T03:00:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot of the 10 Dec 11:38 JST wake; Rules for Zoya and wording page read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
