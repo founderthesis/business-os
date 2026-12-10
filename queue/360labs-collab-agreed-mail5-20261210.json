@@ -9,7 +9,9 @@
   "Team tasks row '\ud83d\udcdd Prithvi Raj Agrawal' (Owner Ranjita, Task type Publish, Post '\ud83d\udcdd Feature + LinkedIn collab', Task due date 2027-01-13, Engagement 41b19a301a7f8161910fd2e5e11666e0, Source ID cal:feature:41b19a301a7f8161910fd2e5e11666e0)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43219a30-1a7f-81af-b945-ee1d6e883f52",
+  "at": "2026-12-10T14:49:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 5 (decision 759); FAST STEP 1 reply",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails:cc1c260e-f02e-4d94-a930-f8b06be155b5",
    "result": "accepted"
+  },
+  {
+   "activity": "43219a30-1a7f-81af-b945-ee1d6e883f52",
+   "at": "2026-12-10T14:49:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "360labs-collab-agreed-mail5-20261210",
