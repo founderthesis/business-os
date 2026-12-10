@@ -5,7 +5,7 @@
   "Claude note line '2026-12-10: Sarika nudged in Zoya <> Team on Ramki's 17 Dec date (asked 7 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release step 2 (routines/zoya-day.md; Sarika confirms the date 10 days out); team ask nudge after 2 working days (Rules for Zoya 'Team deliverables'); SLOW Row change 43219a301a7f81178e63e5dd2e879d33",
@@ -16,16 +16,17 @@
    "at": "2026-12-10T03:54:09+00:00",
    "attempt": "att-xvmmndxxwk",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-10T03:54:44+00:00",
+     "provider_id": "3EB091EE8BBABDEA158E87",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-10T03:54:09+00:00",
-  "attempt": "att-xvmmndxxwk",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "parts": [
    {
@@ -53,6 +54,13 @@
    "attempt": "att-xvmmndxxwk",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T03:54:44+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB091EE8BBABDEA158E87",
+   "result": "accepted"
   }
  ],
  "id": "ramki-date-nudge-sarika-20261210",
@@ -60,7 +68,7 @@
  "not_before": "2026-12-10T03:30:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
