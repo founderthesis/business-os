@@ -6,7 +6,7 @@
   "Claude note line (top): '2026-12-10: Zoya sent Mail 8 (feature live, collab post up) to Chirag, Ranjita and Akshay in Cc; nothing follows (decision 759)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Wording 'Free feature: the LinkedIn collab', Mail 8 (decision 759), with its bracketed line for a row that agreed to the old post (Chirag 6 Dec 'Yes, works'); Ranjita confirmed the collab post is up ('Done', 9 Dec 05:07Z)",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-10T03:54:53+00:00",
    "attempt": "att-mdbbuwnqdh",
+   "evidence": null,
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb",
-   "parts": {}
+   "parts": {},
+   "provider_id": "c84eb7f9-29af-4b4f-b578-e717ac0b9b1d",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-10T03:54:53+00:00",
-  "attempt": "att-mdbbuwnqdh",
-  "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
- },
  "content": {
   "html": "<p>hi Chirag,</p><p>Ramakant's feature is live: <a href=\"https://www.founderthesis.com/p/ramakant-yadav-scalar-field-the-two\">https://www.founderthesis.com/p/ramakant-yadav-scalar-field-the-two</a></p><p>Akshay has shared it on his LinkedIn with Ramakant as a collaborator. Ramakant just needs to accept the collab request.</p><p>no need for a post from Ramakant any more, the collab replaces it.</p><p>if anything in the article is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Scalar Field <> Founder Thesis Podcast",
@@ -54,6 +52,13 @@
    "attempt": "att-mdbbuwnqdh",
    "event": "claimed",
    "owner": "cse_019pwcV3nZnQuj3sWsMS5Asb"
+  },
+  {
+   "at": "2026-12-10T03:56:18+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "c84eb7f9-29af-4b4f-b578-e717ac0b9b1d",
+   "result": "accepted"
   }
  ],
  "id": "ramakant-mail8-20261210",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-10T02:55:00+00:00",
  "rule_version": "zoya-day wake 10 Dec 11:38 JST (cse_019pwcV1tpn1XuPtKw3Z9r1Y), release b6c2dd0, rules pages read in full (Rules for Zoya 72596/72596, wording 97080/97080, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1764",
  "to_refs": [
   "people:3f819a301a7f81fabfd6ecacf8b07762"
