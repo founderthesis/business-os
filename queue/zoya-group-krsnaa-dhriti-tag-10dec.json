@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted: Krsnaa upload question (from your chat with Dhriti)' (Source WhatsApp, Source ID 'outbox:zoya-group-krsnaa-dhriti-tag-10dec', Engagement 3f019a301a7f81149283e54f0390a198, Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp STEP 0z answer in the Zoya group for Akshay's Zoya tag in an outsider chat (decisions 673, 686)",
@@ -20,17 +20,17 @@
      "at": "2026-12-10T22:51:21+00:00",
      "provider_id": "3EB0F8A34DD1CB395DE8F2",
      "result": "accepted"
+    },
+    "2": {
+     "at": "2026-12-10T22:51:28+00:00",
+     "provider_id": "3EB0E18DFDDEEAFA8C3FAB",
+     "result": "accepted"
     }
    }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-10T22:51:06+00:00",
-  "attempt": "att-gdngeqckdn",
-  "owner": "cse_019pwcV3oMRABzvdeauZkjkT"
- },
  "content": {
   "parts": [
    {
@@ -63,6 +63,13 @@
    "part": 1,
    "provider_id": "3EB0F8A34DD1CB395DE8F2",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-10T22:51:28+00:00",
+   "event": "part_outcome",
+   "part": 2,
+   "provider_id": "3EB0E18DFDDEEAFA8C3FAB",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-krsnaa-dhriti-tag-10dec",
@@ -70,7 +77,7 @@
  "not_before": "2026-12-10T15:00:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot for the 22:45 JST slot of 10 Dec (session_019pwcV1dexAEXqxGiVguq2w, wake session_019pwcV1Zn36yUuSu8pMxzs9)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
