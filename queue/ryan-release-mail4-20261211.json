@@ -7,7 +7,9 @@
   "Next action: 'Zoya: release check +72h (12 Dec 17:00 IST)'; Zoya date 2026-12-12"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-810a-9118-c3c3c7dc8128",
+  "at": "2026-12-11T00:44:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release v3 Mail 4, +24h nudge, nothing found (decisions 601, 638); LinkedIn check 10 Dec 22:5xZ found no post",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "sent-2327-6e2df952-fe19-4704-a9c7-375150a397bf",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-810a-9118-c3c3c7dc8128",
+   "at": "2026-12-11T00:44:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "ryan-release-mail4-20261211",
