@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: thread INBOX:1934: replied (receipt, looping in Akshay)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-819a-be15-cc0109151767",
+  "at": "2026-12-11T06:55:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "New pitch receipt (decisions 584, 632; FAST STEP 1 d): ad@ not on the inbound's From, To or Cc",
@@ -57,6 +59,11 @@
    "evidence": "mcpemails sent 05:52:17Z, Sent Mail:2337",
    "provider_id": "sent:2337",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-819a-be15-cc0109151767",
+   "at": "2026-12-11T06:55:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "tokenpros-receipt-20261211b",
