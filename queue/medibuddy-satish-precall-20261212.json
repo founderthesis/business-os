@@ -37,6 +37,12 @@
   {
    "at": "2026-12-11T23:47:35+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-11T23:48:40+00:00",
+   "by": "zoya-day 12 Dec 08:38",
+   "event": "cancelled",
+   "reason": "subject not exact; requeued as medibuddy-satish-precall-20261212b"
   }
  ],
  "id": "medibuddy-satish-precall-20261212",
@@ -45,7 +51,7 @@
  "recipient_note": "Latest INBOX:1886 Deepa To ad@, Cc Zoya, Shreya, Shree, Prateeti (Digitalflake). To Deepa, Cc the three and Akshay.",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1886",
  "to_refs": [
   "people:3ed19a301a7f815aa995d4618983d727"
