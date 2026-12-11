@@ -5,7 +5,7 @@
   "Claude note line '2026-12-11: Ryan said he will post by morning and repost; \ud83d\udc4d sent; +72h check 12 Dec stands'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement for an update with no ask (decision 404, Rules for Zoya section 5); Ryan's 10 Dec 22:57Z reply to Mail 4, no \ud83d\udc4d on this thread in 7 days",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-11T00:50:59+00:00",
    "attempt": "att-qbnqwutnaj",
+   "evidence": "sent via MCP Emails, Sent copy 2331, To and Cc match",
    "owner": "cse_019pwcV4aiBNxx6C9yAeE2mR",
-   "parts": {}
+   "parts": {},
+   "provider_id": "9c683ca6-ca72-4211-9ed6-c04419a919de",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -28,11 +31,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-11T00:50:59+00:00",
-  "attempt": "att-qbnqwutnaj",
-  "owner": "cse_019pwcV4aiBNxx6C9yAeE2mR"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: WisdomTree Episode releasing Saturday, 5 Dec | un# pod",
@@ -57,6 +55,13 @@
    "attempt": "att-qbnqwutnaj",
    "event": "claimed",
    "owner": "cse_019pwcV4aiBNxx6C9yAeE2mR"
+  },
+  {
+   "at": "2026-12-11T00:52:31+00:00",
+   "event": "outcome",
+   "evidence": "sent via MCP Emails, Sent copy 2331, To and Cc match",
+   "provider_id": "9c683ca6-ca72-4211-9ed6-c04419a919de",
+   "result": "accepted"
   }
  ],
  "id": "ryan-release-thumbs-20261211",
@@ -65,7 +70,7 @@
  "recipient_note": "Same recipients as Mail 4 (Ryan To; Matthew, Taylor, Ava, Sri, Akshay, team@ Cc), all on Ryan's 22:57Z message.",
  "rule_version": "zoya-day wake 11 Dec 09:38 JST (cse_019pwcV3EhduATCxgbsrdgaP), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1942",
  "to_refs": [
   "people:3f019a301a7f81cf8b4dd2c1b0198877"
