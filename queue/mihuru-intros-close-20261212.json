@@ -5,7 +5,7 @@
   "Claude note line '2026-12-12: Zoya closed the investor-intros ask with Maurya on INBOX:1931 (Akshay parked it; decision 705)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Your call 'park' on the Mihuru investor-intros ask (12 Dec); close the loop after a holding reply (decision 705)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-11T23:59:05+00:00",
    "attempt": "att-sjjnqyedjv",
+   "evidence": null,
    "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2367:9f3002be-388a-4042-bd86-8d000a9a395a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:42419a301a7f8111b1fed5bb94c5324a"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-11T23:59:05+00:00",
-  "attempt": "att-sjjnqyedjv",
-  "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj"
- },
  "content": {
   "html": "<p>hi Maurya,</p><p>thanks for sharing the note on Shruti's round. Akshay won't be able to make these investor intros right now, but we'll reach out if that changes.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Founder Thesis guest pitch: Shruti Mehrotra, Mihuru",
@@ -54,6 +52,13 @@
    "attempt": "att-sjjnqyedjv",
    "event": "claimed",
    "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj"
+  },
+  {
+   "at": "2026-12-11T23:59:20+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2367:9f3002be-388a-4042-bd86-8d000a9a395a",
+   "result": "accepted"
   }
  ],
  "id": "mihuru-intros-close-20261212",
@@ -62,7 +67,7 @@
  "recipient_note": "Same recipients as the 10 Dec holding reply on INBOX:1931 (mihuru-intros-holding-20261210).",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1931",
  "to_refs": [
   "people:42419a301a7f812c9ae9c7cb2d6d1a65"
