@@ -11,12 +11,24 @@
   "authority": "Fact check (did the invite arrive?) is a routine reply (Rules for Zoya section 4); invite on ad@ calendar, event 9q68g233jnall38n0961rv690o; FAST STEP 1 b",
   "evidence_ref": "notion:3f719a301a7f81a09de3ee3ad6ad98a3"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-11T13:52:00+00:00",
+   "attempt": "att-wamdpqbefm",
+   "owner": "cse_019pwcV21nERBRR2XXQqXF7G",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f019a301a7f81d5aac6e0b17283d49f",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-11T13:52:00+00:00",
+  "attempt": "att-wamdpqbefm",
+  "owner": "cse_019pwcV21nERBRR2XXQqXF7G"
+ },
  "content": {
   "html": "<p>hi Jaspreet,</p><p>yes, got it. Dr. Renita's call with Akshay is on his calendar for Mon 14 Dec, 1:00 pm IST.</p><p>see you then.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest suggestion: Dr. Renita Rajan, Founder, CHOSEN",
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-11T12:53:50+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-11T13:52:00+00:00",
+   "attempt": "att-wamdpqbefm",
+   "event": "claimed",
+   "owner": "cse_019pwcV21nERBRR2XXQqXF7G"
   }
  ],
  "id": "renita-invite-received-20261211",
@@ -43,7 +61,7 @@
  "recipient_note": "Jaspreet's latest (INBOX:1955) was To Zoya, Cc Kanika and ad@; reply To Jaspreet, Cc Kanika and Akshay.",
  "rule_version": "zoya-day wake 11 Dec 21:38 JST (cse_019pwcV1VHfnBWf6i1NFhS1U), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1955",
  "to_refs": [
   "people:42919a301a7f810fa2cccd7d37f6b21b"
