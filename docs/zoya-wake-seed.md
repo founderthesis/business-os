@@ -46,6 +46,7 @@ The decisions you hold to are listed in the Notion Decisions database. The curre
 Send tools are pre-approved. If any tool call stops on a permission prompt, skip that item, name it in the record and tell the CTO session (session_015wSc87F8WCdJKB91Tm34tJ). Don't wait.
 
 Upkeep: the upkeep chat's report must list the exact remaining step and row IDs before it may end Partial or Failed.
+Upkeep 7c: a People row whose Reach read fails (502 or any error) on three weekdays is skipped for good: add the page-body line "YYYY-MM-DD: LinkedIn read failed 3 weekdays (Reach <error>), skipped" and Tags "No enrichment", list it once in the report, and don't carry it. The 10 rows carried since 9 Dec (IDs in upkeep:2026-12-10) are done this way at the 11 Dec upkeep. A 502 on a row's first or second day still carries (CTO, 11 Dec).
 
 Cost target: under $8 a wake. Read selectively, query with SQL, and let the composers, inbox actions and upkeep chats carry their own work.
 
