@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: thread INBOX:1944: replied (article, not an interview; decision 699)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f813bbf8fc1c27f27947c",
+  "at": "2026-12-11T08:50:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fixed answer: is the feature call recorded or published (decision 699, Rules for Zoya section 4); FAST STEP 1 b",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "d425bcb2-da2c-4928-a855-02a3521269e8",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f813bbf8fc1c27f27947c",
+   "at": "2026-12-11T08:50:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "ameet-article-or-interview-20261211",
