@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: Krsnaa upload question (from your chat with Dhriti)' (Source WhatsApp, Source ID 'outbox:zoya-group-krsnaa-dhriti-tag-10dec', Engagement 3f019a301a7f81149283e54f0390a198, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-817b-9bcd-c0b6bac4c3ab",
+  "at": "2026-12-11T00:44:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0z answer in the Zoya group for Akshay's Zoya tag in an outsider chat (decisions 673, 686)",
@@ -70,6 +72,11 @@
    "part": 2,
    "provider_id": "3EB0E18DFDDEEAFA8C3FAB",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-817b-9bcd-c0b6bac4c3ab",
+   "at": "2026-12-11T00:44:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-krsnaa-dhriti-tag-10dec",
