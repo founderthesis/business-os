@@ -34,6 +34,12 @@
   {
    "at": "2026-12-11T23:47:31+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-11T23:48:44+00:00",
+   "by": "zoya-day 12 Dec 08:38",
+   "event": "cancelled",
+   "reason": "subject not exact; requeued as myinbox-yusuf-sa-20261212b"
   }
  ],
  "id": "myinbox-yusuf-sa-20261212",
@@ -42,7 +48,7 @@
  "recipient_note": "",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1895",
  "to_refs": [
   "people:43119a301a7f81bd8719e88b63a4e841"
