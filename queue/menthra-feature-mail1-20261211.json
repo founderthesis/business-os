@@ -7,7 +7,9 @@
   "Next action: 'Guest or PR: Dinakara to book the feature call (podm.in/ft-feature) and confirm the LinkedIn collab (asked 11 Dec)'; Waiting on: Guest or PR (Akshay off); Zoya date 2026-12-14 (collab Chaser 1); Your call cleared"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-8165-8233-db715022849c",
+  "at": "2026-12-11T00:44:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay: 'ok: send feature Mail 1 to Ragini now' (CTO chat, 11 Dec 01:20 JST), Your call on the Menthra row; wording 'Free feature: the LinkedIn collab' Mail 1 (decision 759)",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "sent-2326-41e34d10-c3d2-48a2-8b5a-cece5b0f6a89",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-8165-8233-db715022849c",
+   "at": "2026-12-11T00:44:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "menthra-feature-mail1-20261211",
