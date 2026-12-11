@@ -1,0 +1,42 @@
+{
+ "action_key": "3f219a301a7f815e8d20d3583af31ee2:fix-chase:2026-12-12",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: HOSMAC correction chase to Ranjita (12 Dec)' linked to the row",
+  "Claude note line '2026-12-12: Ranjita chased (decision 748): description and body still carry the revenue line (live page checked 00:05Z)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Feature correction, daily chase to Ranjita (decision 748, Akshay, 6 Dec)",
+  "evidence_ref": "routines/zoya-day.md Duties: free written feature, step 5"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, still pending on Vivek Desai's (HOSMAC) feature: the revenue figure is still live in two places, 1/ the post's description (Substack: post settings, SEO and social description): \"built HOSMAC from a two-architect practice into a \u20b950 to 60 crore firm\", and 2/ the body: \"by his account, \u20b950 to 60 crore in annual revenue\". please take both out. https://www.founderthesis.com/p/vivek-desais-hosmac-the-doctor-who\nplease reply here once done so I can tell them"
+   }
+  ]
+ },
+ "engagement_ref": "3f219a301a7f815e8d20d3583af31ee2",
+ "expires": "2026-12-12T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-11T23:53:10+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-vivek-fix-chase-20261212",
+ "mode": "live",
+ "not_before": "2026-12-12T04:30:00+00:00",
+ "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
