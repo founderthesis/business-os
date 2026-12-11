@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: holding reply sent to Ananya after Akshay's loop-in; his Tier ask stays on his list (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f8188bddbeaa13a327339",
+  "at": "2026-12-11T04:44:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707; FAST STEP 1 c): Ananya's pitch waits on Akshay's Tier call, already on his list; Akshay looped Zoya in 10 Dec",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2334 f9bdc6cc-dbf9-4c10-8da6-d4f4c79a5a42",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f8188bddbeaa13a327339",
+   "at": "2026-12-11T04:44:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "jasper-ananya-holding-20261211",
