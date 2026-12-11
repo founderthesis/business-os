@@ -169,7 +169,7 @@ Hard on ideas, inventions and incentives; never an accusation of the person. "Di
 
 **Pre-recording checks:** a short list of every fact, date, quote and number to reverify the morning of the recording, plus any technical distinction Sri should not blur (e.g. unlocks raise tradable supply but don't dilute ownership).
 
-**Host card, last page:** ten questions to keep in front of him, one per line, each with a two-to-four-word label, ending on "What is the one thing about the next decade most intelligent people are getting wrong?" and the final follow-up "What is the biggest thing you yourself could be wrong about?"
+**Host card, last page:** ten questions to keep in front of him, one per line, each with a two-to-four-word label, ending on the horizon close (a number for market size, adoption or share, never a price), with the optional "biggest misconception" question under it
 
 The theme spec, question grammar, crystallisation and press ladder below still apply inside each act: they are how the questions get written, not labels on the page. On the page, merge the crystallisation and the press ladder into one short **If he goes vague:** line per act, and never print the name of the move used ("Move: counterfactual"): Sri's brief carries no scaffolding. The long preamble-plus-number shape in "Sri's question grammar" is how he speaks live; the written main question stays short and the numbers sit in Context. Two to three acts should be big-idea questions about the field (Arthur: "Has crypto failed?", "Is that crypto winning, or traditional finance absorbing crypto?"), not only the guest's company mechanics. The intro VO still ships at the end.
 
@@ -315,9 +315,7 @@ His standing obsessions, in order of how reliably he gets there regardless of su
 
 ## Backstory placement
 
-Late. 70 to 85% of the runway. Measured arrivals: Sam 43:13 of 51 minutes, Vivek 49:10, Yat 54:42. In two episodes it never arrives.
-
-Never Theme 1. The on-ramp is a demystify question, not a biography question.
+Optional (decision 777, Akshay, 11 Dec 2026, after the 51-episode review: backstory sat at 70 to 85% of the runtime in only 4 of 51 episodes, all older; in the 12 current-era ones it was absent in 7, the opener in 3 and after the close in 2). Write it as an optional opener when the guest is known for the story (a failed first company, an early fund, a famous exit: Pathy, "I want to start by going back before Cast, before Circle"). Otherwise leave it out of the run of show and keep one origin question in reserve.
 
 His origin questions are corporate and numeric: "how did you land up at GSR", "what was the AUM at that point in time", "when did you get orange-pilled". Across 44 transcripts there is one personal-life question. **Do not write:** the hardest month, the low point, what kept you up at night, childhood, family, mentors.
 
@@ -325,15 +323,13 @@ Give the backstory theme a callback line to the opening question. He does this o
 
 ## The close
 
-Two closes; use the conviction close by default, the horizon as an option.
-
-**Conviction close (Sri's brief):** "What's the one thing about the next decade of finance that you think most intelligent people today are getting fundamentally wrong?" Then: "And what is the biggest thing you yourself could be wrong about?"
-
-**Horizon close:** one question with a number attached.
+Horizon close by default (decision 776, Akshay, 11 Dec 2026, after the 51-episode review: Sri used a horizon close 23 times and the conviction close 0 times, not even when it sat on his own Arthur brief). One question, a three-year or 2030 horizon, with a number asked for market size, adoption or share. Never a price (decision 688).
 
 > "Jim, what would a successful tokenized capital market look like to you in 2030?"
 > "what would be your three-year projection around what sky issuance will be at? Where do you see your TVL? Just paint that picture."
 > "Let's take a one and a half year from now and a three year horizon. What's your take on the TVL?"
+
+Optional last question, under it: the biggest misconception, in his words ("What do you think is the sort of biggest misconception that tradi has about defi and blockchain?", Parfin, which drew five strong minutes); write it in decision 688 vocabulary. The conviction close ("what are most intelligent people getting wrong") is retired as the default.
 
 Put it in the dossier as its own short section after the last theme, not buried inside one.
 
@@ -518,7 +514,7 @@ Each of these is a real failure, not a hypothetical.
 
 - **Don't skip Phase 1b.** Even with good web results, the transcripts and the guest's own posts are mandatory. Sri's best segments come from what the guest said and posted, never from a press summary. Skipping it is the failure this skill exists to fix
 - **Don't write clean journalist questions.** Sharp, short, single-clause and adversarial is the wrong host. Preamble plus his own number plus the ask
-- **Don't open Theme 1 on backstory.** It is the single most common structural error. Backstory goes at 70 to 85%
+- **Don't build an act on backstory by default.** It is optional (decision 777): the opener only when the guest is known for the story, otherwise one reserve question
 - **Don't write an emotional origin question.** No hardest month, no low point, no childhood
 - **Don't accuse the guest.** Take the controversy and ask the systems question underneath it
 - **Don't ship a dossier with no comprehension checks.** One turn in three is this move
@@ -575,3 +571,4 @@ A dossier that only helps two insiders enjoy themselves has failed. Every theme 
 - 2026-12-11: review of Sri's recent tapes (Adrian, Ryan Louvar, Pathy, Arthur against our dossiers and his own Arthur brief), at Akshay's ask ("go through past transcripts of recordings by Sri and see if any lessons there on how to ask questions", Mike Cagney engagement chat). Added "What the recent tapes show" under Sri's brief format. Two findings contradict standing rules and went to Akshay first: the horizon close was used in four of five recent tapes and the conviction close in none; backstory came first (Pathy, Zackon) or after the close (Adrian), not at 70 to 85%.
 - 2026-12-11: Sarika's review of the Mike Cagney dossier (WhatsApp, Google Doc "Mike Cagney - A slightly different angle"), agreed by the engagement chat and applied: treat a guest's recycled set pieces as clues and press where the shorthand breaks ("If truth replaces trust onchain, why does this deal still need Wilmington Trust as trustee and tZERO as custodian?"), not as lines to cut short; keep one idea per opening act (split "why the asset is useful" from "who controls it"); ask what happens on default and who takes the haircut for any securitized product; name the incumbent's own version of the guest's product (DTCC's October 2026 tokenization service); frame a pond-and-ocean metaphor as who sets the price once capital flows in.
 - 2026-12-11: 51-episode review of the un# archive at Akshay's ask ("read more than just the last 4"). Corrected three lines it contradicted: the bimodal question shape, aarnâ "in nearly every episode" (0 of 12 current-era), and the Alexander 50:51 backstory citation (not on the tape). Added: one ask per main question, never a price in the horizon close. The default close and backstory placement are with Akshay: across 51 episodes the conviction close was used 0 times and the horizon close 23; backstory landed at 70 to 85% in 4 episodes and was absent in 7 of 12 current-era ones.
+- 2026-12-11: Akshay, "yes to both" (Mike Cagney engagement chat), on the 51-episode review: the horizon close with a number is the default and the conviction close is retired (decision 776); backstory is optional, the opener only when the guest is known for the story (decision 777).
