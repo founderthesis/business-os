@@ -6,7 +6,9 @@
   "Claude note line '2026-12-11: FT invite sent to Utkrishta on Akshay's ask (ft-g-mail r1); follow-ups from the page body draft'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f81c8949be73b391eb67f",
+  "at": "2026-12-11T04:55:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's ask in the Zoya group, 10 Dec: 'Invite to founder thesis podcast as a guest' (Your call on the row); ft-g-mail initial, r1 drafted by the engagement chat",
@@ -59,6 +61,11 @@
    "evidence": "sent 2026-12-11T04:52Z, To guest, Cc Akshay, as resolved",
    "provider_id": "send_id:788de995-6ed2-40bd-bcd6-83048f14c6fb",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f81c8949be73b391eb67f",
+   "at": "2026-12-11T04:55:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "utkrishta-ft-invite-20261211",
