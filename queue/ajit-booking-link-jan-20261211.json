@@ -6,7 +6,9 @@
   "Next action: Guest or PR segment becomes 'Guest or PR: Sharon (Clarity Comms) to book Ajit\\'s 2-hour recording at podm.in/book, 12 to 15 Jan or after 19 Jan (link sent 11 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f8148a84ac5b898c43591",
+  "at": "2026-12-11T08:59:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Slot asks are self-service: podm.in/book for a recording after the call (decision 425, Rules for Zoya section 5); Tier 2, precall done; FAST STEP 1 b",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:93998151-9ff6-4c42-8791-2927cb4a5d2f",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f8148a84ac5b898c43591",
+   "at": "2026-12-11T08:59:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "ajit-booking-link-jan-20261211",
