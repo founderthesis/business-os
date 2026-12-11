@@ -10,7 +10,9 @@
   "Claude note line '2026-12-10: Zoya sent LT check-in 2 (their 10 to 15 Dec window, podm.in/book) to Kritika, Cc Akshay; a booking goes to the calendar run; nothing by then: check-in 3 on 10 Mar 2027 (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-812e-9794-dd53567f7531",
+  "at": "2026-12-11T00:44:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 7 LT check-in 2 on their date: Kritika (16 Oct) offered to work out a recording date in 10 to 15 Dec and Akshay agreed in writing ('Yes that should work'), so the recording link is his own call (decision 654 exception); a date they name wins over the nurture schedule; Akshay in Cc (routine 7)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "sent-2328-006eab07-13e8-4226-94f8-242a730b1b74",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-812e-9794-dd53567f7531",
+   "at": "2026-12-11T00:44:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "vikram-ivycap-lt-checkin2-20261211",
