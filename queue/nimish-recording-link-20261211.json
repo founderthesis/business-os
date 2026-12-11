@@ -6,7 +6,9 @@
   "Claude note line '2026-12-11: thread INBOX:1958: replied (thanks for the deck slides) with the recording link podm.in/studio and podm.in/prepare for Fri 18 Dec 14:00 IST (STEP 0r)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f81ccb62ec19ec828974a",
+  "at": "2026-12-11T14:50:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording link (wording page 'Recording link', approved), FAST STEP 0r (decision 445), podm.in/studio and podm.in/prepare approved links; it also acknowledges Sourav's slides (decision 200, reply action 41d19a301a7f81b4b6bfe223693cb2af:reply:msg-INBOX-1958)",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "mcpe-275454b5-2aa4-4984-bd2a-341e6c12528c",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f81ccb62ec19ec828974a",
+   "at": "2026-12-11T14:50:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "nimish-recording-link-20261211",
