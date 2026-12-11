@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: Ryan said he will post by morning and repost; \ud83d\udc4d sent; +72h check 12 Dec stands'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f81b18922d27ebb738c00",
+  "at": "2026-12-11T02:43:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement for an update with no ask (decision 404, Rules for Zoya section 5); Ryan's 10 Dec 22:57Z reply to Mail 4, no \ud83d\udc4d on this thread in 7 days",
@@ -62,6 +64,11 @@
    "evidence": "sent via MCP Emails, Sent copy 2331, To and Cc match",
    "provider_id": "9c683ca6-ca72-4211-9ed6-c04419a919de",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f81b18922d27ebb738c00",
+   "at": "2026-12-11T02:43:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "ryan-release-thumbs-20261211",
