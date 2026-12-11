@@ -5,7 +5,7 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored + paid article: no organic slot' to Dhananjay on INBOX:1873 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' (12 Dec); wording 'Sponsored + paid article: no organic slot (founder wrote directly)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-11T23:56:30+00:00",
    "attempt": "att-rhjqdpwedm",
+   "evidence": null,
    "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2359:aad64b49-c462-4d0f-ac5b-03d81adc0017",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-11T23:56:30+00:00",
-  "attempt": "att-rhjqdpwedm",
-  "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj"
- },
  "content": {
   "html": "<p>hey Dhananjay!</p><p>thanks for writing in - Akshay loves what you're building at Timble.</p><p>unfortunately we can't offer an organic slot on Founder Thesis right now. the only way we can feature you is through our sponsored route, with pricing starting at INR 20,000 (or USD 250).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Founder Thesis: selling to banks as India's fraud rules change",
@@ -53,6 +51,13 @@
    "attempt": "att-rhjqdpwedm",
    "event": "claimed",
    "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj"
+  },
+  {
+   "at": "2026-12-11T23:56:44+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2359:aad64b49-c462-4d0f-ac5b-03d81adc0017",
+   "result": "accepted"
   }
  ],
  "id": "timble-dhananjay-sa-20261212",
@@ -61,7 +66,7 @@
  "recipient_note": "Latest INBOX:1873 Dhananjay To Akshay's other alias and Zoya, Cc Timble sales, his second address, ad@. Same set as the 9 Dec holding reply: To Dhananjay, Cc Timble sales and Akshay.",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1873",
  "to_refs": [
   "people:43019a301a7f81feae57cc1923c2e5c6"
