@@ -34,6 +34,12 @@
   {
    "at": "2026-12-11T23:47:47+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-11T23:48:48+00:00",
+   "by": "zoya-day 12 Dec 08:38",
+   "event": "cancelled",
+   "reason": "subject not exact; requeued as wobble-vidya-sa-20261212b"
   }
  ],
  "id": "wobble-vidya-sa-20261212",
@@ -42,7 +48,7 @@
  "recipient_note": "",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1811",
  "to_refs": [
   "people:42f19a301a7f817eb152e0f28a520a64"
