@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: still open' (Source WhatsApp, Source ID 'open:AC7F16457EE272C2B733502945F60E6A', Engagement 43219a301a7f81cdb38deca2fe530f81, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-81a1-bda5-da91a39fa58b",
+  "at": "2026-12-11T00:44:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0a2 still-open report (decisions 315, 330)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB064CF2AA67E2BC2B15F",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-81a1-bda5-da91a39fa58b",
+   "at": "2026-12-11T00:44:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-open-utkrishta-11dec",
