@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: thread INBOX:1954: replied \ud83d\udc4d (Sharon will share Ajit's January slots; decision 404)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f81948e75cff7f86cdbea",
+  "at": "2026-12-11T14:50:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of an update with no ask, once per thread per 7 days (decision 404); FAST STEP 1",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpe-0671c2f6-8323-42f0-876c-1ebfb981b601",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f81948e75cff7f86cdbea",
+   "at": "2026-12-11T14:50:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "ajit-sharon-thumbs-20261211",
