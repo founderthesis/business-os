@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: captured Utkrishta Kumar invite' (Source WhatsApp, Source ID 'outbox:zoya-group-utkrishta-invite-ack-10dec', Engagement 43219a301a7f81cdb38deca2fe530f81, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-81bd-89d5-edce3e39c016",
+  "at": "2026-12-11T00:45:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0 ack and 0a reply to Akshay's own message (Akshay, 27 Nov; decision 304)",
@@ -70,6 +72,11 @@
    "part": 2,
    "provider_id": "3EB0F6F9B732E1761B7759",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-81bd-89d5-edce3e39c016",
+   "at": "2026-12-11T00:45:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-utkrishta-invite-ack-10dec",
