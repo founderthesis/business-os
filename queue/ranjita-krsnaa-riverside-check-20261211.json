@@ -5,7 +5,7 @@
   "Claude note line '2026-12-11: asked Ranjita to confirm Krsnaa's Riverside upload (decision 746); Zoya mails Dhriti once she answers'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Inbox actions 11 Dec on Akshay's Your call (Zoya updates them by mail): Ranjita checks Riverside and tells Zoya (decision 746: Riverside file proof is Ranjita's)",
@@ -16,16 +16,17 @@
    "at": "2026-12-11T03:51:31+00:00",
    "attempt": "att-dkgncfrvts",
    "owner": "cse_019pwcV1e4mQzh3GhduBySNt",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-11T03:55:39+00:00",
+     "provider_id": "3EB097693D55EBC9B46877",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-11T03:51:31+00:00",
-  "attempt": "att-dkgncfrvts",
-  "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
- },
  "content": {
   "parts": [
    {
@@ -53,6 +54,13 @@
    "attempt": "att-dkgncfrvts",
    "event": "claimed",
    "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
+  },
+  {
+   "at": "2026-12-11T03:55:39+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB097693D55EBC9B46877",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-krsnaa-riverside-check-20261211",
@@ -60,7 +68,7 @@
  "not_before": "2026-12-11T03:30:00+00:00",
  "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
