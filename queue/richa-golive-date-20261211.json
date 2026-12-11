@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: thread INBOX:1948: replied (go live Tue 15 Dec, decision 758)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f81059824d5006d3e5c94",
+  "at": "2026-12-11T08:59:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Publishing calendar: a timeline ask from the guest side gets the Go live date (decision 758, routines/zoya-day.md); FAST STEP 1 b",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:4541317a-7f75-4208-a43b-fd62edcd3750",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f81059824d5006d3e5c94",
+   "at": "2026-12-11T08:59:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "richa-golive-date-20261211",
