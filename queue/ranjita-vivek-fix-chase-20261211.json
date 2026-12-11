@@ -5,7 +5,7 @@
   "Claude note line '2026-12-11: Ranjita chased (decision 748): description still carries the revenue line'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature correction chase (decision 748): one DM a day while a fix is missing, naming only what is still wrong; checked live 11 Dec 22:4xZ (10 Dec UTC): meta, og and twitter descriptions and structured data still carry the line",
@@ -16,16 +16,17 @@
    "at": "2026-12-11T03:51:33+00:00",
    "attempt": "att-vdadpshpma",
    "owner": "cse_019pwcV1e4mQzh3GhduBySNt",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-11T03:55:50+00:00",
+     "provider_id": "3EB03F3969135ACD64B4E3",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-11T03:51:33+00:00",
-  "attempt": "att-vdadpshpma",
-  "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-vdadpshpma",
    "event": "claimed",
    "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
+  },
+  {
+   "at": "2026-12-11T03:55:50+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB03F3969135ACD64B4E3",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261211",
@@ -54,7 +62,7 @@
  "not_before": "2026-12-11T03:30:00+00:00",
  "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
