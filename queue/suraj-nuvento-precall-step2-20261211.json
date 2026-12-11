@@ -10,7 +10,9 @@
   "Claude note line '2026-12-11: Zoya sent precall step 2 (interest check, planning call link) to Fathima, Aman Kaur and Akshay in Cc; step 3 on 18 Dec (7-day gap; chain day 8 passed) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f814cb755c6c67efe13b0",
+  "at": "2026-12-11T04:44:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 2 chain 2 (Tier 1.5) step 2, adapted to the thread: interest check, no promise (Akshay, 3 Dec), call named per decision 569, no idiom (decision 392); 7 days after step 1 (4 Dec), no reply from Nuvento since",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "sent:2333 cd6be71a-6196-43b3-a057-f9db83026958",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f814cb755c6c67efe13b0",
+   "at": "2026-12-11T04:44:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-nuvento-precall-step2-20261211",
