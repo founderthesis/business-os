@@ -6,7 +6,7 @@
   "Claude note line '2026-12-11: thread INBOX:1958: replied (thanks for the deck slides) with the recording link podm.in/studio and podm.in/prepare for Fri 18 Dec 14:00 IST (STEP 0r)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Recording link (wording page 'Recording link', approved), FAST STEP 0r (decision 445), podm.in/studio and podm.in/prepare approved links; it also acknowledges Sourav's slides (decision 200, reply action 41d19a301a7f81b4b6bfe223693cb2af:reply:msg-INBOX-1958)",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-11T13:51:58+00:00",
    "attempt": "att-puqmwcgege",
+   "evidence": null,
    "owner": "cse_019pwcV21nERBRR2XXQqXF7G",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe-275454b5-2aa4-4984-bd2a-341e6c12528c",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-11T13:51:58+00:00",
-  "attempt": "att-puqmwcgege",
-  "owner": "cse_019pwcV21nERBRR2XXQqXF7G"
- },
  "content": {
   "html": "<p>hey Nimish,</p><p>thanks Sourav for the slides, Akshay will go through them before the recording.</p><p>here's the recording link for your conversation with Akshay on Fri 18 Dec at 2:00 pm IST: podm.in/studio</p><p>1/ open it in chrome on a laptop</p><p>2/ headphones on, in a quiet room</p><p>3/ use a background that isn't a plain white wall</p><p>4/ raise the laptop so the webcam is level with your forehead</p><p>the full setup guide, with pictures, is here: podm.in/prepare</p><p>see you then</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Nimish Goel of TrueFan AI for Founder Thesis",
@@ -55,6 +53,13 @@
    "attempt": "att-puqmwcgege",
    "event": "claimed",
    "owner": "cse_019pwcV21nERBRR2XXQqXF7G"
+  },
+  {
+   "at": "2026-12-11T13:53:48+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpe-275454b5-2aa4-4984-bd2a-341e6c12528c",
+   "result": "accepted"
   }
  ],
  "id": "nimish-recording-link-20261211",
@@ -63,7 +68,7 @@
  "recipient_note": "Sourav's latest (INBOX:1958) To Zoya, Cc ad@ and Sakshi; guest-facing: To Nimish (People Email), Cc Sourav, Sakshi, Akshay.",
  "rule_version": "zoya-day wake 11 Dec 21:38 JST (cse_019pwcV1VHfnBWf6i1NFhS1U), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1958",
  "to_refs": [
   "people:41d19a301a7f810dac70c5c184194b75"
