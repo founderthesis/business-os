@@ -5,7 +5,7 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored: founder wrote directly' to Andy on INBOX:1864 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored' (12 Dec); wording 'Sponsored: founder wrote directly (answers the no-fee question: the written feature is free)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-11T23:55:32+00:00",
    "attempt": "att-anjgdjrtey",
+   "evidence": null,
    "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2356:4b58c3ed-e387-493d-b84a-342be5e86fa0",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-11T23:55:32+00:00",
-  "attempt": "att-anjgdjrtey",
-  "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj"
- },
  "content": {
   "html": "<p>hey Andy!</p><p>thanks for writing in - Akshay loves what you're building at Commerce.AI, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but there are two ways we can feature you:<br>1/ a free written feature on founderthesis.com (~300k monthly search impressions).<br>2/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested in either?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Founder Thesis guest idea | How to price AI-powered customer support",
@@ -52,6 +50,13 @@
    "attempt": "att-anjgdjrtey",
    "event": "claimed",
    "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj"
+  },
+  {
+   "at": "2026-12-11T23:55:49+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2356:4b58c3ed-e387-493d-b84a-342be5e86fa0",
+   "result": "accepted"
   }
  ],
  "id": "commerceai-andy-sponsored-20261212",
@@ -60,7 +65,7 @@
  "recipient_note": "",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1864",
  "to_refs": [
   "people:43019a301a7f81f19593cb1ff60df026"
