@@ -1,0 +1,51 @@
+{
+ "action_key": "43219a301a7f81268211ced5f309b99e:decision:sponsored:2026-12-12",
+ "after_send": [
+  "Activity 'Zoya sent: un# sponsored offer (C4) to Dhyra for Rob Eijgenraam' (Kind Email out, Engagement 43219a301a7f81268211ced5f309b99e, Action key)",
+  "Claude note line '2026-12-12: Zoya sent C4 (sponsored offer, un#) to Dhyra on INBOX:1934 after Akshay's Sponsored pick (zoya-day 08:38)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Tier pick 'Sponsored' (12 Dec); wording 'C4 Decline with a sponsored offer (un#), Client show mails' on Mail and WhatsApp wording (decisions 736, 738)",
+  "evidence_ref": "notion:43219a301a7f81268211ced5f309b99e"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>Hi Dhyra,</p><p>Thanks for proposing Rob for un#.</p><p>We have limited slots, and after going through Rob's profile we won't be able to offer an organic appearance right now.</p><p>If Rob would like to come on as a sponsored guest, the details are here: unhashed.co/sponsored</p><p>Happy to answer any questions.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Guest for the un# podcast",
+  "text": "Hi Dhyra,\n\nThanks for proposing Rob for un#.\n\nWe have limited slots, and after going through Rob's profile we won't be able to offer an organic appearance right now.\n\nIf Rob would like to come on as a sponsored guest, the details are here: unhashed.co/sponsored\n\nHappy to answer any questions.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "43219a301a7f81268211ced5f309b99e",
+ "expect": [
+  {
+   "equals": "Sponsored",
+   "page": "43219a301a7f81268211ced5f309b99e",
+   "property": "Tier"
+  }
+ ],
+ "expires": "2026-12-13T05:47:19+00:00",
+ "history": [
+  {
+   "at": "2026-12-11T23:47:19+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "tokenpros-rob-c4-20261212",
+ "mode": "live",
+ "not_before": "2026-12-11T23:47:19+00:00",
+ "recipient_note": "Pitch INBOX:1934 to the un# show address; our receipt went To Dhyra, Cc Akshay. Same recipients; show check: un# sheet only.",
+ "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1934",
+ "to_refs": [
+  "people:43219a301a7f812c86e8f3ada35e6c29"
+ ],
+ "voice": "zoya"
+}
