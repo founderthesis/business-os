@@ -35,6 +35,12 @@
   {
    "at": "2026-12-11T12:53:48+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-11T12:55:56+00:00",
+   "by": "cse_019pwcV1VHfnBWf6i1NFhS1U",
+   "event": "cancelled",
+   "reason": "folded into nimish-recording-link-20261211 (one mail on the thread)"
   }
  ],
  "id": "nimish-deck-thanks-20261211",
@@ -43,7 +49,7 @@
  "recipient_note": "Sourav's latest (INBOX:1958) was To Zoya, Cc ad@ and Sakshi; reply To Sourav, Cc Sakshi and Akshay.",
  "rule_version": "zoya-day wake 11 Dec 21:38 JST (cse_019pwcV1VHfnBWf6i1NFhS1U), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:1958",
  "to_refs": [
   "people:41d19a301a7f81378f4fe6e088bd3229"
