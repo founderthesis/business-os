@@ -7,7 +7,9 @@
   "Next action: 'Andreas: book the 45-min feature call at podm.in/ft-feature in early February'; Waiting on Guest or PR; Next date 2027-02-02"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-81b8-ac98-c41cebd841c5",
+  "at": "2026-12-11T00:44:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 5, before the call (decision 759); FAST STEP 1 reply",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "mcpe-831189ac-7c75-48ed-8ce2-025faa9552d7;sent=Gmail/Sent Mail:2330",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-81b8-ac98-c41cebd841c5",
+   "at": "2026-12-11T00:44:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "andreas-collab-agreed-mail5-20261211",
