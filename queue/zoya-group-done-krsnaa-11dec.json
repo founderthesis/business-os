@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: done' (Source WhatsApp, Source ID 'done:AC2E37961684F97B817503A4CAE68F4F', Engagement 3f019a301a7f81149283e54f0390a198, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-8115-a0f4-cebd80f14533",
+  "at": "2026-12-11T00:44:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0a2 done report (decisions 315, 330)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB099F50677235207C4B3",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-8115-a0f4-cebd80f14533",
+   "at": "2026-12-11T00:44:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-done-krsnaa-11dec",
