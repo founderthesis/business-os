@@ -5,7 +5,7 @@
   "Claude note line '2026-12-11: thread INBOX:1948: replied (go live Tue 15 Dec, decision 758)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Publishing calendar: a timeline ask from the guest side gets the Go live date (decision 758, routines/zoya-day.md); FAST STEP 1 b",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-11T08:52:46+00:00",
    "attempt": "att-bztzmgggtb",
+   "evidence": null,
    "owner": "cse_019pwcV2a3ShrYiY4mDS3v2U",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:4541317a-7f75-4208-a43b-fd62edcd3750",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-11T08:52:46+00:00",
-  "attempt": "att-bztzmgggtb",
-  "owner": "cse_019pwcV2a3ShrYiY4mDS3v2U"
- },
  "content": {
   "html": "<p>hi Ananya,</p><p>Richa's article goes live on Tue 15 Dec. we'll share the link on this thread that day.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Podcast Opportunity | Richa Jaggi \u2013 From Personal Loss to Building a Business in India's Medical Cannabis Industry",
@@ -52,6 +50,13 @@
    "attempt": "att-bztzmgggtb",
    "event": "claimed",
    "owner": "cse_019pwcV2a3ShrYiY4mDS3v2U"
+  },
+  {
+   "at": "2026-12-11T08:53:09+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:4541317a-7f75-4208-a43b-fd62edcd3750",
+   "result": "accepted"
   }
  ],
  "id": "richa-golive-date-20261211",
@@ -60,7 +65,7 @@
  "recipient_note": "Ananya's latest message (INBOX:1948) was To Zoya, Cc ad@; reply To Ananya, Cc Akshay.",
  "rule_version": "zoya-day wake 11 Dec 17:38 JST (cse_019pwcV1WFDHkcPYuXiMJCEo), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1948",
  "to_refs": [
   "people:3f019a301a7f81b7ba32fbc52296c6f4"
