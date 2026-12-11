@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: morning brief' (Source WhatsApp, Source ID 'outbox:zoya-group-morning-brief-11dec', Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a30-1a7f-8114-acff-fe42b740223a",
+  "at": "2026-12-11T00:44:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0c a morning brief (decision 304)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB04964EE548FFB2298F0",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a30-1a7f-8114-acff-fe42b740223a",
+   "at": "2026-12-11T00:44:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-morning-brief-11dec",
