@@ -1,0 +1,54 @@
+{
+ "action_key": "43319a301a7f81dc868df623b1d04e46:hold:msg-INBOX-1956",
+ "after_send": [
+  "Activity 'Zoya sent: holding reply to Phool Kumari' (Kind Email out, Source Gmail, Engagement 43319a301a7f81dc868df623b1d04e46, Action key)",
+  "Claude note line '2026-12-11: thread INBOX:1956: holding reply (Phool welcomed Zoya after Akshay's loop-in; eval running, decision on Akshay's list)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Holding reply after Akshay's loop-in on a pitch with no decision yet (decisions 437, 571, 390); the ask is on Akshay's list (decision 707)",
+  "evidence_ref": "notion:3f719a301a7f81a09de3ee3ad6ad98a3"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:43319a301a7f8160ad7ad5fe300ba0e9",
+  "people:43319a301a7f81128395fd79ed97ec89",
+  "people:43319a301a7f818881b3e6a83829a9ce",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Phool, will get back to you on this.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Podcast Interview Opportunity | Rithika Agnishwar, Co-founder & Director, Garuda Aerospace",
+  "text": "hi Phool, will get back to you on this.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "43319a301a7f81dc868df623b1d04e46",
+ "expect": [
+  {
+   "equals": "Decision pending",
+   "page": "43319a301a7f81dc868df623b1d04e46",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-12T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-11T14:41:33+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "rithika-phool-holding-20261211b",
+ "mode": "live",
+ "not_before": "2026-12-11T14:50:00+00:00",
+ "recipient_note": "Phool's latest (INBOX:1956) was To Akshay's other address, Cc Zoya, Siddhi, Ramsha, Aditi; reply To Phool, Cc Siddhi, Ramsha, Aditi and ad@ (Akshay's other alias dropped, Rules for Zoya standing check). Requeued 23:38 wake: the first record was blocked on expect Status New; the row moved to Decision pending (Row change applied 21:38 wake); no new mail on the thread since INBOX:1956.",
+ "rule_version": "zoya-day wake 11 Dec 23:38 JST (cse_019pwcV2ZyUERb33Hmh6ozUd), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1956",
+ "to_refs": [
+  "people:43319a301a7f8106ac7ff24b3673b7c8"
+ ],
+ "voice": "zoya"
+}
