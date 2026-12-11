@@ -232,7 +232,7 @@ This is the section that decides whether the dossier is usable. Past dossiers fa
 
 ## The shape
 
-His questions are **bimodal**. Either under 20 words, or 60 to 190 words with the interrogative in the last clause. There is almost nothing in between. A clean 25-word single-clause question is off-voice, however sharp it is.
+His spoken questions run the whole range (51-episode review, 11 Dec 2026: in 10 current-era episodes, 21 turns under 25 words, 21 at 25 to 60, 27 at 60 to 100, 37 over 100), with the interrogative usually in the last clause. The under-25-word ones draw the quotable answers; the over-100-word ones mostly draw agreement, unless they carry a claim the guest can reject. Write the main question short (see Sri's brief format); he lengthens it on air.
 
 The long form carries, in order: his own read on the situation, at least one number he supplies himself, then the ask.
 
@@ -309,13 +309,13 @@ His standing obsessions, in order of how reliably he gets there regardless of su
 
 > "can I as a holder of a particular vault token be able to collateralize that on any lending platform, take a USDC loan against that and be able to use it for a leverage loop strategy?"
 
-**One aarna insertion point.** He names aarna Protocol in nearly every episode, framed as a shared engineering problem rather than a plug. Give him the hook: where does this guest's problem overlap with what aarna is building.
+**One aarna insertion point, optional.** He named aarna Protocol on air in 8 of 19 early-era episodes, once (unnamed) in the next 20, and in none of the 12 current-era ones (51-episode review, 11 Dec 2026). Offer one hook, framed as a shared engineering problem rather than a plug, and mark it optional.
 
 **India is conditional.** It appears constantly but mostly as his *own* pre-roll positioning, not as a question. Generate an India or emerging-markets question only when the guest has a real surface for it: remittances, capital controls, emerging-market credit, dollar access. When there is one it is strong, and he has a line he reuses: "India has the largest inward remittance market in the world." When there is no hook, leave it out.
 
 ## Backstory placement
 
-Late. 70 to 85% of the runway. Measured arrivals: Sam 43:13 of 51 minutes, Vivek 49:10, Yat 54:42, Alexander 50:51 of 68. In two episodes it never arrives.
+Late. 70 to 85% of the runway. Measured arrivals: Sam 43:13 of 51 minutes, Vivek 49:10, Yat 54:42. In two episodes it never arrives.
 
 Never Theme 1. The on-ramp is a demystify question, not a biography question.
 
@@ -534,7 +534,8 @@ Each of these is a real failure, not a hypothetical.
 - **Don't add an India angle by default.** Only with a real hook
 - **Don't build a PR-intel section.** Sri cut it. A pre-call callout from the guest's own words is different and is allowed
 - **Don't surface a confidence-flag legend or a verify-list.** Keep the no-fabrication discipline, note real uncertainty inline in a phrase, and leave the scaffolding out
-- **Don't stack questions.** He does this himself, loses half of them, and has to re-ask twenty minutes later. Single asks, follow-ups in the press ladder
+- **Don't stack questions.** He does this himself (turns with three or more question marks in 24 of 31 recent episodes, and the guest answers one), loses half of them, and has to re-ask twenty minutes later. One ask per main question, follow-ups listed separately
+- **Never a price in the horizon close.** Two past closes asked for token prices ("your projection for Solana's price one year down the road", Onorati; Raman). Under decision 688 the horizon close asks for market size, adoption or share, never a price
 - **Don't ship either page as a loose file.** Both the host dossier and the guest note get published and handed over as links. An HTML file in a folder is not shareable, and the guest note in particular is the only artefact the guest sees, so it is a first impression of how the show is run
 - **Don't ship the dossier without its markdown file.** Sri edits before he records, and a published page gives him nowhere to do it. The guest note is the opposite case: link only, because nobody edits it and a second copy just goes stale
 - **Don't put a question in the guest outline.** Territory only, no question marks. A guest who can rehearse an answer gives a worse one
@@ -573,3 +574,4 @@ A dossier that only helps two insiders enjoy themselves has failed. Every theme 
 - 2026-12-10: the Mike Cagney dossier repeated the Arthur failure inside the questions: openers of 130 to 200 words stuffed with figures, and "Move:" labels on the page. Akshay: "have we learnt from that feedback and built a better dossier this time?" Fixed: openers 40 to 70 words with a Context line below, one "If he goes vague" line per act, no scaffolding labels, and two or three big-idea acts (model: Sri's Arthur brief PDF on Slack, #unhashed_podcast, 25 Nov).
 - 2026-12-11: review of Sri's recent tapes (Adrian, Ryan Louvar, Pathy, Arthur against our dossiers and his own Arthur brief), at Akshay's ask ("go through past transcripts of recordings by Sri and see if any lessons there on how to ask questions", Mike Cagney engagement chat). Added "What the recent tapes show" under Sri's brief format. Two findings contradict standing rules and went to Akshay first: the horizon close was used in four of five recent tapes and the conviction close in none; backstory came first (Pathy, Zackon) or after the close (Adrian), not at 70 to 85%.
 - 2026-12-11: Sarika's review of the Mike Cagney dossier (WhatsApp, Google Doc "Mike Cagney - A slightly different angle"), agreed by the engagement chat and applied: treat a guest's recycled set pieces as clues and press where the shorthand breaks ("If truth replaces trust onchain, why does this deal still need Wilmington Trust as trustee and tZERO as custodian?"), not as lines to cut short; keep one idea per opening act (split "why the asset is useful" from "who controls it"); ask what happens on default and who takes the haircut for any securitized product; name the incumbent's own version of the guest's product (DTCC's October 2026 tokenization service); frame a pond-and-ocean metaphor as who sets the price once capital flows in.
+- 2026-12-11: 51-episode review of the un# archive at Akshay's ask ("read more than just the last 4"). Corrected three lines it contradicted: the bimodal question shape, aarnâ "in nearly every episode" (0 of 12 current-era), and the Alexander 50:51 backstory citation (not on the tape). Added: one ask per main question, never a price in the horizon close. The default close and backstory placement are with Akshay: across 51 episodes the conviction close was used 0 times and the horizon close 23; backstory landed at 70 to 85% in 4 episodes and was absent in 7 of 12 current-era ones.
