@@ -1,0 +1,42 @@
+{
+ "action_key": "3ed19a301a7f8151a3e6fdb196f14e6f:release-prep-ranjita:2026-12-13",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: release prep ask to Ranjita in Zoya <> Team for Rohit Manglik (collab request, Frame link, short link, posts doc)' linked to the row",
+  "Claude note line '2026-12-13: asked Ranjita in Zoya <> Team for the collab request (14 Dec), Frame link, short link and posts doc for the 15 Dec release'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release step 4 (-2 days collab ask, decision 763 and Akshay 8 Dec) and the Frame link ask at -2 days (Akshay, 12 Dec: assets on every release); short link and posts doc ask (release v2)",
+  "evidence_ref": "routines/zoya-day.md Release 4; wording page FT Release v2"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Ranjita, Rohit Manglik @ InfoBay.AI (Founder Thesis) goes live Tue 15 Dec. for Mail 2 tomorrow:\n1/ please send Rohit the LinkedIn collab request from Akshay's release post tomorrow (14 Dec), and tell me here once it has gone\n2/ the Frame link with the trailer and thumbnails\n3/ the short link podm.in/InfoBay once it's set up, and the guest posts doc for Rohit"
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f8151a3e6fdb196f14e6f",
+ "expires": "2026-12-13T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-11T23:55:16+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "rohit-release-prep-ranjita-20261213",
+ "mode": "live",
+ "not_before": "2026-12-13T04:30:00+00:00",
+ "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
