@@ -5,7 +5,7 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored + paid article: no organic slot (via PR)' to Anshika on INBOX:1811 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' (12 Dec); wording 'Sponsored + paid article: no organic slot (via PR)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-11T23:58:42+00:00",
    "attempt": "att-nfbxvafdye",
+   "evidence": null,
    "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2366:ec357687-8df0-467f-97fa-728cc3896d1a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-11T23:58:42+00:00",
-  "attempt": "att-nfbxvafdye",
-  "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj"
- },
  "content": {
   "html": "<p>hey Anshika!</p><p>thanks for proposing Vidya for Founder Thesis - Akshay loves what Vidya is building at Wobble.</p><p>unfortunately we can't offer an organic slot on Founder Thesis right now. the only way we can feature Vidya is through our sponsored route, with pricing starting at INR 20,000 (or USD 250).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Building a business around music that refuses to chase mass-market attention | Vidya Subramanian",
@@ -52,6 +50,13 @@
    "attempt": "att-nfbxvafdye",
    "event": "claimed",
    "owner": "cse_019pwcV1Dcr65FhkHCWzHFJj"
+  },
+  {
+   "at": "2026-12-11T23:58:59+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2366:ec357687-8df0-467f-97fa-728cc3896d1a",
+   "result": "accepted"
   }
  ],
  "id": "wobble-vidya-sa-20261212b",
@@ -60,7 +65,7 @@
  "recipient_note": "",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1811",
  "to_refs": [
   "people:42f19a301a7f817eb152e0f28a520a64"
