@@ -11,9 +11,21 @@
   "authority": "Inbox actions 11 Dec on Akshay's Your call (Zoya updates them by mail): Ranjita checks Riverside and tells Zoya (decision 746: Riverside file proof is Ranjita's)",
   "evidence_ref": "notion:3f019a301a7f81149283e54f0390a198"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-11T03:51:31+00:00",
+   "attempt": "att-dkgncfrvts",
+   "owner": "cse_019pwcV1e4mQzh3GhduBySNt",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-11T03:51:31+00:00",
+  "attempt": "att-dkgncfrvts",
+  "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
+ },
  "content": {
   "parts": [
    {
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-10T22:56:57+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-11T03:51:31+00:00",
+   "attempt": "att-dkgncfrvts",
+   "event": "claimed",
+   "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
   }
  ],
  "id": "ranjita-krsnaa-riverside-check-20261211",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-11T03:30:00+00:00",
  "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
