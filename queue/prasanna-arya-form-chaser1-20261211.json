@@ -10,7 +10,9 @@
   "Claude note line '2026-12-11: Zoya sent form chaser 1 (team version) to Anuradha and Kavya, Prasanna and Akshay in Cc; chaser 2 on 18 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f812498a0e642def4025f",
+  "at": "2026-12-11T04:44:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya SLOW routine 5 mail 1 (week 1), team version (Moat Global PR on the thread), word for word; thank-you 26 Nov, held 3 and 4 Dec (hand-written pause, one person one ask), 7 days after the 4 Dec transcript mail",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "sent:2332 cff81e9a-40bf-4066-86dd-064ef8bc44f3",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f812498a0e642def4025f",
+   "at": "2026-12-11T04:44:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "prasanna-arya-form-chaser1-20261211",
