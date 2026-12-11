@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: holding reply sent to Ayushi after Akshay's loop-in; his Tier ask stays on his list (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f81359a68ee984ab879c1",
+  "at": "2026-12-11T04:44:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707; FAST STEP 1 c): Ayushi's asks (incl. paid options) wait on Akshay's Tier call, already on his list; Akshay looped Zoya in 10 Dec",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2335 3386c9c2-4008-4492-8d68-495c754d1857",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f81359a68ee984ab879c1",
+   "at": "2026-12-11T04:44:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "meraki-ayushi-holding-20261211",
