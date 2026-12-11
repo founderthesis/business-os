@@ -11,11 +11,23 @@
   "authority": "Holding reply (decisions 390, 571, 707; FAST STEP 1 c): Ayushi's asks (incl. paid options) wait on Akshay's Tier call, already on his list; Akshay looped Zoya in 10 Dec",
   "evidence_ref": "notion:3f719a301a7f81a09de3ee3ad6ad98a3"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-11T03:51:29+00:00",
+   "attempt": "att-sccaygwycm",
+   "owner": "cse_019pwcV1e4mQzh3GhduBySNt",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-11T03:51:29+00:00",
+  "attempt": "att-sccaygwycm",
+  "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
+ },
  "content": {
   "html": "<p>hi Ayushi, will get back to you on this</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Collaboration Inquiry | Meraki & Co.",
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-10T22:56:21+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-11T03:51:29+00:00",
+   "attempt": "att-sccaygwycm",
+   "event": "claimed",
+   "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
   }
  ],
  "id": "meraki-ayushi-holding-20261211",
@@ -42,7 +60,7 @@
  "recipient_note": "Akshay's loop-in (INBOX:1938): To Ayushi and Zoya. Reply To Ayushi, Cc Akshay.",
  "rule_version": "zoya-day wake 11 Dec 07:38 JST (cse_019pwcV1GpKxbvF5mQU4whfo), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1938",
  "to_refs": [
   "people:43219a301a7f8147b96ee244f82bb8ca"
