@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: thread INBOX:1955: replied (Jaspreet asked if the 14 Dec precall block arrived; confirmed)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43319a301a7f817e8c12c20c9f024b45",
+  "at": "2026-12-11T14:50:44+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Fact check (did the invite arrive?) is a routine reply (Rules for Zoya section 4); invite on ad@ calendar, event 9q68g233jnall38n0961rv690o; FAST STEP 1 b",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpe-b64a2c97-2308-4952-9a6c-a0fa0a4a23b8",
    "result": "accepted"
+  },
+  {
+   "activity": "43319a301a7f817e8c12c20c9f024b45",
+   "at": "2026-12-11T14:50:44+00:00",
+   "event": "applied"
   }
  ],
  "id": "renita-invite-received-20261211",
