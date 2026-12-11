@@ -16,12 +16,24 @@
   "authority": "Zoya SLOW routine 5 mail 1 (week 1), team version (Moat Global PR on the thread), word for word; thank-you 26 Nov, held 3 and 4 Dec (hand-written pause, one person one ask), 7 days after the 4 Dec transcript mail",
   "evidence_ref": "notion:engagement:40119a301a7f81e5943def42fd359bcc"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-11T03:51:23+00:00",
+   "attempt": "att-vvscshdqyd",
+   "owner": "cse_019pwcV1e4mQzh3GhduBySNt",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:41019a301a7f812cb9d7ce7c35898904",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-11T03:51:23+00:00",
+  "attempt": "att-vvscshdqyd",
+  "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
+ },
  "content": {
   "html": "<p>hi Anuradha and Kavya,</p><p>a quick nudge on the key info and assets for Prasanna's episode: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>it helps us ensure a smooth, glitch-free release.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Gratitude! | Prasanna @ Arya.ag <> Founder Thesis",
@@ -45,6 +57,12 @@
   {
    "at": "2026-12-11T02:50:26+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-11T03:51:23+00:00",
+   "attempt": "att-vvscshdqyd",
+   "event": "claimed",
+   "owner": "cse_019pwcV1e4mQzh3GhduBySNt"
   }
  ],
  "id": "prasanna-arya-form-chaser1-20261211",
@@ -53,7 +71,7 @@
  "recipient_note": "Reply on the thread's latest message (Zoya's 4 Dec transcript mail, To Prasanna, Anuradha, Kavya, Cc ad@): To Anuradha and Kavya (team version), Cc Prasanna and Akshay. No reply since in either inbox.",
  "rule_version": "zoya-slow composer 11 Dec 11:45 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2075",
  "to_refs": [
   "people:3f419a301a7f813bad19d3a8ed8fe242",
