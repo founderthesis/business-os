@@ -55,7 +55,7 @@ Fetch each data source once at the start to confirm exact property and option na
 
 HARD RULES
 - OUTSIDE MAIL (Cleanup, 21 Oct): nothing goes to anyone outside the team in the quiet hours on Cadences (read them there; decision 547); it waits for the first run after they end. Set To and Cc explicitly: To is whoever's move it is, Cc the house copies; Akshay is never in To.
-- Mail actions allowed, all through MCP Emails: only the RSVP archiving the steps below describe; no sends (ZOYA LIVE). Nothing else: no other sends, replies, forwards, drafts, labels or trash.
+- Mail actions allowed: none. You read only: no archiving, moving, sends (ZOYA LIVE), replies, forwards, drafts, labels or trash.
 - Never delete or merge Notion rows, except the Trash steps of the SELF-CHECK (decision 416). Never change a schema. Never write to the Queue (retired).
 - Never overwrite a value a person typed with a guess. Only change a field when the mail says so plainly.
 - Never set Parked (Akshay only), Tier, Amount or Payment unless the mail is Akshay saying so. Never move Status backward, except to LT chase or a closed outcome.
@@ -127,9 +127,8 @@ A forward from Saurabh that is a vendor or service pitch (decision 124): STEP 6b
 STEP 6b. VENDOR PITCH REDIRECT
 A vendor or service provider pitching ThePodium (an agency, tool or freelancer offering us something; not a guest pitch and not a company we might sell production to), arrived in the last 72 hours, with nobody from our side on the thread and zoya@myunnati.com not already on its To or Cc (else no loop-in, item 6: the Claude note line "loop-in skipped: Zoya already on the pitch", and the Engagement below still gets its Zoya step): the loop-in (LOOP-IN) on the thread, To the sender, Cc the house copies. Mail to team aliases (built2share@ and the like) counts. Log "Akshay to <name>: Zoya loop-in" and on its Engagement (Vendor show page 3fc19a301a7f811b829ae03fa68e235b, created as STEP 3 would) Waiting on Zoya, Next action "Zoya: ask <first name> to fill podm.in/pitch-to-us". At most 20 per run.
 
-STEP 7. ARCHIVE CALENDAR RSVP MAIL
-Search: email_read search, inbox_id as in MAILBOX, folder inbox, from calendar-notification@google.com, since 3 days ago.
-For each thread where every message is an automatic Google Calendar RSVP, with no human reply, archive each message (email_organize archive); never flag read or unread. Leave any thread with a human-written message alone. A decline from a guest on a recording or precall: archive it as above and leave it to the calendar routine, which asks the PR whether the call is still on (decision 163); only add a Claude note line on the Engagement ("<name> declined the <date> invite"). Do not log RSVPs as Activities.
+STEP 7. CALENDAR RSVP MAIL
+Never archive or move RSVP mail (Akshay, 12 Dec: "drop it"); it stays where it is. A decline from a guest on a recording or precall: only add a Claude note line on the Engagement ("<name> declined the <date> invite") and leave it to the calendar routine, which asks the PR whether the call is still on (decision 163). Do not log RSVPs as Activities.
 
 STEP 7c. EPISODE ASSETS (moved from STEP 6d)
 Assets for an episode (decisions 137, AR-20261019-5): anyone, our team included, sends material for an episode (photos, logos, videos, b-roll, drafts, briefs, marketing documents, a file or folder link), here or in Zoya's inbox. FILING first, for every such message and every open line under an Engagement's "## Assets to file", whether or not anyone replied: follow the Notion page "Episode asset filing" (3fe19a301a7f815c9925e8f16b94910b, Controls). Filing sends nothing and changes no Status, Waiting on or Next action; a filename or link alone is not filed. THE REPLY, only to a guest, PR or company with no reply from our side since, is Zoya's: Waiting on Zoya, "Zoya: assets received reply to <name> (<what they sent>)", Claude note line "YYYY-MM-DD: assets received from <name>". Edit notes (cuts and corrections) are not assets: STEP 2 logs those (Edit notes) and the actions routine files them.
