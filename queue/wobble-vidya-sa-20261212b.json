@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored + paid article: no organic slot (via PR)' to Anshika on INBOX:1811 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81b3b9e0c73bff757ddf",
+  "at": "2026-12-12T00:04:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' (12 Dec); wording 'Sponsored + paid article: no organic slot (via PR)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2366:ec357687-8df0-467f-97fa-728cc3896d1a",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81b3b9e0c73bff757ddf",
+   "at": "2026-12-12T00:04:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "wobble-vidya-sa-20261212b",
