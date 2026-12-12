@@ -6,7 +6,9 @@
   "Claude note line '2026-12-12: Jaspreet asked for talking points; Zoya sent What the prelim call covers (decision 426)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f8168891cd034cbfb347d",
+  "at": "2026-12-12T23:58:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "What the prelim call covers (decision 426, Rules for Zoya section 5): fixed answer to Jaspreet's 12 Dec 08:54Z ask for talking points for the 14 Dec precall; call already booked, so no booking line",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "mcpe:79cba164-d4cc-4d2d-9d0c-3c3388f91737",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f8168891cd034cbfb347d",
+   "at": "2026-12-12T23:58:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "renita-prelim-covers-20261212",
