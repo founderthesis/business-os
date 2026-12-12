@@ -5,7 +5,7 @@
   "Claude note line '2026-12-12: Zoya sent the day-before note for the 13 Dec recording with podm.in/prepare, To Col. Sai, Cc Mitali, Tanni, Akshay'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Recording tomorrow: looking forward, prep note (decisions 126, 235); podm.in/prepare in every FT recording-tomorrow mail (Akshay, 11 Dec); recording moved to Sun 13 Dec",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-12T00:52:02+00:00",
    "attempt": "att-gsmhhumzcm",
+   "evidence": "sent 00:53:11Z via draft send, To and Cc match refs",
    "owner": "cse_019pwcUzpzJh44MHFa8jhiL3",
-   "parts": {}
+   "parts": {},
+   "provider_id": "2d374136-b563-440e-a8ec-3ff1f0462cb8",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-12T00:52:02+00:00",
-  "attempt": "att-gsmhhumzcm",
-  "owner": "cse_019pwcUzpzJh44MHFa8jhiL3"
- },
  "content": {
   "html": "<p>hey Col. Sai,</p><p>Akshay's looking forward to the conversation tomorrow on Founder Thesis.</p><p>The recording link is the same as in the calendar invite: podm.in/studio, and our setup guide is here: podm.in/prepare</p><p>here's a short note to help you prepare.</p><p>when: Sunday 13 December, 3 pm IST. we've held two hours, so there's room for the full conversation.</p><p>the themes Akshay would like to cover:<br>1/ from the Army to starting up<br>2/ quantum, in plain words<br>3/ making banks quantum safe<br>4/ quantum and drug discovery<br>5/ building a deep-tech company in India<br>6/ what's next for the sector</p><p>the audience includes founders, investors and people who are new to the field, so Akshay will often ask you to explain things in plain words. that's on purpose.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Invitation: [Recording] Founders Thesis Podcast x Qclairvoyance Quant... @ Fri 23 Oct 2026 18:00 - 20:30 (GMT+9)",
@@ -54,6 +52,13 @@
    "attempt": "att-gsmhhumzcm",
    "event": "claimed",
    "owner": "cse_019pwcUzpzJh44MHFa8jhiL3"
+  },
+  {
+   "at": "2026-12-12T00:53:15+00:00",
+   "event": "outcome",
+   "evidence": "sent 00:53:11Z via draft send, To and Cc match refs",
+   "provider_id": "2d374136-b563-440e-a8ec-3ff1f0462cb8",
+   "result": "accepted"
   }
  ],
  "id": "saishankar-day-before-20261212",
@@ -62,7 +67,7 @@
  "recipient_note": "Same recipients and thread as the 9 Dec day-before note (saishankar-day-before-20261209), for the moved 13 Dec slot; themes from the prep note.",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1746",
  "to_refs": [
   "people:3f019a301a7f81e1aedfe231726e348c"
