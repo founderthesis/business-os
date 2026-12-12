@@ -14,7 +14,14 @@
   "authority": "Release v3 Mail 4b, first check that finds a post (decisions 601, 638); +72h check 12 Dec found Ryan's own post of 11 Dec 13:56Z (Reach list_user_posts)",
   "evidence_ref": "notion:3fa19a301a7f81b6a807d0f01847dae7"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-12T11:53:57+00:00",
+   "attempt": "att-czcvwubdfj",
+   "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42919a301a7f81dfbb6fff367de581e6",
   "people:3ee19a301a7f81b3880ce779126b3dd2",
@@ -24,6 +31,11 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-12T11:53:57+00:00",
+  "attempt": "att-czcvwubdfj",
+  "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h"
+ },
  "content": {
   "html": "<p>hey Ryan,</p><p>saw your post, thank you! \ud83d\ude4f</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: WisdomTree Episode releasing Saturday, 5 Dec | un# pod",
@@ -42,6 +54,12 @@
   {
    "at": "2026-12-12T11:41:40+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-12T11:53:57+00:00",
+   "attempt": "att-czcvwubdfj",
+   "event": "claimed",
+   "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h"
   }
  ],
  "id": "ryan-release-mail4b-20261212",
@@ -50,7 +68,7 @@
  "recipient_note": "Same recipients as Mail 4 and the thumbs-up on Ryan's 10 Dec 22:57Z message (INBOX:1942), still the latest on the release thread.",
  "rule_version": "zoya-day wake 12 Dec 20:38 JST (cse_019pwcV4eozDbucvMemDhf51), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1942",
  "to_refs": [
   "people:3f019a301a7f81cf8b4dd2c1b0198877"
