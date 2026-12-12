@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored + paid article: no organic slot' to Dhananjay on INBOX:1873 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f814da08ffbcaf96e5328",
+  "at": "2026-12-12T00:04:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' (12 Dec); wording 'Sponsored + paid article: no organic slot (founder wrote directly)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent:2359:aad64b49-c462-4d0f-ac5b-03d81adc0017",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f814da08ffbcaf96e5328",
+   "at": "2026-12-12T00:04:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "timble-dhananjay-sa-20261212",
