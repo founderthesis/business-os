@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya closed the investor-intros ask with Maurya on INBOX:1931 (Akshay parked it; decision 705)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81ceb753da36e6dc8bac",
+  "at": "2026-12-12T00:03:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'park' on the Mihuru investor-intros ask (12 Dec); close the loop after a holding reply (decision 705)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "sent:2367:9f3002be-388a-4042-bd86-8d000a9a395a",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81ceb753da36e6dc8bac",
+   "at": "2026-12-12T00:03:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "mihuru-intros-close-20261212",
