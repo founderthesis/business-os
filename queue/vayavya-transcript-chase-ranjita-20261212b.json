@@ -5,7 +5,9 @@
   "Next action: Zoya segment 'Zoya: transcript from Ranjita (chased 12 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81a783caea5c5a6d8251",
+  "at": "2026-12-12T07:48:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'keep chasing ranjita' on R.K. Patil (12 Dec); transcripts are Ranjita's (decisions 644, 698)",
@@ -60,6 +62,11 @@
    "part": 1,
    "provider_id": "3EB025795AEC4345629F03",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81a783caea5c5a6d8251",
+   "at": "2026-12-12T07:48:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "vayavya-transcript-chase-ranjita-20261212b",
