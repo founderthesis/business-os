@@ -1,0 +1,63 @@
+{
+ "action_key": "43319a301a7f819f969fc62306d804ef:batch-decision:adid-114096:2026-12-13",
+ "after_send": [
+  "Activity 'Zoya sent: Alt Lens decision on Aditya, Anisha and Dhruvil to Nishat Alam' (Kind Email out, Engagements 43319a301a7f819f969fc62306d804ef, 43319a301a7f812aaf23eb03a3fe009c, 43319a301a7f81298245d604c932618d, Action key)",
+  "Aditya 43319a301a7f819f969fc62306d804ef: Status Precall requested; Waiting on Guest or PR; Next action 'Waiting on Nishat (Alt Lens): book Aditya's 30-min precall at podm.in/30min (asked 13 Dec)'; Next date 2026-12-16",
+  "Anisha 43319a301a7f812aaf23eb03a3fe009c and Dhruvil 43319a301a7f81298245d604c932618d: Status Contacted; Feature Offered; Waiting on Guest or PR; Next action 'Waiting on Nishat: reply to the free feature offer (sent 13 Dec)'; Next date 2026-12-20",
+  "Claude note line on each: '2026-12-13: Zoya replied to Nishat on the Alt Lens thread (INBOX:1936): <this row's part>'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Tier picks and Your calls on the Alt Lens batch adid-114096 (Aditya Tier 1 'add to the list we sent of Nishat'; Anisha and Dhruvil Tier 2 'offer a free feature on founderthesis.com', 12 Dec); batch complete, one line each on Nishat's thread (CTO, 12 Dec; decision 742)",
+  "evidence_ref": "notion:43319a301a7f819f969fc62306d804ef"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Nishat,</p><p>following up on the other three names from your list:</p><p>1/ Aditya Singh: Akshay would love to have Aditya on Founder Thesis too. same as Nitish and Dr Velumani, we&#x27;d like to kick off with an informal 30 min call with Akshay. could you grab a slot for him here? podm.in/30min (just add his email when you book, so everyone gets the invite)<br>2/ Anisha Singh and Dhruvil Sanghvi: we can&#x27;t offer them a video episode right now, but we&#x27;d be happy to publish a free written feature on each of them on founderthesis.com (~300k monthly search impressions), built from a 45-minute call with Akshay. interested?</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Podcast Interview Opportunities | Business Leaders & Entrepreneurs ( Nitish Mittersain, Hitaysh Dhingraa and Dr. Arokiaswamy Velumani )",
+  "text": "hey Nishat,\n\nfollowing up on the other three names from your list:\n\n1/ Aditya Singh: Akshay would love to have Aditya on Founder Thesis too. same as Nitish and Dr Velumani, we'd like to kick off with an informal 30 min call with Akshay. could you grab a slot for him here? podm.in/30min (just add his email when you book, so everyone gets the invite)\n2/ Anisha Singh and Dhruvil Sanghvi: we can't offer them a video episode right now, but we'd be happy to publish a free written feature on each of them on founderthesis.com (~300k monthly search impressions), built from a 45-minute call with Akshay. interested?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "43319a301a7f819f969fc62306d804ef",
+ "expect": [
+  {
+   "equals": "Tier 1",
+   "page": "43319a301a7f819f969fc62306d804ef",
+   "property": "Tier"
+  },
+  {
+   "equals": "Tier 2",
+   "page": "43319a301a7f812aaf23eb03a3fe009c",
+   "property": "Tier"
+  },
+  {
+   "equals": "Tier 2",
+   "page": "43319a301a7f81298245d604c932618d",
+   "property": "Tier"
+  }
+ ],
+ "expires": "2026-12-13T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-12T23:50:43+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "altlens-three-20261213",
+ "mode": "live",
+ "not_before": "2026-12-12T23:50:00+00:00",
+ "recipient_note": "Latest inbound INBOX:1936 (Akshay's loop-in To Nishat and Zoya); our 12 Dec batch reply followed on the same thread. To Nishat, Cc Akshay.",
+ "rule_version": "zoya-day wake 13 Dec 08:38 JST (cse_019pwcV3hiqGjuojukMAydgC), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1936",
+ "to_refs": [
+  "people:43219a301a7f81a18393f7a21030f7d5"
+ ],
+ "voice": "zoya"
+}
