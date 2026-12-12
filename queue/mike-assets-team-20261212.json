@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: Mike Cagney assets note in Zoya <> Team' linked to the row"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81ed8c14e5e7c5c94a0b",
+  "at": "2026-12-12T07:48:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Guest assets by mail: one line in Zoya <> Team (Akshay, 29 Nov; decision 704)",
@@ -52,6 +54,11 @@
    "part": 1,
    "provider_id": "3EB0408B4C62132DA2D339",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81ed8c14e5e7c5c94a0b",
+   "at": "2026-12-12T07:48:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "mike-assets-team-20261212",
