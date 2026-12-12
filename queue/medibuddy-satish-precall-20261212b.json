@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent the Tier 1 precall invite for Satish to Deepa on INBOX:1886 (Akshay: 'ask for Satish') (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81dcb5cfccad106f70fe",
+  "at": "2026-12-12T00:03:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Tier 1' (12 Dec) and Your call 'ask for Satish'; wording 'FT precall invite to PR, Tier 1 line, for Satish only (Akshay's Your call 'ask for Satish')' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "sent:2364:7c549a3a-7eaa-418e-9283-c611496156eb",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81dcb5cfccad106f70fe",
+   "at": "2026-12-12T00:03:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "medibuddy-satish-precall-20261212b",
