@@ -5,7 +5,7 @@
   "Next action: Zoya segment 'Zoya: transcript from Ranjita (chased 12 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Your call 'keep chasing ranjita' on R.K. Patil (12 Dec); transcripts are Ranjita's (decisions 644, 698)",
@@ -16,15 +16,16 @@
    "at": "2026-12-12T04:51:43+00:00",
    "attempt": "att-rszautqqmw",
    "owner": "cse_019pwcV1YTumbRoTXJf26Y5w",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-12T04:52:32+00:00",
+     "provider_id": "3EB025795AEC4345629F03",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-12T04:51:43+00:00",
-  "attempt": "att-rszautqqmw",
-  "owner": "cse_019pwcV1YTumbRoTXJf26Y5w"
- },
  "content": {
   "parts": [
    {
@@ -52,6 +53,13 @@
    "attempt": "att-rszautqqmw",
    "event": "claimed",
    "owner": "cse_019pwcV1YTumbRoTXJf26Y5w"
+  },
+  {
+   "at": "2026-12-12T04:52:32+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB025795AEC4345629F03",
+   "result": "accepted"
   }
  ],
  "id": "vayavya-transcript-chase-ranjita-20261212b",
@@ -59,7 +67,7 @@
  "not_before": "2026-12-12T04:30:00+00:00",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
