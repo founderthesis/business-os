@@ -1,0 +1,58 @@
+{
+ "action_key": "d2b5aa1ecdc7428388655418b0dbe831:photo-nudge:2026-12-13",
+ "after_send": [
+  "Activity 'Zoya sent: photo nudge to Nithyashree (ePlane) for Prof Satya' (Kind Email out, Engagement d2b5aa1ecdc7428388655418b0dbe831, Action key)",
+  "Next action 'Waiting on Nithyashree (ePlane): high-res photos, then the three promo posts once live (nudged 13 Dec)'; Waiting on Guest or PR; Next date 2026-12-18",
+  "Claude note line '2026-12-13: Zoya nudged Nithyashree for the photos (Akshay's call)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Your call on Satya Chakravarthy, 12 Dec: 'one line nudge from zoya' (photos he asked for in his 1 Dec thank-you); show check: Built to Share sheet",
+  "evidence_ref": "notion:d2b5aa1ecdc7428388655418b0dbe831"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ed19a301a7f81c59b10d48cb642a3bf",
+  "people:138bbd26716c4addb4d5646dd4b652b2",
+  "people:42f19a301a7f819dab1bc805bfa94dfb",
+  "people:42819a301a7f81628bf9e508214ca57f",
+  "people:3f119a301a7f81a289bae0b432b5a5d3",
+  "people:3f119a301a7f81d0bba2cc99680ce306",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Nithyashree, a gentle nudge on Prof Satya&#x27;s high-resolution photos for the Built to Share episode. could you share them when you get a chance?</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Built 2 Share Podcast | Thank You Prof Satya!",
+  "text": "hi Nithyashree, a gentle nudge on Prof Satya's high-resolution photos for the Built to Share episode. could you share them when you get a chance?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "d2b5aa1ecdc7428388655418b0dbe831",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "d2b5aa1ecdc7428388655418b0dbe831",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-13T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-12T23:50:57+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "satya-photo-nudge-20261213",
+ "mode": "live",
+ "not_before": "2026-12-12T23:50:00+00:00",
+ "recipient_note": "Reply on Satish's 7 Dec message on the thank-you thread: To Nithyashree; Cc Satish, Prof Satya, ePlane CoS, Manojkumar, Benet, Chaandini, Akshay (everyone on it less Zoya).",
+ "rule_version": "zoya-day wake 13 Dec 08:38 JST (cse_019pwcV3hiqGjuojukMAydgC), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1807",
+ "to_refs": [
+  "people:42819a301a7f81078cc8dee9053bdc79"
+ ],
+ "voice": "zoya"
+}
