@@ -166,8 +166,9 @@ Never guess a figure, quote, name or link. If it can't be stated with confidence
 | 0 to 4 | A normal business with a new twist | Not widely known | Not a founder, not a unicorn, or no practice |
 
 **Caps (they apply to the final score, whatever the lane):**
-- **Not an operator** (VC, angel, HR leader, consultant, banker, lawyer, advisor): cap 5. Exception: a Lane 2 name who founded a company first.
+- **Not an operator** (VC, angel, consultant, banker, lawyer, advisor): cap 5. Exception: a Lane 2 name who founded a company first. HR leaders are judged in the CHRO series lane instead (below).
 - **Hired CEO or executive, not a founder**: cap 6 for Lanes 1 and 2; Lane 3 doesn't apply (it's founders only).
+- **CHRO series lane** (decision 784): a CHRO or head of people who built the people side of a larger organisation (roughly 500+ staff, or a unicorn) is scored on how they attracted, motivated and kept talent, with ESOPs as an instrument. Neither cap above applies to them. Founder outreach still shows only founder episodes and founder names as examples.
 - **Guarded or talking-points evidence** (clipped answers in long-form interviews, media only through comms): cap 6.
 - **Executive of a large listed company whose remarks need comms or legal sign-off**: cap 6.
 - **Live sensitive window** (DRHP quiet period, IPO withdrawn or delayed, layoffs under way, a dispute or regulatory action): cap 6. Name a realistic revisit date in the held-back bullets.
@@ -264,4 +265,4 @@ Satish's lanes were set in October 2026. If an eval's verdict and Satish's call 
 
 - 2026-11-28: Eval layout: business description up top with the verdict, the pitch mail word for word, industry context standalone; LinkedIn via Reach, retrying the email display-name variant (Akshay approved the Thelo eval, CTO chat, 28 Nov).
 
-- 2026-12-10: LinkedIn profile, X and YouTube data now come from Scrape Creators; Reach only finds the LinkedIn URL (Akshay, CTO chat: "use it in guest evals for LinkedIn, X and YouTube data").
+- 2026-12-10: LinkedIn profile, X and YouTube data now come from Scrape Creators; Reach only finds the LinkedIn URL (Akshay, CTO chat: "use it in guest evals for LinkedIn, X and YouTube data").- 2026-12-12: the CHRO series is on for Built to Share; HR leaders no longer take the operator cap (decision 784; Akshay, CTO chat).
