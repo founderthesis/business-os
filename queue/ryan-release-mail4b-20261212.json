@@ -8,7 +8,9 @@
   "Next action: 'Zoya: release check +7d (16 Dec)'; Zoya date 2026-12-16"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f8153bd4df99cb54d8ea2",
+  "at": "2026-12-12T23:58:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release v3 Mail 4b, first check that finds a post (decisions 601, 638); +72h check 12 Dec found Ryan's own post of 11 Dec 13:56Z (Reach list_user_posts)",
@@ -65,6 +67,11 @@
    "evidence": null,
    "provider_id": "mcpe:c57aa3da-acaa-4e76-9a1a-efdbd2e82214",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f8153bd4df99cb54d8ea2",
+   "at": "2026-12-12T23:58:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "ryan-release-mail4b-20261212",
