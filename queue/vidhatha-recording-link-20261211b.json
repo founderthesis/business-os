@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: recording link podm.in/studio and podm.in/prepare sent to Lavanya (Nucleus PR) for Vidhatha, Tue 22 Dec 14:00 IST (STEP 0r; no address for Vidhatha)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f8121b044e81f15380da8",
+  "at": "2026-12-12T00:04:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording link (wording page 'Recording link', approved), FAST STEP 0r (decision 445); no address for Vidhatha on People, the invite or the threads, so To the PR who books for her (calendar STEP 3b, Akshay 25 Nov)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:7666f3a4-d526-42b1-826a-08350c52f117 Sent:2349",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f8121b044e81f15380da8",
+   "at": "2026-12-12T00:04:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "vidhatha-recording-link-20261211b",
