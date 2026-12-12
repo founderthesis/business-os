@@ -5,7 +5,9 @@
   "Claude note line on each of the five rows: '2026-12-12: Zoya replied to Nishat on the Alt Lens thread (INBOX:1936): <this row's part>'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81458c89ed66a1616b65",
+  "at": "2026-12-12T00:03:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier picks on the Alt Lens batch adid-114096 (Nitish Tier 1, Velumani Tier 1, Hitaysh Hard Decline, Eklavya Hard Decline, 12 Dec) and his Your call on Ajay Lakhotia ('tell Nishat I am already in touch with Ajay'); one reply on Nishat's thread (Akshay, 12 Dec: coordinate only on that thread); wording: FT precall invite Tier 1 line and 'Decline, several names in one pitch (FT)' (decisions 738, 742, 654)",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "sent:2351:a52c27b1-c52e-4ea3-bced-1b6a2ffa5b46",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81458c89ed66a1616b65",
+   "at": "2026-12-12T00:03:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "altlens-batch-decision-20261212",
