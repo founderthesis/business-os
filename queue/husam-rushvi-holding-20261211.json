@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: thread INBOX:1957: holding reply to Rushvi after Akshay's loop-in (she asked about a January recording, editorial only); decision on Akshay's list (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f810d8b06dc7232d2b9e6",
+  "at": "2026-12-12T00:03:28+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply after Akshay's loop-in on a pitch whose decision waits on him (decisions 390, 571, 707; Rules for Zoya section 4: a loop-in is not an answer, their last message asked about a January recording); the ask is on Akshay's list on the Husam Abboud row",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:e50f8b5f-f1d8-495f-b3cf-7c41a14351e5 Sent:2347",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f810d8b06dc7232d2b9e6",
+   "at": "2026-12-12T00:03:28+00:00",
+   "event": "applied"
   }
  ],
  "id": "husam-rushvi-holding-20261211",
