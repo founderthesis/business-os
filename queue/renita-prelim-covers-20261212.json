@@ -12,12 +12,24 @@
   "authority": "What the prelim call covers (decision 426, Rules for Zoya section 5): fixed answer to Jaspreet's 12 Dec 08:54Z ask for talking points for the 14 Dec precall; call already booked, so no booking line",
   "evidence_ref": "notion:3fa19a301a7f81b6a807d0f01847dae7"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-12T11:53:23+00:00",
+   "attempt": "att-ryvdrjgtdd",
+   "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f019a301a7f81d5aac6e0b17283d49f",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-12T11:53:23+00:00",
+  "attempt": "att-ryvdrjgtdd",
+  "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h"
+ },
  "content": {
   "html": "<p>hi Jaspreet,</p><p>the call is off the record. it's a chance for Dr. Renita and Akshay to get to know each other and break the ice before the recording, so there are no set questions.</p><p>Akshay will introduce himself, then ask Dr. Renita for a short personal intro and the story of CHOSEN: how it started and where it is today.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest suggestion: Dr. Renita Rajan, Founder, CHOSEN",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-12T11:46:47+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-12T11:53:23+00:00",
+   "attempt": "att-ryvdrjgtdd",
+   "event": "claimed",
+   "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h"
   }
  ],
  "id": "renita-prelim-covers-20261212",
@@ -44,7 +62,7 @@
  "recipient_note": "Reply on Jaspreet's 12 Dec 08:54Z message (INBOX:1967): To Jaspreet, Cc Kanika and Akshay, as on it.",
  "rule_version": "zoya-day wake 12 Dec 20:38 JST (cse_019pwcV4eozDbucvMemDhf51), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1967",
  "to_refs": [
   "people:42919a301a7f810fa2cccd7d37f6b21b"
