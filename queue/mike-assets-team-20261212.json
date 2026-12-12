@@ -10,8 +10,20 @@
   "authority": "Guest assets by mail: one line in Zoya <> Team (Akshay, 29 Nov; decision 704)",
   "evidence_ref": "routines/zoya-day.md Duties: Guest assets by mail"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-12T04:51:23+00:00",
+   "attempt": "att-btrkyatjrw",
+   "owner": "cse_019pwcV1YTumbRoTXJf26Y5w",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-12T04:51:23+00:00",
+  "attempt": "att-btrkyatjrw",
+  "owner": "cse_019pwcV1YTumbRoTXJf26Y5w"
+ },
  "content": {
   "parts": [
    {
@@ -26,6 +38,12 @@
   {
    "at": "2026-12-12T00:02:25+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-12T04:51:23+00:00",
+   "attempt": "att-btrkyatjrw",
+   "event": "claimed",
+   "owner": "cse_019pwcV1YTumbRoTXJf26Y5w"
   }
  ],
  "id": "mike-assets-team-20261212",
@@ -33,7 +51,7 @@
  "not_before": "2026-12-12T04:30:00+00:00",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
