@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Ranjita chased (decision 748): description and body still carry the revenue line (live page checked 00:05Z)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81ec9d5fd8d89ecdb1ef",
+  "at": "2026-12-12T07:48:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature correction, daily chase to Ranjita (decision 748, Akshay, 6 Dec)",
@@ -53,6 +55,11 @@
    "part": 1,
    "provider_id": "3EB00610A4E7BF6B366546",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81ec9d5fd8d89ecdb1ef",
+   "at": "2026-12-12T07:48:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261212",
