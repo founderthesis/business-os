@@ -6,7 +6,9 @@
   "Claude note line '2026-12-12: Aman declined paid placements (\"we'll pass on the sponsored route for now\"); close note sent (decision 379); company-side no, so sponsored revival stays possible'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f811bb48ec176ba10dd35",
+  "at": "2026-12-12T23:58:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Close note on a no to paying (decision 379; wording 'Sponsored turned down: close note with the influencer line', decision 196); Tier Sponsored + paid article, so no free feature line (decision 736). Aman's 12 Dec 10:10Z reply declines the sponsored route",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpe:b146f186-fe7b-4c37-a16c-1e19430e4ea5",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f811bb48ec176ba10dd35",
+   "at": "2026-12-12T23:58:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "edify-close-note-20261212",
