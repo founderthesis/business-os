@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored + paid article: no organic slot' to Imogen, Cc Steven, on INBOX:1892 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81e8b592ef6937ed4db6",
+  "at": "2026-12-12T00:03:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' (12 Dec); wording 'Sponsored + paid article: no organic slot (via PR), USD first for a UK company' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent:2363:15859bf5-61b0-46dc-ac60-f81b0b0ffd1b",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81e8b592ef6937ed4db6",
+   "at": "2026-12-12T00:03:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "growleady-steven-sa-20261212b",
