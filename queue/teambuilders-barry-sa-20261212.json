@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored + paid article: no organic slot' to Barry on INBOX:1853 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f814198d6dc0acf3ea11d",
+  "at": "2026-12-12T00:04:05+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' (12 Dec); wording 'Sponsored + paid article: no organic slot (founder wrote directly), USD first for a US company' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2357:85aa681c-135c-4b00-a5a8-15b201f4cd9f",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f814198d6dc0acf3ea11d",
+   "at": "2026-12-12T00:04:05+00:00",
+   "event": "applied"
   }
  ],
  "id": "teambuilders-barry-sa-20261212",
