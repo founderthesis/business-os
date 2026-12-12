@@ -1,0 +1,42 @@
+{
+ "action_key": "zoya-group:evening-brief:2026-12-12",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: evening brief' (Source WhatsApp, Source ID 'outbox:zoya-group-evening-brief-12dec', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c evening brief (decision 304)",
+  "evidence_ref": "whatsapp.txt STEP 0c at b6c2dd06"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 evening brief\n- on your list: 38 (18 FT, 5 un#, 4 B2S, 6 PaaS, 5 AD tasks), oldest first:\n- Ramki Gaddipati (FT): confirm his Thu 17 Dec release, then Mail 1 goes\n- Anil Kumar (Redseer): send Aanshul the written-format link\n- Luca Prosperi (un#): Lauren has waited on slots since 12 Nov\n- Joe Sticco (un#): point Taylor to the earlier answer, or re-engage\n- Ahana Gautam (FT): take her via Nishat's thread, or leave as is\n- Ameet Padiyar (FT): you ticked his WhatsApp but his People row has no number: add it and tick again\n- new since the last brief: Varid Gupta, Husam Abboud, Rithika Agnishwar, Raj Kamble, Tasha Liniger, Preston Van Loon, Creative Shift, Anisha Singh, Aditya Singh, Dhruvil Sanghvi\n- sent since the last brief: 38 mails by Zoya (Alt Lens batch to Nishat, 8 S+A offers, precall invites for Satish Kannan, Ajay Rao, Unmesh Mehta), 7 by your account\n- coming up: Sai Shankar recording Sun 13 Dec (tell me when done and the thank-you goes), Clairva's 350 hours due Mon 14 Dec\n- looks stuck: HOSMAC revenue line still live (Ranjita chased today), Krsnaa's Riverside check still with Ranjita"
+   }
+  ]
+ },
+ "expect": [],
+ "expires": "2026-12-12T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-12T11:56:36+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-evening-brief-12dec",
+ "mode": "live",
+ "not_before": "2026-12-12T12:00:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot for the 12 Dec 20:38 JST wake",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
