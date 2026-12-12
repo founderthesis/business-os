@@ -1,0 +1,54 @@
+{
+ "action_key": "43319a301a7f813d81adc3087e7d4ae5:decision:2026-12-13",
+ "after_send": [
+  "Activity 'Zoya sent: yes to Tasha, availability ask to Elena Arney (Dialpad)' (Kind Email out, Engagement 43319a301a7f813d81adc3087e7d4ae5, Action key)",
+  "Status Booking; Waiting on Guest or PR; Next action 'Waiting on Elena (Dialpad): Tasha's availability (asked 13 Dec)'; Next date 2026-12-18",
+  "Claude note line '2026-12-13: Zoya told Elena yes to Tasha and asked for her availability (Akshay's call)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Your call on Tasha Liniger, 12 Dec: 'reply to Elena ... yes to Tasha, ask for her availability. Coordinate only with Elena'; Elena's 1 Sep reply is only in Chaandini's inbox, so a fresh mail from Zoya (decision 380); facts from the Built to Share sheet",
+  "evidence_ref": "notion:43319a301a7f813d81adc3087e7d4ae5"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f119a301a7f81d0bba2cc99680ce306",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Elena,</p><p>picking up your note from September about Tasha: yes, we&#x27;d love to have Tasha on Built to Share, the podcast hosted by Satish Mugulavalli (founder, Hissa Fund), for a conversation on talent and how Dialpad built its team.</p><p>could you share Tasha&#x27;s availability over the next few weeks? it&#x27;s about an hour&#x27;s conversation, unscripted, recorded remotely in a 90-minute slot.</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "Tasha Liniger <> Built to Share",
+  "text": "hi Elena,\n\npicking up your note from September about Tasha: yes, we'd love to have Tasha on Built to Share, the podcast hosted by Satish Mugulavalli (founder, Hissa Fund), for a conversation on talent and how Dialpad built its team.\n\ncould you share Tasha's availability over the next few weeks? it's about an hour's conversation, unscripted, recorded remotely in a 90-minute slot.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "43319a301a7f813d81adc3087e7d4ae5",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "43319a301a7f813d81adc3087e7d4ae5",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-13T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-12T23:50:59+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "tasha-yes-availability-20261213",
+ "mode": "live",
+ "not_before": "2026-12-12T23:50:00+00:00",
+ "recipient_note": "New mail: To Elena, Cc Chaandini (Built to Share) and Akshay. Craig not added (Akshay: coordinate only with Elena).",
+ "rule_version": "zoya-day wake 13 Dec 08:38 JST (cse_019pwcV3hiqGjuojukMAydgC), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "people:43319a301a7f8199bddbea52e0b73686"
+ ],
+ "voice": "zoya"
+}
