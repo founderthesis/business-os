@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored + paid article: no organic slot (via PR)' to Ria, Cc Tithi, on INBOX:1890 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81a3b1d7f7569f5ec909",
+  "at": "2026-12-12T00:03:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' (12 Dec); wording 'Sponsored + paid article: no organic slot (via PR)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent:2361:9e13f8ae-4ce2-402c-8371-ad959937bc1e",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81a3b1d7f7569f5ec909",
+   "at": "2026-12-12T00:03:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "dtii-rupesh-sa-20261212b",
