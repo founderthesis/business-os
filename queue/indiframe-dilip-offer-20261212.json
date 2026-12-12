@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent a fresh mail 'Dilip Kumar <> Founder Thesis' to Sharon (Clarity Comms), Cc Dilip, Sneha, Anurag, Harsh and Akshay: free written feature or sponsored video (Akshay's Your call); this is now the primary thread (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a30-1a7f-814d-9c68-d5321d60c8d4",
+  "at": "2026-12-12T03:43:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored' (12 Dec) and Your call 'offer free article, or paid video'; wording 'Sponsored: no organic slot after a call ask (status LT chase, decision 738 (e)) as a fresh mail to the current contact (decision 380), with Akshay's Your call 'offer free article, or paid video'' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -91,6 +93,11 @@
    "evidence": "sent 00:51:45Z, To and Cc match refs",
    "provider_id": "85b41573-f5f7-41e6-a3ae-30b1dbe22bac",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a30-1a7f-814d-9c68-d5321d60c8d4",
+   "at": "2026-12-12T03:43:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "indiframe-dilip-offer-20261212",
