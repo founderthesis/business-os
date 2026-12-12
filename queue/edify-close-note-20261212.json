@@ -6,7 +6,7 @@
   "Claude note line '2026-12-12: Aman declined paid placements (\"we'll pass on the sponsored route for now\"); close note sent (decision 379); company-side no, so sponsored revival stays possible'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Close note on a no to paying (decision 379; wording 'Sponsored turned down: close note with the influencer line', decision 196); Tier Sponsored + paid article, so no free feature line (decision 736). Aman's 12 Dec 10:10Z reply declines the sponsored route",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-12T11:51:54+00:00",
    "attempt": "att-dnqsvfppsw",
+   "evidence": null,
    "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpe:b146f186-fe7b-4c37-a16c-1e19430e4ea5",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-12T11:51:54+00:00",
-  "attempt": "att-dnqsvfppsw",
-  "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h"
- },
  "content": {
   "html": "<p>hi Aman,</p><p>sorry to hear that, and thanks for letting us know.</p><p>Think of Akshay as a B2B influencer: a sponsored appearance on the pod works like influencer marketing: it puts Edify in front of founders, CXOs and investors. It's also what lets us keep doing the work we love, sustainably.</p><p>if plans change, do get in touch.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest idea for Founder Thesis: refurbished laptops in India",
@@ -53,6 +51,13 @@
    "attempt": "att-dnqsvfppsw",
    "event": "claimed",
    "owner": "cse_019pwcV2hBK7NUd7RgfrSA9h"
+  },
+  {
+   "at": "2026-12-12T11:53:06+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpe:b146f186-fe7b-4c37-a16c-1e19430e4ea5",
+   "result": "accepted"
   }
  ],
  "id": "edify-close-note-20261212",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on Aman's 12 Dec 10:10Z message (INBOX:1968): To Aman (contact address of Edify), Cc Akshay, as on it.",
  "rule_version": "zoya-day wake 12 Dec 20:38 JST (cse_019pwcV4eozDbucvMemDhf51), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1968",
  "to_refs": [
   "people:42e19a301a7f8189bb9ee43c49e03270"
