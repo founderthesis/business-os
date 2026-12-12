@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent the Sponsored + paid article offer with both options and prices to Ayushi on INBOX:1938 (she had asked about paid options) (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81eca74be817a87760e3",
+  "at": "2026-12-12T00:03:44+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored + paid article' (12 Dec); wording 'Sponsored + paid article: no organic slot (via PR) with 'the two options', as Ayushi already asked about paid options and packages (decision 623)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2354:9b4d6237-37ee-49b6-bd25-f8e7e997db89",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81eca74be817a87760e3",
+   "at": "2026-12-12T00:03:44+00:00",
+   "event": "applied"
   }
  ],
  "id": "meraki-vidya-sa-20261212",
