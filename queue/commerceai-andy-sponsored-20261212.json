@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored: founder wrote directly' to Andy on INBOX:1864 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f8103862ffd95f4272ed2",
+  "at": "2026-12-12T00:03:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored' (12 Dec); wording 'Sponsored: founder wrote directly (answers the no-fee question: the written feature is free)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2356:4b58c3ed-e387-493d-b84a-342be5e86fa0",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f8103862ffd95f4272ed2",
+   "at": "2026-12-12T00:03:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "commerceai-andy-sponsored-20261212",
