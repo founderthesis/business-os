@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent 'Sponsored for a repeat guest' (free feature or sponsored video) to Shubhangi on INBOX:1922 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81eba82ffc0d7ad0d0ec",
+  "at": "2026-12-12T00:02:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored' (12 Dec); wording 'Sponsored for a repeat guest (FT and un#), Founder Thesis version' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent:2360:47c57839-c74f-490c-a4bf-f87c4e21c888",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81eba82ffc0d7ad0d0ec",
+   "at": "2026-12-12T00:02:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "addverb-sangeet-repeat-20261212b",
