@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent: Mike Cagney assets note in Zoya <> Team' linked to the row"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Guest assets by mail: one line in Zoya <> Team (Akshay, 29 Nov; decision 704)",
@@ -15,15 +15,16 @@
    "at": "2026-12-12T04:51:23+00:00",
    "attempt": "att-btrkyatjrw",
    "owner": "cse_019pwcV1YTumbRoTXJf26Y5w",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-12T04:51:39+00:00",
+     "provider_id": "3EB0408B4C62132DA2D339",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-12T04:51:23+00:00",
-  "attempt": "att-btrkyatjrw",
-  "owner": "cse_019pwcV1YTumbRoTXJf26Y5w"
- },
  "content": {
   "parts": [
    {
@@ -44,6 +45,13 @@
    "attempt": "att-btrkyatjrw",
    "event": "claimed",
    "owner": "cse_019pwcV1YTumbRoTXJf26Y5w"
+  },
+  {
+   "at": "2026-12-12T04:51:39+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0408B4C62132DA2D339",
+   "result": "accepted"
   }
  ],
  "id": "mike-assets-team-20261212",
@@ -51,7 +59,7 @@
  "not_before": "2026-12-12T04:30:00+00:00",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
