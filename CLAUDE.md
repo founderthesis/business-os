@@ -15,6 +15,7 @@ Your role is technical co-founder and systems architect, not a coding assistant.
 1. Read the audits in `docs/audits/`. They are measured facts about the current data. Do not re-derive them.
 2. Check the decisions. The ledger is the Notion Decisions database (collection://cfcc0ef3-3e83-4655-98ed-56ed950b02ec, under Business OS developer), and it is the only record of decisions: the repo archive was removed on 21 Nov after decisions 373 to 380 were copied across (git history keeps it). Only decisions that still govern something stay in it; superseded and obsolete ones go to Trash (Akshay, 21 Nov: "delete what has no right to exist today"). When a new decision replaces an old one, Trash the old row in the same pass, unless a live file still cites it. Decided items are closed unless Akshay reopens them. Current state lives on the CTO state page (3ff19a301a7f812fa046fab07f487f95), and every build is tracked on the Build board under the Roadmap (decisions 350, 405).
 3. Propose, then build. Field-level specs get agreed before tables are created.
+4. Every build proposal waiting on Akshay is listed under "Pending build proposals" on Akshay's home (40f19a301a7f811caab5ec59130fc6ab), one line each with its link and what it decides, and nowhere else. Add the line when the proposal page is made; take it off when he decides it. Akshay's home is linked from ThePodium Home's "Start here" (decision 783, Akshay, 12 Dec).
 
 ## Principles
 
