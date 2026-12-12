@@ -5,7 +5,7 @@
   "Activity WhatsApp 'Zoya posted: done' (Source WhatsApp, Source ID 'done:ACE0BEAEE8F83108FCCCD62F64F0477F', Engagement 43219a301a7f81cdb38deca2fe530f81, Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp STEP 0a2 done report (decisions 315, 330)",
@@ -16,16 +16,17 @@
    "at": "2026-12-12T12:51:05+00:00",
    "attempt": "att-dennpyghgr",
    "owner": "cse_019pwcV2AV7ET2CUoLa52sNx",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-12T12:51:18+00:00",
+     "provider_id": "3EB0A25D44183739D1B42D",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-12T12:51:05+00:00",
-  "attempt": "att-dennpyghgr",
-  "owner": "cse_019pwcV2AV7ET2CUoLa52sNx"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-dennpyghgr",
    "event": "claimed",
    "owner": "cse_019pwcV2AV7ET2CUoLa52sNx"
+  },
+  {
+   "at": "2026-12-12T12:51:18+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0A25D44183739D1B42D",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-done-utkrishta-12dec",
@@ -54,7 +62,7 @@
  "not_before": "2026-12-12T11:50:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot for the 12 Dec 20:38 JST wake",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
