@@ -34,6 +34,12 @@
   {
    "at": "2026-12-11T23:52:44+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-12T23:54:30+00:00",
+   "by": "cse_019pwcV3hiqGjuojukMAydgC",
+   "event": "cancelled",
+   "reason": "Blueticks down (no WhatsApp engine connected, 13 Dec 08:38 wake); replaced by the mail record saishankar-transcript-ask-ranjita-mail-20261213 (CTO, 10 Dec)"
   }
  ],
  "id": "saishankar-transcript-ask-ranjita-20261213",
@@ -41,7 +47,7 @@
  "not_before": "2026-12-13T04:30:00+00:00",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
