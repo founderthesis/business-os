@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent the Tier 1.5 precall invite to Paritosh on INBOX:1882 (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81928c06cbd5ef2b579d",
+  "at": "2026-12-12T00:03:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Tier 1.5' (12 Dec); wording 'FT precall invite to PR, Tier 1.5 line (answers Paritosh's which-format ask: the call comes first)' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2362:f7d3269f-27bb-4bab-b5e5-a7ea79920885",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81928c06cbd5ef2b579d",
+   "at": "2026-12-12T00:03:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "emiza-ajay-precall-20261212b",
