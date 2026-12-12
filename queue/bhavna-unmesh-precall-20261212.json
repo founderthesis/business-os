@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent the Tier 2 precall invite to Sanket, Cc Deepak, on INBOX:1833 (Akshay: 'ask for precall') (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f811382b2ee9d96bc21ac",
+  "at": "2026-12-12T00:03:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Tier 2' (12 Dec) and Your call 'ask for precall'; wording 'FT precall invite to PR, Tier 2 line (Akshay's Your call 'ask for precall')' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent:2358:ac40e1b4-77ed-40d9-99df-6f3ed018e109",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f811382b2ee9d96bc21ac",
+   "at": "2026-12-12T00:03:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "bhavna-unmesh-precall-20261212",
