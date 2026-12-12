@@ -5,7 +5,9 @@
   "Claude note line '2026-12-11: thread INBOX:1956: holding reply (Phool welcomed Zoya after Akshay's loop-in; eval running, decision on Akshay's list)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f816995fcdaf929250ad9",
+  "at": "2026-12-12T00:04:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply after Akshay's loop-in on a pitch with no decision yet (decisions 437, 571, 390); the ask is on Akshay's list (decision 707)",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "mcpemails:60d4161c-f423-44a1-ab6a-9d329fe5295b Sent:2348",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f816995fcdaf929250ad9",
+   "at": "2026-12-12T00:04:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "rithika-phool-holding-20261211b",
