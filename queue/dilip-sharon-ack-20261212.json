@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: acknowledgement to Sharon (Dilip Kumar): Clarity Comms no longer represents Dilip' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key first line, Engagement 3f019a301a7f81d4917dfbdfd4e5c9e2)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81d2ab37c68cc0926968",
+  "at": "2026-12-12T07:47:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement of a handover (Rules for Zoya section 2, decision 200: an intro, a handover, 'will revert' gets 'thanks <first name>'); wording page 'Acknowledgement'",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "sent-mail-2370",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81d2ab37c68cc0926968",
+   "at": "2026-12-12T07:47:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "dilip-sharon-ack-20261212",
