@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent the day-before note for the 13 Dec recording with podm.in/prepare, To Col. Sai, Cc Mitali, Tanni, Akshay'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a30-1a7f-8184-82fb-d710e7adbd70",
+  "at": "2026-12-12T03:43:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording tomorrow: looking forward, prep note (decisions 126, 235); podm.in/prepare in every FT recording-tomorrow mail (Akshay, 11 Dec); recording moved to Sun 13 Dec",
@@ -59,6 +61,11 @@
    "evidence": "sent 00:53:11Z via draft send, To and Cc match refs",
    "provider_id": "2d374136-b563-440e-a8ec-3ff1f0462cb8",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a30-1a7f-8184-82fb-d710e7adbd70",
+   "at": "2026-12-12T03:43:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "saishankar-day-before-20261212",
