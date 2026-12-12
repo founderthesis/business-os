@@ -1,0 +1,41 @@
+{
+ "action_key": "3f019a301a7f8131b6bbf367e9388b41:assets-team:2026-12-12",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: Mike Cagney assets note in Zoya <> Team' linked to the row"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Guest assets by mail: one line in Zoya <> Team (Akshay, 29 Nov; decision 704)",
+  "evidence_ref": "routines/zoya-day.md Duties: Guest assets by mail"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Mike Cagney (un#) assets on the Episode: headshot, Navra logos and the transcript (Akshay sent it with his thank-you). Ranjita, no need to send me Mike's transcript any more"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f8131b6bbf367e9388b41",
+ "expires": "2026-12-12T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-12T00:02:25+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "mike-assets-team-20261212",
+ "mode": "live",
+ "not_before": "2026-12-12T04:30:00+00:00",
+ "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
