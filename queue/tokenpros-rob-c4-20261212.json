@@ -5,7 +5,9 @@
   "Claude note line '2026-12-12: Zoya sent C4 (sponsored offer, un#) to Dhyra on INBOX:1934 after Akshay's Sponsored pick (zoya-day 08:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43419a301a7f81519369d802823aa5ef",
+  "at": "2026-12-12T00:04:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick 'Sponsored' (12 Dec); wording 'C4 Decline with a sponsored offer (un#), Client show mails' on Mail and WhatsApp wording (decisions 736, 738)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2352:a9c35bda-a902-4ae5-9648-69551b89ba66",
    "result": "accepted"
+  },
+  {
+   "activity": "43419a301a7f81519369d802823aa5ef",
+   "at": "2026-12-12T00:04:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "tokenpros-rob-c4-20261212",
