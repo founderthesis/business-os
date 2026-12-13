@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: Zoya sent the Tier 1.5 precall invite to Deepika on her thread'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81469413ca0df355a362",
+  "at": "2026-12-13T03:49:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay set Tier 1.5 on Varun Karad (12 Dec) and looped Zoya in himself 12 Dec 17:23Z; FT precall invite to PR, Tier 1.5 line (CTO wake brief 13 Dec)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails-1ab0c250-a077-4f4b-b36f-b400e44d8b82",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81469413ca0df355a362",
+   "at": "2026-12-13T03:49:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "varun-precall-20261213",
