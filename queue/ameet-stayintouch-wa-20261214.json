@@ -1,0 +1,52 @@
+{
+ "action_key": "wa-send:3f019a301a7f8171800cfa1e9f04b8d5:1b4650e3ff64",
+ "after_send": [
+  "Activity 'Akshay to Ameet Padiyar on WhatsApp: stay-in-touch note' (Kind WhatsApp, Source WhatsApp, Source ID 'wa-send:3f019a301a7f8171800cfa1e9f04b8d5:1b4650e3ff64', Engagement 3f019a301a7f8171800cfa1e9f04b8d5, People 3f019a301a7f81f79e76c969c5c0cc59, sent text and message id in body)",
+  "Row 3f019a301a7f8171800cfa1e9f04b8d5: WhatsApp draft cleared, Send WhatsApp unticked, Next action segment 'Zoya: send the stay-in-touch WhatsApp as Akshay once Blueticks is back' removed (other segments kept)",
+  "Claude note line 'YYYY-MM-DD: WhatsApp sent as Akshay to Ameet Padiyar (approved)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay",
+  "covers_revision": "WhatsApp draft on the row, sha12 1b4650e3ff64 ('hi Ameet ... saving your number, let's stay in touch')",
+  "evidence_ref": "notion:3f019a301a7f8171800cfa1e9f04b8d5:Send WhatsApp ticked + Akshay's call 13 Dec 'send him wa message to connect' (Claude note)"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "hi Ameet\n\nthis is Akshay Datt, host of the Founder Thesis podcast\n\nthanks for the call the other day, really enjoyed hearing about Skyljo\n\nsaving your number, let's stay in touch"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f8171800cfa1e9f04b8d5",
+ "expect": [
+  {
+   "equals": true,
+   "page": "3f019a301a7f8171800cfa1e9f04b8d5",
+   "property": "Send WhatsApp"
+  }
+ ],
+ "expires": "2026-12-14T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-13T22:56:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ameet-stayintouch-wa-20261214",
+ "mode": "live",
+ "not_before": "2026-12-13T23:00:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot 14 Dec 07:50 JST (parent session_019pwcV1o4kC7A9Aq4H1Fcee); STEP 0w checks: ticked, phone with country code on People, no reply in his WhatsApp chat since the draft, no own message from Akshay, no set in 7 days, cap 0 of 20, outside quiet hours, no time named so it goes now",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f019a301a7f81f79e76c969c5c0cc59"
+ ],
+ "voice": "akshay"
+}
