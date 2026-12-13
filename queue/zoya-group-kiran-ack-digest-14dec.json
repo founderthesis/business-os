@@ -12,9 +12,21 @@
   "authority": "WhatsApp STEP 0 ack, 0a capture, 0a2 report and 0c digest to Akshay's own group (decisions 304, 315, 330; Akshay, 27 Nov)",
   "evidence_ref": "notion:page:43519a301a7f81818b4fc975f630deda"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-13T23:52:14+00:00",
+   "attempt": "att-zkeeknnaze",
+   "owner": "cse_019pwcUzbWwZTpwLSwXLX5P9",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-13T23:52:14+00:00",
+  "attempt": "att-zkeeknnaze",
+  "owner": "cse_019pwcUzbWwZTpwLSwXLX5P9"
+ },
  "content": {
   "parts": [
    {
@@ -42,6 +54,12 @@
   {
    "at": "2026-12-13T22:56:40+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-13T23:52:14+00:00",
+   "attempt": "att-zkeeknnaze",
+   "event": "claimed",
+   "owner": "cse_019pwcUzbWwZTpwLSwXLX5P9"
   }
  ],
  "id": "zoya-group-kiran-ack-digest-14dec",
@@ -49,7 +67,7 @@
  "not_before": "2026-12-13T23:00:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot 14 Dec 07:50 JST (parent session_019pwcV1o4kC7A9Aq4H1Fcee)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
