@@ -6,7 +6,7 @@
   "Claude note line '2026-12-13: Zoya sent the S+A no-organic-slot mail to Sairaj'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay set Tier Sponsored + paid article on Varid Gupta (12 Dec); he looped Zoya in 12 Dec 18:10Z; wording 'Sponsored + paid article: no organic slot (via PR)' (decision 736)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-13T00:53:28+00:00",
    "attempt": "att-wbjqjbuwsc",
+   "evidence": null,
    "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails-bba475c6-926c-44fe-86ba-1eb0e9c29de7",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-13T00:53:28+00:00",
-  "attempt": "att-wbjqjbuwsc",
-  "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1"
- },
  "content": {
   "html": "<p>hey Sairaj!</p><p>thanks for proposing Varid for Founder Thesis - Akshay loves what Varid is building at Verantes Living.</p><p>unfortunately we can&#x27;t offer an organic slot on Founder Thesis right now. the only way we can feature Varid is through our sponsored route, with pricing starting at INR 20,000 (or USD 250).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest idea | What the showroom had to prove",
@@ -53,6 +51,13 @@
    "attempt": "att-wbjqjbuwsc",
    "event": "claimed",
    "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1"
+  },
+  {
+   "at": "2026-12-13T00:55:30+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails-bba475c6-926c-44fe-86ba-1eb0e9c29de7",
+   "result": "accepted"
   }
  ],
  "id": "varid-sa-noslot-20261213",
@@ -61,7 +66,7 @@
  "recipient_note": "Latest: Akshay's loop-in To Riser marketing inbox and Zoya. To Sairaj, Cc Akshay.",
  "rule_version": "zoya-day wake 13 Dec 08:38 JST (cse_019pwcV3hiqGjuojukMAydgC), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1972",
  "to_refs": [
   "people:43419a301a7f81458685ede6b0e12173"
