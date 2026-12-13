@@ -1,0 +1,47 @@
+{
+ "action_key": "3f119a301a7f8196ac99de24b5dd4797:release-prep-ranjita:2026-12-14",
+ "after_send": [
+  "Activity 'Zoya sent: release prep ask to Ranjita for Guy Tytunovich by mail (Frame link, short link, posts doc)' (Kind Email out, Engagement 3f119a301a7f8196ac99de24b5dd4797, Action key)",
+  "Next action: add segment 'Ranjita: Frame link, built2share.in/guy, posts doc for Guy (asked 14 Dec)'; Waiting on adds Ranjita",
+  "Claude note line '2026-12-14: asked Ranjita by mail for the Frame link, short link and posts doc for the 16 Dec release (Mail 2 on 15 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Frame link ask at -2 days (Akshay, 12 Dec, wording page release sequence); Release v3 Mail 2 inputs (decision 719)",
+  "evidence_ref": "wording page Release v3 and FT Release v2 assets line"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f119a301a7f81d0bba2cc99680ce306"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Ranjita,</p><p>Guy Tytunovich @ CHEQ (Built to Share) goes live Wed 16 Dec at 12:00 pm IST. for Mail 2 tomorrow (15 Dec):</p><p>1/ the Frame link with the trailer and thumbnails<br>2/ the short link built2share.in/guy once it's set up<br>3/ the guest posts doc for Guy</p><p>please reply here as each one is ready. thanks!</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "Release prep: Guy Tytunovich @ CHEQ, Built to Share live Wed 16 Dec",
+  "text": "hi Ranjita,\n\nGuy Tytunovich @ CHEQ (Built to Share) goes live Wed 16 Dec at 12:00 pm IST. for Mail 2 tomorrow (15 Dec):\n\n1/ the Frame link with the trailer and thumbnails\n2/ the short link built2share.in/guy once it's set up\n3/ the guest posts doc for Guy\n\nplease reply here as each one is ready. thanks!\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f119a301a7f8196ac99de24b5dd4797",
+ "expect": [],
+ "expires": "2026-12-14T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-13T22:42:20+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "guy-release-prep-ranjita-20261214",
+ "mode": "live",
+ "not_before": "2026-12-13T22:45:00+00:00",
+ "recipient_note": "Team-only new mail, no Akshay (decision 592); by mail while Blueticks sending is unconfirmed (CTO, 10 and 13 Dec). Chaandini in Cc on Built to Share.",
+ "rule_version": "zoya-day wake 14 Dec 07:38 JST (cse_019pwcV1o4kC7A9Aq4H1Fcee), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
