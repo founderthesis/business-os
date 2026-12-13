@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: transcript ask to Ranjita by mail (Blueticks down)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a30-1a7f-8116-a052-d20d70f148c9",
+  "at": "2026-12-13T11:49:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Recording-day transcript ask to Ranjita (Akshay, 29 Nov; decision 746); by mail while Blueticks is down (CTO, 10 Dec)",
@@ -57,6 +59,11 @@
    "evidence": "mcpemails send_id 3e95924a-54f1-48fb-9b02-20a533315793",
    "provider_id": "28ed79a2-9cfb-4530-b37e-939998da7cc2",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a30-1a7f-8116-a052-d20d70f148c9",
+   "at": "2026-12-13T11:49:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "saishankar-transcript-ask-ranjita-mail-20261213",
