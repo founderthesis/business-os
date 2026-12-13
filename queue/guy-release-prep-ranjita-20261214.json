@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: asked Ranjita by mail for the Frame link, short link and posts doc for the 16 Dec release (Mail 2 on 15 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81b5a926f6f18b16ccd5",
+  "at": "2026-12-13T23:04:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Frame link ask at -2 days (Akshay, 12 Dec, wording page release sequence); Release v3 Mail 2 inputs (decision 719)",
@@ -69,6 +71,11 @@
    "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3",
    "provider_id": "sent:2388",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81b5a926f6f18b16ccd5",
+   "at": "2026-12-13T23:04:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "guy-release-prep-ranjita-20261214",
