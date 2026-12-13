@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: Zoya sent the S+A no-organic-slot mail to Rushvi (answers her January-dates ask)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f810284b8ef3ab8f6bbc6",
+  "at": "2026-12-13T03:48:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay set Tier Sponsored + paid article on Husam Abboud (12 Dec); wording 'Sponsored + paid article: no organic slot (via PR)' (decision 736)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "mcpemails-d1315145-cb52-48f9-b089-6fc42e49478e",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f810284b8ef3ab8f6bbc6",
+   "at": "2026-12-13T03:48:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "husam-sa-noslot-20261213",
