@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: Zoya nudged Nithyashree for the photos (Akshay's call)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81fdb3cdc89ee5a91518",
+  "at": "2026-12-13T03:49:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call on Satya Chakravarthy, 12 Dec: 'one line nudge from zoya' (photos he asked for in his 1 Dec thank-you); show check: Built to Share sheet",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "mcpemails-8a14f84b-4f6e-4658-8bd6-3b2ae1a2dfb8",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81fdb3cdc89ee5a91518",
+   "at": "2026-12-13T03:49:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "satya-photo-nudge-20261213",
