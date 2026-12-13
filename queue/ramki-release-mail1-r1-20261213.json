@@ -6,7 +6,7 @@
   "Claude note line '2026-12-13: release Mail 1 r1 sent from ad@ on Akshay's \"send the mail\" (12 Dec), release Thu 17 Dec confirmed'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay",
@@ -17,8 +17,11 @@
   {
    "at": "2026-12-13T00:53:19+00:00",
    "attempt": "att-ctytczxbed",
+   "evidence": null,
    "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "gmail-1a26ce7b168486af",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-13T00:53:19+00:00",
-  "attempt": "att-ctytczxbed",
-  "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1"
- },
  "content": {
   "html": "<p>Hi Ramki,</p><p>Your Founder Thesis episode goes live on Thursday, 17 Dec \ud83c\udf89 Dates can shift a little, so we&#x27;ll confirm the day before.</p><p>The first 48 hours decide how far YouTube and LinkedIn push an episode. Three things that help most: (backed by data!)</p><p>1/ your own post on your socials (we will share ready post options)<br>2/ a post from Zeta&#x27;s page<br>3/ tell your employees to watch/ comment</p><p>Loop in whoever handles your social media; Zoya from my team will send them post copy options and assets.</p><p>Regards,<br>Akshay</p>",
   "new_thread": true,
@@ -57,6 +55,13 @@
    "attempt": "att-ctytczxbed",
    "event": "claimed",
    "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1"
+  },
+  {
+   "at": "2026-12-13T00:57:38+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "gmail-1a26ce7b168486af",
+   "result": "accepted"
   }
  ],
  "id": "ramki-release-mail1-r1-20261213",
@@ -65,7 +70,7 @@
  "recipient_note": "New mail (starts the release thread): To Ramki, Cc Aafia (Zeta), Zoya, team@.",
  "rule_version": "zoya-day wake 13 Dec 08:38 JST (cse_019pwcV3hiqGjuojukMAydgC), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": null,
  "to_refs": [
   "people:3ed19a301a7f81e8aaa2f04244dfed48"
