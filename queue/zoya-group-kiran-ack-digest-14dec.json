@@ -1,0 +1,57 @@
+{
+ "action_key": "zoya-group:wa:AC8141EE6E1DE538490BAEFCD636ACAF",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: captured Kiran Shah invite' (Source WhatsApp, Source ID 'outbox:zoya-group-kiran-ack-digest-14dec', Engagement 43519a301a7f81818b4fc975f630deda, Captured today)",
+  "Activity WhatsApp 'Zoya posted: handed over' (Source WhatsApp, Source ID 'done:AC2E37961684F97B817503A4CAE68F4F', Engagement 3f019a301a7f81149283e54f0390a198, Captured today)",
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-kiran-ack-digest-14dec:digest', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0 ack, 0a capture, 0a2 report and 0c digest to Akshay's own group (decisions 304, 315, 330; Akshay, 27 Nov)",
+  "evidence_ref": "notion:page:43519a301a7f81818b4fc975f630deda"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 noted, on it"
+   },
+   {
+    "seq": 2,
+    "text": "Zoya \u2728 captured\nKiran Shah (Founder Thesis): new row, your invite ask is in Your call. His LinkedIn isn't public to my tools, so I'll confirm his company and email first, then send the FT invite at the next wake\nhttps://app.notion.com/p/43519a301a7f81818b4fc975f630deda"
+   },
+   {
+    "seq": 3,
+    "text": "Zoya \u2728 handed over: Krsnaa Mehta: Ranjita has the Riverside upload check; I mail Dhriti once she confirms"
+   },
+   {
+    "seq": 4,
+    "text": "Zoya \u2728 since 21:51\n- Col. Sai recorded and said yes to the FT Community: adding him to the group is on your list\n- Rashi Goel's Pathfinders mock recording is done, Divir says it went well and wants your feedback\n- Arjun Gupta (ex-Courseplay) asks for a catch-up Tue 15 Dec: on your list\n- Srihari will speak with Satish on the CHRO cohort; Tasha @ Dialpad stays on hold\n- Ameet Padiyar's stay-in-touch WhatsApp is queued now that his number is in"
+   }
+  ]
+ },
+ "engagement_ref": "notion:page:43519a301a7f81818b4fc975f630deda",
+ "expect": [],
+ "expires": "2026-12-14T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-13T22:56:40+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-kiran-ack-digest-14dec",
+ "mode": "live",
+ "not_before": "2026-12-13T23:00:00+00:00",
+ "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot 14 Dec 07:50 JST (parent session_019pwcV1o4kC7A9Aq4H1Fcee)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
