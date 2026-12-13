@@ -5,7 +5,7 @@
   "Claude note line '2026-12-14: daily fix chase to Ranjita sent by mail; live article checked 07:45 JST, revenue figure still in the description, body and Fast facts'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature correction, daily chase to Ranjita (decision 748, Akshay, 6 Dec)",
@@ -15,17 +15,15 @@
   {
    "at": "2026-12-13T22:53:25+00:00",
    "attempt": "att-pbezzfkmey",
+   "evidence": "sent 22:53 UTC to ranjita",
    "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2389",
+   "result": "accepted"
   }
  ],
  "cc_refs": [],
  "channel": "email",
- "claim": {
-  "at": "2026-12-13T22:53:25+00:00",
-  "attempt": "att-pbezzfkmey",
-  "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
- },
  "content": {
   "html": "<p>hi Ranjita,</p><p>still pending on Vivek Desai's (HOSMAC) feature: the revenue figure is still live in two places (checked 14 Dec, 07:45 JST):</p><p>1/ the post's description (Substack: post settings, SEO and social description): \"built HOSMAC from a two-architect practice into a \u20b950 to 60 crore firm\"<br>2/ the body and Fast facts: \"by his account, \u20b950 to 60 crore in annual revenue\" and \"\u20b950 to 60 crore revenue combining India and UAE\"</p><p>please take them out: https://www.founderthesis.com/p/vivek-desais-hosmac-the-doctor-who</p><p>please reply here once done so I can tell them.</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -45,6 +43,13 @@
    "attempt": "att-pbezzfkmey",
    "event": "claimed",
    "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
+  },
+  {
+   "at": "2026-12-13T22:54:05+00:00",
+   "event": "outcome",
+   "evidence": "sent 22:53 UTC to ranjita",
+   "provider_id": "sent:2389",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-vivek-fix-chase-mail-20261214",
@@ -53,7 +58,7 @@
  "recipient_note": "Team-only new mail, no Akshay (decision 592); by mail while Blueticks sending is unconfirmed (CTO, 10 and 13 Dec).",
  "rule_version": "zoya-day wake 14 Dec 07:38 JST (cse_019pwcV1o4kC7A9Aq4H1Fcee), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
