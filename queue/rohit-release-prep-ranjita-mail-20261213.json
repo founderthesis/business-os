@@ -1,0 +1,51 @@
+{
+ "action_key": "3ed19a301a7f8151a3e6fdb196f14e6f:release-prep-ranjita-mail:2026-12-13",
+ "after_send": [
+  "Activity 'Zoya sent: release prep ask to Ranjita for Rohit Manglik by mail (collab request, Frame link, short link, posts doc; Blueticks down)' (Kind Email out, Engagement 3ed19a301a7f8151a3e6fdb196f14e6f, Action key)",
+  "Next action: add segment 'Ranjita: collab request 14 Dec, Frame link, podm.in/InfoBay, posts doc for Rohit (asked 13 Dec)'; Waiting on adds Ranjita",
+  "Claude note line '2026-12-13: asked Ranjita by mail (Blueticks down) for the collab request (14 Dec), Frame link, short link and posts doc for the 15 Dec release'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release step 4 (-2 days collab ask, decision 763 and Akshay 8 Dec), the Frame link ask at -2 days (Akshay, 12 Dec), short link and posts doc ask (FT Release v2); by mail while Blueticks is down (CTO, 10 and 13 Dec)",
+  "evidence_ref": "routines/zoya-day.md Release 4; wording page FT Release v2"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Ranjita,</p><p>Rohit Manglik @ InfoBay.AI (Founder Thesis) goes live Tue 15 Dec. for Mail 2 tomorrow:</p><p>1/ please send Rohit the LinkedIn collab request from Akshay's release post tomorrow (14 Dec), and reply here once it has gone<br>2/ the Frame link with the trailer and thumbnails<br>3/ the short link podm.in/InfoBay once it's set up, and the guest posts doc for Rohit</p><p>thanks!</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "Release prep: Rohit Manglik @ InfoBay.AI, FT live Tue 15 Dec",
+  "text": "hi Ranjita,\n\nRohit Manglik @ InfoBay.AI (Founder Thesis) goes live Tue 15 Dec. for Mail 2 tomorrow:\n\n1/ please send Rohit the LinkedIn collab request from Akshay's release post tomorrow (14 Dec), and reply here once it has gone\n2/ the Frame link with the trailer and thumbnails\n3/ the short link podm.in/InfoBay once it's set up, and the guest posts doc for Rohit\n\nthanks!\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3ed19a301a7f8151a3e6fdb196f14e6f",
+ "expect": [
+  {
+   "equals": "Form filled",
+   "page": "3ed19a301a7f8151a3e6fdb196f14e6f",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-13T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-13T03:41:54+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "rohit-release-prep-ranjita-mail-20261213",
+ "mode": "live",
+ "not_before": "2026-12-13T04:30:00+00:00",
+ "recipient_note": "Team-only new mail: To Ranjita, no Akshay (decision 592). Replaces WhatsApp record rohit-release-prep-ranjita-20261213 (withdrawn: Blueticks has no engine).",
+ "rule_version": "zoya-day wake 13 Dec 12:38 JST (cse_019pwcV2TqsdBsJjcK89ukVb), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
