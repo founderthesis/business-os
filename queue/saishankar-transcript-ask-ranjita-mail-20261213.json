@@ -12,9 +12,21 @@
   "authority": "Recording-day transcript ask to Ranjita (Akshay, 29 Nov; decision 746); by mail while Blueticks is down (CTO, 10 Dec)",
   "evidence_ref": "notion:3f019a301a7f81929414d3601e5595e0"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-13T04:52:15+00:00",
+   "attempt": "att-nqwrarvqgb",
+   "owner": "cse_019pwcV4Bec6gajkid622PFh",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-13T04:52:15+00:00",
+  "attempt": "att-nqwrarvqgb",
+  "owner": "cse_019pwcV4Bec6gajkid622PFh"
+ },
  "content": {
   "html": "<p>hi Ranjita,</p><p>Col. Sai Shankar P @ QClairvoyance Quantum Labs (Founder Thesis) recording expected today at 3 pm IST on Riverside. please confirm tomorrow that the Riverside file is there, and send me the transcript once done.</p><p>thanks!</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-12T23:54:32+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-13T04:52:15+00:00",
+   "attempt": "att-nqwrarvqgb",
+   "event": "claimed",
+   "owner": "cse_019pwcV4Bec6gajkid622PFh"
   }
  ],
  "id": "saishankar-transcript-ask-ranjita-mail-20261213",
@@ -42,7 +60,7 @@
  "recipient_note": "Team-only new mail: To Ranjita, no Akshay (decision 592).",
  "rule_version": "zoya-day wake 13 Dec 08:38 JST (cse_019pwcV3hiqGjuojukMAydgC), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
