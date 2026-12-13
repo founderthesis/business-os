@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: asked Sarika by mail to confirm the Thu 24 Dec release (-10 days)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81ff920bccd741885b75",
+  "at": "2026-12-13T23:04:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 2, -10 day confirm ask to Sarika (decisions 514, 698)",
@@ -51,6 +53,11 @@
    "evidence": "sent 22:53 UTC to sarika",
    "provider_id": "sent:2391",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81ff920bccd741885b75",
+   "at": "2026-12-13T23:04:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "vineet-release-confirm-sarika-20261214",
