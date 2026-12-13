@@ -6,7 +6,7 @@
   "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-kiran-ack-digest-14dec:digest', Captured today)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "WhatsApp STEP 0 ack, 0a capture, 0a2 report and 0c digest to Akshay's own group (decisions 304, 315, 330; Akshay, 27 Nov)",
@@ -32,17 +32,17 @@
      "at": "2026-12-13T23:52:45+00:00",
      "provider_id": "3EB04FCE5F068506C66F4E",
      "result": "accepted"
+    },
+    "4": {
+     "at": "2026-12-13T23:52:52+00:00",
+     "provider_id": "3EB0C7D756ECA98DE64A2E",
+     "result": "accepted"
     }
    }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-13T23:52:14+00:00",
-  "attempt": "att-zkeeknnaze",
-  "owner": "cse_019pwcUzbWwZTpwLSwXLX5P9"
- },
  "content": {
   "parts": [
    {
@@ -97,6 +97,13 @@
    "part": 3,
    "provider_id": "3EB04FCE5F068506C66F4E",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-13T23:52:52+00:00",
+   "event": "part_outcome",
+   "part": 4,
+   "provider_id": "3EB0C7D756ECA98DE64A2E",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-kiran-ack-digest-14dec",
@@ -104,7 +111,7 @@
  "not_before": "2026-12-13T23:00:00+00:00",
  "rule_version": "whatsapp.txt at b6c2dd06 and zoya-day duties; WhatsApp one-shot 14 Dec 07:50 JST (parent session_019pwcV1o4kC7A9Aq4H1Fcee)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
