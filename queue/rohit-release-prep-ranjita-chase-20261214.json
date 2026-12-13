@@ -5,7 +5,9 @@
   "Claude note line '2026-12-14: chased Ranjita by mail for the collab request, Frame link, short link and posts doc (live 15 Dec); Mail 2 waits on them'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f815cbf35d0271f9398fe",
+  "at": "2026-12-13T23:04:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 4 (collab ask, decision 763; Frame link ask, Akshay 12 Dec; short link and posts doc, FT Release v2); team chase (Rules for Zoya, asks of the team)",
@@ -50,6 +52,11 @@
    "evidence": "sent 22:53 UTC to ranjita",
    "provider_id": "sent:2390",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f815cbf35d0271f9398fe",
+   "at": "2026-12-13T23:04:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "rohit-release-prep-ranjita-chase-20261214",
