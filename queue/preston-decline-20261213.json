@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: Zoya sent the un# decline (C19) to Taylor as a fresh mail'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81dbaa52cb1ae6ea1e28",
+  "at": "2026-12-13T03:49:01+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay set Tier Hard Decline on Preston Van Loon (12 Dec); C19 with {show} = un# (decision 738); fresh mail since the pitch reached us only as Sri's forward (decision 380)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "mcpemails-4758cd08-c5db-40ff-b048-e635d4c2c7ca",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81dbaa52cb1ae6ea1e28",
+   "at": "2026-12-13T03:49:01+00:00",
+   "event": "applied"
   }
  ],
  "id": "preston-decline-20261213",
