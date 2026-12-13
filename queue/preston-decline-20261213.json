@@ -12,11 +12,23 @@
   "authority": "Akshay set Tier Hard Decline on Preston Van Loon (12 Dec); C19 with {show} = un# (decision 738); fresh mail since the pitch reached us only as Sri's forward (decision 380)",
   "evidence_ref": "notion:43219a301a7f8180933ac376e4d2a4e7"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-13T00:53:15+00:00",
+   "attempt": "att-dprzvsngza",
+   "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-13T00:53:15+00:00",
+  "attempt": "att-dprzvsngza",
+  "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1"
+ },
  "content": {
   "html": "<p>hi Taylor,</p><p>thanks for sending Preston across to Sri for un#. we&#x27;ve gone through the profile, it isn&#x27;t the right fit for the show right now, so we&#x27;ll pass this time.</p><p>we&#x27;ll write separately about Joe.</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-12T23:50:49+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-13T00:53:15+00:00",
+   "attempt": "att-dprzvsngza",
+   "event": "claimed",
+   "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1"
   }
  ],
  "id": "preston-decline-20261213",
@@ -44,7 +62,7 @@
  "recipient_note": "New mail: To Taylor Handler (Gregory), Cc Akshay. Sri not added (decision on Sri's forward; never added on our own).",
  "rule_version": "zoya-day wake 13 Dec 08:38 JST (cse_019pwcV3hiqGjuojukMAydgC), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3ee19a301a7f8183942cecceb7a30d1e"
