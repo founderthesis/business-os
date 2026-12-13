@@ -5,7 +5,9 @@
   "Next action: drop 'Zoya: send the thank-you r1 ...' segment; keep the transcript follow-up segment; Claude note line '2026-12-13: thank-you r1 sent from ad@ on Akshay's confirmation (decision 765)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f8108a764e63f1712f3b5",
+  "at": "2026-12-13T22:48:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -62,6 +64,11 @@
    "evidence": "gmail ad@ send_message",
    "provider_id": "1a26f759f7987672",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f8108a764e63f1712f3b5",
+   "at": "2026-12-13T22:48:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "saishankar-thankyou-r1-20261213",
