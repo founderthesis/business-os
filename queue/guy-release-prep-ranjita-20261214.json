@@ -12,11 +12,23 @@
   "authority": "Frame link ask at -2 days (Akshay, 12 Dec, wording page release sequence); Release v3 Mail 2 inputs (decision 719)",
   "evidence_ref": "wording page Release v3 and FT Release v2 assets line"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-13T22:51:32+00:00",
+   "attempt": "att-byjwrnxhzb",
+   "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-13T22:51:32+00:00",
+  "attempt": "att-byjwrnxhzb",
+  "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
+ },
  "content": {
   "html": "<p>hi Ranjita,</p><p>Guy Tytunovich @ CHEQ (Built to Share) goes live Wed 16 Dec at 12:00 pm IST. for Mail 2 tomorrow (15 Dec):</p><p>1/ the Frame link with the trailer and thumbnails<br>2/ the short link built2share.in/guy once it's set up<br>3/ the guest posts doc for Guy</p><p>please reply here as each one is ready. thanks!</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -30,6 +42,12 @@
   {
    "at": "2026-12-13T22:42:20+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-13T22:51:32+00:00",
+   "attempt": "att-byjwrnxhzb",
+   "event": "claimed",
+   "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
   }
  ],
  "id": "guy-release-prep-ranjita-20261214",
@@ -38,7 +56,7 @@
  "recipient_note": "Team-only new mail, no Akshay (decision 592); by mail while Blueticks sending is unconfirmed (CTO, 10 and 13 Dec). Chaandini in Cc on Built to Share.",
  "rule_version": "zoya-day wake 14 Dec 07:38 JST (cse_019pwcV1o4kC7A9Aq4H1Fcee), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
