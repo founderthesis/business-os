@@ -237,3 +237,18 @@ class T(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_attachments_by_reference_only():
+    import outbox as ob
+    base = {"id": "x", "action_key": "k", "mode": "dry", "channel": "email", "sender_identity": "zoya-inbox",
+            "voice": "zoya", "to_refs": ["person:abc"], "thread_ref": "INBOX:1",
+            "content": {"subject": "s", "html": "<p>h</p>", "text": "h",
+                        "attachments": [{"source_message_id": "INBOX:2", "attachment_index": 0}]},
+            "approval": {"authority": "rule", "evidence_ref": "e"}, "rule_version": "v",
+            "not_before": "2026-12-14T00:00:00+00:00", "expires": "2026-12-15T00:00:00+00:00"}
+    assert not [e for e in ob.validate(base) if "attach" in e]
+    bad = dict(base, content=dict(base["content"], attachments=[{"filename": "t.txt", "data": "aGk="}]))
+    assert [e for e in ob.validate(bad) if "attach" in e]
+    adr = dict(base, sender_identity="ad@")
+    assert [e for e in ob.validate(adr) if "zoya-inbox only" in e]

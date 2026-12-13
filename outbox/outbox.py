@@ -111,6 +111,17 @@ def validate(rec):
             errs.append("email content carries a quoted chain: store only the new text; the sender adds the chain at send time (decision 766)")
         if not rec.get("thread_ref") and not c.get("new_thread"):
             errs.append("email needs thread_ref (exact message to reply on) or content.new_thread true")
+        # Attachments (CTO, 14 Dec): only by reference to a file already in Zoya's inbox,
+        # so no file bytes enter git. [{source_message_id, attachment_index?, filename?}]
+        att = c.get("attachments", [])
+        if not isinstance(att, list):
+            errs.append("content.attachments must be a list")
+        else:
+            if att and rec.get("sender_identity") != "zoya-inbox":
+                errs.append("attachments are sent from zoya-inbox only")
+            for i, a in enumerate(att):
+                if not isinstance(a, dict) or not a.get("source_message_id") or set(a) - {"source_message_id", "attachment_index", "filename"}:
+                    errs.append(f"attachments[{i}] needs source_message_id (a message in Zoya's inbox) and only attachment_index or filename besides")
     if rec.get("channel") == "whatsapp":
         parts = c.get("parts")
         if not parts or not all(isinstance(p, dict) and p.get("seq") and p.get("text") for p in parts):
