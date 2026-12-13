@@ -7,7 +7,9 @@
   "Claude note line on both: '2026-12-13: Zoya asked Phool for Agnishwar (Tier 1 precall) on the Rithika thread'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f8125b4c9d6d4c479cd73",
+  "at": "2026-12-13T03:49:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call on Rithika Agnishwar, 12 Dec: 'ask for Agnishwar Jayaprakash - treat him as tier 1'; FT precall invite Tier 1 line",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "mcpemails-0b833b63-5652-45bf-ad7c-cbe869e0ef52",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f8125b4c9d6d4c479cd73",
+   "at": "2026-12-13T03:49:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "rithika-agnishwar-ask-20261213",
