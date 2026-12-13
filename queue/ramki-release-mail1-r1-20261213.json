@@ -13,13 +13,25 @@
   "covers_revision": "Revision r1 (13 Dec), FT Release v2 Mail 1 filled, text on the row; Akshay's 'send the mail' (12 Dec)",
   "evidence_ref": "notion:3ed19a301a7f8140bbb6f52a26e3f74c:Your call 'send the mail' (12 Dec)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-13T00:53:19+00:00",
+   "attempt": "att-ctytczxbed",
+   "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3ed19a301a7f81c4af9eeb48cdd28bf6",
   "people:40b19a301a7f8191b28aea35a41a26c4",
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-13T00:53:19+00:00",
+  "attempt": "att-ctytczxbed",
+  "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1"
+ },
  "content": {
   "html": "<p>Hi Ramki,</p><p>Your Founder Thesis episode goes live on Thursday, 17 Dec \ud83c\udf89 Dates can shift a little, so we&#x27;ll confirm the day before.</p><p>The first 48 hours decide how far YouTube and LinkedIn push an episode. Three things that help most: (backed by data!)</p><p>1/ your own post on your socials (we will share ready post options)<br>2/ a post from Zeta&#x27;s page<br>3/ tell your employees to watch/ comment</p><p>Loop in whoever handles your social media; Zoya from my team will send them post copy options and assets.</p><p>Regards,<br>Akshay</p>",
   "new_thread": true,
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-12T23:50:53+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-13T00:53:19+00:00",
+   "attempt": "att-ctytczxbed",
+   "event": "claimed",
+   "owner": "cse_019pwcV3WQhLrhx2jchf3Zc1"
   }
  ],
  "id": "ramki-release-mail1-r1-20261213",
@@ -47,7 +65,7 @@
  "recipient_note": "New mail (starts the release thread): To Ramki, Cc Aafia (Zeta), Zoya, team@.",
  "rule_version": "zoya-day wake 13 Dec 08:38 JST (cse_019pwcV3hiqGjuojukMAydgC), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "ad@",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3ed19a301a7f81e8aaa2f04244dfed48"
