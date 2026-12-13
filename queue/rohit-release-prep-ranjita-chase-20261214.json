@@ -11,9 +11,21 @@
   "authority": "Release step 4 (collab ask, decision 763; Frame link ask, Akshay 12 Dec; short link and posts doc, FT Release v2); team chase (Rules for Zoya, asks of the team)",
   "evidence_ref": "routines/zoya-day.md Release 4; wording page FT Release v2"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-13T22:53:27+00:00",
+   "attempt": "att-qcnuqbjkfq",
+   "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-13T22:53:27+00:00",
+  "attempt": "att-qcnuqbjkfq",
+  "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
+ },
  "content": {
   "html": "<p>hi Ranjita,</p><p>Rohit Manglik @ InfoBay.AI (Founder Thesis) goes live tomorrow, Tue 15 Dec. Mail 2 goes to Rohit today once these are in:</p><p>1/ the LinkedIn collab request to Rohit from Akshay's release post, today, and a reply here once it has gone<br>2/ the Frame link with the trailer and thumbnails<br>3/ the short link podm.in/InfoBay set up, and the guest posts doc for Rohit</p><p>nothing has come in on these yet, so flagging it again. thanks!</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-13T22:42:24+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-13T22:53:27+00:00",
+   "attempt": "att-qcnuqbjkfq",
+   "event": "claimed",
+   "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
   }
  ],
  "id": "rohit-release-prep-ranjita-chase-20261214",
@@ -35,7 +53,7 @@
  "recipient_note": "Team-only new mail, no Akshay (decision 592); by mail while Blueticks sending is unconfirmed (CTO, 10 and 13 Dec).",
  "rule_version": "zoya-day wake 14 Dec 07:38 JST (cse_019pwcV1o4kC7A9Aq4H1Fcee), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
