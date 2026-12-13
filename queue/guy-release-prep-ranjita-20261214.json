@@ -6,7 +6,7 @@
   "Claude note line '2026-12-14: asked Ranjita by mail for the Frame link, short link and posts doc for the 16 Dec release (Mail 2 on 15 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Frame link ask at -2 days (Akshay, 12 Dec, wording page release sequence); Release v3 Mail 2 inputs (decision 719)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-13T22:51:32+00:00",
    "attempt": "att-byjwrnxhzb",
+   "evidence": "sent 22:53 UTC, To ranjita, Cc chaandini",
    "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3",
-   "parts": {}
+   "parts": {},
+   "provider_id": "send_id:8123bfee-e078-4e2a-b320-f2668b051f0a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-13T22:51:32+00:00",
-  "attempt": "att-byjwrnxhzb",
-  "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
- },
  "content": {
   "html": "<p>hi Ranjita,</p><p>Guy Tytunovich @ CHEQ (Built to Share) goes live Wed 16 Dec at 12:00 pm IST. for Mail 2 tomorrow (15 Dec):</p><p>1/ the Frame link with the trailer and thumbnails<br>2/ the short link built2share.in/guy once it's set up<br>3/ the guest posts doc for Guy</p><p>please reply here as each one is ready. thanks!</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -48,6 +46,13 @@
    "attempt": "att-byjwrnxhzb",
    "event": "claimed",
    "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
+  },
+  {
+   "at": "2026-12-13T22:53:39+00:00",
+   "event": "outcome",
+   "evidence": "sent 22:53 UTC, To ranjita, Cc chaandini",
+   "provider_id": "send_id:8123bfee-e078-4e2a-b320-f2668b051f0a",
+   "result": "accepted"
   }
  ],
  "id": "guy-release-prep-ranjita-20261214",
@@ -56,7 +61,7 @@
  "recipient_note": "Team-only new mail, no Akshay (decision 592); by mail while Blueticks sending is unconfirmed (CTO, 10 and 13 Dec). Chaandini in Cc on Built to Share.",
  "rule_version": "zoya-day wake 14 Dec 07:38 JST (cse_019pwcV1o4kC7A9Aq4H1Fcee), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
