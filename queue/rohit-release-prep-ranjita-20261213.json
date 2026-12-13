@@ -27,6 +27,12 @@
   {
    "at": "2026-12-11T23:55:16+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-13T03:41:52+00:00",
+   "by": "cse_019pwcV2TqsdBsJjcK89ukVb",
+   "event": "cancelled",
+   "reason": "Blueticks has no WhatsApp engine (wa ping 03:39Z); requeued by mail as rohit-release-prep-ranjita-mail-20261213 (CTO, 13 Dec)"
   }
  ],
  "id": "rohit-release-prep-ranjita-20261213",
@@ -34,7 +40,7 @@
  "not_before": "2026-12-13T04:30:00+00:00",
  "rule_version": "zoya-day wake 12 Dec 08:38 JST (cse_019pwcV4Qt5tt67Po8uY92EF), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "group:Zoya <> Team"
  ],
