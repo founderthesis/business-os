@@ -12,9 +12,21 @@
   "authority": "Release step 2, -10 day confirm ask to Sarika (decisions 514, 698)",
   "evidence_ref": "routines/zoya-day.md Release 2"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-13T22:53:29+00:00",
+   "attempt": "att-kvvzgurpag",
+   "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-13T22:53:29+00:00",
+  "attempt": "att-kvvzgurpag",
+  "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
+ },
  "content": {
   "html": "<p>hi Sarika,</p><p>Vineet Agarwal @ Transport Corporation of India (Founder Thesis) is pencilled for Thu 24 Dec. ok to confirm that date?</p><p>just reply here with yes, or the date you'd like instead.</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-13T22:42:26+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-13T22:53:29+00:00",
+   "attempt": "att-kvvzgurpag",
+   "event": "claimed",
+   "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3"
   }
  ],
  "id": "vineet-release-confirm-sarika-20261214",
@@ -36,7 +54,7 @@
  "recipient_note": "Team-only new mail, no Akshay (decision 592); by mail while Blueticks sending is unconfirmed (CTO, 10 and 13 Dec).",
  "rule_version": "zoya-day wake 14 Dec 07:38 JST (cse_019pwcV1o4kC7A9Aq4H1Fcee), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3ee19a301a7f818a989af9ecb090d680"
