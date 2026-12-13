@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: Zoya told Elena yes to Tasha and asked for her availability (Akshay's call)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81bbbec1c3b4b21266e5",
+  "at": "2026-12-13T03:49:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call on Tasha Liniger, 12 Dec: 'reply to Elena ... yes to Tasha, ask for her availability. Coordinate only with Elena'; Elena's 1 Sep reply is only in Chaandini's inbox, so a fresh mail from Zoya (decision 380); facts from the Built to Share sheet",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "mcpemails-ae347716-aada-4b3e-95a8-bf9de60d0e0b",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81bbbec1c3b4b21266e5",
+   "at": "2026-12-13T03:49:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "tasha-yes-availability-20261213",
