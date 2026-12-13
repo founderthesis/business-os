@@ -5,7 +5,7 @@
   "Next action: drop 'Zoya: send the thank-you r1 ...' segment; keep the transcript follow-up segment; Claude note line '2026-12-13: thank-you r1 sent from ad@ on Akshay's confirmation (decision 765)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-13T12:51:36+00:00",
    "attempt": "att-nzvfkpfhcv",
+   "evidence": "gmail ad@ send_message",
    "owner": "cse_019pwcV3atKgX84V3P3139yi",
-   "parts": {}
+   "parts": {},
+   "provider_id": "1a26f759f7987672",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-13T12:51:36+00:00",
-  "attempt": "att-nzvfkpfhcv",
-  "owner": "cse_019pwcV3atKgX84V3P3139yi"
- },
  "content": {
   "html": "<p>Dear Col. Sai!</p><p>Thank you so much for recording with me. I loved the conversation!</p><p>Episodes that are jointly promoted get 5x more views and engagement. Here's how you can help the episode do well when it's out:</p><p>1/ Publish a personal post on LinkedIn/ X plugging the episode<br>2/ Publish posts from QClairvoyance's pages (we'll share the copy)<br>3/ Ask your team to watch, like and comment<br>4/ Repost my posts about the episode</p><p>One more thing, no pressure at all: Founder Thesis earns very little from ads. Some guests become patrons and cover their episode's production cost. Patron episodes go live in 3 to 4 weeks instead of the usual 3-4 months. Let me know if interested.</p><p>Dear Mitali, thank you for your support.</p><p>We will share the episode transcript for your review shortly.</p><p>Regards,<br>Akshay</p>",
   "new_thread": true,
@@ -57,6 +55,13 @@
    "attempt": "att-nzvfkpfhcv",
    "event": "claimed",
    "owner": "cse_019pwcV3atKgX84V3P3139yi"
+  },
+  {
+   "at": "2026-12-13T12:51:56+00:00",
+   "event": "outcome",
+   "evidence": "gmail ad@ send_message",
+   "provider_id": "1a26f759f7987672",
+   "result": "accepted"
   }
  ],
  "id": "saishankar-thankyou-r1-20261213",
@@ -64,7 +69,7 @@
  "not_before": "2026-12-13T11:55:00+00:00",
  "rule_version": "zoya-day wake 13 Dec 20:38 JST (cse_019pwcUzfFAwbTgkec9aG7ZZ), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": null,
  "to_refs": [
   "people:3f019a301a7f81e1aedfe231726e348c"
