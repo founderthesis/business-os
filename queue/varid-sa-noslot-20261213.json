@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: Zoya sent the S+A no-organic-slot mail to Sairaj'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f8116a88ffd34f39bb03b",
+  "at": "2026-12-13T03:49:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay set Tier Sponsored + paid article on Varid Gupta (12 Dec); he looped Zoya in 12 Dec 18:10Z; wording 'Sponsored + paid article: no organic slot (via PR)' (decision 736)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails-bba475c6-926c-44fe-86ba-1eb0e9c29de7",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f8116a88ffd34f39bb03b",
+   "at": "2026-12-13T03:49:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "varid-sa-noslot-20261213",
