@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: Zoya sent the sponsored offer (free feature or sponsored video) to Khushboo'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81629a1ddca228858e22",
+  "at": "2026-12-13T03:49:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay set Tier Sponsored on Raj Kamble (12 Dec); he looped Zoya in 12 Dec 17:46Z; wording 'Sponsored: no organic slot (via PR)' (decision 636)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails-52260cd1-8ef4-4ac1-ad70-637f8106e6cc",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81629a1ddca228858e22",
+   "at": "2026-12-13T03:49:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "raj-sponsored-noslot-20261213",
