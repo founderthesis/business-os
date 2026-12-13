@@ -61,6 +61,14 @@
    "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3",
    "provider_id": "sent:2388",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-13T22:54:17+00:00",
+   "attempt": "att-byjwrnxhzb",
+   "event": "late_outcome_from_stale_owner",
+   "owner": "cse_019pwcV1cgAZYvo6ak9ZmmU3",
+   "provider_id": "sent:2388",
+   "result": "accepted"
   }
  ],
  "id": "guy-release-prep-ranjita-20261214",
