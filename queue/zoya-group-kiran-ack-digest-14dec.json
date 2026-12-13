@@ -17,7 +17,13 @@
    "at": "2026-12-13T23:52:14+00:00",
    "attempt": "att-zkeeknnaze",
    "owner": "cse_019pwcUzbWwZTpwLSwXLX5P9",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-13T23:52:31+00:00",
+     "provider_id": "3EB052191A6F9A7FD79D29",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -60,6 +66,13 @@
    "attempt": "att-zkeeknnaze",
    "event": "claimed",
    "owner": "cse_019pwcUzbWwZTpwLSwXLX5P9"
+  },
+  {
+   "at": "2026-12-13T23:52:31+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB052191A6F9A7FD79D29",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-kiran-ack-digest-14dec",
