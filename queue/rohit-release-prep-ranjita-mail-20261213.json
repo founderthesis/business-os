@@ -6,7 +6,7 @@
   "Claude note line '2026-12-13: asked Ranjita by mail (Blueticks down) for the collab request (14 Dec), Frame link, short link and posts doc for the 15 Dec release'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release step 4 (-2 days collab ask, decision 763 and Akshay 8 Dec), the Frame link ask at -2 days (Akshay, 12 Dec), short link and posts doc ask (FT Release v2); by mail while Blueticks is down (CTO, 10 and 13 Dec)",
@@ -16,17 +16,15 @@
   {
    "at": "2026-12-13T04:51:42+00:00",
    "attempt": "att-bbszsjzaby",
+   "evidence": "mcpemails send_id a734a821-ce65-429b-b39f-eadbadf064db",
    "owner": "cse_019pwcV4Bec6gajkid622PFh",
-   "parts": {}
+   "parts": {},
+   "provider_id": "432b5a55-8840-4c5a-a9d3-5fd1a017a507",
+   "result": "accepted"
   }
  ],
  "cc_refs": [],
  "channel": "email",
- "claim": {
-  "at": "2026-12-13T04:51:42+00:00",
-  "attempt": "att-bbszsjzaby",
-  "owner": "cse_019pwcV4Bec6gajkid622PFh"
- },
  "content": {
   "html": "<p>hi Ranjita,</p><p>Rohit Manglik @ InfoBay.AI (Founder Thesis) goes live Tue 15 Dec. for Mail 2 tomorrow:</p><p>1/ please send Rohit the LinkedIn collab request from Akshay's release post tomorrow (14 Dec), and reply here once it has gone<br>2/ the Frame link with the trailer and thumbnails<br>3/ the short link podm.in/InfoBay once it's set up, and the guest posts doc for Rohit</p><p>thanks!</p><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -52,6 +50,13 @@
    "attempt": "att-bbszsjzaby",
    "event": "claimed",
    "owner": "cse_019pwcV4Bec6gajkid622PFh"
+  },
+  {
+   "at": "2026-12-13T04:52:26+00:00",
+   "event": "outcome",
+   "evidence": "mcpemails send_id a734a821-ce65-429b-b39f-eadbadf064db",
+   "provider_id": "432b5a55-8840-4c5a-a9d3-5fd1a017a507",
+   "result": "accepted"
   }
  ],
  "id": "rohit-release-prep-ranjita-mail-20261213",
@@ -60,7 +65,7 @@
  "recipient_note": "Team-only new mail: To Ranjita, no Akshay (decision 592). Replaces WhatsApp record rohit-release-prep-ranjita-20261213 (withdrawn: Blueticks has no engine).",
  "rule_version": "zoya-day wake 13 Dec 12:38 JST (cse_019pwcV2TqsdBsJjcK89ukVb), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
