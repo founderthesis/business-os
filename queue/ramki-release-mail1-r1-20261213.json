@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: release Mail 1 r1 sent from ad@ on Akshay's \"send the mail\" (12 Dec), release Thu 17 Dec confirmed'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81029d51fedeb470b1ff",
+  "at": "2026-12-13T03:49:05+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "gmail-1a26ce7b168486af",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81029d51fedeb470b1ff",
+   "at": "2026-12-13T03:49:05+00:00",
+   "event": "applied"
   }
  ],
  "id": "ramki-release-mail1-r1-20261213",
