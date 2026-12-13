@@ -6,7 +6,9 @@
   "Claude note line '2026-12-13: Barry passed on sponsored (\"I'll pass on the sponsored route for now\"); close note sent (decision 379); founder's own no, so sponsored revival stays possible'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a30-1a7f-8173-9f69-cfd35fd8ffde",
+  "at": "2026-12-13T11:48:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Close note on a no to paying (decision 379; wording 'Sponsored turned down: close note with the influencer line', decision 196); Tier Sponsored + paid article, so no free feature line (decision 736). Barry's 12 Dec 13:38Z reply passes on the sponsored route",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails-9b66c51c-082a-4fb1-9526-2c1f6c55c29d",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a30-1a7f-8173-9f69-cfd35fd8ffde",
+   "at": "2026-12-13T11:48:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "barry-close-note-20261213b",
