@@ -7,7 +7,9 @@
   "Claude note line on each: '2026-12-13: Zoya replied to Nishat on the Alt Lens thread (INBOX:1936): <this row's part>'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43519a301a7f81c0b3b3ccf8824af640",
+  "at": "2026-12-13T03:48:55+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier picks and Your calls on the Alt Lens batch adid-114096 (Aditya Tier 1 'add to the list we sent of Nishat'; Anisha and Dhruvil Tier 2 'offer a free feature on founderthesis.com', 12 Dec); batch complete, one line each on Nishat's thread (CTO, 12 Dec; decision 742)",
@@ -69,6 +71,11 @@
    "evidence": null,
    "provider_id": "mcpemails-55f531f1-8f04-4d09-8273-f451b19dbab2",
    "result": "accepted"
+  },
+  {
+   "activity": "43519a301a7f81c0b3b3ccf8824af640",
+   "at": "2026-12-13T03:48:55+00:00",
+   "event": "applied"
   }
  ],
  "id": "altlens-three-20261213",
