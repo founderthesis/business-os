@@ -1,0 +1,53 @@
+{
+ "action_key": "18c22ec57eb64e829346da6fceb89227:team-hbd-lt1-rest:2026-12-14",
+ "after_send": [
+  "Activity WhatsApp 'Zoya asked Chaandini in Zoya <> Team: LT check-in 1 to Yuke Zhu on her thread' (Source WhatsApp, Source ID 'wa-ask:hbd-lt1-18c22ec57eb64e829346da6fceb89227-20261214', Engagement 18c22ec57eb64e829346da6fceb89227, Captured today)",
+  "Activity WhatsApp 'Zoya asked Chaandini in Zoya <> Team: LT check-in 1 to Marco Hutter on her thread' (Source WhatsApp, Source ID 'wa-ask:hbd-lt1-9a7da33a2e7d42e89e782321a08a715b-20261214', Engagement 9a7da33a2e7d42e89e782321a08a715b, Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Wake rule (Akshay, 13 Dec feedback page): a client-show conversation started from Chaandini's mailbox is answered as a Chaandini step on the row and in Zoya <> Team; SLOW routine 7 LT check-in 1 (client angle B), show check passed",
+  "evidence_ref": "outbox:team-chaandini-hbd-lt1-20261214"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Chaandini, the last two check-ins from this morning's list didn't go through (WhatsApp dropped after Yejin's). here they are:"
+   },
+   {
+    "seq": 2,
+    "text": "Zoya \u2728 Yuke Zhu: reply on your last thread with them:\n\"Hi Yuke, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on robot learning would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\"\nhttps://app.notion.com/p/18c22ec57eb64e829346da6fceb89227"
+   },
+   {
+    "seq": 3,
+    "text": "Zoya \u2728 Marco Hutter: reply on your last thread with them:\n\"Hi Marco, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on legged robots would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\"\nhttps://app.notion.com/p/9a7da33a2e7d42e89e782321a08a715b"
+   }
+  ]
+ },
+ "engagement_ref": "18c22ec57eb64e829346da6fceb89227",
+ "expect": [],
+ "expires": "2026-12-14T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T06:18:55+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-chaandini-hbd-lt1-rest-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T06:20:00+00:00",
+ "recipient_note": "Zoya <> Team group, Zoya's voice (team). Parts 3 and 4 of team-chaandini-hbd-lt1-20261214, which never landed (part 2 did, 03:58:41Z).",
+ "rule_version": "zoya-day wake 14 Dec 13:38 JST (cse_019pwcV4KHFSnjJCYV9RjWj3), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
