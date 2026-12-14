@@ -9,7 +9,9 @@
   "Claude note line '2026-12-14: Zoya sent free feature Mail 6 (collab switch, decision 759) to Anavit, Cc Saheli, Ranjita, Sarika, Akshay; Chaser 1 on 21 Dec (7-day gap) if no reply (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81ccafb4c36d36fd5898",
+  "at": "2026-12-14T04:57:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 6 (one-time switch, approved Akshay 7 Dec, decision 759): the 6 Dec offer to Anavit asked for the old LinkedIn post, no reply since; 7-day limit passed 12 Dec",
@@ -64,6 +66,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2410",
    "provider_id": "26657b56-f380-4b4d-bd94-ac7e896d3fc3",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81ccafb4c36d36fd5898",
+   "at": "2026-12-14T04:57:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "wtf-collab-switch-mail6-20261214",
