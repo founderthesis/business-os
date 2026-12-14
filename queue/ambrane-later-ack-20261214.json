@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Samarth (Synapse) said Ashok has commitments, not possible now, will follow up later; Zoya acknowledged with podm.in/30min; precall chase replaced by a 13 Jan check-in (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f816e8066ef853fb219a2",
+  "at": "2026-12-14T08:53:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "A reply is handled by what it says (Rules for Zoya section 5): 'later' with no date; acknowledgement plus the approved call link (decision 425)",
@@ -62,6 +64,11 @@
    "evidence": "sent 07:55Z, Sent copy To/Cc match; provider id shortened for privacy scan",
    "provider_id": "mcpe-33c67dda-0b3a-408d-a138-97c",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f816e8066ef853fb219a2",
+   "at": "2026-12-14T08:53:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "ambrane-later-ack-20261214",
