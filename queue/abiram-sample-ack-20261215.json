@@ -10,11 +10,23 @@
   "authority": "Acknowledgement (decision 200): a file shared gets thanks; vendor thread is Zoya's (decision 225)",
   "evidence_ref": "notion:engagement:43219a301a7f810ba737dd3ab5eb1d15"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-14T22:51:59+00:00",
+   "attempt": "att-fyvcpcsujx",
+   "owner": "cse_019pwcV2qa6LuUQjtzDTDiqY",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-14T22:51:59+00:00",
+  "attempt": "att-fyvcpcsujx",
+  "owner": "cse_019pwcV2qa6LuUQjtzDTDiqY"
+ },
  "content": {
   "html": "<p>thanks Abiram, got the sample and the costing.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Free sample Short from your Shailesh Dhuri episode?",
@@ -33,6 +45,12 @@
   {
    "at": "2026-12-14T22:45:31+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T22:51:59+00:00",
+   "attempt": "att-fyvcpcsujx",
+   "event": "claimed",
+   "owner": "cse_019pwcV2qa6LuUQjtzDTDiqY"
   }
  ],
  "id": "abiram-sample-ack-20261215",
@@ -41,7 +59,7 @@
  "recipient_note": "Reply on INBOX:2028 (Abiram to ad@, Cc Zoya); To Abiram, Cc Akshay.",
  "rule_version": "zoya-day wake 15 Dec 07:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2028",
  "to_refs": [
   "people:43219a301a7f817d80a9c60e080c021d"
