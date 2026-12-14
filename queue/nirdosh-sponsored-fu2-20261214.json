@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Zoya sent sponsored follow-up 2 (last, sponsored route only, decision 736) to Nirdosh, Akshay in Cc; no reply by 21 Dec means They declined, no more mail (5c) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8125b53ef98eb5748c43",
+  "at": "2026-12-14T04:57:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored follow-up 2 (last), 5c and decision 736 (Sponsored + paid article: the chase asks only whether they're open to the sponsored route, no free feature); 7 days after our last answer (5 Dec 23:55Z); nothing from Nirdosh since; follow-up 1 went 1 Dec",
@@ -67,6 +69,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2406",
    "provider_id": "37eb6e82-1706-4462-898c-9c9f7f7545d8",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8125b53ef98eb5748c43",
+   "at": "2026-12-14T04:57:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "nirdosh-sponsored-fu2-20261214",
