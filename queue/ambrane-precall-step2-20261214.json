@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Zoya sent precall step 2 (chain 2, Tier 2) to Samarth, Akshay in Cc; step 3 on 21 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81ce9c38fb7243086db0",
+  "at": "2026-12-14T04:56:55+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 2 (Tier 2), adapted (interest check; no idiom, decision 392; link named per decision 569); step 1 went 7 Dec, no reply or booking since; 7-day limit passed",
@@ -67,6 +69,11 @@
    "evidence": "Sent copy Sent Mail:2395, To/Cc as resolved; html chain missing (text chain present)",
    "provider_id": "e10f1ea7-5ed1-406b-9460-287075196c13",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81ce9c38fb7243086db0",
+   "at": "2026-12-14T04:56:55+00:00",
+   "event": "applied"
   }
  ],
  "id": "ambrane-precall-step2-20261214",
