@@ -1,0 +1,55 @@
+{
+ "action_key": "41a19a301a7f811baf2dde788cfff13d:followup:feature-c1:2026-12-10T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: collab check-in to Smita for Lavish' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 41a19a301a7f811baf2dde788cfff13d:followup:feature-c1:2026-12-10T00:00:00+09:00, Engagement 41a19a301a7f811baf2dde788cfff13d, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup feature-c1 2026-12-10T00:00:00+09:00]: one check-in to Smita on the LinkedIn collab on 14 Dec' with 'Zoya [followup feature-c2 2026-12-21T00:00:00+09:00]: collab Chaser 2 (last) to Smita on 21 Dec if no reply' (the Smita segment stays)",
+  "Zoya date = 2026-12-21",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Last activity = '14 Dec, Zoya to Smita: check-in on Lavish's LinkedIn collab'",
+  "Claude note line '2026-12-14: Zoya sent the collab check-in (Chaser 1 wording, decision 759) to Smita, Akshay in Cc, 7 days after Smita's 7 Dec reply; Chaser 2 (last) on 21 Dec if no reply, then Akshay's list (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn collab, Chaser 1 (approved Akshay 7 Dec, decision 759), adapted (no publishing date yet); pause on their word: Smita wrote 7 Dec she or he would check and confirm, one check-in 7 days after that mail (5c), due 14 Dec; nothing since",
+  "evidence_ref": "notion:engagement:41a19a301a7f811baf2dde788cfff13d"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Smita, a gentle nudge on Lavish's feature.</p><p>could you confirm Lavish will accept the LinkedIn collab request from Akshay when the article goes live? we'll take it from there once you do.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Seeking Podcast Opportunity | From Corporate Leadership to Entrepreneurship",
+  "text": "hi Smita, a gentle nudge on Lavish's feature.\n\ncould you confirm Lavish will accept the LinkedIn collab request from Akshay when the article goes live? we'll take it from there once you do.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41a19a301a7f811baf2dde788cfff13d",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "41a19a301a7f811baf2dde788cfff13d",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-14T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T02:55:41+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "lavish-collab-checkin-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T03:00:00+00:00",
+ "recipient_note": "Reply on Smita's 7 Dec 12:21Z mail (INBOX:1808), the thread's latest. To Smita; Cc Akshay (on her mail).",
+ "rule_version": "zoya-slow composer 14 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1808",
+ "to_refs": [
+  "people:41a19a301a7f81f89267f22393ce7d93"
+ ],
+ "voice": "zoya"
+}
