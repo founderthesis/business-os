@@ -34,6 +34,12 @@
   {
    "at": "2026-12-14T14:52:56+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T22:45:23+00:00",
+   "by": "zoya-day wake 15dec-0738",
+   "event": "cancelled",
+   "reason": "expired unsent: queued after the 23:50 JST sender had run; no sender before 07:50 JST"
   }
  ],
  "id": "seth-hugh-holding-20261214-rq",
@@ -42,7 +48,7 @@
  "recipient_note": "Reply on INBOX:2025 (Hugh to Zoya, Cc ad@); To Hugh, Cc Akshay.",
  "rule_version": "zoya-day wake 14 Dec 23:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:2025",
  "to_refs": [
   "people:3ed19a301a7f814aa2ebfc7b0b1ad4b8"
