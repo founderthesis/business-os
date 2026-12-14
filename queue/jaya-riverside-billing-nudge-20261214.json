@@ -5,7 +5,7 @@
   "Claude note line '2026-12-14: Zoya reminded Jaya on WhatsApp (Akshay said Monday on 11 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Team deliverables: one WhatsApp nudge in team hours (Rules for Zoya, standing checks; SLOW INTERNAL TASKS b); Akshay to Jaya 11 Dec: 'do on monday'",
@@ -16,16 +16,17 @@
    "at": "2026-12-14T09:52:36+00:00",
    "attempt": "att-jxpmmzcryf",
    "owner": "cse_019pwcV25qoSYLMxYx6Ntyz3",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-14T09:53:41+00:00",
+     "provider_id": "3EB0088971903E72D35260",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-14T09:52:36+00:00",
-  "attempt": "att-jxpmmzcryf",
-  "owner": "cse_019pwcV25qoSYLMxYx6Ntyz3"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-jxpmmzcryf",
    "event": "claimed",
    "owner": "cse_019pwcV25qoSYLMxYx6Ntyz3"
+  },
+  {
+   "at": "2026-12-14T09:53:41+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0088971903E72D35260",
+   "result": "accepted"
   }
  ],
  "id": "jaya-riverside-billing-nudge-20261214",
@@ -54,7 +62,7 @@
  "not_before": "2026-12-14T09:05:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 17:38 JST, release b6c2dd0",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f219a301a7f81e9b73bd96ddcc60514"
  ],
