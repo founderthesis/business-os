@@ -5,7 +5,7 @@
   "Next action: Ranjita segment becomes 'Ranjita: confirm the LinkedIn collab request has gone to Rohit (asked 14 Dec); assets in'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Team ask (Rules for Zoya, asks of the team; decision 646); FT release Mail 2 waits on Ranjita's word that the collab request has gone (Akshay, 8 Dec; routines/zoya-day.md Release 4)",
@@ -16,15 +16,16 @@
    "at": "2026-12-14T08:51:52+00:00",
    "attempt": "att-supbzxuryy",
    "owner": "cse_019pwcV2hpkcpUiM4xfn9P96",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-14T08:51:57+00:00",
+     "provider_id": "3EB0B47622C83A584FFD1E",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-14T08:51:52+00:00",
-  "attempt": "att-supbzxuryy",
-  "owner": "cse_019pwcV2hpkcpUiM4xfn9P96"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-supbzxuryy",
    "event": "claimed",
    "owner": "cse_019pwcV2hpkcpUiM4xfn9P96"
+  },
+  {
+   "at": "2026-12-14T08:51:57+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0B47622C83A584FFD1E",
+   "result": "accepted"
   }
  ],
  "id": "rohit-collab-word-ranjita-20261214-q2",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-14T08:50:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 17:38 JST, release b6c2dd0, rules pages read in full; requeue of blocked record (provider never reached)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
