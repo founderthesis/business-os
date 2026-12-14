@@ -17,7 +17,13 @@
    "at": "2026-12-14T03:58:20+00:00",
    "attempt": "att-qysxrnartt",
    "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-14T03:58:32+00:00",
+     "provider_id": "true_120363432169138501_g.us_3EB0E1741DFFD7ECFC6732_919560085085_c.us",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -60,6 +66,13 @@
    "attempt": "att-qysxrnartt",
    "event": "claimed",
    "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak"
+  },
+  {
+   "at": "2026-12-14T03:58:32+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "true_120363432169138501_g.us_3EB0E1741DFFD7ECFC6732_919560085085_c.us",
+   "result": "accepted"
   }
  ],
  "id": "team-chaandini-hbd-lt1-20261214",
