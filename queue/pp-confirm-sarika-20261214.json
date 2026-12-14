@@ -10,9 +10,21 @@
   "authority": "Release date confirmation ask to Sarika, routines/post-production.md section R step 2 (decisions 698, 763, 787)",
   "evidence_ref": "notion:page:43619a301a7f81e4be92f7614e7984df"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-14T08:51:21+00:00",
+   "attempt": "att-mxsscyxcku",
+   "owner": "cse_019pwcV2hpkcpUiM4xfn9P96",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-14T08:51:21+00:00",
+  "attempt": "att-mxsscyxcku",
+  "owner": "cse_019pwcV2hpkcpUiM4xfn9P96"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-14T07:48:04+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T08:51:21+00:00",
+   "attempt": "att-mxsscyxcku",
+   "event": "claimed",
+   "owner": "cse_019pwcV2hpkcpUiM4xfn9P96"
   }
  ],
  "id": "pp-confirm-sarika-20261214",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-14T08:00:00+00:00",
  "rule_version": "routines/post-production.md at 6c54845",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
