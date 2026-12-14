@@ -9,7 +9,9 @@
   "Claude note line '2026-12-14: Zoya sent the free feature offer (silent sponsored lead, decision 661, Akshay 6 Dec) to Gauri, Akshay in Cc; no chase; Park proposals 13 Jan if still silent (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8174a106d00003216a20",
+  "at": "2026-12-14T04:56:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature offer: silent sponsored lead (FT)', word for word (decision 661); Akshay 6 Dec (CTO chat): 'in the next follow up - offer them a free feature', due 12 Dec if Gauri still silent; the 5 Dec offer was video only, so this is the one free feature offer; nothing from Gauri since",
@@ -61,6 +63,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2397",
    "provider_id": "8dd0132d-0659-4c6c-9012-b38d00ac853d",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8174a106d00003216a20",
+   "at": "2026-12-14T04:56:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "enrji-free-feature-20261214",
