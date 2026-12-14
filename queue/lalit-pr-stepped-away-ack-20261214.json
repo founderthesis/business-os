@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: Zoya acknowledged Asmi (Benedict PR): the client stopped working with them (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f818b9627ec38e0697dd8",
+  "at": "2026-12-14T08:53:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200): PR says the client stopped working with them; no ask of us; the chase stops (Tier 1.5: decisions 366, 656, Akshay decides park or a direct route on the row)",
@@ -51,6 +53,11 @@
    "evidence": "sent 2026-12-14T07:53:24.691Z",
    "provider_id": "315aa7b3-0296-4fd4-af3c-392bb3746c3b",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f818b9627ec38e0697dd8",
+   "at": "2026-12-14T08:53:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "lalit-pr-stepped-away-ack-20261214",
