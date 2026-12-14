@@ -9,7 +9,9 @@
   "Claude note line '2026-12-14: Zoya sent the collab check-in (Chaser 1 wording, decision 759) to Smita, Akshay in Cc, 7 days after Smita's 7 Dec reply; Chaser 2 (last) on 21 Dec if no reply, then Akshay's list (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8180bd9ad40c06752f9a",
+  "at": "2026-12-14T04:57:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Chaser 1 (approved Akshay 7 Dec, decision 759), adapted (no publishing date yet); pause on their word: Smita wrote 7 Dec she or he would check and confirm, one check-in 7 days after that mail (5c), due 14 Dec; nothing since",
@@ -61,6 +63,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2402",
    "provider_id": "c33cd5d1-ef1a-4de2-a44d-2d9cd6b02808",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8180bd9ad40c06752f9a",
+   "at": "2026-12-14T04:57:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "lavish-collab-checkin-20261214",
