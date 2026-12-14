@@ -1,0 +1,58 @@
+{
+ "action_key": "41519a301a7f81889efedbd6b49d1db0:followup:feature-c1:2026-12-09T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: free feature Mail 6 (collab switch) to Anavit for Vishal Nigam' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 41519a301a7f81889efedbd6b49d1db0:followup:feature-c1:2026-12-09T00:00:00+09:00, Engagement 41519a301a7f81889efedbd6b49d1db0, body the sent plain text)",
+  "Next action: replace only the segment starting 'Zoya [followup feature-c1 2026-12-09T00:00:00+09:00]: Mail 6 (collab switch) to Anavit on 14 Dec' with 'Zoya [followup feature-c2 2026-12-21T00:00:00+09:00]: collab Chaser 1 to Anavit on 21 Dec if no reply; on a yes, hand the feature to Ranjita with the 16 Nov precall notes' (the Anavit segment stays; the Jan 2027 video check-in stays in the Claude note)",
+  "Zoya date = 2026-12-21",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Last activity = '14 Dec, Zoya to Anavit: Mail 6, LinkedIn collab replaces the post ask'",
+  "Claude note line '2026-12-14: Zoya sent free feature Mail 6 (collab switch, decision 759) to Anavit, Cc Saheli, Ranjita, Sarika, Akshay; Chaser 1 on 21 Dec (7-day gap) if no reply (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn collab, Mail 6 (one-time switch, approved Akshay 7 Dec, decision 759): the 6 Dec offer to Anavit asked for the old LinkedIn post, no reply since; 7-day limit passed 12 Dec",
+  "evidence_ref": "notion:engagement:41519a301a7f81889efedbd6b49d1db0"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ed19a301a7f81fca87ac00735c36324",
+  "people:3f119a301a7f81e5a8c8d907e62035d2",
+  "people:3ee19a301a7f818a989af9ecb090d680",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Anavit,</p><p>a quick update on Vishal's feature on founderthesis.com.</p><p>we're no longer asking Vishal to write a LinkedIn post. instead, Akshay will share the article on his LinkedIn with Vishal added as a collaborator.</p><p>could you confirm Vishal will accept the collab request? once you do, we'll set the publishing date.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Vishal Nigam, Co-Founder & CEO, Witness-The-Fitness (WTF) - Podcast guest request",
+  "text": "hi Anavit,\n\na quick update on Vishal's feature on founderthesis.com.\n\nwe're no longer asking Vishal to write a LinkedIn post. instead, Akshay will share the article on his LinkedIn with Vishal added as a collaborator.\n\ncould you confirm Vishal will accept the collab request? once you do, we'll set the publishing date.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41519a301a7f81889efedbd6b49d1db0",
+ "expect": [
+  {
+   "equals": "Precall done",
+   "page": "41519a301a7f81889efedbd6b49d1db0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-14T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T02:55:38+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "wtf-collab-switch-mail6-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T03:00:00+00:00",
+ "recipient_note": "Reply on Zoya's 5 Dec 19:10Z offer ([Gmail]/Sent Mail:2133), the thread's latest; nothing from 4W Tech PR since. To Anavit; Cc Saheli (4W), Ranjita, Sarika, Akshay, all on that message.",
+ "rule_version": "zoya-slow composer 14 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2133",
+ "to_refs": [
+  "people:3ed19a301a7f81f0aca9fbd2dc8bd98c"
+ ],
+ "voice": "zoya"
+}
