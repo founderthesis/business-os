@@ -34,6 +34,12 @@
   {
    "at": "2026-12-14T22:45:29+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T22:51:06+00:00",
+   "by": "zoya-day wake 15dec-0738",
+   "event": "cancelled",
+   "reason": "expect changed: Ram row moved New to Decision pending when the eval row change was applied"
   }
  ],
  "id": "ram-babs-holding-20261215",
@@ -42,7 +48,7 @@
  "recipient_note": "Reply on INBOX:2029 (Babs to ad@ and Zoya); To Babs, Cc Akshay.",
  "rule_version": "zoya-day wake 15 Dec 07:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:2029",
  "to_refs": [
   "people:43619a301a7f81248b41d2470ee1ad92"
