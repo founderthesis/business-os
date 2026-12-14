@@ -6,7 +6,7 @@
   "Claude note line '2026-12-14: Nishat wrote: will come back on the schedule; Zoya sent \ud83d\udc4d (decision 404) (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update under 48 hours old that asks nothing; none on this thread in the last 7 days",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-14T07:54:11+00:00",
    "attempt": "att-dzabawmvht",
+   "evidence": "sent 2026-12-14T07:54:23.489Z",
    "owner": "cse_019pwcUzqybHWg8CNFNjYVc9",
-   "parts": {}
+   "parts": {},
+   "provider_id": "982011bc-735f-49b9-9ccf-4657d6e43caf",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-14T07:54:11+00:00",
-  "attempt": "att-dzabawmvht",
-  "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: Podcast Interview Opportunities | Business Leaders & Entrepreneurs ( Nitish Mittersain, Hitaysh Dhingraa and Dr. Arokiaswamy Velumani )",
@@ -46,6 +44,13 @@
    "attempt": "att-dzabawmvht",
    "event": "claimed",
    "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
+  },
+  {
+   "at": "2026-12-14T07:54:24+00:00",
+   "event": "outcome",
+   "evidence": "sent 2026-12-14T07:54:23.489Z",
+   "provider_id": "982011bc-735f-49b9-9ccf-4657d6e43caf",
+   "result": "accepted"
   }
  ],
  "id": "nitish-altlens-emoji-20261214",
@@ -54,7 +59,7 @@
  "recipient_note": "Reply on INBOX:1994, the thread's latest inbound; To the sender, Cc everyone else on it less Zoya, plus Akshay.",
  "rule_version": "zoya-day wake 14 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1994",
  "to_refs": [
   "people:43219a301a7f81a18393f7a21030f7d5"
