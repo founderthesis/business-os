@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: Zoya replied to Melissa (Alphabet Media): feature planned for Thu 24 Dec, link on the thread that day (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f812195a1f48e4286b1a2",
+  "at": "2026-12-14T08:53:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FAST STEP 1 b reply: a go-live ask on a free feature with the collab agreed and a go-live date on the row (wording page, Free feature Mail 5 line)",
@@ -52,6 +54,11 @@
    "evidence": "sent 2026-12-14T07:54:41.196Z",
    "provider_id": "f90ee1a5-6055-4e1e-9ade-7d38feb40190",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f812195a1f48e4286b1a2",
+   "at": "2026-12-14T08:53:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "pritika-golive-date-20261214",
