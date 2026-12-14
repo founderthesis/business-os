@@ -10,7 +10,7 @@
   "Claude note line '2026-12-14: Zoya sent precall step 1 (chain 2, Tier 1.5) to Vishal, Akshay in Cc; step 2 on 21 Dec (7-day gap) (zoya-slow)'"
  ],
  "application": {
-  "activity": "43619a301a7f819c8f1dea7c5aa84ecbe7a5",
+  "activity": "43619a301a7f819c8f1deaa84ecbe7a5",
   "at": "2026-12-14T04:57:21+00:00",
   "state": "applied"
  },
@@ -69,6 +69,12 @@
    "activity": "43619a301a7f819c8f1dea7c5aa84ecbe7a5",
    "at": "2026-12-14T04:57:21+00:00",
    "event": "applied"
+  },
+  {
+   "at": "2026-12-14T22:40:55+00:00",
+   "by": "zoya-day wake 15dec-0738",
+   "event": "application_fixed",
+   "note": "mistyped Activity id corrected (CTO monitor, 14 Dec)"
   }
  ],
  "id": "vikas-precall-step1-20261214",
