@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Zoya sent precall step 1 (chain 2, Tier 2) to Tushita, Akshay in Cc; step 2 on 21 Dec (7-day gap) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81bf9094d1fd0713425e",
+  "at": "2026-12-14T04:57:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 1 (Tier 2), adapted (interest check, no promise, Akshay 3 Dec; booking link named per decision 569); Akshay's call 6 Dec asked for the call; no reply or booking since the 6 Dec invite (both inboxes and Akshay's calendar checked 14 Dec); 7-day rule passed 13 Dec",
@@ -62,6 +64,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2411",
    "provider_id": "f8d3c35b-88fb-4957-99ee-7a22f4a5393f",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81bf9094d1fd0713425e",
+   "at": "2026-12-14T04:57:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "yogesh-precall-step1-20261214",
