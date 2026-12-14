@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: Akshata wrote: still represent Hari, travel, will update; Zoya sent \ud83d\udc4d (decision 404) (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8151ab8ee2238ca9c872",
+  "at": "2026-12-14T08:53:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update under 48 hours old that asks nothing; none on this thread in the last 7 days",
@@ -54,6 +56,11 @@
    "evidence": "sent 2026-12-14T07:53:06.911Z",
    "provider_id": "2aa6ebfa-235a-4de3-8200-6195ea248242",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8151ab8ee2238ca9c872",
+   "at": "2026-12-14T08:53:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "hari-adfactors-emoji-20261214",
