@@ -6,7 +6,9 @@
   "Activity WhatsApp 'Zoya asked Chaandini in Zoya <> Team: LT check-in 1 to Marco Hutter on her thread' (Source WhatsApp, Source ID 'wa-ask:hbd-lt1-9a7da33a2e7d42e89e782321a08a715b-20261214', Engagement 9a7da33a2e7d42e89e782321a08a715b, Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81699c3dc535dfaab47f",
+  "at": "2026-12-14T12:52:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wake rule (Akshay, 13 Dec feedback page): a client-show conversation started from Chaandini's mailbox is answered as a Chaandini step on the row and in Zoya <> Team; SLOW routine 7 LT check-in 1 (client angle B), show check passed",
@@ -87,6 +89,11 @@
    "event": "reconciled",
    "evidence": "Parts 1-2 seen in Zoya <> Team 03:58Z (wake record 13:38); parts 3-4 dropped by engine outage and delivered by team-chaandini-hbd-lt1-rest-20261214 (accepted 06:52Z). Apply only the Yejin Choi Activity from this record; Yuke Zhu and Marco Hutter belong to the -rest record (skip if Source ID exists).",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81699c3dc535dfaab47f",
+   "at": "2026-12-14T12:52:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "team-chaandini-hbd-lt1-20261214",
