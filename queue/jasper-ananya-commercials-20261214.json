@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: Ananya chose the sponsored video and asked for commercials and inclusions; Zoya sent the fee (INR 1,00,000 + GST) and what's included'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8199a98ee95da542706a",
+  "at": "2026-12-14T12:51:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored commercials (FT) and Sponsored: what's included (FT), wording page; a price and package question after the sponsored offer is Zoya's (decisions 227, 332, 432); price INR 1,00,000 + GST unchanged",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "2cd48adc-31a5-42af-b81e-d42759d661dc",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8199a98ee95da542706a",
+   "at": "2026-12-14T12:51:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "jasper-ananya-commercials-20261214",
