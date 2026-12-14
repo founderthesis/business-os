@@ -1,0 +1,43 @@
+{
+ "action_key": "pp-confirm:sarika:2026-12-14",
+ "after_send": [
+  "Activity Note 'Zoya asked Sarika to confirm release dates: Ramki Thu 17 Dec, Vineet Thu 24 Dec, Arthur Hayes (un#) date' (Source WhatsApp, Source ID 'pp-confirm:sarika:2026-12-14', Episodes Ramki 3ed19a301a7f8128bfa2fbdebde5f28a and Arthur 42319a301a7f8181927fc8285bc4b68c)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release date confirmation ask to Sarika, routines/post-production.md section R step 2 (decisions 698, 763, 787)",
+  "evidence_ref": "notion:page:43619a301a7f81e4be92f7614e7984df"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Sarika, three release dates to check:\n1/ Ramki Gaddipati @ Zeta, Thu 17 Dec. ok to confirm?\n2/ Vineet Agarwal @ TCI, Thu 24 Dec. ok to confirm?\n3/ Arthur Hayes @ Maelstrom (un#) has no release date on the Episode. the editors' tasks assume Tue 22 Dec. is that still the date?"
+   }
+  ]
+ },
+ "engagement_ref": "notion:page:43619a301a7f81e4be92f7614e7984df",
+ "expect": [],
+ "expires": "2026-12-14T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T07:48:04+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pp-confirm-sarika-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T08:00:00+00:00",
+ "rule_version": "routines/post-production.md at 6c54845",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
