@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Zoya sent precall step 1 (chain 2, Tier 1.5) to Tanvi, Akshay in Cc, 5 working days after her 7 Dec reply; step 2 on 21 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81bcb22fd7788e3a4118",
+  "at": "2026-12-14T04:57:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 1 (Tier 1.5), adapted (interest check, Akshay 3 Dec; link named per decision 569); Akshay's 6 Dec mail asked for the call; Tanvi wrote 7 Dec she would discuss internally and revert, nothing since; PR coordination gap of 5 working days passed",
@@ -62,6 +64,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2398",
    "provider_id": "a9bae5e8-8b9e-46ba-afcc-237de2b44624",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81bcb22fd7788e3a4118",
+   "at": "2026-12-14T04:57:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "fireside-precall-step1-20261214",
