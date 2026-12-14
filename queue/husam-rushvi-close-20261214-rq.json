@@ -10,12 +10,24 @@
   "authority": "Sponsored turned down: close note with the influencer line (decisions 196, 379); Sponsored + paid article gets no free feature (decision 736)",
   "evidence_ref": "notion:engagement:43319a301a7f81dfab09d78898c79823"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-14T14:51:02+00:00",
+   "attempt": "att-cwyacjvcvr",
+   "owner": "cse_019pwcV3axYZPKiaVXaX1Ze7",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:43319a301a7f81d9be6fc2ccce0af19d",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-14T14:51:02+00:00",
+  "attempt": "att-cwyacjvcvr",
+  "owner": "cse_019pwcV3axYZPKiaVXaX1Ze7"
+ },
  "content": {
   "html": "<p>hi Rushvi,</p><p>sorry to hear that, and thanks for letting us know.</p><p>think of Akshay as a B2B influencer: a sponsored appearance on the pod works like influencer marketing, it puts Husam in front of founders, CXOs and investors. it's also what lets us keep doing the work we love, sustainably.</p><p>if plans change, do get in touch. you're welcome to check back anytime.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest idea: who referees the agent",
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-14T14:41:49+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T14:51:02+00:00",
+   "attempt": "att-cwyacjvcvr",
+   "event": "claimed",
+   "owner": "cse_019pwcV3axYZPKiaVXaX1Ze7"
   }
  ],
  "id": "husam-rushvi-close-20261214-rq",
@@ -42,7 +60,7 @@
  "recipient_note": "Reply on INBOX:2020 (Rushvi to Zoya, Cc Husam and ad@); To Rushvi, Cc Husam, Akshay.",
  "rule_version": "zoya-day wake 14 Dec 23:38 JST, requeue of blocked husam-rushvi-close-20261214 (expect now They declined; no newer mail on the thread), release b6c2dd0",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2020",
  "to_refs": [
   "people:43319a301a7f816ebc39f02f9ef37e08"
