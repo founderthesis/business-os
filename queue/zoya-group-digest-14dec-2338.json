@@ -28,6 +28,12 @@
   {
    "at": "2026-12-14T14:53:26+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T22:45:25+00:00",
+   "by": "zoya-day wake 15dec-0738",
+   "event": "cancelled",
+   "reason": "expired unsent: queued after the 23:50 JST sender had run; no sender before 07:50 JST"
   }
  ],
  "id": "zoya-group-digest-14dec-2338",
@@ -35,7 +41,7 @@
  "not_before": "2026-12-14T14:55:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 23:38 JST, release b6c2dd0",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": null,
  "to_refs": [
   "group:Zoya"
