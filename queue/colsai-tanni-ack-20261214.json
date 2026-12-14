@@ -15,8 +15,11 @@
   {
    "at": "2026-12-14T08:53:00+00:00",
    "attempt": "att-uzhgzjqdgz",
+   "evidence": "x",
    "owner": "cse_019pwcV2hpkcpUiM4xfn9P96",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-14T08:53:00+00:00",
-  "attempt": "att-uzhgzjqdgz",
-  "owner": "cse_019pwcV2hpkcpUiM4xfn9P96"
- },
  "content": {
   "html": "<p>hi Tanni,</p><p>noted, thanks. we'll keep Mitali as the main contact, with you in copy, on everything around the release and promotion.</p><p>and no rush on the patron option, just let us know once Col. Sai has had a chance to think about it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Gratitude! | Col. Sai @ QClairvoyance <> Founder Thesis",
@@ -48,6 +46,13 @@
    "attempt": "att-uzhgzjqdgz",
    "event": "claimed",
    "owner": "cse_019pwcV2hpkcpUiM4xfn9P96"
+  },
+  {
+   "at": "2026-12-14T08:53:17+00:00",
+   "event": "outcome",
+   "evidence": "x",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "colsai-tanni-ack-20261214",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on INBOX:2002 (Tanni to Akshay; Mitali, team@, Zoya in Cc); To Tanni, Cc Mitali, Akshay, team@. Col. Sai left off at their request.",
  "rule_version": "zoya-day wake 14 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:2002",
  "to_refs": [
   "people:42c19a301a7f81319ec2ea22c197e6c3"
