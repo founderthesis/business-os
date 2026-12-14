@@ -15,16 +15,14 @@
   {
    "at": "2026-12-14T07:57:02+00:00",
    "attempt": "att-gtanmadhjs",
+   "evidence": "superseded by newer message: Ranjita wrote at 06:54Z (after the record was composed at 06:52Z) and Akshay is mid-chat with her",
    "owner": "cse_019pwcUzqybHWg8CNFNjYVc9",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-14T07:57:02+00:00",
-  "attempt": "att-gtanmadhjs",
-  "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +43,13 @@
    "attempt": "att-gtanmadhjs",
    "event": "claimed",
    "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
+  },
+  {
+   "at": "2026-12-14T07:57:04+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita wrote at 06:54Z (after the record was composed at 06:52Z) and Akshay is mid-chat with her",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "rohit-collab-word-ranjita-20261214",
@@ -52,7 +57,7 @@
  "not_before": "2026-12-14T06:55:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 15:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
