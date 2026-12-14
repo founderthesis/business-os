@@ -27,6 +27,11 @@
      "at": "2026-12-14T11:55:00+00:00",
      "provider_id": "3EB0BBC1348C4BE7327490",
      "result": "accepted"
+    },
+    "3": {
+     "at": "2026-12-14T11:55:05+00:00",
+     "provider_id": "3EB0BB242CDA51A312EADC",
+     "result": "accepted"
     }
    }
   }
@@ -90,6 +95,13 @@
    "event": "part_outcome",
    "part": 2,
    "provider_id": "3EB0BBC1348C4BE7327490",
+   "result": "accepted"
+  },
+  {
+   "at": "2026-12-14T11:55:05+00:00",
+   "event": "part_outcome",
+   "part": 3,
+   "provider_id": "3EB0BB242CDA51A312EADC",
    "result": "accepted"
   }
  ],
