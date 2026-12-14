@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: Zoya replied to Himanshu (Adfactors): feature planned for Wed 23 Dec, link on the thread that day (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8123be19f350dfda8ae3",
+  "at": "2026-12-14T08:53:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FAST STEP 1 b reply: a timeline ask on a free feature with the collab agreed and a go-live date on the row (wording page, Free feature Mail 5 line: \"goes live on {Ddd D Mon}. we'll share the link on this thread that day\")",
@@ -51,6 +53,11 @@
    "evidence": "sent 2026-12-14T07:54:04.839Z",
    "provider_id": "2663c96e-5074-41b1-a807-4d07132c1065",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8123be19f350dfda8ae3",
+   "at": "2026-12-14T08:53:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "munjal-golive-date-20261214",
