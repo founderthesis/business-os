@@ -10,7 +10,7 @@
   "Claude note line '2026-12-14: Zoya sent sponsored follow-up 2 (last, sponsored route only, decision 736) to Nirdosh, Akshay in Cc; no reply by 21 Dec means They declined, no more mail (5c) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Sponsored follow-up 2 (last), 5c and decision 736 (Sponsored + paid article: the chase asks only whether they're open to the sponsored route, no free feature); 7 days after our last answer (5 Dec 23:55Z); nothing from Nirdosh since; follow-up 1 went 1 Dec",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-14T03:57:14+00:00",
    "attempt": "att-tzfhazmhwf",
+   "evidence": "sent [Gmail]/Sent Mail:2406",
    "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak",
-   "parts": {}
+   "parts": {},
+   "provider_id": "37eb6e82-1706-4462-898c-9c9f7f7545d8",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-14T03:57:14+00:00",
-  "attempt": "att-tzfhazmhwf",
-  "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak"
- },
  "content": {
   "html": "<p>hey Nirdosh,</p><p>following up one last time on the two options for you, the sponsored video episode or the sponsored article. would either be of interest? everything that's included is here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: One biotech experiment left to fund. Which would you choose?",
@@ -62,6 +60,13 @@
    "attempt": "att-tzfhazmhwf",
    "event": "claimed",
    "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak"
+  },
+  {
+   "at": "2026-12-14T03:57:21+00:00",
+   "event": "outcome",
+   "evidence": "sent [Gmail]/Sent Mail:2406",
+   "provider_id": "37eb6e82-1706-4462-898c-9c9f7f7545d8",
+   "result": "accepted"
   }
  ],
  "id": "nirdosh-sponsored-fu2-20261214",
@@ -70,7 +75,7 @@
  "recipient_note": "Reply on Zoya's 5 Dec answer ([Gmail]/Sent Mail:2143), the thread's latest; nothing from Nirdosh since. To Nirdosh; Cc Akshay.",
  "rule_version": "zoya-slow composer 14 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2143",
  "to_refs": [
   "people:42019a301a7f81a4a890de403162ee11"
