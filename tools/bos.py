@@ -618,7 +618,14 @@ def cmd_wa(a):
     if a.op == "send":
         if not a.text:
             raise Fail("wa send needs --text")
-        return wa("POST", f"/v1/messages/{chat(a.target)}", {"type": "text", "text": a.text})
+        body = {"type": "text", "text": a.text}
+        if a.mentions:
+            # group @tags (Akshay, 14 Dec: "tag people there when allocating tasks"); the visible @name stays in --text
+            jids = [m.strip() for m in a.mentions.split(",") if m.strip()]
+            if not a.target.endswith("@g.us") or not all(j.endswith("@c.us") for j in jids):
+                raise Fail("wa send --mentions: group chats only, ids ending @c.us")
+            body["mentions"] = jids
+        return wa("POST", f"/v1/messages/{chat(a.target)}", body)
     if a.op == "messages":
         return wa("GET", "/v1/messages", params={"chatId": a.target, "since": a.since, "until": a.until,
                                                   "limit": a.limit or 50, "queryAny": a.query})
@@ -667,6 +674,7 @@ def main(argv=None):
     w.add_argument("--until")
     w.add_argument("--limit", type=int)
     w.add_argument("--query")
+    w.add_argument("--mentions", help="send to a group: comma-separated participant ids (…@c.us) to @tag")
 
     a = p.parse_args(argv)
     for k in ("markdown", "body", "text", "props", "filter"):

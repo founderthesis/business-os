@@ -126,6 +126,12 @@ def validate(rec):
         parts = c.get("parts")
         if not parts or not all(isinstance(p, dict) and p.get("seq") and p.get("text") for p in parts):
             errs.append("whatsapp content needs ordered parts [{seq, text}]")
+        for p in parts or []:
+            m = p.get("mentions", []) if isinstance(p, dict) else []
+            # People refs, never numbers: queue records are committed (CLAUDE.md data rule)
+            if m and (not isinstance(m, list) or not all(isinstance(j, str) and j.startswith("people:") for j in m)
+                      or not any(str(r).startswith("group:") for r in rec.get("to_refs", []))):
+                errs.append(f"part {p.get('seq')}: mentions are People refs (people:<row id>) and only on a group send")
     ap = rec.get("approval", {})
     if not ap.get("authority") or not ap.get("evidence_ref"):
         errs.append("approval needs authority (rule, decision or Akshay) and evidence_ref")

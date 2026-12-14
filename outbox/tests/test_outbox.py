@@ -252,3 +252,22 @@ def test_attachments_by_reference_only():
     assert [e for e in ob.validate(bad) if "attach" in e]
     adr = dict(base, sender_identity="ad@")
     assert [e for e in ob.validate(adr) if "zoya-inbox only" in e]
+
+
+def test_whatsapp_mentions_are_people_refs_on_group_only():
+    import outbox as ob
+    base = {"id": "m1", "action_key": "k", "mode": "send", "channel": "whatsapp", "sender_identity": "whatsapp",
+            "voice": "zoya", "to_refs": ["group:Zoya <> Video Team"], "status": "queued",
+            "content": {"parts": [{"seq": 1, "text": "Zoya ✨ @Ajab: Intro due today", "mentions": ["people:abc"]}]},
+            "approval": {"authority": "standing", "evidence_ref": "decision 763"}}
+    errs = ob.validate(base)
+    assert not any("mentions" in e for e in errs), errs
+    bad = json_copy(base); bad["content"]["parts"][0]["mentions"] = ["919800000000@c.us"]
+    assert any("mentions" in e for e in ob.validate(bad))
+    solo = json_copy(base); solo["to_refs"] = ["people:abc"]
+    assert any("mentions" in e for e in ob.validate(solo))
+
+
+def json_copy(d):
+    import json
+    return json.loads(json.dumps(d))
