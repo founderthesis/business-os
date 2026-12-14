@@ -1,0 +1,56 @@
+{
+ "action_key": "42719a301a7f81669726f22ae660ee28:reply:uid-zoya-INBOX-1990",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Samarth: noted, book podm.in/30min when Ashok is free' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42719a301a7f81669726f22ae660ee28, body first line 'Action key: 42719a301a7f81669726f22ae660ee28:reply:uid-zoya-INBOX-1990', body the sent text)",
+  "Next action: replace both segments with 'Waiting on Samarth: Ashok busy for now, Synapse to come back (14 Dec)' and 'Zoya: check in with Samarth on 13 Jan (nurture, they said later)'",
+  "Waiting on = Guest or PR, Zoya",
+  "Zoya date = 2027-01-13",
+  "Chase step = 0",
+  "Last activity = '14 Dec, Samarth: not possible right now, will follow up'",
+  "Claude note line '2026-12-14: Samarth (Synapse) said Ashok has commitments, not possible now, will follow up later; Zoya acknowledged with podm.in/30min; precall chase replaced by a 13 Jan check-in (zoya-day 15:38)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "A reply is handled by what it says (Rules for Zoya section 5): 'later' with no date; acknowledgement plus the approved call link (decision 425)",
+  "evidence_ref": "notion:engagement:42719a301a7f81669726f22ae660ee28"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Samarth,</p><p>noted, thanks. whenever the timing works for Ashok, you can book a 30-minute planning call with Akshay here: podm.in/30min</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Seeking Podcast Opportunity || Mr. Ashok Rajpal, Managing Director, Ambrane India",
+  "text": "hi Samarth,\n\nnoted, thanks. whenever the timing works for Ashok, you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42719a301a7f81669726f22ae660ee28",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "42719a301a7f81669726f22ae660ee28",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-14T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T06:52:53+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ambrane-later-ack-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T06:55:00+00:00",
+ "recipient_note": "Reply on INBOX:1990, the thread's latest inbound; To the sender, Cc everyone else on it less Zoya, plus Akshay.",
+ "rule_version": "zoya-day wake 14 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1990",
+ "to_refs": [
+  "people:42719a301a7f819cb5a8f757662f3f59"
+ ],
+ "voice": "zoya"
+}
