@@ -10,8 +10,20 @@
   "authority": "CTO, 14 Dec 06:58Z: the prep invite delete was blocked by the safety check; a line to Chaandini in Zoya <> Team that the precall is off is enough. Team WhatsApp is Zoya's (Rules for Zoya section 6)",
   "evidence_ref": "notion:engagement:3f019a301a7f81c08f87ef4adba6e79e"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-14T07:57:06+00:00",
+   "attempt": "att-sadavaqcgp",
+   "owner": "cse_019pwcUzqybHWg8CNFNjYVc9",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-14T07:57:06+00:00",
+  "attempt": "att-sadavaqcgp",
+  "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
+ },
  "content": {
   "parts": [
    {
@@ -26,6 +38,12 @@
   {
    "at": "2026-12-14T06:59:22+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T07:57:06+00:00",
+   "attempt": "att-sadavaqcgp",
+   "event": "claimed",
+   "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
   }
  ],
  "id": "pravesh-precall-off-chaandini-20261214",
@@ -33,7 +51,7 @@
  "not_before": "2026-12-14T07:00:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 15:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
