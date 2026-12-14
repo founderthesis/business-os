@@ -6,7 +6,7 @@
   "Next action: Zoya segment 'Zoya: release Mail 2 20 Dec (release Mon 21 Dec)'; Zoya date 2026-12-20"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release date move: correction on the release thread from Zoya's inbox, Mail 2 onwards re-timed (decision 789, routines/zoya-day.md release step 3; CTO, 14 Dec: Post-production chat moved Planned release to 21 Dec on Akshay's word)",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-14T13:53:27+00:00",
    "attempt": "att-qvnmthtneg",
+   "evidence": "Sent Mail copy checked",
    "owner": "cse_019pwcV1WboXtWbteHDHZk6x",
-   "parts": {}
+   "parts": {},
+   "provider_id": "d38c80e6-9929-4091-a9fd-a011a193c422",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-14T13:53:27+00:00",
-  "attempt": "att-qvnmthtneg",
-  "owner": "cse_019pwcV1WboXtWbteHDHZk6x"
- },
  "content": {
   "html": "<p>hi Ramki,</p><p>a quick update on the date: your episode now goes live on Mon 21 Dec, not Thu 17 Dec as shared earlier. sorry for the change.</p><p>Aafia, the post options and assets will come the day before, on Sun 20 Dec.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Zeta Episode releasing on Thu 17 Dec | Founder Thesis pod",
@@ -55,6 +53,13 @@
    "attempt": "att-qvnmthtneg",
    "event": "claimed",
    "owner": "cse_019pwcV1WboXtWbteHDHZk6x"
+  },
+  {
+   "at": "2026-12-14T13:53:57+00:00",
+   "event": "outcome",
+   "evidence": "Sent Mail copy checked",
+   "provider_id": "d38c80e6-9929-4091-a9fd-a011a193c422",
+   "result": "accepted"
   }
  ],
  "id": "ramki-release-date-correction-20261214",
@@ -63,7 +68,7 @@
  "recipient_note": "Reply on INBOX:2004 (Aafia to Akshay and Ramki); To Ramki (guest), Cc Aafia, Akshay, team@, as on the release thread.",
  "rule_version": "zoya-day wake 14 Dec 21:38 JST (release step 3, decision 789), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2004",
  "to_refs": [
   "people:3ed19a301a7f81e8aaa2f04244dfed48"
