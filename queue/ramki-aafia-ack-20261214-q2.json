@@ -5,7 +5,7 @@
   "Claude note line '2026-12-14: Aafia Feroze (Zeta social media) asked for the post options and assets; she is To on Mail 2 (16 Dec), Ramki in Cc'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release Mail 1 hands the social media contact to Zoya ('Zoya from my team will send them post copy options and assets'); acknowledgement (decision 200); not a decision 448 case",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-14T09:52:32+00:00",
    "attempt": "att-wxgdgxmxyx",
+   "evidence": null,
    "owner": "cse_019pwcV25qoSYLMxYx6Ntyz3",
-   "parts": {}
+   "parts": {},
+   "provider_id": "4ac4ba04-8b78-4047-b377-e99c94b55ff1",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-14T09:52:32+00:00",
-  "attempt": "att-wxgdgxmxyx",
-  "owner": "cse_019pwcV25qoSYLMxYx6Ntyz3"
- },
  "content": {
   "html": "<p>hi Aafia,</p><p>thanks! I'll send you the post options and assets the day before the release.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Zeta Episode releasing on Thu 17 Dec | Founder Thesis pod",
@@ -48,6 +46,13 @@
    "attempt": "att-wxgdgxmxyx",
    "event": "claimed",
    "owner": "cse_019pwcV25qoSYLMxYx6Ntyz3"
+  },
+  {
+   "at": "2026-12-14T09:53:21+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "4ac4ba04-8b78-4047-b377-e99c94b55ff1",
+   "result": "accepted"
   }
  ],
  "id": "ramki-aafia-ack-20261214-q2",
@@ -56,7 +61,7 @@
  "recipient_note": "Reply on INBOX:2004 (Aafia to Akshay and Ramki, Zoya and team@ in Cc); To Aafia, Cc Ramki, Akshay, team@.",
  "rule_version": "zoya-day wake 14 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full; requeue after sender block at 08:53Z with nothing sent (provider never reached)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2004",
  "to_refs": [
   "people:3ed19a301a7f81c4af9eeb48cdd28bf6"
