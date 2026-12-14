@@ -9,7 +9,9 @@
   "Claude note line '2026-12-14: Zoya sent the free feature offer once (decision 661) to Hrithik, Akshay in Cc; no chase; Park proposals 13 Jan if still silent (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f811c8d6bd76f20f5a3db",
+  "at": "2026-12-14T04:56:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature offer: silent sponsored lead (FT)', word for word (decision 661); pause table 5c: Hrithik's 12 Nov 'founder back in December', one warm check-in went 7 Dec, no reply; the Oct offer never named the free feature, so it goes once (decision 716); 7-day limit passed",
@@ -61,6 +63,11 @@
    "evidence": "sent None (not found in Sent list)",
    "provider_id": "b1500e0a-f528-4a8a-88ab-bcdf315915c5",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f811c8d6bd76f20f5a3db",
+   "at": "2026-12-14T04:56:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "byufuel-free-feature-20261214",
