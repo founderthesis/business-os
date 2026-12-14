@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: holding reply to Fathima (Nuvento): Suraj's 15 Dec CT precall window' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f8195b7f8e8d9361221ff, body first line 'Action key: 3f019a301a7f8195b7f8e8d9361221ff:hold:uid-zoya-INBOX-2021:2026-12-14T21:55:00+09:00', body the sent text)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8160bf28dfe4d2cef5ca",
+  "at": "2026-12-14T14:51:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): a precall slot outside the booking link's hours, needed tomorrow, goes to Akshay (decision 425); his ask is on the row",
@@ -56,6 +58,11 @@
    "evidence": "Sent Mail copy checked",
    "provider_id": "d0e241c2-1a85-4f67-8652-fc3519140023",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8160bf28dfe4d2cef5ca",
+   "at": "2026-12-14T14:51:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "suraj-fathima-holding-20261214",
