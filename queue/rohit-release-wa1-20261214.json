@@ -5,7 +5,9 @@
   "Claude note line '2026-12-14: release WhatsApp 1 sent to Rohit from Akshay's WhatsApp'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81788fe9fc21a6505436",
+  "at": "2026-12-14T12:52:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 WhatsApp 1, standing (decision 601: WhatsApps 1 and 2 from Akshay's WhatsApp, unsigned)",
@@ -110,6 +112,11 @@
    "part": 4,
    "provider_id": "3EB01072375B1ACB7E9E18",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81788fe9fc21a6505436",
+   "at": "2026-12-14T12:52:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "rohit-release-wa1-20261214",
