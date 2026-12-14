@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Tushita (P4C) closed it for now (no word from Yogesh), will reconnect if he responds; Zoya acknowledged; They declined, precall chase stopped (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f818b8644c82e68b8d47c",
+  "at": "2026-12-14T08:54:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200) of their decline; a clear no stops the sequence (Rules for Zoya section 5); They declined",
@@ -62,6 +64,11 @@
    "evidence": "sent 2026-12-14T07:56:18.771Z",
    "provider_id": "b49f379f-0f9d-4f0c-95dd-31ab1d4e4682",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f818b8644c82e68b8d47c",
+   "at": "2026-12-14T08:54:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "yogesh-bdo-decline-ack-20261214",
