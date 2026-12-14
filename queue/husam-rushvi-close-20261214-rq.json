@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: close note to Rushvi (Entity.ID): sponsored declined for Husam' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43319a301a7f81dfab09d78898c79823, body first line 'Action key: 43319a301a7f81dfab09d78898c79823:reply:uid-zoya-INBOX-2020', body the sent text)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81e2a8cbe862899c647f",
+  "at": "2026-12-14T14:53:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored turned down: close note with the influencer line (decisions 196, 379); Sponsored + paid article gets no free feature (decision 736)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "83b367b3-c1fc-4d2d-8209-5f776d211c2b",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81e2a8cbe862899c647f",
+   "at": "2026-12-14T14:53:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "husam-rushvi-close-20261214-rq",
