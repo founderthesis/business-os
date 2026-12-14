@@ -14,17 +14,15 @@
   {
    "at": "2026-12-14T13:54:35+00:00",
    "attempt": "att-zerjjqpsnt",
+   "evidence": "digest states Husam close note sent, but its record husam-rushvi-close-20261214 was blocked (expect: row now They declined) and no close mail went out; stale content, wake chat recomposes",
    "owner": "cse_019pwcV1WboXtWbteHDHZk6x",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-14T13:54:35+00:00",
-  "attempt": "att-zerjjqpsnt",
-  "owner": "cse_019pwcV1WboXtWbteHDHZk6x"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +44,13 @@
    "attempt": "att-zerjjqpsnt",
    "event": "claimed",
    "owner": "cse_019pwcV1WboXtWbteHDHZk6x"
+  },
+  {
+   "at": "2026-12-14T13:54:37+00:00",
+   "event": "outcome",
+   "evidence": "digest states Husam close note sent, but its record husam-rushvi-close-20261214 was blocked (expect: row now They declined) and no close mail went out; stale content, wake chat recomposes",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "zoya-group-digest-14dec-2138",
@@ -53,7 +58,7 @@
  "not_before": "2026-12-14T13:00:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 21:38 JST, release b6c2dd0",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": null,
  "to_refs": [
   "group:Zoya"
