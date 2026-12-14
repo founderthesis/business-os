@@ -1,0 +1,43 @@
+{
+ "action_key": "f61e3b7b1f8f4495bdb6920949ed498f:team-hbd-lt1-mail:2026-12-14",
+ "after_send": [
+  "Activity 'Zoya sent: HBD LT check-in 1 texts to Chaandini by mail (Yejin Choi, Yuke Zhu, Marco Hutter)' (Kind Email out, Engagement f61e3b7b1f8f4495bdb6920949ed498f, 18c22ec57eb64e829346da6fceb89227, 9a7da33a2e7d42e89e782321a08a715b, Action key)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Team ask by mail while Blueticks is down (CTO, 10 and 13 Dec); same wording as record team-chaandini-hbd-lt1-20261214, whose part 1 went and parts 2 to 4 are unknown (engine disconnected 03:58Z)",
+  "evidence_ref": "outbox:team-chaandini-hbd-lt1-20261214"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Chaandini,</p><p>the WhatsApp to Zoya &lt;&gt; Team broke off after the first line (Blueticks is down), so here are the three Human by Design check-ins due today. they're your outbound chains, so each reply goes from your inbox on your last thread with them. I'll recheck on 21 Dec.</p><p>1/ Yejin Choi: \"Hi Yejin, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on commonsense reasoning in AI would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\" (row: https://app.notion.com/p/f61e3b7b1f8f4495bdb6920949ed498f)</p><p>2/ Yuke Zhu: \"Hi Yuke, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on robot learning would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\" (row: https://app.notion.com/p/18c22ec57eb64e829346da6fceb89227)</p><p>3/ Marco Hutter: \"Hi Marco, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on legged robots would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\" (row: https://app.notion.com/p/9a7da33a2e7d42e89e782321a08a715b)</p><p>thanks!</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "Human by Design check-ins due today: Yejin Choi, Yuke Zhu, Marco Hutter",
+  "text": "hi Chaandini,\n\nthe WhatsApp to Zoya <> Team broke off after the first line (Blueticks is down), so here are the three Human by Design check-ins due today. they're your outbound chains, so each reply goes from your inbox on your last thread with them. I'll recheck on 21 Dec.\n\n1/ Yejin Choi: \"Hi Yejin, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on commonsense reasoning in AI would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\" (row: https://app.notion.com/p/f61e3b7b1f8f4495bdb6920949ed498f)\n\n2/ Yuke Zhu: \"Hi Yuke, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on robot learning would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\" (row: https://app.notion.com/p/18c22ec57eb64e829346da6fceb89227)\n\n3/ Marco Hutter: \"Hi Marco, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on legged robots would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\" (row: https://app.notion.com/p/9a7da33a2e7d42e89e782321a08a715b)\n\nthanks!\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "f61e3b7b1f8f4495bdb6920949ed498f",
+ "expect": [],
+ "expires": "2026-12-14T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T04:58:16+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-chaandini-hbd-lt1-mail-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T05:00:00+00:00",
+ "recipient_note": "Team-only new mail to Chaandini, no Akshay (decision 592).",
+ "rule_version": "zoya-day wake 14 Dec 13:38 JST (cse_019pwcV4KHFSnjJCYV9RjWj3), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "people:3f119a301a7f81d0bba2cc99680ce306"
+ ],
+ "voice": "zoya"
+}
