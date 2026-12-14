@@ -11,7 +11,9 @@
   "Claude note line '2026-12-14: Zoya sent precall step 4 (chain 1, Akshay asked angle) to Fatema, Chinmay and Akshay in Cc; step 5 on 21 Dec (Tier 1 weekly, decision 375) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81709ef1da833f9a6bc1",
+  "at": "2026-12-14T04:57:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) mail 4 'Akshay asked', adapted (no public detail used, no promise of the appearance, Akshay 3 Dec; Tier 1 warm, no fit test, 9 Dec); Fatema wrote 1 Dec she'd check Nikhil's December availability, nothing since; Tier 1 PR coordination weekly (decision 375)",
@@ -69,6 +71,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2405",
    "provider_id": "4d0e814a-8bb2-4265-a306-b4fd9c34d28b",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81709ef1da833f9a6bc1",
+   "at": "2026-12-14T04:57:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "nikhil-precall-step4-20261214",
