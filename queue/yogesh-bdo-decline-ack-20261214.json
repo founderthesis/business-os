@@ -1,0 +1,56 @@
+{
+ "action_key": "42919a301a7f8187b870d3805b116a82:reply:uid-zoya-INBOX-1988",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Tushita: noted, BDO declines for now' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42919a301a7f8187b870d3805b116a82, body first line 'Action key: 42919a301a7f8187b870d3805b116a82:reply:uid-zoya-INBOX-1988', body the sent text)",
+  "Status = They declined",
+  "Next action = 'None: Tushita (P4C) closed it for now, 14 Dec; she will reconnect if Yogesh responds' (drop the Waiting on Tushita and the Zoya precall step 2 segments)",
+  "Waiting on = empty",
+  "Zoya date = empty",
+  "Last activity = '14 Dec, Tushita: consider it a decline for now'",
+  "Claude note line '2026-12-14: Tushita (P4C) closed it for now (no word from Yogesh), will reconnect if he responds; Zoya acknowledged; They declined, precall chase stopped (zoya-day 15:38)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Acknowledgement (decision 200) of their decline; a clear no stops the sequence (Rules for Zoya section 5); They declined",
+  "evidence_ref": "notion:engagement:42919a301a7f8187b870d3805b116a82"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Tushita,</p><p>thanks for letting us know, noted. if Yogesh comes back to you, we&#x27;d be happy to pick this up.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Podcast Guest Suggestion: Milind Kothari, Chairman & Group CEO, BDO India | The Business",
+  "text": "hi Tushita,\n\nthanks for letting us know, noted. if Yogesh comes back to you, we'd be happy to pick this up.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42919a301a7f8187b870d3805b116a82",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "42919a301a7f8187b870d3805b116a82",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-14T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T06:53:12+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "yogesh-bdo-decline-ack-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T06:55:00+00:00",
+ "recipient_note": "Reply on INBOX:1988, the thread's latest inbound; To the sender, Cc everyone else on it less Zoya, plus Akshay.",
+ "rule_version": "zoya-day wake 14 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1988",
+ "to_refs": [
+  "people:3ed19a301a7f815cab1fca72c28a17e7"
+ ],
+ "voice": "zoya"
+}
