@@ -5,7 +5,9 @@
   "Claude note line '2026-12-14: Aafia Feroze (Zeta social media) asked for the post options and assets; she is To on Mail 2 (16 Dec), Ramki in Cc'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a30-1a7f-819d-9fc0-fd03ae6f9fbb",
+  "at": "2026-12-14T10:52:28+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release Mail 1 hands the social media contact to Zoya ('Zoya from my team will send them post copy options and assets'); acknowledgement (decision 200); not a decision 448 case",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "4ac4ba04-8b78-4047-b377-e99c94b55ff1",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a30-1a7f-819d-9fc0-fd03ae6f9fbb",
+   "at": "2026-12-14T10:52:28+00:00",
+   "event": "applied"
   }
  ],
  "id": "ramki-aafia-ack-20261214-q2",
