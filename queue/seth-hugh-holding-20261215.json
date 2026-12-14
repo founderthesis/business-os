@@ -1,0 +1,51 @@
+{
+ "action_key": "43619a301a7f81daba4bc8cccc16b1e3:reply:uid-zoya-INBOX-2025",
+ "after_send": [
+  "Activity 'Zoya sent: holding reply to Hugh (Scrib3): Raj noted, Seth with Akshay' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43619a301a7f81daba4bc8cccc16b1e3 and 3f119a301a7f81218259fc7549b9aad0, body first line 'Action key: 43619a301a7f81daba4bc8cccc16b1e3:reply:uid-zoya-INBOX-2025', body the sent text)",
+  "Claude note line on 43619a301a7f81daba4bc8cccc16b1e3: '2026-12-14: Zoya holding reply to Hugh (decision 372); Seth waits on Akshay'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "A different guest is proposed (decision 372): only 'thanks <first name>, noted. will come back to you shortly.'; Seth's row waits on Akshay (Hugh's 14 Dec mail). Raj holding off acknowledged (decision 200)",
+  "evidence_ref": "notion:engagement:43619a301a7f81daba4bc8cccc16b1e3"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Hugh, noted on Raj.</p><p>on Seth, will come back to you shortly.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Raj Gokal @ Solana | Un# Podcast",
+  "text": "thanks Hugh, noted on Raj.\n\non Seth, will come back to you shortly.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "43619a301a7f81daba4bc8cccc16b1e3",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "43619a301a7f81daba4bc8cccc16b1e3",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-15T02:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T22:45:27+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "seth-hugh-holding-20261215",
+ "mode": "live",
+ "not_before": "2026-12-14T22:45:00+00:00",
+ "recipient_note": "Reply on INBOX:2025 (Hugh to Zoya, Cc ad@); To Hugh, Cc Akshay. Requeue of seth-hugh-holding-20261214-rq, which expired unsent.",
+ "rule_version": "zoya-day wake 15 Dec 07:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2025",
+ "to_refs": [
+  "people:3ed19a301a7f814aa2ebfc7b0b1ad4b8"
+ ],
+ "voice": "zoya"
+}
