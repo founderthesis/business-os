@@ -10,7 +10,7 @@
   "Claude note line '2026-12-14: Tushita (P4C) closed it for now (no word from Yogesh), will reconnect if he responds; Zoya acknowledged; They declined, precall chase stopped (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200) of their decline; a clear no stops the sequence (Rules for Zoya section 5); They declined",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-14T07:56:06+00:00",
    "attempt": "att-dqwugqbraa",
+   "evidence": "sent 2026-12-14T07:56:18.771Z",
    "owner": "cse_019pwcUzqybHWg8CNFNjYVc9",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b49f379f-0f9d-4f0c-95dd-31ab1d4e4682",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-14T07:56:06+00:00",
-  "attempt": "att-dqwugqbraa",
-  "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
- },
  "content": {
   "html": "<p>hi Tushita,</p><p>thanks for letting us know, noted. if Yogesh comes back to you, we&#x27;d be happy to pick this up.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Guest Suggestion: Milind Kothari, Chairman & Group CEO, BDO India | The Business",
@@ -57,6 +55,13 @@
    "attempt": "att-dqwugqbraa",
    "event": "claimed",
    "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
+  },
+  {
+   "at": "2026-12-14T07:56:20+00:00",
+   "event": "outcome",
+   "evidence": "sent 2026-12-14T07:56:18.771Z",
+   "provider_id": "b49f379f-0f9d-4f0c-95dd-31ab1d4e4682",
+   "result": "accepted"
   }
  ],
  "id": "yogesh-bdo-decline-ack-20261214",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on INBOX:1988, the thread's latest inbound; To the sender, Cc everyone else on it less Zoya, plus Akshay.",
  "rule_version": "zoya-day wake 14 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1988",
  "to_refs": [
   "people:3ed19a301a7f815cab1fca72c28a17e7"
