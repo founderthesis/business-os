@@ -16,7 +16,13 @@
    "at": "2026-12-14T06:51:26+00:00",
    "attempt": "att-tzghqfdvat",
    "owner": "cse_019pwcV512RS4JJoKBGhXU8o",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-14T06:52:05+00:00",
+     "provider_id": "3EB0BBB0DC7EB5CF642339",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -55,6 +61,13 @@
    "attempt": "att-tzghqfdvat",
    "event": "claimed",
    "owner": "cse_019pwcV512RS4JJoKBGhXU8o"
+  },
+  {
+   "at": "2026-12-14T06:52:05+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0BBB0DC7EB5CF642339",
+   "result": "accepted"
   }
  ],
  "id": "team-chaandini-hbd-lt1-rest-20261214",
