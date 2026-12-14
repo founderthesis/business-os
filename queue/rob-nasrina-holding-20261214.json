@@ -5,7 +5,9 @@
   "Claude note line '2026-12-14: Nasrina offered more on Rob and TokenPros, waiting on next steps; Zoya sent the holding reply (decision 707: Akshay's ask already on the row)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81b68c86d14e96a0f97e",
+  "at": "2026-12-14T09:02:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 437, 571): Nasrina answered Akshay's loop-in waiting for next steps; the row waits on Akshay's decision; no holding reply on this thread in the last 7 days",
@@ -51,6 +53,11 @@
    "evidence": null,
    "provider_id": "90305af7-84bd-42e0-bbeb-b4ef7e292f57",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81b68c86d14e96a0f97e",
+   "at": "2026-12-14T09:02:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "rob-nasrina-holding-20261214",
