@@ -9,7 +9,9 @@
   "Claude note line '2026-12-14: Zoya sent the collab check-in (Chaser 1 wording, decision 759) to Rishav, Akshay in Cc, 7 days after Rishav's 7 Dec reply; Chaser 2 (last) on 21 Dec if no reply, then Akshay's list (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8145a221ef5347d4c8a3",
+  "at": "2026-12-14T04:57:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Chaser 1 (approved Akshay 7 Dec, decision 759), adapted (no publishing date yet); pause on their word: Rishav wrote 7 Dec she or he would check and confirm, one check-in 7 days after that mail (5c), due 14 Dec; nothing since",
@@ -61,6 +63,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2399",
    "provider_id": "0de9cad2-84e3-4909-b692-60fc9a11bcbe",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8145a221ef5347d4c8a3",
+   "at": "2026-12-14T04:57:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "flowjam-collab-checkin-20261214",
