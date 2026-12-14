@@ -9,7 +9,9 @@
   "Claude note line '2026-12-14: Zoya sent the free feature offer once (decision 661) to Rutasha, Akshay in Cc; no chase; Park proposals 13 Jan if still silent (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81d495e6e6279fad75a8",
+  "at": "2026-12-14T04:57:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature offer: silent sponsored lead (FT)' (decision 661), with the guest named as 'your Director' (no name given); pause table 5c: Rutasha's 11 Nov 'Director back after the first week of December', one warm check-in went 7 Dec, no reply; the Oct offer never named the free feature (decision 716); 7-day limit passed",
@@ -61,6 +63,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2403",
    "provider_id": "247ba49e-622c-4629-8a82-1dd275f02eb8",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81d495e6e6279fad75a8",
+   "at": "2026-12-14T04:57:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "lighthouse-free-feature-20261214",
