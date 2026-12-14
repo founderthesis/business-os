@@ -22,17 +22,17 @@
      "at": "2026-12-14T03:58:32+00:00",
      "provider_id": "true_120363432169138501_g.us_3EB0E1741DFFD7ECFC6732_919560085085_c.us",
      "result": "accepted"
+    },
+    "2": {
+     "at": "2026-12-14T03:58:40+00:00",
+     "provider_id": null,
+     "result": "unknown"
     }
    }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-14T03:58:20+00:00",
-  "attempt": "att-qysxrnartt",
-  "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak"
- },
  "content": {
   "parts": [
    {
@@ -73,6 +73,13 @@
    "part": 1,
    "provider_id": "true_120363432169138501_g.us_3EB0E1741DFFD7ECFC6732_919560085085_c.us",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-14T03:58:40+00:00",
+   "event": "part_outcome",
+   "part": 2,
+   "provider_id": null,
+   "result": "unknown"
   }
  ],
  "id": "team-chaandini-hbd-lt1-20261214",
@@ -80,7 +87,7 @@
  "not_before": "2026-12-14T03:00:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 09:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "unknown",
  "to_refs": [
   "group:Zoya <> Team"
  ],
