@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya told Chaandini in Zoya <> Team: Pravesh Dudani precall off, ignore the prep invite' (Source WhatsApp, Engagement 3f019a301a7f81c08f87ef4adba6e79e, body first line 'Action key: 3f019a301a7f81c08f87ef4adba6e79e:team:precall-off-chaandini:2026-12-14')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81f29c65f26185c3316a",
+  "at": "2026-12-14T08:53:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "CTO, 14 Dec 06:58Z: the prep invite delete was blocked by the safety check; a line to Chaandini in Zoya <> Team that the precall is off is enough. Team WhatsApp is Zoya's (Rules for Zoya section 6)",
@@ -52,6 +54,11 @@
    "part": 1,
    "provider_id": "3EB0DB4F93F36A95F5230C",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81f29c65f26185c3316a",
+   "at": "2026-12-14T08:53:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "pravesh-precall-off-chaandini-20261214",
