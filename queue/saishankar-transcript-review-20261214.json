@@ -6,7 +6,9 @@
   "Claude note line 'YYYY-MM-DD: Zoya sent Transcript for review (transcript attached, podm.in/calendar, form ask to Mitali)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f813cbc43e52889e69820",
+  "at": "2026-12-14T02:42:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Approved template 'Transcript for review' (Akshay, 6 Nov; form line moved here 9 Dec, decision 765); Zoya step on the row after Akshay's thank-you went 13 Dec",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2394",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f813cbc43e52889e69820",
+   "at": "2026-12-14T02:42:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "saishankar-transcript-review-20261214",
