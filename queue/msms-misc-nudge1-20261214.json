@@ -9,7 +9,9 @@
   "Claude note line '2026-12-14: Zoya sent misc nudge 1 to Shamsher (call with Akshay not booked since his 7 Dec promise), Akshay in Cc; nudge 2 on 21 Dec, then Akshay decides (routine 4) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f817d8c10d477210fa203",
+  "at": "2026-12-14T04:57:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 4 misc chase, nudge 1 (wording page routine 4, adapted): Shamsher promised 7 Dec to book a call slot via the link Akshay sent 5 Dec; nothing on Akshay's calendar since; Akshay's hand-written 5 Dec mail paused the thread 4 working days (to 11 Dec, decision 375); 7-day limit passed",
@@ -61,6 +63,11 @@
    "evidence": "sent None (not found in Sent list)",
    "provider_id": "46484cbb-a42c-4df2-9bdc-b6cea8191ead",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f817d8c10d477210fa203",
+   "at": "2026-12-14T04:57:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "msms-misc-nudge1-20261214",
