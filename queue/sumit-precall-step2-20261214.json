@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Zoya sent precall step 2 (chain 2, Tier 1.5) to Diya, Akshay in Cc, in the week she named (after the offsite); step 3 on 21 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f810c8641f60c5047dc3a",
+  "at": "2026-12-14T04:57:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 2 (Tier 1.5), adapted (interest check, Akshay 3 Dec; link named per decision 569); their date: Diya wrote 3 Dec the call would be booked the week after the team's offsite, which is this week; nothing booked on Akshay's calendar or written since",
@@ -62,6 +64,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2408",
    "provider_id": "ad35628e-647e-4209-bf61-b1164fcfbd1c",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f810c8641f60c5047dc3a",
+   "at": "2026-12-14T04:57:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "sumit-precall-step2-20261214",
