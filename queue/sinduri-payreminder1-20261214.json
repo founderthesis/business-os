@@ -16,7 +16,14 @@
   "authority": "Payment reminder (wording page, approved, decision 227); Cadences payment reminders working days 3, 7 and 14 after the invoice (27 Nov); reminder 1 was held for the 7-day rule after the 6 Dec themes mail (Premia tied the 70% payment to the themes); nothing from Sneha since 2 Dec",
   "evidence_ref": "notion:engagement:3f019a301a7f81178bd4ea089dfa2cf2"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-14T03:57:24+00:00",
+   "attempt": "att-ghzmasgswz",
+   "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:42d19a301a7f8136a377f67fde033438",
   "people:3f219a301a7f81e9b73bd96ddcc60514",
@@ -24,6 +31,11 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-14T03:57:24+00:00",
+  "attempt": "att-ghzmasgswz",
+  "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak"
+ },
  "content": {
   "html": "<p>hey Sneha,</p><p>just checking on invoice 1 for Sinduri's Founder Thesis feature, sent 27 Nov. could you share when it's likely to be processed?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Re: Podcast Feature Opportunity \u2013 Ms. Sinduri Reddy, Founder of Premia Academy",
@@ -47,6 +59,12 @@
   {
    "at": "2026-12-14T02:50:15+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T03:57:24+00:00",
+   "attempt": "att-ghzmasgswz",
+   "event": "claimed",
+   "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak"
   }
  ],
  "id": "sinduri-payreminder1-20261214",
@@ -55,7 +73,7 @@
  "recipient_note": "Reply on Zoya's 6 Dec themes mail ([Gmail]/Sent Mail:2150), the thread's latest; nothing from Sneha since her 2 Dec mail. To Sneha Lekhwar; Cc the Konnections pre15 inbox (on that message), Jaya, Sarika, Akshay (revenue mail).",
  "rule_version": "zoya-slow composer 14 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2150",
  "to_refs": [
   "people:3f119a301a7f81e5b891fd4a180e0a9b"
