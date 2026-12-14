@@ -1,0 +1,42 @@
+{
+ "action_key": "3ed19a301a7f8151a3e6fdb196f14e6f:team:rohit-collab-word:2026-12-14",
+ "after_send": [
+  "Activity WhatsApp 'Zoya asked Ranjita: has the LinkedIn collab request gone to Rohit Manglik?' (Source WhatsApp, Engagement 3ed19a301a7f8151a3e6fdb196f14e6f, body first line 'Action key: 3ed19a301a7f8151a3e6fdb196f14e6f:team:rohit-collab-word:2026-12-14')",
+  "Next action: Ranjita segment becomes 'Ranjita: confirm the LinkedIn collab request has gone to Rohit (asked 14 Dec); assets in'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Team ask (Rules for Zoya, asks of the team; decision 646); FT release Mail 2 waits on Ranjita's word that the collab request has gone (Akshay, 8 Dec; routines/zoya-day.md Release 4)",
+  "evidence_ref": "notion:engagement:3ed19a301a7f8151a3e6fdb196f14e6f"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, thanks for the InfoBay posts doc, Frame link and podm.in/infobay. one thing left before Mail 2 goes to Rohit today: has the LinkedIn collab request from Akshay's release post gone to him? a quick reply here once it has"
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f8151a3e6fdb196f14e6f",
+ "expires": "2026-12-14T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T06:55:43+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "rohit-collab-word-ranjita-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T06:55:00+00:00",
+ "rule_version": "zoya-day wake 14 Dec 15:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
