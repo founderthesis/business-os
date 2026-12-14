@@ -5,7 +5,9 @@
   "Claude note line '2026-12-14: Rishav: asked Adam to confirm the collab, will come back; Zoya sent \ud83d\udc4d (decision 404); Chaser 2 on 21 Dec stays'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8109b650f446c10835b2",
+  "at": "2026-12-14T12:51:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update under 48 hours old that asks nothing; last one on this thread 3 Dec",
@@ -50,6 +52,11 @@
    "evidence": null,
    "provider_id": "dc782522-02ef-4a5f-95a8-91d26241a40f",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8109b650f446c10835b2",
+   "at": "2026-12-14T12:51:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "flowjam-rishav-emoji-20261214",
