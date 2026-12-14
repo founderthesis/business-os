@@ -5,7 +5,9 @@
   "Claude note line on 43619a301a7f8165a8d8ca59bf696494: '2026-12-15: Zoya holding reply to Babs (decision 571); Akshay looped Zoya in himself 14 Dec 16:46Z; Ram waits on Akshay'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8190abcdc1d31f3f7d3d",
+  "at": "2026-12-14T22:55:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 437, 571, 707): Babs welcomed Zoya after Akshay's loop-in and asks if Ram fits; the decision is Akshay's (decline, sponsored only ask already on his list)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "6a6ec060-c25a-490f-9cd9-9979b760b1a5",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8190abcdc1d31f3f7d3d",
+   "at": "2026-12-14T22:55:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "ram-babs-holding-20261215-b",
