@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thanks to Abiram C (sample Short and costing in)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43219a301a7f810ba737dd3ab5eb1d15, body first line 'Action key: 43219a301a7f810ba737dd3ab5eb1d15:reply:uid-zoya-INBOX-2028', body the sent text)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f815fa03bf16578cb76b7",
+  "at": "2026-12-14T22:55:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200): a file shared gets thanks; vendor thread is Zoya's (decision 225)",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "6ce66688-8ac3-4f95-95ee-a898a31a286d",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f815fa03bf16578cb76b7",
+   "at": "2026-12-14T22:55:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "abiram-sample-ack-20261215",
