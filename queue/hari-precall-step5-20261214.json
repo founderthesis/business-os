@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Zoya sent precall step 5 (the represent mail, chain 2) to Udit, Adfactors team and Akshay in Cc; a no means Park proposals (Tier 1.5, decisions 366, 656); step 6 on 24 Dec (chain day 60) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f810db3d9fa8c9fbb2786",
+  "at": "2026-12-14T04:57:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2, the 'do you still represent them?' mail (mail 6 wording; mail 5's timing angle already went as step 4 on 3 Dec); Adfactors is a PR firm; no reply or booking since Udit's 11 Nov mail; 7-day limit passed 10 Dec; Adfactors' other threads go to other people (per guest thread, decision 354)",
@@ -70,6 +72,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2400",
    "provider_id": "458cd862-8a58-4e29-a511-0171793c52ee",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f810db3d9fa8c9fbb2786",
+   "at": "2026-12-14T04:57:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "hari-precall-step5-20261214",
