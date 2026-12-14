@@ -49,6 +49,12 @@
    "evidence": "cap/quiet hours: MCP Emails API 429 per-hour limit exceeded (used 3437 of 1200); nothing sent",
    "provider_id": null,
    "result": "failed_retryable"
+  },
+  {
+   "at": "2026-12-14T06:18:53+00:00",
+   "by": "cse_019pwcV4KHFSnjJCYV9RjWj3",
+   "event": "cancelled",
+   "reason": "Blueticks back 06:14Z; part 2 (Yejin) of the WhatsApp landed 03:58:41Z, so only Yuke and Marco remain; requeued as WhatsApp team-chaandini-hbd-lt1-rest-20261214"
   }
  ],
  "id": "team-chaandini-hbd-lt1-mail-20261214",
@@ -57,7 +63,7 @@
  "recipient_note": "Team-only new mail to Chaandini, no Akshay (decision 592).",
  "rule_version": "zoya-day wake 14 Dec 13:38 JST (cse_019pwcV4KHFSnjJCYV9RjWj3), release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81d0bba2cc99680ce306"
