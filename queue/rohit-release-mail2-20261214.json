@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: release Mail 2 sent to Rohit (collab request comes with Ranjita's post on release day, her WhatsApp 14 Dec); Frame link included'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81898076f6b9dcd398ea",
+  "at": "2026-12-14T12:52:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 Mail 2 (decisions 601, 628, 722); posts doc, Frame link and short link from Ranjita's 14 Dec mail; her WhatsApp 14 Dec 09:05Z: the collab request goes when she posts on release day, so the collab line says tomorrow",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "4508e552-1112-4e79-b2ca-ef6c882cacb2",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81898076f6b9dcd398ea",
+   "at": "2026-12-14T12:52:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "rohit-release-mail2-20261214",
