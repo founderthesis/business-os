@@ -53,10 +53,19 @@
    "evidence": "x",
    "provider_id": null,
    "result": "blocked"
+  },
+  {
+   "at": "2026-12-14T08:55:12+00:00",
+   "attempt": "att-uzhgzjqdgz",
+   "event": "late_outcome_from_stale_owner",
+   "owner": "cse_019pwcV2hpkcpUiM4xfn9P96",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "colsai-tanni-ack-20261214",
  "mode": "live",
+ "needs_reconcile": true,
  "not_before": "2026-12-14T08:50:00+00:00",
  "recipient_note": "Reply on INBOX:2002 (Tanni to Akshay; Mitali, team@, Zoya in Cc); To Tanni, Cc Mitali, Akshay, team@. Col. Sai left off at their request.",
  "rule_version": "zoya-day wake 14 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
