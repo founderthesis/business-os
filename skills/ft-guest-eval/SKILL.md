@@ -24,7 +24,7 @@ The output is Akshay's internal decision aid. Blunt, opinionated, short.
 | Organisations data source | `collection://c43c280a-3b37-4821-96ef-dab688a53aea` |
 | Episodes data source | `collection://5d250752-6db8-4ab6-8467-c68f5838278a` |
 | Founder Thesis show page (the `Show` relation value) | `https://app.notion.com/p/3ed19a301a7f817c9367e0d88afc5776` |
-| FT Channel Rules page | `3d219a301a7f813fa919fe4b6c48a72f` |
+| FT Channel Rules page (read it with the Notion connector's notion-fetch; it is not shared with the bos.py API integration and 404s there) | `3d219a301a7f813fa919fe4b6c48a72f` |
 | Sponsored features page (reach numbers, what's included) | `3ea19a301a7f8109ac3ed03e82c9a9c0` |
 
 The Engagements schema changes as the Business OS evolves. Fetch the data source once per run and write only properties that exist; skip any field below that's missing and mention it in the chat reply.
