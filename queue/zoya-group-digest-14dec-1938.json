@@ -54,10 +54,19 @@
    "part": 1,
    "provider_id": "3EB08C8A1409C9C7068223",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-14T11:54:04+00:00",
+   "attempt": "att-crmgmnkemb",
+   "event": "late_outcome_from_stale_owner",
+   "owner": "cse_019pwcV2MEGULpyW2vYqZfFY",
+   "provider_id": "3EB08C8A1409C9C7068223",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-digest-14dec-1938",
  "mode": "live",
+ "needs_reconcile": true,
  "not_before": "2026-12-14T11:00:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 19:38 JST (cse_019pwcV3BqzNv3keKS7FWQX3), release b6c2dd0",
  "sender_identity": "whatsapp",
