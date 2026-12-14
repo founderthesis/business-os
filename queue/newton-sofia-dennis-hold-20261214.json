@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: holding reply to Sofia (YAP Global): Dennis Won proposed in place of Sean Li (decision 372)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42819a301a7f81c2a7d5f4fbdf68517d, body first line 'Action key: 42819a301a7f81c2a7d5f4fbdf68517d:hold:uid-zoya-INBOX-2015:2026-12-14T19:45:00+09:00', body the sent text)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81d08886f20b57725669",
+  "at": "2026-12-14T12:52:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "A different guest is proposed (decision 372): the fixed holding line only; Akshay decides (un#, one guest per company, decision 721)",
@@ -49,6 +51,11 @@
    "evidence": null,
    "provider_id": "d08e5281-87f1-416e-8c8d-f8b60a86b492",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81d08886f20b57725669",
+   "at": "2026-12-14T12:52:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "newton-sofia-dennis-hold-20261214",
