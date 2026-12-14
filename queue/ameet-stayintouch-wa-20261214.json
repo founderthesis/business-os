@@ -6,7 +6,9 @@
   "Claude note line 'YYYY-MM-DD: WhatsApp sent as Akshay to Ameet Padiyar (approved)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f812cb14ce415bbbac5d2",
+  "at": "2026-12-14T00:45:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -63,6 +65,11 @@
    "part": 1,
    "provider_id": "3EB00CAFEC87970AA6C656",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f812cb14ce415bbbac5d2",
+   "at": "2026-12-14T00:45:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "ameet-stayintouch-wa-20261214",
