@@ -5,7 +5,9 @@
   "Claude note line '2026-12-14: Tanni (The Pitch Room): Mitali is primary contact, Tanni in copy on all PR, branding and marketing mail, no direct coordination with Col. Sai on these; patron option under discussion with him. Release and promotion mail goes To Mitali, Tanni in Cc'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a30-1a7f-8170-8489-ff89a1f22d76",
+  "at": "2026-12-14T10:52:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200) of a contact handover on Zoya's transcript thread; the patron question waits on their side",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "4cbc29c8-c96e-4cd8-b0cd-09e41de6cf2f",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a30-1a7f-8170-8489-ff89a1f22d76",
+   "at": "2026-12-14T10:52:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "colsai-tanni-ack-20261214-q2",
