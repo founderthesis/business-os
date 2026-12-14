@@ -1,0 +1,43 @@
+{
+ "action_key": "group:zoya:digest:14dec-1938wake",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-14dec-1938', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b: digest of a row newly waiting on Akshay and replies on rows he decided, decision 304",
+  "evidence_ref": "notion:engagement:42819a301a7f81c2a7d5f4fbdf68517d"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 18:51\n- Newton Labs (un#): Sofia now offers Dennis Won instead of Sean Li, Sean later. your call on Dennis's row (one guest per company)\n- Dhruv Arora (Jasper Group): Ananya picked the sponsored video and asked for the fee and inclusions, sent\n- Rohit Manglik: Mail 2 and the day-before WhatsApp go tonight; Ranjita sends the LinkedIn collab request with her post tomorrow\n- Jaya: Riverside billing and GST updated, task closed\n- new pitch: Calvin Smith (Business Is F'n Hard), eval running"
+   }
+  ]
+ },
+ "engagement_ref": "42819a301a7f81c2a7d5f4fbdf68517d",
+ "expect": [],
+ "expires": "2026-12-14T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T10:54:57+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-14dec-1938",
+ "mode": "live",
+ "not_before": "2026-12-14T11:00:00+00:00",
+ "rule_version": "zoya-day wake 14 Dec 19:38 JST (cse_019pwcV3BqzNv3keKS7FWQX3), release b6c2dd0",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
