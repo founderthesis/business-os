@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Zoya sent precall step 4 (chain 1, Akshay asked angle) to Akanksha, Akshay in Cc; step 5 on 21 Dec (Tier 1 weekly) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f819792f6d2387c1b0477",
+  "at": "2026-12-14T04:57:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) mail 4 'Akshay asked', adapted (no public detail, no promise, Akshay 3 Dec); step 3 went 7 Dec 03:55Z, nothing since; Tier 1 inbound weekly (decision 375); Akanksha's PR weekly limit has room (1 mail to her in the last 7 days)",
@@ -67,6 +69,11 @@
    "evidence": "MCP Emails Sent Mail:2412, draft send",
    "provider_id": "sent-mail-2412",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f819792f6d2387c1b0477",
+   "at": "2026-12-14T04:57:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "suresh-precall-step4-20261214",
