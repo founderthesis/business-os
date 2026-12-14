@@ -5,7 +5,9 @@
   "Claude note line '2026-12-14: Zoya reminded Jaya on WhatsApp (Akshay said Monday on 11 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a30-1a7f-811e-941c-dfaf3c53c5fd",
+  "at": "2026-12-14T10:52:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Team deliverables: one WhatsApp nudge in team hours (Rules for Zoya, standing checks; SLOW INTERNAL TASKS b); Akshay to Jaya 11 Dec: 'do on monday'",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "3EB0088971903E72D35260",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a30-1a7f-811e-941c-dfaf3c53c5fd",
+   "at": "2026-12-14T10:52:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "jaya-riverside-billing-nudge-20261214",
