@@ -1,0 +1,44 @@
+{
+ "action_key": "group:zoya:digest:14dec-2138wake",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-14dec-2138', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b: digest of rows newly waiting on Akshay and replies on rows he decided, decision 304",
+  "evidence_ref": "notion:engagement:3f019a301a7f8195b7f8e8d9361221ff"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 20:51\n- Suraj Arukil (Nuvento): Fathima asks for the precall tomorrow, Tue 15 Dec, 8:30 to 12:00 CT (23:30 to 03:00 JST). you're free then, your call on a slot (on his row)\n- Husam Abboud (Entity.ID): Rushvi said no to sponsored, close note sent, row closed\n- Ramki Gaddipati (Zeta): release now Mon 21 Dec, date correction sent on the release thread\n- Calvin Smith: eval says decline, your call on his row\n- new pitch: Devyani Gupta (Arrowhead AI) via Pritha, eval running"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f8195b7f8e8d9361221ff",
+ "expect": [],
+ "expires": "2026-12-14T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T12:53:36+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-14dec-2138",
+ "mode": "live",
+ "not_before": "2026-12-14T13:00:00+00:00",
+ "rule_version": "zoya-day wake 14 Dec 21:38 JST, release b6c2dd0",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
