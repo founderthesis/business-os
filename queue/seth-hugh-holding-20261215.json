@@ -5,7 +5,9 @@
   "Claude note line on 43619a301a7f81daba4bc8cccc16b1e3: '2026-12-14: Zoya holding reply to Hugh (decision 372); Seth waits on Akshay'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81cd9367f0aaf44cb716",
+  "at": "2026-12-14T22:55:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "A different guest is proposed (decision 372): only 'thanks <first name>, noted. will come back to you shortly.'; Seth's row waits on Akshay (Hugh's 14 Dec mail). Raj holding off acknowledged (decision 200)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "f066388c-71fe-4a2c-aa9f-5b782faa22ed",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81cd9367f0aaf44cb716",
+   "at": "2026-12-14T22:55:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "seth-hugh-holding-20261215",
