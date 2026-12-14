@@ -5,7 +5,9 @@
   "Claude note line '2026-12-14: Zoya sent the invite confirmation and recording link (podm.in/studio, podm.in/prepare) to Jaspreet, Dr. Renita and Kanika in Cc'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f813bae6eec24918ba1d5",
+  "at": "2026-12-14T09:02:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Time agreed in writing (Akshay's mail 14 Dec 08:19Z, 'the 9am to 11 am slot', Fri 18 Dec per the 14 Dec precall notes); the booking page didn't show it, so Zoya creates the invite and confirms it (decisions 400, 430; option already offered, Akshay 11 Dec) with the Recording link wording (decision 445)",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "28a2d90c-a2b4-419f-ac9c-58f7533967cb",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f813bae6eec24918ba1d5",
+   "at": "2026-12-14T09:02:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "renita-recording-invite-20261214",
