@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: Deepika will book Varun's precall today or tomorrow; Zoya sent \ud83d\udc4d (decision 404)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a30-1a7f-8111-9630-e0fbb9545deb",
+  "at": "2026-12-14T10:52:33+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update under 48 hours old that asks nothing; none on this thread in the last 7 days",
@@ -52,6 +54,11 @@
    "evidence": null,
    "provider_id": "208ac460-d7d4-4dd4-b00f-cd4577637ca0",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a30-1a7f-8111-9630-e0fbb9545deb",
+   "at": "2026-12-14T10:52:33+00:00",
+   "event": "applied"
   }
  ],
  "id": "varun-deepika-emoji-20261214-q2",
