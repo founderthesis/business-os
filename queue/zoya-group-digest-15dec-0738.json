@@ -1,0 +1,44 @@
+{
+ "action_key": "group:zoya:digest:15dec-0738wake",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-15dec-0738', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b: digest of rows newly waiting on Akshay and replies on rows he decided, decision 304; replaces the expired zoya-group-digest-14dec-2338",
+  "evidence_ref": "notion:engagement:43619a301a7f8165a8d8ca59bf696494"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 good morning, on your list since last night\n- Suraj Arukil (Nuvento): Fathima wants the precall tonight, 23:30 to 03:00 JST (8:30 to 12:00 CT). you're free then, pick a slot on his row\n- Seth Ginns (Franklin Crypto, un#): eval says decline (Franklin Templeton already on un# via Sandy Kaul). holding reply sent to Hugh\n- Ram Ramakrishnan (Cloud23): eval says decline, sponsored only. Babs replied to your loop-in, holding reply sent\n- Dennis Ksendzov (Influencer Advisory): eval says flat decline, automated pitch, nothing sent\n- Calvin Smith: eval says decline; his PR offered more info, no reply needed\n- Abiram C: sent the sample Short and his costing. try him on an episode, or pass?\n- Kiran Chawla: Unnati call request on the myunnati.com form, name and gmail only. call, or have me ask what they need?\n- Rohit Manglik (Infobay): releases today, Mail 3 goes once it's live and your post is up"
+   }
+  ]
+ },
+ "engagement_ref": "43619a301a7f81daba4bc8cccc16b1e3",
+ "expect": [],
+ "expires": "2026-12-15T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T22:55:44+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-15dec-0738",
+ "mode": "live",
+ "not_before": "2026-12-14T23:00:00+00:00",
+ "rule_version": "zoya-day wake 15 Dec 07:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
