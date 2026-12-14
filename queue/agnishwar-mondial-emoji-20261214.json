@@ -6,7 +6,7 @@
   "Claude note line '2026-12-14: Phool wrote: will discuss internally; Zoya sent \ud83d\udc4d (decision 404) (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update under 48 hours old that asks nothing; none on this thread in the last 7 days",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-14T07:51:42+00:00",
    "attempt": "att-mtyxybakhx",
+   "evidence": "sent 07:52Z, Sent copy To/Cc match, plain text has chain, html part empty",
    "owner": "cse_019pwcUzqybHWg8CNFNjYVc9",
-   "parts": {}
+   "parts": {},
+   "provider_id": "0886b148-2b87-4104-8001-b41b89856f0c",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-14T07:51:42+00:00",
-  "attempt": "att-mtyxybakhx",
-  "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: Podcast Interview Opportunity | Rithika Agnishwar, Co-founder & Director, Garuda Aerospace",
@@ -49,6 +47,13 @@
    "attempt": "att-mtyxybakhx",
    "event": "claimed",
    "owner": "cse_019pwcUzqybHWg8CNFNjYVc9"
+  },
+  {
+   "at": "2026-12-14T07:52:39+00:00",
+   "event": "outcome",
+   "evidence": "sent 07:52Z, Sent copy To/Cc match, plain text has chain, html part empty",
+   "provider_id": "0886b148-2b87-4104-8001-b41b89856f0c",
+   "result": "accepted"
   }
  ],
  "id": "agnishwar-mondial-emoji-20261214",
@@ -57,7 +62,7 @@
  "recipient_note": "Reply on INBOX:1985, the thread's latest inbound; To the sender, Cc everyone else on it less Zoya, plus Akshay.",
  "rule_version": "zoya-day wake 14 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1985",
  "to_refs": [
   "people:43319a301a7f8106ac7ff24b3673b7c8"
