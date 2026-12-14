@@ -1,0 +1,50 @@
+{
+ "action_key": "42619a301a7f8138a52df858ccec3c32:team-ask:jaya-buy:2026-12-15",
+ "after_send": "Task 42619a301a7f8138a52df858ccec3c32: Waiting on Jaya, Next action 'Jaya: buy A-Leads Tier 1 on AppSumo on the ICICI retail card and send Akshay the licence code (asked on WhatsApp 15 Dec)', WhatsApp Activity, Claude note line.",
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, in the CTO chat, 5 Dec: Schedule a message to Jaya on 15th EOD to buy it from Appsumo (retail card)",
+  "evidence_ref": "notion:page:42619a301a7f8138a52df858ccec3c32 Claude note 2026-12-05"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Jaya, Akshay asked if you could buy A-Leads Tier 1 on AppSumo today, on the ICICI retail (Platinum) card, not the corporate card. Its new billing cycle starts today."
+   },
+   {
+    "seq": 2,
+    "text": "could you send Akshay the licence code once done? he connects it himself"
+   }
+  ]
+ },
+ "engagement_ref": "42619a301a7f8138a52df858ccec3c32",
+ "expect": [
+  {
+   "equals": "Handed over",
+   "page": "42619a301a7f8138a52df858ccec3c32",
+   "property": "Task state"
+  }
+ ],
+ "expires": "2026-12-15T18:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T00:00:48+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "jaya-aleads-buy-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T12:30:00+00:00",
+ "rule_version": "CTO session, Akshay's direct ask 5 Dec",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f219a301a7f81e9b73bd96ddcc60514"
+ ],
+ "voice": "zoya"
+}
