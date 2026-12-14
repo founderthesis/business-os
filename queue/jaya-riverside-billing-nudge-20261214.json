@@ -1,0 +1,44 @@
+{
+ "action_key": "42f19a301a7f81eea73cf322dd97e1d2:team:riverside-billing-nudge:2026-12-14",
+ "after_send": [
+  "Activity WhatsApp 'Zoya reminded Jaya: Riverside billing address and GST update' (Source WhatsApp, Engagement 42f19a301a7f81eea73cf322dd97e1d2, body first line 'Action key: 42f19a301a7f81eea73cf322dd97e1d2:team:riverside-billing-nudge:2026-12-14')",
+  "Claude note line '2026-12-14: Zoya reminded Jaya on WhatsApp (Akshay said Monday on 11 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Team deliverables: one WhatsApp nudge in team hours (Rules for Zoya, standing checks; SLOW INTERNAL TASKS b); Akshay to Jaya 11 Dec: 'do on monday'",
+  "evidence_ref": "notion:engagement:42f19a301a7f81eea73cf322dd97e1d2"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Jaya, a reminder for today: the billing address and GST number on ThePodium's Riverside account (Akshay said Monday, on the 11 Dec chat). please reply here once it's done"
+   }
+  ]
+ },
+ "engagement_ref": "42f19a301a7f81eea73cf322dd97e1d2",
+ "expect": [],
+ "expires": "2026-12-14T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T09:05:27+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "jaya-riverside-billing-nudge-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T09:05:00+00:00",
+ "rule_version": "zoya-day wake 14 Dec 17:38 JST, release b6c2dd0",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f219a301a7f81e9b73bd96ddcc60514"
+ ],
+ "voice": "zoya"
+}
