@@ -12,9 +12,21 @@
   "authority": "Wake rule (Akshay, 13 Dec feedback page): a client-show conversation started from Chaandini's mailbox is answered as a Chaandini step on the row and in Zoya <> Team; SLOW routine 7 LT check-in 1 (client angle B), show check passed",
   "evidence_ref": "notion:43619a301a7f81438bb7f83f6a75bc39"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-14T03:58:20+00:00",
+   "attempt": "att-qysxrnartt",
+   "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-14T03:58:20+00:00",
+  "attempt": "att-qysxrnartt",
+  "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak"
+ },
  "content": {
   "parts": [
    {
@@ -42,6 +54,12 @@
   {
    "at": "2026-12-14T03:02:11+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T03:58:20+00:00",
+   "attempt": "att-qysxrnartt",
+   "event": "claimed",
+   "owner": "cse_019pwcV3iWxsq2YLRtkZw1ak"
   }
  ],
  "id": "team-chaandini-hbd-lt1-20261214",
@@ -49,7 +67,7 @@
  "not_before": "2026-12-14T03:00:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 09:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
