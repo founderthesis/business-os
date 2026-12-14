@@ -5,7 +5,9 @@
   "Next action: Ranjita segment becomes 'Ranjita: confirm the LinkedIn collab request has gone to Rohit (asked 14 Dec); assets in'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8166953fdfc454bf34e8",
+  "at": "2026-12-14T09:03:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Team ask (Rules for Zoya, asks of the team; decision 646); FT release Mail 2 waits on Ranjita's word that the collab request has gone (Akshay, 8 Dec; routines/zoya-day.md Release 4)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0B47622C83A584FFD1E",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8166953fdfc454bf34e8",
+   "at": "2026-12-14T09:03:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "rohit-collab-word-ranjita-20261214-q2",
