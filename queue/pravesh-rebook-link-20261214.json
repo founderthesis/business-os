@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Astha cancelled today's 15:00 IST precall (urgent meeting in Delhi), asked for later this week; Akshay ok'd; Zoya sent podm.in/30min (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81efbaadf02dc453af7d",
+  "at": "2026-12-14T08:53:44+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Guest side can't make a booked call (decision 398) and a request for a new call date is routine (Rules for Zoya section 4, Akshay 23 Nov): podm.in/30min at once; Akshay replied 'ok' to Astha 06:24Z",
@@ -62,6 +64,11 @@
    "evidence": "sent 2026-12-14T07:56:00.767Z",
    "provider_id": "9e1e4082-0948-41bf-9f9b-a92bda2d9696",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81efbaadf02dc453af7d",
+   "at": "2026-12-14T08:53:44+00:00",
+   "event": "applied"
   }
  ],
  "id": "pravesh-rebook-link-20261214",
