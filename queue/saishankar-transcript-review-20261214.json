@@ -1,0 +1,60 @@
+{
+ "action_key": "3f019a301a7f81929414d3601e5595e0:transcript-review:episode-43519a301a7f81be9ccddd19ba8ed20e",
+ "after_send": [
+  "Activity 'Zoya sent: Transcript for review to Col. Sai Shankar' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key first line of body, Engagement 3f019a301a7f81929414d3601e5595e0, body the sent plain text)",
+  "Row 3f019a301a7f81929414d3601e5595e0: Next action segment 'Zoya: send \"Transcript for review\" ...' removed (other segments kept); Waiting on: Zoya off, Guest or PR on (form via Mitali)",
+  "Claude note line 'YYYY-MM-DD: Zoya sent Transcript for review (transcript attached, podm.in/calendar, form ask to Mitali)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Approved template 'Transcript for review' (Akshay, 6 Nov; form line moved here 9 Dec, decision 765); Zoya step on the row after Akshay's thank-you went 13 Dec",
+  "evidence_ref": "notion:3f019a301a7f81929414d3601e5595e0:Next action"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f019a301a7f81f2b379f3a873450033",
+  "people:42c19a301a7f81319ec2ea22c197e6c3",
+  "people:42919a301a7f81378ee8e656d6b35885",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "attachments": [
+   {
+    "attachment_index": 0,
+    "source_message_id": "INBOX:1980"
+   }
+  ],
+  "html": "<p>hi Col. Sai,</p><p>as promised, here's the transcript of your conversation with Akshay, attached.</p><p>the edit team will take care of the obvious cuts, and may also trim the episode further if they think it is needed.</p><p>you can see when your episode is planned to go live here: <a href=\"https://podm.in/calendar\">podm.in/calendar</a>. the dates there can still change, so do check the link again closer to the release for any updates.</p><p>Mitali, please help us with some key info and assets we need for the release via <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a> - let us know once done!</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Gratitude! | Col. Sai @ QClairvoyance <> Founder Thesis",
+  "text": "hi Col. Sai,\n\nas promised, here's the transcript of your conversation with Akshay, attached.\n\nthe edit team will take care of the obvious cuts, and may also trim the episode further if they think it is needed.\n\nyou can see when your episode is planned to go live here: podm.in/calendar. the dates there can still change, so do check the link again closer to the release for any updates.\n\nMitali, please help us with some key info and assets we need for the release via podm.in/thank-you - let us know once done!\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81929414d3601e5595e0",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3f019a301a7f81929414d3601e5595e0",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-15T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T00:42:48+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "saishankar-transcript-review-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T00:45:00+00:00",
+ "rule_version": "zoya-day wake 14 Dec 09:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1978",
+ "to_refs": [
+  "people:3f019a301a7f81e1aedfe231726e348c"
+ ],
+ "voice": "zoya"
+}
