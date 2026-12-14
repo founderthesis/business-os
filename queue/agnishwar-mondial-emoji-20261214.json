@@ -6,7 +6,9 @@
   "Claude note line '2026-12-14: Phool wrote: will discuss internally; Zoya sent \ud83d\udc4d (decision 404) (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f810eb0aeee76ab44ee6c",
+  "at": "2026-12-14T08:52:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update under 48 hours old that asks nothing; none on this thread in the last 7 days",
@@ -54,6 +56,11 @@
    "evidence": "sent 07:52Z, Sent copy To/Cc match, plain text has chain, html part empty",
    "provider_id": "0886b148-2b87-4104-8001-b41b89856f0c",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f810eb0aeee76ab44ee6c",
+   "at": "2026-12-14T08:52:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "agnishwar-mondial-emoji-20261214",
