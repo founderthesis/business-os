@@ -1,0 +1,43 @@
+{
+ "action_key": "group:zoya:digest:14dec-1338wake",
+ "after_send": [
+  "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-14dec-pm', Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0c b: digest of rows newly on Akshay's list, decision 304",
+  "evidence_ref": "notion:engagement:43619a301a7f8103a163cd780353bd88"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 since 11:38\n- Rob Eijgenraam (TokenPros, FT, via TokenMinds): new pitch, eval says decline, sponsored only. on your list\n- Lalit Das: your WhatsApp mail to Asmi is logged, the precall chase carries on\n- WhatsApp was down 12:58 to about 15:14 JST: Chaandini's last two HBD check-ins go again now"
+   }
+  ]
+ },
+ "engagement_ref": "43619a301a7f8103a163cd780353bd88",
+ "expect": [],
+ "expires": "2026-12-14T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T06:21:05+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-digest-14dec-pm",
+ "mode": "live",
+ "not_before": "2026-12-14T06:25:00+00:00",
+ "rule_version": "zoya-day wake 14 Dec 13:38 JST (cse_019pwcV4KHFSnjJCYV9RjWj3), release b6c2dd0",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
