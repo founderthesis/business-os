@@ -1,0 +1,46 @@
+{
+ "action_key": "40219a301a7f81cf9331c31d14f879c0:reply:uid-zoya-INBOX-1991",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Melissa: Pritika Singh feature go-live date (Thu 24 Dec)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 40219a301a7f81cf9331c31d14f879c0, body first line 'Action key: 40219a301a7f81cf9331c31d14f879c0:reply:uid-zoya-INBOX-1991', body the sent text)",
+  "Last activity = '14 Dec, Zoya to Melissa: feature goes live Thu 24 Dec'",
+  "Claude note line '2026-12-14: Zoya replied to Melissa (Alphabet Media): feature planned for Thu 24 Dec, link on the thread that day (zoya-day 15:38)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "FAST STEP 1 b reply: a go-live ask on a free feature with the collab agreed and a go-live date on the row (wording page, Free feature Mail 5 line)",
+  "evidence_ref": "notion:engagement:40219a301a7f81cf9331c31d14f879c0"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40219a301a7f81bca91fc1579973a85b",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Melissa,</p><p>Pritika&#x27;s feature on founderthesis.com is planned to go live on Thu 24 Dec. we&#x27;ll share the link on this thread that day.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Podcast Guest Opportunity | Pritika Singh, Founder, MOHH",
+  "text": "hi Melissa,\n\nPritika's feature on founderthesis.com is planned to go live on Thu 24 Dec. we'll share the link on this thread that day.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "40219a301a7f81cf9331c31d14f879c0",
+ "expires": "2026-12-14T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T06:53:07+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pritika-golive-date-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T06:55:00+00:00",
+ "recipient_note": "Reply on INBOX:1991, the thread's latest inbound; To the sender, Cc everyone else on it less Zoya, plus Akshay.",
+ "rule_version": "zoya-day wake 14 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1991",
+ "to_refs": [
+  "people:40019a301a7f81728548e3b07a2d5e86"
+ ],
+ "voice": "zoya"
+}
