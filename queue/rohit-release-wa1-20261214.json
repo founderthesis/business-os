@@ -5,7 +5,7 @@
   "Claude note line '2026-12-14: release WhatsApp 1 sent to Rohit from Akshay's WhatsApp'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "FT Release v2 WhatsApp 1, standing (decision 601: WhatsApps 1 and 2 from Akshay's WhatsApp, unsigned)",
@@ -32,17 +32,17 @@
      "at": "2026-12-14T11:55:05+00:00",
      "provider_id": "3EB0BB242CDA51A312EADC",
      "result": "accepted"
+    },
+    "4": {
+     "at": "2026-12-14T11:55:10+00:00",
+     "provider_id": "3EB01072375B1ACB7E9E18",
+     "result": "accepted"
     }
    }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-14T11:54:45+00:00",
-  "attempt": "att-mjmstdfgtu",
-  "owner": "cse_019pwcV2MEGULpyW2vYqZfFY"
- },
  "content": {
   "parts": [
    {
@@ -103,6 +103,13 @@
    "part": 3,
    "provider_id": "3EB0BB242CDA51A312EADC",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-14T11:55:10+00:00",
+   "event": "part_outcome",
+   "part": 4,
+   "provider_id": "3EB01072375B1ACB7E9E18",
+   "result": "accepted"
   }
  ],
  "id": "rohit-release-wa1-20261214",
@@ -110,7 +117,7 @@
  "not_before": "2026-12-14T11:30:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 19:38 JST (release step 7), release b6c2dd0",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3ed19a301a7f817b8931e1902b746f9a"
  ],
