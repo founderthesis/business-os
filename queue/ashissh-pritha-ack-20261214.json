@@ -6,7 +6,9 @@
   "Activity linked also to Engagement 43619a301a7f8178a5c1eab48654a4bb (Devyani Gupta): holding reply sent 14 Dec"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f8177997ce3d6fecfa5d9",
+  "at": "2026-12-14T14:51:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement (decision 200) of Pritha's update on Ashissh; the Devyani Gupta pitch in the same mail gets the holding line (decisions 571, 707), her row is on Akshay's list with the eval running",
@@ -58,6 +60,11 @@
    "evidence": "Sent Mail:2434",
    "provider_id": "340df0f3-59d4-44dd-81a6-f6ff987d7fd8",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f8177997ce3d6fecfa5d9",
+   "at": "2026-12-14T14:51:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "ashissh-pritha-ack-20261214",
