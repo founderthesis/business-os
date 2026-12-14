@@ -13,7 +13,9 @@
   "Claude note line '2026-12-14: Gauri (Bloomingdale) said yes to the free feature for Abheet; Zoya sent Mail 1 (podm.in/ft-feature, LinkedIn collab ask); Feature Collab asked (zoya-day 15:38)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f81f6b322f64dc7240b34",
+  "at": "2026-12-14T08:53:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Option already offered (Rules for Zoya, Akshay 11 Dec): Gauri says yes to the free feature Zoya offered on 14 Dec (enrji-free-feature-20261214); wording page 'Free feature: the LinkedIn collab' Mail 1 (decision 759); Tier Sponsored, not Sponsored + paid article",
@@ -65,6 +67,11 @@
    "evidence": "sent 2026-12-14T07:55:43.950Z",
    "provider_id": "3bb1a3e8-163d-4d6a-937a-ce2268737b7b",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f81f6b322f64dc7240b34",
+   "at": "2026-12-14T08:53:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "enrji-feature-yes-mail1-20261214",
