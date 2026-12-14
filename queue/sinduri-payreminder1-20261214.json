@@ -10,7 +10,9 @@
   "Claude note line '2026-12-14: Zoya sent payment reminder 1 on invoice 1 (sent 27 Nov) to Sneha; reminder 2 on 21 Dec (7-day gap), reminder 3 after it (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43619a301a7f814194e6d71e0eecb9f8",
+  "at": "2026-12-14T04:57:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Payment reminder (wording page, approved, decision 227); Cadences payment reminders working days 3, 7 and 14 after the invoice (27 Nov); reminder 1 was held for the 7-day rule after the 6 Dec themes mail (Premia tied the 70% payment to the themes); nothing from Sneha since 2 Dec",
@@ -70,6 +72,11 @@
    "evidence": "sent [Gmail]/Sent Mail:2407",
    "provider_id": "2e8573c7-fdd2-44f9-9270-68bb68830380",
    "result": "accepted"
+  },
+  {
+   "activity": "43619a301a7f814194e6d71e0eecb9f8",
+   "at": "2026-12-14T04:57:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "sinduri-payreminder1-20261214",
