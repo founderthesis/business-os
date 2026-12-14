@@ -1,0 +1,57 @@
+{
+ "action_key": "zoya-team:chaandini:hbd-lt1:2026-12-14",
+ "after_send": [
+  "Activity WhatsApp 'Zoya asked Chaandini in Zoya <> Team: LT check-in 1 to Yejin Choi on her thread' (Source WhatsApp, Source ID 'wa-ask:hbd-lt1-f61e3b7b1f8f4495bdb6920949ed498f-20261214', Engagement f61e3b7b1f8f4495bdb6920949ed498f, Captured today)",
+  "Activity WhatsApp 'Zoya asked Chaandini in Zoya <> Team: LT check-in 1 to Yuke Zhu on her thread' (Source WhatsApp, Source ID 'wa-ask:hbd-lt1-18c22ec57eb64e829346da6fceb89227-20261214', Engagement 18c22ec57eb64e829346da6fceb89227, Captured today)",
+  "Activity WhatsApp 'Zoya asked Chaandini in Zoya <> Team: LT check-in 1 to Marco Hutter on her thread' (Source WhatsApp, Source ID 'wa-ask:hbd-lt1-9a7da33a2e7d42e89e782321a08a715b-20261214', Engagement 9a7da33a2e7d42e89e782321a08a715b, Captured today)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Wake rule (Akshay, 13 Dec feedback page): a client-show conversation started from Chaandini's mailbox is answered as a Chaandini step on the row and in Zoya <> Team; SLOW routine 7 LT check-in 1 (client angle B), show check passed",
+  "evidence_ref": "notion:43619a301a7f81438bb7f83f6a75bc39"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Chaandini, 3 Human by Design check-ins are due today on your own threads (they're your outbound chains, so the reply goes from your inbox). Text for each below, links to the rows. I'll recheck on 21 Dec"
+   },
+   {
+    "seq": 2,
+    "text": "Zoya \u2728 Yejin Choi: reply on your last thread with them:\n\"Hi Yejin, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on commonsense reasoning in AI would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\"\nhttps://app.notion.com/p/f61e3b7b1f8f4495bdb6920949ed498f"
+   },
+   {
+    "seq": 3,
+    "text": "Zoya \u2728 Yuke Zhu: reply on your last thread with them:\n\"Hi Yuke, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on robot learning would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\"\nhttps://app.notion.com/p/18c22ec57eb64e829346da6fceb89227"
+   },
+   {
+    "seq": 4,
+    "text": "Zoya \u2728 Marco Hutter: reply on your last thread with them:\n\"Hi Marco, checking back in. We've recently had J\u00fcrgen Schmidhuber and Philippe Rambach (Schneider Electric) on Human by Design, and your work on legged robots would sit really well next to theirs. Would the next couple of months work for a conversation with Arjun?\"\nhttps://app.notion.com/p/9a7da33a2e7d42e89e782321a08a715b"
+   }
+  ]
+ },
+ "engagement_ref": "f61e3b7b1f8f4495bdb6920949ed498f",
+ "expect": [],
+ "expires": "2026-12-14T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-14T03:02:11+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "team-chaandini-hbd-lt1-20261214",
+ "mode": "live",
+ "not_before": "2026-12-14T03:00:00+00:00",
+ "rule_version": "zoya-day wake 14 Dec 09:38 JST, release b6c2dd0, rules pages read in full (Rules for Zoya 73556/73556, wording 98226/98226, Cadences 6834/6834, Client show mails 29865/29865)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya <> Team"
+ ],
+ "voice": "zoya"
+}
