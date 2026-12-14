@@ -6,7 +6,7 @@
   "Claude note line '2026-12-14: Ananya chose the sponsored video and asked for commercials and inclusions; Zoya sent the fee (INR 1,00,000 + GST) and what's included'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Sponsored commercials (FT) and Sponsored: what's included (FT), wording page; a price and package question after the sponsored offer is Zoya's (decisions 227, 332, 432); price INR 1,00,000 + GST unchanged",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-14T11:53:08+00:00",
    "attempt": "att-rqhdbskqyh",
+   "evidence": null,
    "owner": "cse_019pwcV2MEGULpyW2vYqZfFY",
-   "parts": {}
+   "parts": {},
+   "provider_id": "2cd48adc-31a5-42af-b81e-d42759d661dc",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-14T11:53:08+00:00",
-  "attempt": "att-rqhdbskqyh",
-  "owner": "cse_019pwcV2MEGULpyW2vYqZfFY"
- },
  "content": {
   "html": "<p>hey Ananya!</p><p>the fee for Dhruv's sponsored appearance on Founder Thesis is INR 1,00,000 + GST.</p><p>the easiest way to think about it is B2B influencer spend. instead of paying for impressions, Dhruv gets an hour of attention from the people Jasper Group sells to, hires from and raises from.</p><p>here's what Dhruv gets:</p><p>1/ a 60 to 90 minute conversation with Akshay, with a pre-call and a prep note on the themes</p><p>2/ the full edit with one round of review, live within 2 to 3 weeks of recording</p><p>3/ the episode on YouTube, Spotify, Apple Podcasts and 20+ audio apps, plus 3 Shorts, 3 Reels, 2 to 3 LinkedIn posts, a newsletter article and a written profile on founderthesis.com</p><p>4/ clips sized for Dhruv's and Jasper Group's own channels</p><p>and who it reaches: 50k+ director level and above folks follow us on LinkedIn (285k+ followers in all), and guest profiles on founderthesis.com get 300k+ Google search impressions a month.</p><p>all the numbers and what's included are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>let me know if Dhruv would like to go ahead, and I'll share the next steps.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Guest Opportunity | Dhruv Arora, MD, Jasper Group",
@@ -53,6 +51,13 @@
    "attempt": "att-rqhdbskqyh",
    "event": "claimed",
    "owner": "cse_019pwcV2MEGULpyW2vYqZfFY"
+  },
+  {
+   "at": "2026-12-14T11:53:25+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "2cd48adc-31a5-42af-b81e-d42759d661dc",
+   "result": "accepted"
   }
  ],
  "id": "jasper-ananya-commercials-20261214",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on INBOX:2017 (Ananya to Zoya, Cc ad@); To Ananya, Cc Akshay.",
  "rule_version": "zoya-day wake 14 Dec 19:38 JST (FAST STEP 1 b), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2017",
  "to_refs": [
   "people:43219a301a7f81179733e874303bc16c"
