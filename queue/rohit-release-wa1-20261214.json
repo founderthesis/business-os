@@ -17,7 +17,13 @@
    "at": "2026-12-14T11:54:45+00:00",
    "attempt": "att-mjmstdfgtu",
    "owner": "cse_019pwcV2MEGULpyW2vYqZfFY",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-14T11:54:55+00:00",
+     "provider_id": "3EB0F8EEEE7DA8313DBCA5",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -66,6 +72,13 @@
    "attempt": "att-mjmstdfgtu",
    "event": "claimed",
    "owner": "cse_019pwcV2MEGULpyW2vYqZfFY"
+  },
+  {
+   "at": "2026-12-14T11:54:55+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0F8EEEE7DA8313DBCA5",
+   "result": "accepted"
   }
  ],
  "id": "rohit-release-wa1-20261214",
