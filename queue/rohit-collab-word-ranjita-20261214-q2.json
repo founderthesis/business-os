@@ -11,8 +11,20 @@
   "authority": "Team ask (Rules for Zoya, asks of the team; decision 646); FT release Mail 2 waits on Ranjita's word that the collab request has gone (Akshay, 8 Dec; routines/zoya-day.md Release 4)",
   "evidence_ref": "notion:engagement:3ed19a301a7f8151a3e6fdb196f14e6f"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-14T08:51:52+00:00",
+   "attempt": "att-supbzxuryy",
+   "owner": "cse_019pwcV2hpkcpUiM4xfn9P96",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-14T08:51:52+00:00",
+  "attempt": "att-supbzxuryy",
+  "owner": "cse_019pwcV2hpkcpUiM4xfn9P96"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-14T08:42:16+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-14T08:51:52+00:00",
+   "attempt": "att-supbzxuryy",
+   "event": "claimed",
+   "owner": "cse_019pwcV2hpkcpUiM4xfn9P96"
   }
  ],
  "id": "rohit-collab-word-ranjita-20261214-q2",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-14T08:50:00+00:00",
  "rule_version": "zoya-day wake 14 Dec 17:38 JST, release b6c2dd0, rules pages read in full; requeue of blocked record (provider never reached)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
