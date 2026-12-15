@@ -11,13 +11,25 @@
   "authority": "Form-filled reply (decision 622): Guest form already in (row Form filled)",
   "evidence_ref": "notion:engagement:40119a301a7f81e5943def42fd359bcc"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T09:52:00+00:00",
+   "attempt": "att-nnutuuxmbt",
+   "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f419a301a7f813bad19d3a8ed8fe242",
   "people:41019a301a7f812cb9d7ce7c35898904",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-15T09:52:00+00:00",
+  "attempt": "att-nnutuuxmbt",
+  "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
+ },
  "content": {
   "html": "<p>hi Kavya,</p><p>got it, thanks! the form is in, so that's everything we need for now. we'll write again closer to the release.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Gratitude! | Prasanna @ Arya.ag <> Founder Thesis",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-15T08:52:31+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T09:52:00+00:00",
+   "attempt": "att-nnutuuxmbt",
+   "event": "claimed",
+   "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
   }
  ],
  "id": "arya-kavya-form-thanks-20261215",
@@ -44,7 +62,7 @@
  "recipient_note": "Reply on INBOX:2048: To Kavya, Cc Anuradha, Prasanna, Akshay.",
  "rule_version": "zoya-day wake 15 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2048",
  "to_refs": [
   "people:40c19a301a7f81a7accdf87766643a5b"
