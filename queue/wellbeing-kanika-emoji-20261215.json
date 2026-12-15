@@ -5,7 +5,7 @@
   "Row 3f019a301a7f8120bfc1e06e4fc76ce0: Claude note line '2026-12-15: Kanika: will update within this week (INBOX:2032); Zoya replied thumbs-up (decision 404); step 6 stays 22 Dec'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; last thumbs-up on this thread 18 Nov",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-15T06:55:30+00:00",
    "attempt": "att-uzmnrgwctn",
+   "evidence": null,
    "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "0a2946a9-e2ba-436e-8e47-30f4ac3b8983",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T06:55:30+00:00",
-  "attempt": "att-uzmnrgwctn",
-  "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: Guest suggestion: Avnish Chhabria, Co-founder, Wellbeing Nutrition",
@@ -53,6 +51,13 @@
    "attempt": "att-uzmnrgwctn",
    "event": "claimed",
    "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ"
+  },
+  {
+   "at": "2026-12-15T06:55:44+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "0a2946a9-e2ba-436e-8e47-30f4ac3b8983",
+   "result": "accepted"
   }
  ],
  "id": "wellbeing-kanika-emoji-20261215",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on INBOX:2032 (Kanika to Zoya, Cc Jaspreet, ad@); To Kanika, Cc Jaspreet, Akshay; no signature",
  "rule_version": "zoya-day wake 15 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2032",
  "to_refs": [
   "people:3f019a301a7f81d5aac6e0b17283d49f"
