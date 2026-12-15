@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya answered Vinayak in the Video Team group: Ramki releases Mon 21 Dec, intro reassigned to him' (Source WhatsApp, Source ID 'pp-reply:vinayak-ramki-release:2026-12-14', Episode 3ed19a301a7f8128bfa2fbdebde5f28a)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-8134-9891-c7dbd4dfb17c",
+  "at": "2026-12-15T03:42:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Answering an editor's ask in the Zoya <> Video Team group (routines/post-production.md section T; decisions 763, 787). Vinayak asked 'Release date ?' and 'Assign me' on 14 Dec.",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0385171AC87A38908B3",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-8134-9891-c7dbd4dfb17c",
+   "at": "2026-12-15T03:42:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "pp-reply-vinayak-ramki-20261214",
