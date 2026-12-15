@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: holding reply to Gauri' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42b19a301a7f81fab352d27326b3616d, body first line 'Action key: 42b19a301a7f81fab352d27326b3616d:hold:msg-uid-zoya-INBOX-2040:2026-12-15T18:00:00+09:00', body the sent text)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): a joint feature for both founders is a new ask, on Akshay's list the same wake",
@@ -14,19 +14,17 @@
   {
    "at": "2026-12-15T09:55:42+00:00",
    "attempt": "att-zrnzyrpvwv",
+   "evidence": "sent via MCP Emails draft send 09:55Z",
    "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "9164ba77-317d-49b6-a7bd-d20b0c817edb",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T09:55:42+00:00",
-  "attempt": "att-zrnzyrpvwv",
-  "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
- },
  "content": {
   "html": "<p>hi Gauri, will get back to you on this</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast query | Building India's next functional confectionery brand: The ENRJI story",
@@ -51,6 +49,13 @@
    "attempt": "att-zrnzyrpvwv",
    "event": "claimed",
    "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
+  },
+  {
+   "at": "2026-12-15T09:56:05+00:00",
+   "event": "outcome",
+   "evidence": "sent via MCP Emails draft send 09:55Z",
+   "provider_id": "9164ba77-317d-49b6-a7bd-d20b0c817edb",
+   "result": "accepted"
   }
  ],
  "id": "enrji-gauri-hold-20261215",
@@ -59,7 +64,7 @@
  "recipient_note": "Reply on INBOX:2040: To Gauri, Cc Akshay.",
  "rule_version": "zoya-day wake 15 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2040",
  "to_refs": [
   "people:3ed19a301a7f818883faed04f1fd4c6b"
