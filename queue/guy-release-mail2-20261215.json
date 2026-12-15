@@ -8,7 +8,7 @@
   "Claude note line '2026-12-15: Zoya sent release Mail 2 to Guy (short link, posts doc, Frame link from Chaandini 15 Dec); Mail 3 on 16 Dec once live and Satish's post is up'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release v3 Mail 2 (wording page, decisions 601, 638); Built to Share runs Mails 2 to 5 from 1 Dec with short link built2share.in/{guest first name} (Akshay, 1 Dec, decision 719, wording page per-show table); posts doc and Frame link given by Chaandini for this guest in her 15 Dec mail to Zoya (GUEST LINKS ONLY, decision 722; f.io links approved for that episode's release mails; posts doc approved in release mails, decision 666). Posts doc and Frame link fetched logged out 15 Dec 04:5xZ: both open (Assets @ CHEQ; Trailer / Thumbnails).",
@@ -18,8 +18,11 @@
   {
    "at": "2026-12-15T04:51:34+00:00",
    "attempt": "att-udhukcqpqv",
+   "evidence": "Sent Mail:2452",
    "owner": "cse_019pwcV29eWNYMw4b7CaeLbj",
-   "parts": {}
+   "parts": {},
+   "provider_id": "7e3a96b4-54af-445d-8f5a-15d0dc7c3062",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -30,11 +33,6 @@
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T04:51:34+00:00",
-  "attempt": "att-udhukcqpqv",
-  "owner": "cse_019pwcV29eWNYMw4b7CaeLbj"
- },
  "content": {
   "html": "<p>hey Guy,</p><p>as Akshay shared, your episode goes live tomorrow, Wed 16 Dec, at 12:00 pm IST.</p><p>here's the episode link you can share on your handles: <a href=\"https://built2share.in/guy\">built2share.in/guy</a> (it goes live once the episode is published, so you can schedule your posts in advance).</p><p>a post in the first hour helps most, so here are some post options: <a href=\"https://docs.google.com/document/d/1xP_APGZLt9CH8JBTR_l6l0ZNPcElh-peIePPlc9OEow/edit?usp=sharing\">post options for Guy and CHEQ</a></p><p>trailer and thumbnails to use with your posts: <a href=\"https://f.io/rgNUtr_T\">f.io/rgNUtr_T</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: CHEQ Episode releasing Wed 16 Dec | Built to Share pod",
@@ -59,6 +57,13 @@
    "attempt": "att-udhukcqpqv",
    "event": "claimed",
    "owner": "cse_019pwcV29eWNYMw4b7CaeLbj"
+  },
+  {
+   "at": "2026-12-15T04:52:46+00:00",
+   "event": "outcome",
+   "evidence": "Sent Mail:2452",
+   "provider_id": "7e3a96b4-54af-445d-8f5a-15d0dc7c3062",
+   "result": "accepted"
   }
  ],
  "id": "guy-release-mail2-20261215",
@@ -67,7 +72,7 @@
  "recipient_note": "Reply on Akshay's Mail 1 (INBOX:2001, 14 Dec 07:09Z, the thread's latest, no reply from their side). To Guy; Cc Lital and Claire (CHEQ, on Mail 1), Akshay, team@ and Chaandini per the Release v3 table (Mails 2 to 5 on Built to Share); Satish on Mail 1 only (host in Cc on Mail 1 only, wording page).",
  "rule_version": "wake 15 Dec 13:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2001",
  "to_refs": [
   "people:3ee19a301a7f817ea7fde78c0a56f229"
