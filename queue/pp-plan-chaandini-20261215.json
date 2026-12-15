@@ -1,0 +1,41 @@
+{
+ "action_key": "pp-plan-chaandini:2026-12-15",
+ "after_send": [
+  "Activity Note 'Zoya mailed Chaandini the work plan, 16 Dec to 8 Jan' (Source Email, Source ID 'pp-plan-chaandini-20261215', People 3f119a30-1a7f-81d0-bba2-cc99680ce306)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, 15 Dec, Post-production chat: \"make sure you tell chaandini or ranjita their work... make sure you let her know prior if she have to work beforehand\"; decision 787 (team mail about post-production), decision 786 (Ranjita and Chaandini by email)",
+  "evidence_ref": "notion:page:43719a301a7f816ab2b9e1d27c82c28d"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Chaandini,</p><p>sharing your work plan till Ranjita is back on 4 Jan, so nothing lands on you last minute. Akshay has seen it.</p><p>new for you: from 23 Dec to 3 Jan you run the publishing while Ranjita is on leave. that means scheduling each feature article on founderthesis.com with its LinkedIn collab post from Akshay&#x27;s account, Vineet&#x27;s release on 28 Dec (YouTube, the LinkedIn release post and the Substack article), and two LinkedIn newsletters.</p><p>to do before that:</p><div>1/ Thu 17 Dec: publish Richa Jaggi&#x27;s feature together with Ranjita. treat it as your walkthrough of the feature steps.</div><div>2/ by Mon 21 Dec: take an hour with Ranjita for the rest: the release-day steps, the newsletter, and the logins you&#x27;ll need (Substack, YouTube, Akshay&#x27;s LinkedIn). Ranjita&#x27;s last day is Tue 22 Dec.</div><div>3/ the feature for Fri 25 Dec and the newsletters for Sat 26 Dec and Sat 2 Jan can be scheduled a day or two ahead, so you needn&#x27;t work those days. nothing goes out on 31 Dec or 1 Jan.</div><p>day by day:</p><div>Wed 16 Dec: Guy Tytunovich (Built to Share) YouTube release. Ramki Gaddipati shorts script, day 1</div><div>Thu 17 Dec: Ramki shorts script, day 2. Richa Jaggi feature, with Ranjita</div><div>Fri 18 Dec: Vineet Agarwal shorts script, day 1. Satya Chakravarthy (Built to Share) wrap-up, day 1</div><div>Mon 21 Dec: Vineet shorts script, day 2. Satya wrap-up, day 2</div><div>Tue 22 Dec: Satya wrap-up, day 3</div><div>Wed 23 Dec: Satya wrap-up, day 4. Sanjay K. Agarwal feature</div><div>Thu 24 Dec: Mohit Beriwala feature. Niraj Hutheesing shorts script, day 1</div><div>Fri 25 Dec: Akshay Munjal feature (schedule ahead)</div><div>Sat 26 Dec: Ramki LinkedIn newsletter (schedule ahead)</div><div>Mon 28 Dec: Vineet release: YouTube, LinkedIn post, Substack article. Niraj shorts script, day 2</div><div>Tue 29 Dec: Pritika Singh feature. Satya shorts script</div><div>Wed 30 Dec: Aman Arora feature. Satya social posts</div><div>Thu 31 Dec: Niraj social posts. Mayank Kumar shorts script, day 1</div><div>Sat 2 Jan: Vineet LinkedIn newsletter (schedule ahead)</div><div>Mon 4 Jan: Mayank shorts script, day 2</div><div>Tue 5 Jan: Satya YouTube release</div><p>shorts count for Founder Thesis: 4 for a Monday release, 6 to 7 for a Thursday release.</p><p>from 4 Jan you&#x27;re back to Founder Thesis shorts scripts and your Built to Share work. the same list is on your tab of the Team tasks board in Notion, named Chaandini.</p><p>if any day looks too heavy, or a date doesn&#x27;t work, tell me and I&#x27;ll move it.</p><p>best,</p><p>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "your work plan, 16 Dec to 4 Jan",
+  "text": "hey Chaandini,\nsharing your work plan till Ranjita is back on 4 Jan, so nothing lands on you last minute. Akshay has seen it.\nnew for you: from 23 Dec to 3 Jan you run the publishing while Ranjita is on leave. that means scheduling each feature article on founderthesis.com with its LinkedIn collab post from Akshay's account, Vineet's release on 28 Dec (YouTube, the LinkedIn release post and the Substack article), and two LinkedIn newsletters.\nto do before that:\n  1/ Thu 17 Dec: publish Richa Jaggi's feature together with Ranjita. treat it as your walkthrough of the feature steps.\n  2/ by Mon 21 Dec: take an hour with Ranjita for the rest: the release-day steps, the newsletter, and the logins you'll need (Substack, YouTube, Akshay's LinkedIn). Ranjita's last day is Tue 22 Dec.\n  3/ the feature for Fri 25 Dec and the newsletters for Sat 26 Dec and Sat 2 Jan can be scheduled a day or two ahead, so you needn't work those days. nothing goes out on 31 Dec or 1 Jan.\nday by day:\n  Wed 16 Dec: Guy Tytunovich (Built to Share) YouTube release. Ramki Gaddipati shorts script, day 1\n  Thu 17 Dec: Ramki shorts script, day 2. Richa Jaggi feature, with Ranjita\n  Fri 18 Dec: Vineet Agarwal shorts script, day 1. Satya Chakravarthy (Built to Share) wrap-up, day 1\n  Mon 21 Dec: Vineet shorts script, day 2. Satya wrap-up, day 2\n  Tue 22 Dec: Satya wrap-up, day 3\n  Wed 23 Dec: Satya wrap-up, day 4. Sanjay K. Agarwal feature\n  Thu 24 Dec: Mohit Beriwala feature. Niraj Hutheesing shorts script, day 1\n  Fri 25 Dec: Akshay Munjal feature (schedule ahead)\n  Sat 26 Dec: Ramki LinkedIn newsletter (schedule ahead)\n  Mon 28 Dec: Vineet release: YouTube, LinkedIn post, Substack article. Niraj shorts script, day 2\n  Tue 29 Dec: Pritika Singh feature. Satya shorts script\n  Wed 30 Dec: Aman Arora feature. Satya social posts\n  Thu 31 Dec: Niraj social posts. Mayank Kumar shorts script, day 1\n  Sat 2 Jan: Vineet LinkedIn newsletter (schedule ahead)\n  Mon 4 Jan: Mayank shorts script, day 2\n  Tue 5 Jan: Satya YouTube release\nshorts count for Founder Thesis: 4 for a Monday release, 6 to 7 for a Thursday release.\nfrom 4 Jan you're back to Founder Thesis shorts scripts and your Built to Share work. the same list is on your tab of the Team tasks board in Notion, named Chaandini.\nif any day looks too heavy, or a date doesn't work, tell me and I'll move it.\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "notion:page:43719a301a7f816ab2b9e1d27c82c28d",
+ "expect": [],
+ "expires": "2026-12-16T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T12:46:01+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pp-plan-chaandini-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T12:46:00+00:00",
+ "rule_version": "routines/post-production.md at 0f0fa4b",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a30-1a7f-81d0-bba2-cc99680ce306"
+ ],
+ "voice": "zoya"
+}
