@@ -15,16 +15,14 @@
   {
    "at": "2026-12-15T02:51:11+00:00",
    "attempt": "att-jbkypwftkg",
+   "evidence": "link not on approved list: built2share.in/guy (only built2share.in/note is approved for Built to Share); wake chat to recompose without it or get Akshay's ok",
    "owner": "cse_019pwcV3CmJs1Xu5FkTPDVeZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-15T02:51:11+00:00",
-  "attempt": "att-jbkypwftkg",
-  "owner": "cse_019pwcV3CmJs1Xu5FkTPDVeZ"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +43,13 @@
    "attempt": "att-jbkypwftkg",
    "event": "claimed",
    "owner": "cse_019pwcV3CmJs1Xu5FkTPDVeZ"
+  },
+  {
+   "at": "2026-12-15T02:51:28+00:00",
+   "event": "outcome",
+   "evidence": "link not on approved list: built2share.in/guy (only built2share.in/note is approved for Built to Share); wake chat to recompose without it or get Akshay's ok",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "ranjita-guy-assets-20261215",
@@ -52,7 +57,7 @@
  "not_before": "2026-12-15T02:45:00+00:00",
  "rule_version": "zoya-day wake 15 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
