@@ -10,9 +10,21 @@
   "authority": "Answering team asks in the Zoya <> Video Team group (routines/post-production.md section T; decision 787). Akshay asked the team on 14 and 15 Dec to share leave dates there for the allocation.",
   "evidence_ref": "notion:page:43619a301a7f8159aab1dc9aa8b86844"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T05:51:00+00:00",
+   "attempt": "att-jbwgpremwu",
+   "owner": "cse_019pwcV4cdmWeVfFFBmSZzos",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-15T05:51:00+00:00",
+  "attempt": "att-jbwgpremwu",
+  "owner": "cse_019pwcV4cdmWeVfFFBmSZzos"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-15T05:43:32+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T05:51:00+00:00",
+   "attempt": "att-jbwgpremwu",
+   "event": "claimed",
+   "owner": "cse_019pwcV4cdmWeVfFFBmSZzos"
   }
  ],
  "id": "pp-reply-leaves-20261215",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-15T05:47:00+00:00",
  "rule_version": "routines/post-production.md at 60fa20a",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Video Team"
  ],
