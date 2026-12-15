@@ -6,7 +6,9 @@
   "Claude note line '2026-12-15: Chandrayee reiterated the preview ask (INBOX:2046); Zoya told her yes, as Akshay's exception (decision 796): draft to them before publishing'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81b8-9bc8-dafd2f54e80f",
+  "at": "2026-12-15T10:54:50+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's decision 15 Dec (decision 796, logged on the row by the CTO): preview agreed as an exception",
@@ -61,6 +63,11 @@
    "evidence": "sent via MCP Emails draft send 09:56Z",
    "provider_id": "d60a1a18-1f74-415f-a385-eff6c379901b",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81b8-9bc8-dafd2f54e80f",
+   "at": "2026-12-15T10:54:50+00:00",
+   "event": "applied"
   }
  ],
  "id": "magicbus-preview-yes-20261215",
