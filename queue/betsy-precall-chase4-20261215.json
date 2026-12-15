@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent precall chase 4 (milestone) to Lauren, Akshay in Cc; chase 5 on 22 Dec (Tier 1 weekly) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81cb-bfa8-fb208e0da9c7",
+  "at": "2026-12-15T04:46:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) mail 7 'milestone' as chase 4 (Akshay-asked and timing angles already used), numbers from Show credentials, interest check (Akshay 3 Dec); Tier 1 weekly (decision 375)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "aadaba2d-8abf-49de-ba1f-f6d6c7504edd",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81cb-bfa8-fb208e0da9c7",
+   "at": "2026-12-15T04:46:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "betsy-precall-chase4-20261215",
