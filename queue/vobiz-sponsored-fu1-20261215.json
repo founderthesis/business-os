@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent sponsored follow-up 1 (both options, why-sponsor) to Akanksha, Cc Nidhi and Akshay; follow-up 2 (last) on 22 Dec (5c, decision 664) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81a6-8ebd-ca0085f2cdd3",
+  "at": "2026-12-15T04:47:23+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 1 / Rules for Zoya: follow-ups 5c: interest shown (commercials, negotiation, both founders asked), follow-up 1 of 2 seven days after our last answer (6 Dec), both options named (decision 664); Akshay 5 Dec: chase regularly",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "198a19af-344f-4a09-ad8c-f045965e9442",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81a6-8ebd-ca0085f2cdd3",
+   "at": "2026-12-15T04:47:23+00:00",
+   "event": "applied"
   }
  ],
  "id": "vobiz-sponsored-fu1-20261215",
