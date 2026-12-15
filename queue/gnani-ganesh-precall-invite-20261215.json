@@ -5,7 +5,7 @@
   "Claude note line '2026-12-15: Zoya sent the Tier 2 precall invite to Deepa (Kommune) as a fresh mail, subject: Ganesh Gopalan <> Founder Thesis Podcast (batch decision 742)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Tier 2 pick and Your call 'ask for precall' (decision 738); batch rule decision 742: own fresh mail to the pitcher; wording 'FT precall invite to PR' (Tier 2 line)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-15T10:53:54+00:00",
    "attempt": "att-dvubnxemrb",
+   "evidence": null,
    "owner": "cse_019pwcV3d9k8HG2FrkevBQoq",
-   "parts": {}
+   "parts": {},
+   "provider_id": "d36dfa26-5cd9-4bab-99d1-ce0591320eb0",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T10:53:54+00:00",
-  "attempt": "att-dvubnxemrb",
-  "owner": "cse_019pwcV3d9k8HG2FrkevBQoq"
- },
  "content": {
   "html": "<p>hey Deepa!</p><p>thanks for sending Ganesh's profile our way.</p><p>We'd love to kick this off with an informal 30 min call with Ganesh. It's how we start with every guest: it helps us understand his journey and venture and find the angle our audience will enjoy most.</p><p>Could you grab a slot here? podm.in/30min</p><p>just add Ganesh's email when you book, and everyone gets a calendar invite with a Meet link.</p><p>A bit about us, for the team there:</p><ul><li>600+ founders interviewed so far (podm.in/guest-list), including Manish Sabharwal, Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods), Dinesh Agarwal (IndiaMART), Bhavin Turakhia (Zeta) and Rajendra S. Pawar (NIIT)</li><li>285k+ followers on LinkedIn, 50k+ of them director level and above</li><li>1.25mn views on YouTube, and 250k+ downloads across 20+ audio apps</li><li>55% of our mobile listeners are on an iPhone</li><li>300k+ Google search impressions a month for guest profiles on founderthesis.com</li></ul><p>best,<br>Zoya \u2728</p>",
   "new_thread": true,
@@ -55,6 +53,13 @@
    "attempt": "att-dvubnxemrb",
    "event": "claimed",
    "owner": "cse_019pwcV3d9k8HG2FrkevBQoq"
+  },
+  {
+   "at": "2026-12-15T10:54:09+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "d36dfa26-5cd9-4bab-99d1-ce0591320eb0",
+   "result": "accepted"
   }
  ],
  "id": "gnani-ganesh-precall-invite-20261215",
@@ -63,7 +68,7 @@
  "recipient_note": "Fresh mail: To Deepa (pitcher), Cc Kirti and Pooja (stakeholders, on her 15 Dec mail) and Akshay (decision 742).",
  "rule_version": "zoya-day wake 15 Dec 19:38 JST (Akshay's calls, decision 738/742), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:42919a301a7f81d98eb6cf86562112a1"
  ],
