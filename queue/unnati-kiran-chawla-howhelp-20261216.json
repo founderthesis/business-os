@@ -1,0 +1,52 @@
+{
+ "action_key": "43619a301a7f81c892ffc2c706e1c85c:akshay-call:how-help:2026-12-16",
+ "after_send": [
+  "Activity 'Zoya sent: how can we help, to Kiran Chawla (Unnati call request)' (Kind Email out, Engagement 43619a301a7f81c892ffc2c706e1c85c, body first line 'Action key: 43619a301a7f81c892ffc2c706e1c85c:akshay-call:how-help:2026-12-16')",
+  "Next action: 'Waiting on Kiran: what they need from Unnati (Zoya asked 16 Dec)'; Waiting on Guest or PR; Next date 23 Dec",
+  "Claude note line '2026-12-16: Zoya asked Kiran how we can help (Akshay's call); new thread from Zoya'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay",
+  "evidence_ref": "notion:43619a301a7f81c892ffc2c706e1c85c:Your call 'write to Kiran and ask how we can help' (15 Dec)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Kiran,</p><p>thanks for requesting a call with Unnati on myunnati.com. how can we help?</p><p>could you share a little about yourself, your company and what you&#x27;re looking for? that way we can make the call useful.</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "Your call request with Unnati",
+  "text": "hi Kiran,\n\nthanks for requesting a call with Unnati on myunnati.com. how can we help?\n\ncould you share a little about yourself, your company and what you're looking for? that way we can make the call useful.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "43619a301a7f81c892ffc2c706e1c85c",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "43619a301a7f81c892ffc2c706e1c85c",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T22:43:24+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "unnati-kiran-chawla-howhelp-20261216",
+ "mode": "live",
+ "not_before": "2026-12-15T22:55:00+00:00",
+ "recipient_note": "New mail from Zoya: To Kiran (People email from the form), Cc Akshay (new thread to an outsider).",
+ "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full (Rules for Zoya 73317/73317, wording 99830/99830, Cadences 6834/6834, Client show mails 31004/31004)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "to_refs": [
+  "people:43619a301a7f81d48d24c9e778744ffb"
+ ],
+ "voice": "zoya"
+}
