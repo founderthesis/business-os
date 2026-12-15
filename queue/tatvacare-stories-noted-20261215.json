@@ -1,0 +1,53 @@
+{
+ "action_key": "3f019a301a7f81598b3dc1190a6c4a5e:reply:uid-zoya-INBOX-2043",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Chandrayee: noted, will tell her when Akshay's post with Manoj is up' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f81598b3dc1190a6c4a5e, body first line 'Action key: 3f019a301a7f81598b3dc1190a6c4a5e:reply:uid-zoya-INBOX-2043', body the sent text)",
+  "Next action: add segment 'Zoya: tell Chandrayee on the thread once Ranjita's collab post for Manoj is up'",
+  "Claude note line '2026-12-15: Chandrayee asked to be told when the posts are up (INBOX:2043); Zoya said she will'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Admin ask noted (wording page, 'Admin ask: noted, added before release'); answers her ask to be told when the posts are up",
+  "evidence_ref": "notion:engagement:3f019a301a7f81598b3dc1190a6c4a5e"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f8137a371fd9dfbefe63f",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Chandrayee,</p><p>noted, thanks. we'll write on this thread as soon as Akshay's LinkedIn post with Manoj is up.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Request for podcast feature_Manoj Balaji, CEO, TatvaCare",
+  "text": "hi Chandrayee,\n\nnoted, thanks. we'll write on this thread as soon as Akshay's LinkedIn post with Manoj is up.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81598b3dc1190a6c4a5e",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "3f019a301a7f81598b3dc1190a6c4a5e",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-15T16:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T08:52:29+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "tatvacare-stories-noted-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T09:00:00+00:00",
+ "recipient_note": "Reply on INBOX:2043: To Chandrayee, Cc Poorva and Akshay.",
+ "rule_version": "zoya-day wake 15 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2043",
+ "to_refs": [
+  "people:3ee19a301a7f8101aa56f7ae076ed3e6"
+ ],
+ "voice": "zoya"
+}
