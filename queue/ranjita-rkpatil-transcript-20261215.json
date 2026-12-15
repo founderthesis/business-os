@@ -12,8 +12,20 @@
   "authority": "Transcripts are Ranjita's (decisions 644, 646); Akshay, 12 Dec: 'keep chasing ranjita'",
   "evidence_ref": "notion:page:3f019a301a7f81c88babf69213d5eba4"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T03:57:50+00:00",
+   "attempt": "att-msumntevwn",
+   "owner": "cse_019pwcUzpscAYWiyopQK8Qcq",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-15T03:57:50+00:00",
+  "attempt": "att-msumntevwn",
+  "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-15T02:59:38+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T03:57:50+00:00",
+   "attempt": "att-msumntevwn",
+   "event": "claimed",
+   "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
   }
  ],
  "id": "ranjita-rkpatil-transcript-20261215",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-15T03:30:00+00:00",
  "rule_version": "zoya-day wake 15 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
