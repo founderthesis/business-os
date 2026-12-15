@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent recording step 3 (hold a week) to Pranav, Akshay in Cc; step 4 on 22 Dec (Tier 1 weekly) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81ff-aa64-c83f22adfc83",
+  "at": "2026-12-15T04:46:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 3 mail 3 'hold a week' (Tier 1, recording slot after the precall stage; Tier 1 weekly, decision 375); PR weekly limit clear (last mail to Pranav 8 Dec)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "17a6bbf2-5fd8-4c3d-b866-fddcb98e1ce6",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81ff-aa64-c83f22adfc83",
+   "at": "2026-12-15T04:46:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "pranav-recording-step3-20261215",
