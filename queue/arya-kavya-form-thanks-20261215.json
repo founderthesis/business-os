@@ -5,7 +5,7 @@
   "Claude note line '2026-12-15: Kavya confirmed the form (INBOX:2048); Zoya thanked her, nothing more needed until release'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Form-filled reply (decision 622): Guest form already in (row Form filled)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-15T09:52:00+00:00",
    "attempt": "att-nnutuuxmbt",
+   "evidence": "sent via MCP Emails draft send 09:53Z",
    "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b6d36095-9fc8-4849-8e79-5a46f0010c32",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T09:52:00+00:00",
-  "attempt": "att-nnutuuxmbt",
-  "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
- },
  "content": {
   "html": "<p>hi Kavya,</p><p>got it, thanks! the form is in, so that's everything we need for now. we'll write again closer to the release.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Gratitude! | Prasanna @ Arya.ag <> Founder Thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-nnutuuxmbt",
    "event": "claimed",
    "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
+  },
+  {
+   "at": "2026-12-15T09:53:22+00:00",
+   "event": "outcome",
+   "evidence": "sent via MCP Emails draft send 09:53Z",
+   "provider_id": "b6d36095-9fc8-4849-8e79-5a46f0010c32",
+   "result": "accepted"
   }
  ],
  "id": "arya-kavya-form-thanks-20261215",
@@ -62,7 +67,7 @@
  "recipient_note": "Reply on INBOX:2048: To Kavya, Cc Anuradha, Prasanna, Akshay.",
  "rule_version": "zoya-day wake 15 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2048",
  "to_refs": [
   "people:40c19a301a7f81a7accdf87766643a5b"
