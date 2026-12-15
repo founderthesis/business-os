@@ -20,19 +20,17 @@
   {
    "at": "2026-12-15T03:57:27+00:00",
    "attempt": "att-qwegdgnanw",
+   "evidence": "recipient mismatch: People row resolves to a personal gmail flagged Possible duplicate (name-only match), while the Srikanth thread and Zoya's 8 Dec send went to the Burson address (auto-reply out of office); wake chat must re-resolve",
    "owner": "cse_019pwcUzpscAYWiyopQK8Qcq",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T03:57:27+00:00",
-  "attempt": "att-qwegdgnanw",
-  "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
- },
  "content": {
   "html": "<p>hi Deepika,</p><p>Akshay has sat down with Rajendra S. Pawar (NIIT), Sanjeev Bikhchandani (Info Edge) and Bhavin Turakhia (Zeta) on Founder Thesis. would Srikanth still like to share his journey with our audience?</p><p>you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest Pitch: Srikanth Velamakanni, Chairperson of Nasscom | Founder Thesis",
@@ -62,6 +60,13 @@
    "attempt": "att-qwegdgnanw",
    "event": "claimed",
    "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
+  },
+  {
+   "at": "2026-12-15T03:57:30+00:00",
+   "event": "outcome",
+   "evidence": "recipient mismatch: People row resolves to a personal gmail flagged Possible duplicate (name-only match), while the Srikanth thread and Zoya's 8 Dec send went to the Burson address (auto-reply out of office); wake chat must re-resolve",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "srikanth-precall-step7-20261215",
@@ -70,7 +75,7 @@
  "recipient_note": "Reply on Zoya's 8 Dec step 6 (Sent 2224), latest on the Burson thread, nothing from Deepika since. To Deepika, Cc Akshay.",
  "rule_version": "zoya-slow composer 15 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:[Gmail]/Sent Mail:2224",
  "to_refs": [
   "people:3fb19a301a7f8138bbd9fd67ab91c777"
