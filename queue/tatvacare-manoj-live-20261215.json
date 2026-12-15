@@ -5,7 +5,9 @@
   "Row 3f019a301a7f81598b3dc1190a6c4a5e: Next action 'Ranjita: post Manoj's live article on Akshay's LinkedIn with Manoj as collaborator (live 10 Dec)' (Zoya's Mail 8 segment removed), Waiting on Ranjita, Claude note line '2026-12-15: Chandrayee asked for the timeline (INBOX:2035); Zoya sent the live link with Mail 8's lines, collab request to follow; Mail 8 done'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f8197a6bed9007ac3e482",
+  "at": "2026-12-15T06:56:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature Mail 8 (decision 759), adapted: the feature is live (10 Dec), Chandrayee asked when it publishes; Ranjita's collab post not yet up, so the collab line says it is coming",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "7d953991-88dc-450c-9b6b-6048d04c0c87",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f8197a6bed9007ac3e482",
+   "at": "2026-12-15T06:56:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "tatvacare-manoj-live-20261215",
