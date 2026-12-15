@@ -8,7 +8,9 @@
   "Claude note line '2026-12-15: Zoya sent release Mail 2 to Guy (short link, posts doc, Frame link from Chaandini 15 Dec); Mail 3 on 16 Dec once live and Satish's post is up'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-8105-bc96-ee282aecbfed",
+  "at": "2026-12-15T05:02:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release v3 Mail 2 (wording page, decisions 601, 638); Built to Share runs Mails 2 to 5 from 1 Dec with short link built2share.in/{guest first name} (Akshay, 1 Dec, decision 719, wording page per-show table); posts doc and Frame link given by Chaandini for this guest in her 15 Dec mail to Zoya (GUEST LINKS ONLY, decision 722; f.io links approved for that episode's release mails; posts doc approved in release mails, decision 666). Posts doc and Frame link fetched logged out 15 Dec 04:5xZ: both open (Assets @ CHEQ; Trailer / Thumbnails).",
@@ -64,6 +66,11 @@
    "evidence": "Sent Mail:2452",
    "provider_id": "7e3a96b4-54af-445d-8f5a-15d0dc7c3062",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-8105-bc96-ee282aecbfed",
+   "at": "2026-12-15T05:02:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "guy-release-mail2-20261215",
