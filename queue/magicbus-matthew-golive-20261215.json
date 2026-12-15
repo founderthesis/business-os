@@ -5,7 +5,9 @@
   "Row 3f019a301a7f81bd9ed6c7020bf96f3d: Claude note line '2026-12-15: Chandrayee asked for the timeline (INBOX:2033); Zoya told her Fri 18 Dec, link on the thread that day'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81098f59e88ea3dc536f",
+  "at": "2026-12-15T06:56:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature Mail 5 timing line (decision 759): collab agreed 2 Dec, go-live on Ranjita's publishing calendar Fri 18 Dec (decision 758); Chandrayee asked for a timeline",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "6a75608f-c1de-4013-aa6b-eca56a12e9f5",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81098f59e88ea3dc536f",
+   "at": "2026-12-15T06:56:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "magicbus-matthew-golive-20261215",
