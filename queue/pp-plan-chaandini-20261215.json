@@ -26,6 +26,12 @@
   {
    "at": "2026-12-15T12:46:01+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T12:50:18+00:00",
+   "by": "post-production",
+   "event": "cancelled",
+   "reason": "Akshay changed the allocation at 18:18 IST, before send; a corrected plan mail follows"
   }
  ],
  "id": "pp-plan-chaandini-20261215",
@@ -33,7 +39,7 @@
  "not_before": "2026-12-15T12:46:00+00:00",
  "rule_version": "routines/post-production.md at 0f0fa4b",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "people:3f119a30-1a7f-81d0-bba2-cc99680ce306"
  ],
