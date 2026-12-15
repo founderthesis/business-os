@@ -6,7 +6,9 @@
   "Claude note line '2026-12-15: Chandrayee asked to be told when the posts are up (INBOX:2043); Zoya said she will'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81af-a98f-c1ad63cbaa3e",
+  "at": "2026-12-15T10:55:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Admin ask noted (wording page, 'Admin ask: noted, added before release'); answers her ask to be told when the posts are up",
@@ -59,6 +61,11 @@
    "evidence": "sent via MCP Emails draft send 09:57Z",
    "provider_id": "64407851-77c2-468e-a62c-a17a610bec66",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81af-a98f-c1ad63cbaa3e",
+   "at": "2026-12-15T10:55:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "tatvacare-stories-noted-20261215",
