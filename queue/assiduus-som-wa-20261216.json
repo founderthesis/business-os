@@ -1,0 +1,53 @@
+{
+ "action_key": "41119a301a7f8123a30dd123f2ab6b39:akshay-wa:2026-12-16",
+ "after_send": [
+  "Activity 'Akshay sent (WhatsApp): check-in to Somdutta' (Kind WhatsApp out, Engagement 41119a301a7f8123a30dd123f2ab6b39, body first line 'Action key: 41119a301a7f8123a30dd123f2ab6b39:akshay-wa:2026-12-16')",
+  "Row: WhatsApp draft cleared, Waiting on Guest or PR, Next action 'Waiting on Somdutta: reply to Akshay's 16 Dec WhatsApp'",
+  "Claude note line '2026-12-16: WhatsApp sent from Akshay's number on his ask'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay",
+  "covers_revision": "WhatsApp draft on the row: 'Hi Som - hope the acquisition went off well!'",
+  "evidence_ref": "notion:41119a301a7f8123a30dd123f2ab6b39:Your call 'send a wa message tomorrow to Som ASSIDUUS Founder entry on whatsapp at 12 noon IST' (15 Dec)"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Hi Som - hope the acquisition went off well!"
+   }
+  ]
+ },
+ "engagement_ref": "41119a301a7f8123a30dd123f2ab6b39",
+ "expect": [
+  {
+   "equals": "Decision pending",
+   "page": "41119a301a7f8123a30dd123f2ab6b39",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T22:43:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "assiduus-som-wa-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T06:30:00+00:00",
+ "recipient_note": "Akshay's own chat with Somdutta, number from People Phone; chat not found by name in Blueticks search 16 Dec 22:5xZ, so it opens by number.",
+ "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3ed19a301a7f8185ba41d4c0a85ad834"
+ ],
+ "voice": "akshay"
+}
