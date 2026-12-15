@@ -6,7 +6,7 @@
   "Claude note line '2026-12-16: Zoya proposed 23:30 JST (8:30 AM CT) on 16, 17 or 18 Dec per Akshay's call; calendar free on all three'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-15T23:55:51+00:00",
    "attempt": "att-nnpmydsmcx",
+   "evidence": null,
    "owner": "cse_019pwcV1YryHLUWh8QJembXC",
-   "parts": {}
+   "parts": {},
+   "provider_id": "d825d253-18a4-42c0-ba82-f5541589a324",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T23:55:51+00:00",
-  "attempt": "att-nnpmydsmcx",
-  "owner": "cse_019pwcV1YryHLUWh8QJembXC"
- },
  "content": {
   "html": "<p>hi Fathima,</p><p>sorry we missed each other yesterday. Akshay can do 8:30 AM CT on most days. would Wed 16, Thu 17 or Fri 18 Dec at 8:30 AM CT suit Suraj for the 30-minute call?</p><p>pick one and I&#x27;ll send the invite.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Re: Potential Podcast Conversation with Suraj Arukil",
@@ -53,6 +51,13 @@
    "attempt": "att-nnpmydsmcx",
    "event": "claimed",
    "owner": "cse_019pwcV1YryHLUWh8QJembXC"
+  },
+  {
+   "at": "2026-12-15T23:56:07+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "d825d253-18a4-42c0-ba82-f5541589a324",
+   "result": "accepted"
   }
  ],
  "id": "nuvento-fathima-2330-slots-20261216",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on Akshay's 15 Dec 15:33Z INBOX:2060 (To Zoya, Cc Fathima): To Fathima, Cc Akshay. Calendar checked 22:5xZ: 23:30 to 00:00 JST free on 16, 17 and 18 Dec.",
  "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full (Rules for Zoya 73317/73317, wording 99830/99830, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2060",
  "to_refs": [
   "people:3f019a301a7f8103b9f3c93ba0793d12"
