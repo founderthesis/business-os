@@ -16,11 +16,23 @@
   "authority": "Routine 2 chain 1 (Tier 1) mail 2, adapted (Tier 1 warm, no fit test, decision of 9 Dec; no promise of the appearance, Akshay 3 Dec); Tier 1 inbound 3 working days after the 10 Dec exchange (decision 375); travel alone doesn't stop a check with the coordinator",
   "evidence_ref": "notion:engagement:42919a301a7f81eca19ce3e4461c7ddc"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T03:56:32+00:00",
+   "attempt": "att-hbvvudmbdn",
+   "owner": "cse_019pwcUzpscAYWiyopQK8Qcq",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-15T03:56:32+00:00",
+  "attempt": "att-hbvvudmbdn",
+  "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
+ },
  "content": {
   "html": "<p>hi Deepa,</p><p>hope Neetish&#x27;s travel is going well. whenever he has 30 minutes, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Feature Opportunity | Smartworks \u2013 The Business of Building at Scale",
@@ -44,6 +56,12 @@
   {
    "at": "2026-12-15T02:52:44+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T03:56:32+00:00",
+   "attempt": "att-hbvvudmbdn",
+   "event": "claimed",
+   "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
   }
  ],
  "id": "smartworks-precall-step2-20261215",
@@ -52,7 +70,7 @@
  "recipient_note": "Reply on Deepa's 10 Dec mail (INBOX:1908, To Zoya only), newest on the thread. To Deepa; Akshay added back in Cc; Pooja and Megha were dropped by her side, not re-added (decision 702).",
  "rule_version": "zoya-slow composer 15 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1908",
  "to_refs": [
   "people:42919a301a7f81d98eb6cf86562112a1"
