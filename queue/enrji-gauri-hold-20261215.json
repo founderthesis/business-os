@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: holding reply to Gauri' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42b19a301a7f81fab352d27326b3616d, body first line 'Action key: 42b19a301a7f81fab352d27326b3616d:hold:msg-uid-zoya-INBOX-2040:2026-12-15T18:00:00+09:00', body the sent text)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81d6-baab-cc8406017e8a",
+  "at": "2026-12-15T10:54:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): a joint feature for both founders is a new ask, on Akshay's list the same wake",
@@ -56,6 +58,11 @@
    "evidence": "sent via MCP Emails draft send 09:55Z",
    "provider_id": "9164ba77-317d-49b6-a7bd-d20b0c817edb",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81d6-baab-cc8406017e8a",
+   "at": "2026-12-15T10:54:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "enrji-gauri-hold-20261215",
