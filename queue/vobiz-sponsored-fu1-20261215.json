@@ -1,0 +1,62 @@
+{
+ "action_key": "3f019a301a7f8124a04cedded2e6808d:followup:seq-1-1:2026-12-11T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored follow-up 1 to Akanksha (Vobiz)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a301a7f8124a04cedded2e6808d:followup:seq-1-1:2026-12-11T00:00:00+09:00, Engagement 3f019a301a7f8124a04cedded2e6808d, body the sent plain text)",
+  "Next action: replace only the segment 'Waiting on Akanksha: Vobiz's go-ahead on the sponsored video, both founders (queued 6 Dec, Outbox vobiz-both-founders-20261206); chase regularly (Akshay, 5 Dec): sponsored follow-ups per Cadences' with 'Zoya [followup seq-1-2 2026-12-22T00:00:00+09:00]: sponsored follow-up 2 (last) to Akanksha on 22 Dec'",
+  "Chase step = 1",
+  "Zoya date = 2026-12-22",
+  "Waiting on: add Zoya; Guest or PR stays",
+  "Last activity = '15 Dec, Zoya to Akanksha: sponsored follow-up 1 (Vobiz)'",
+  "Claude note line '2026-12-15: Zoya sent sponsored follow-up 1 (both options, why-sponsor) to Akanksha, Cc Nidhi and Akshay; follow-up 2 (last) on 22 Dec (5c, decision 664) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 1 / Rules for Zoya: follow-ups 5c: interest shown (commercials, negotiation, both founders asked), follow-up 1 of 2 seven days after our last answer (6 Dec), both options named (decision 664); Akshay 5 Dec: chase regularly",
+  "evidence_ref": "notion:engagement:3f019a301a7f8124a04cedded2e6808d"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42c19a301a7f81f6b313c979d60613d3",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Akanksha,</p><p>has the Vobiz team had a chance to decide on the sponsored video episode with Suman and Vikash? all the details are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>if the video doesn&#x27;t suit them right now, the free written feature on <a href=\"https://founderthesis.com\">founderthesis.com</a> is still open to them.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Exploring a Podcast Opportunity - Vobiz AI",
+  "text": "hi Akanksha,\n\nhas the Vobiz team had a chance to decide on the sponsored video episode with Suman and Vikash? all the details are here: podm.in/why-sponsor\n\nif the video doesn't suit them right now, the free written feature on founderthesis.com is still open to them.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f8124a04cedded2e6808d",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "3f019a301a7f8124a04cedded2e6808d",
+   "property": "Status"
+  },
+  {
+   "equals": "0",
+   "page": "3f019a301a7f8124a04cedded2e6808d",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-15T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T02:52:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "vobiz-sponsored-fu1-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T03:00:00+00:00",
+ "recipient_note": "Reply on Zoya's 6 Dec mail (Sent 2152), the newest on the thread; Akanksha's 4 Dec mail was answered. To Akanksha; Cc Nidhi (Storynmore) and Akshay, as on the previous record.",
+ "rule_version": "zoya-slow composer 15 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2152",
+ "to_refs": [
+  "people:3f019a301a7f81488921dce68eb51cc5"
+ ],
+ "voice": "zoya"
+}
