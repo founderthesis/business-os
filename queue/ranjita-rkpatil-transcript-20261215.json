@@ -6,7 +6,9 @@
   "Claude note line '2026-12-15: chased Ranjita on WhatsApp for R.K. Patil's 3 Dec transcript (Akshay: keep chasing, 12 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-8177-b22c-fb9394f6fadf",
+  "at": "2026-12-15T04:46:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Transcripts are Ranjita's (decisions 644, 646); Akshay, 12 Dec: 'keep chasing ranjita'",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB06F3A342A4ECA431D62",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-8177-b22c-fb9394f6fadf",
+   "at": "2026-12-15T04:46:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-rkpatil-transcript-20261215",
