@@ -12,11 +12,23 @@
   "authority": "Akshay",
   "evidence_ref": "notion:42b19a301a7f81fab352d27326b3616d:Your call 'yes to both' (15 Dec)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T23:54:39+00:00",
+   "attempt": "att-uttxgbuszg",
+   "owner": "cse_019pwcV1YryHLUWh8QJembXC",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-15T23:54:39+00:00",
+  "attempt": "att-uttxgbuszg",
+  "owner": "cse_019pwcV1YryHLUWh8QJembXC"
+ },
  "content": {
   "html": "<p>hi Gauri,</p><p>yes, happy to do one feature covering both Abheet and Chirag. it starts with a 45-minute call with Akshay, so could they pick a slot here, with both of them on the invite: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a>?</p><p>when the article goes live, Akshay will share it on his LinkedIn with Abheet and Chirag as collaborators. could you confirm they&#x27;ll accept the collab request? once the article is scheduled, you&#x27;ll see its go-live date at <a href=\"https://podm.in/calendar\">podm.in/calendar</a>.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast query | Building India's next functional confectionery brand: The ENRJI story",
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-15T22:43:16+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T23:54:39+00:00",
+   "attempt": "att-uttxgbuszg",
+   "event": "claimed",
+   "owner": "cse_019pwcV1YryHLUWh8QJembXC"
   }
  ],
  "id": "enrji-gauri-joint-feature-20261216",
@@ -43,7 +61,7 @@
  "recipient_note": "Reply on INBOX:2040 (Gauri, Cc ad@): To Gauri, Cc Akshay. Zoya's holding reply went 15 Dec; this answers it.",
  "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full (Rules for Zoya 73317/73317, wording 99830/99830, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2040",
  "to_refs": [
   "people:3ed19a301a7f818883faed04f1fd4c6b"
