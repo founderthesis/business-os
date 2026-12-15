@@ -7,7 +7,7 @@
   "Claude note line '2026-12-15: Vanshika asked if the article is live (INBOX:2045); Zoya sent the link with Mail 8's lines, collab request to follow; Zoya's Mail 8 step closed, Ranjita's collab post step stays'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Reply owed (Vanshika asks if the article is live); Free feature Mail 8 lines with its bracketed line (decision 759), adapted because Ranjita's collab post is not up yet, as on TatvaCare 15 Dec",
@@ -17,8 +17,11 @@
   {
    "at": "2026-12-15T09:55:05+00:00",
    "attempt": "att-kjmmbkfmtx",
+   "evidence": "sent via MCP Emails draft send 09:55Z",
    "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "14c86063-fc25-462f-8feb-f8ec881c0293",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T09:55:05+00:00",
-  "attempt": "att-kjmmbkfmtx",
-  "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
- },
  "content": {
   "html": "<p>hi Vanshika,</p><p>yes, Sanjeev's feature is live: <a href=\"https://www.founderthesis.com/p/p-sanjeevs-e3-electricai-bets-on\">founderthesis.com/p/p-sanjeevs-e3-electricai-bets-on</a></p><p>Akshay will share it on his LinkedIn with Sanjeev added as a collaborator. Sanjeev just needs to accept the collab request when it comes in.</p><p>no need for a post from Sanjeev any more, the collab replaces it.</p><p>if anything in the article is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Podcast Opportunity | P. Sanjeev, Founder and CEO of E3 Electric.AI | The Founder Thesis",
@@ -55,6 +53,13 @@
    "attempt": "att-kjmmbkfmtx",
    "event": "claimed",
    "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
+  },
+  {
+   "at": "2026-12-15T09:55:27+00:00",
+   "event": "outcome",
+   "evidence": "sent via MCP Emails draft send 09:55Z",
+   "provider_id": "14c86063-fc25-462f-8feb-f8ec881c0293",
+   "result": "accepted"
   }
  ],
  "id": "e3-sanjeev-live-20261215",
@@ -63,7 +68,7 @@
  "recipient_note": "Reply on INBOX:2045: To Vanshika, Cc Akshay (on her mail) and Ranjita (Mail 8 rule).",
  "rule_version": "zoya-day wake 15 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2045",
  "to_refs": [
   "people:3f019a301a7f8192907cf72773645fb8"
