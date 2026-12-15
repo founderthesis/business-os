@@ -35,6 +35,12 @@
   {
    "at": "2026-12-15T14:43:42+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T14:49:22+00:00",
+   "by": "cse_019pwcV4evvkgnqvCkXUYoRB",
+   "event": "cancelled",
+   "reason": "replaced by the standard answer: Akshay's loop-in hands the thread to Zoya and the 30-minute call is already offered (option already offered, decision 585)"
   }
  ],
  "id": "nutrifresh-durva-hold-20261215",
@@ -43,7 +49,7 @@
  "recipient_note": "Reply on INBOX:2056 (Akshay's loop-in): To Durva, Cc Akshay.",
  "rule_version": "zoya-day wake 15 Dec 23:38 JST (FAST STEP 1 c), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:2056",
  "to_refs": [
   "people:43719a301a7f8151b31ef22f9f792c10"
