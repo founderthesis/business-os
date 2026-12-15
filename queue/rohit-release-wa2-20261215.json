@@ -4,7 +4,9 @@
   "Activity 'Akshay to Rohit Manglik on WhatsApp: release WhatsApp 2' (Kind WhatsApp, Source WhatsApp, Source ID 'wa-send:3ed19a301a7f8151a3e6fdb196f14e6f:release-wa2:2026-12-15', Engagement 3ed19a301a7f8151a3e6fdb196f14e6f, body first line 'Action key: wa-send:3ed19a301a7f8151a3e6fdb196f14e6f:release-wa2:2026-12-15')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81f7a28de10da5e8ba1c",
+  "at": "2026-12-15T08:55:36+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 WhatsApp 2 from Akshay's WhatsApp on a standing approval (decision 601); chat read 08:4xZ, not yet sent",
@@ -108,6 +110,11 @@
    "part": 4,
    "provider_id": "3EB0C1906BC8971A640FA0",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81f7a28de10da5e8ba1c",
+   "at": "2026-12-15T08:55:36+00:00",
+   "event": "applied"
   }
  ],
  "id": "rohit-release-wa2-20261215",
