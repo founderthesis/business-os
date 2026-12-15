@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted: digest' (Source WhatsApp, Source ID 'outbox:zoya-group-digest-15dec-0738', Captured today)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81628d07fb2db36473ac",
+  "at": "2026-12-15T01:01:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "WhatsApp STEP 0c b: digest of rows newly waiting on Akshay and replies on rows he decided, decision 304; replaces the expired zoya-group-digest-14dec-2338",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0A5E3AF100C2623AEF5",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81628d07fb2db36473ac",
+   "at": "2026-12-15T01:01:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-digest-15dec-0738",
