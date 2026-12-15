@@ -12,11 +12,23 @@
   "authority": "C19 Decline, no sponsored offer, {show} = un# (Akshay's Hard Decline, decision 738)",
   "evidence_ref": "notion:43619a301a7f81daba4bc8cccc16b1e3:Tier 'Hard Decline' set by Akshay (15 Dec), Tier acted empty (decision 738)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T23:56:09+00:00",
+   "attempt": "att-fubjqzykmm",
+   "owner": "cse_019pwcV1YryHLUWh8QJembXC",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-15T23:56:09+00:00",
+  "attempt": "att-fubjqzykmm",
+  "owner": "cse_019pwcV1YryHLUWh8QJembXC"
+ },
  "content": {
   "html": "<p>Hi Hugh,</p><p>thanks for proposing Seth for un#. we&#x27;ve gone through the profile, it isn&#x27;t the right fit for the show right now, so we&#x27;ll pass this time.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Raj Gokal @ Solana | Un# Podcast",
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-15T22:47:52+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T23:56:09+00:00",
+   "attempt": "att-fubjqzykmm",
+   "event": "claimed",
+   "owner": "cse_019pwcV1YryHLUWh8QJembXC"
   }
  ],
  "id": "seth-ginns-un-decline-20261216",
@@ -43,7 +61,7 @@
  "recipient_note": "Reply on Hugh's 15 Dec INBOX:2055 (To Zoya, Cc ad@): To Hugh, Cc Akshay. Answers Zoya's 14 Dec 'on Seth, will come back to you'. Show check: un# sheet, no other show's words.",
  "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full (Rules for Zoya 73317/73317, wording 99830/99830, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2055",
  "to_refs": [
   "people:3ed19a301a7f814aa2ebfc7b0b1ad4b8"
