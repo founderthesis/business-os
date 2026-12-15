@@ -5,7 +5,9 @@
   "Claude note line '2026-12-15: Deepika (Burson) replied to precall step 7: Srikanth travelling, she needs more time on dates (INBOX:2051); Zoya sent a thumbs up, Akshay in Cc'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f817f9a65cedc130fc46b",
+  "at": "2026-12-15T12:51:54+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Deepika's 'need some more time' asks nothing of us; once per thread per 7 days (last one 13 Nov). Akshay added back to Cc (decision 702)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "bba10eb5-5d2d-4697-9695-c948a3decf7e",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f817f9a65cedc130fc46b",
+   "at": "2026-12-15T12:51:54+00:00",
+   "event": "applied"
   }
  ],
  "id": "srikanth-deepika-thumbs-20261215",
