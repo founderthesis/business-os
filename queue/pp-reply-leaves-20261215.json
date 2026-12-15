@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya noted leave dates in the Video Team group: Ranjita 23 Dec to 1 Jan, Francis 24 Dec to 3 Jan' (Source WhatsApp, Source ID 'pp-reply:leaves-ranjita-francis:2026-12-15')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f815eb8f0fe9c799d1b91",
+  "at": "2026-12-15T06:49:08+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Answering team asks in the Zoya <> Video Team group (routines/post-production.md section T; decision 787). Akshay asked the team on 14 and 15 Dec to share leave dates there for the allocation.",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB062235807829CFE95ED",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f815eb8f0fe9c799d1b91",
+   "at": "2026-12-15T06:49:08+00:00",
+   "event": "applied"
   }
  ],
  "id": "pp-reply-leaves-20261215",
