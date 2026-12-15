@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent precall step 5 (still represent?) to Samiksha, Akshay in Cc; a no: Park proposals (Tier 2, decisions 366, 656); step 6 on 29 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81df-8c1a-fd1d8a78f09b",
+  "at": "2026-12-15T04:46:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 6 'do you still represent them?' as step 5 (timing used 1 Dec; Samiksha tagged PR contact)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "6dd8a69e-5fb1-4cb0-bb0b-25c496c5fbf6",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81df-8c1a-fd1d8a78f09b",
+   "at": "2026-12-15T04:46:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "paritosh-precall-step5-20261215",
