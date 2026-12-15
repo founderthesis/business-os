@@ -16,11 +16,23 @@
   "authority": "Routine 2 chain 1 (Tier 1) mail 8 'who's been on' as step 7 (milestone and timing angles already used 1 and 8 Dec); peers from the approved show credentials (verified guests); interest check, no promise (Akshay 3 Dec); Tier 1 weekly (decision 375); requeued as a new record per the CTO note of 15 Dec (blocked record stays blocked)",
   "evidence_ref": "notion:engagement:3fb19a301a7f816aa87ff74b7ed6e517"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T09:57:48+00:00",
+   "attempt": "att-qharutvtvk",
+   "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-15T09:57:48+00:00",
+  "attempt": "att-qharutvtvk",
+  "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
+ },
  "content": {
   "html": "<p>hi Deepika,</p><p>Akshay has sat down with Rajendra S. Pawar (NIIT), Sanjeev Bikhchandani (Info Edge) and Bhavin Turakhia (Zeta) on Founder Thesis. would Srikanth still like to share his journey with our audience?</p><p>you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest Pitch: Srikanth Velamakanni, Chairperson of Nasscom | Founder Thesis",
@@ -44,6 +56,12 @@
   {
    "at": "2026-12-15T09:02:16+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T09:57:48+00:00",
+   "attempt": "att-qharutvtvk",
+   "event": "claimed",
+   "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
   }
  ],
  "id": "srikanth-precall-step7-20261215-b",
@@ -52,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 8 Dec step 6 (Sent 2224), latest on the Burson thread; only an out-of-office auto-reply since (no return date). To Deepika (People Email now the Burson address), Cc Akshay.",
  "rule_version": "zoya-slow composer 15 Dec 17:57 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full; requeue of blocked srikanth-precall-step7-20261215 after the CTO set Deepika's Email to the Burson address (Claude note 15 Dec)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2224",
  "to_refs": [
   "people:3fb19a301a7f8138bbd9fd67ab91c777"
