@@ -5,7 +5,9 @@
   "Claude note line '2026-12-15: Zoya sent the Sponsored + paid article offer to Babs (PBA Communications) on her 14 Dec thread (INBOX:2029)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81a39a31f6c65c4edd36",
+  "at": "2026-12-15T12:51:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier Sponsored + paid article pick (decisions 736, 738); wording 'Sponsored + paid article: no organic slot (via PR)'",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "a464bdde-9377-42ef-afc0-49fa29b9fbee",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81a39a31f6c65c4edd36",
+   "at": "2026-12-15T12:51:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "cloud23-ram-spa-offer-20261215",
