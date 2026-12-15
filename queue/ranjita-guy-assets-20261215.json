@@ -1,0 +1,42 @@
+{
+ "action_key": "3f119a301a7f8196ac99de24b5dd4797:release-assets-ask-wa:2026-12-15",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: Ranjita nudge for Guy Tytunovich release assets (Frame link, built2share.in/guy, posts doc)' linked to the row 3f119a301a7f8196ac99de24b5dd4797",
+  "Claude note line '2026-12-15: nudged Ranjita on WhatsApp for the Frame link, built2share.in/guy and posts doc (Mail 2 due today, release 16 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release step 4, Mail 2 waits on the team's links; team asks go by WhatsApp from 14 Dec (zoya-day Release; CTO, 14 Dec)",
+  "evidence_ref": "routines/zoya-day.md Duties: Release 4"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, Guy Tytunovich @ CHEQ (Built to Share) goes live tomorrow, 16 Dec at 12:00 pm IST. could you share 1/ the Frame link (trailer and thumbnails), 2/ confirmation that built2share.in/guy is set up, 3/ the guest posts doc? Mail 2 to Guy goes today once these are in (asked by mail yesterday)"
+   }
+  ]
+ },
+ "engagement_ref": "3f119a301a7f8196ac99de24b5dd4797",
+ "expires": "2026-12-15T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T02:44:37+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-guy-assets-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T02:45:00+00:00",
+ "rule_version": "zoya-day wake 15 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
