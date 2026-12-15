@@ -5,7 +5,9 @@
   "Claude note line '2026-12-15: nudged Ranjita on WhatsApp for the Frame link, short link and posts doc (Mail 2 due today, release 16 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81dd-a8fd-edd78d47801d",
+  "at": "2026-12-15T04:46:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release step 4, Mail 2 waits on the team's links; team asks go by WhatsApp from 14 Dec (zoya-day Release; CTO, 14 Dec)",
@@ -53,6 +55,11 @@
    "part": 1,
    "provider_id": "3EB021D940ED0895332338",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81dd-a8fd-edd78d47801d",
+   "at": "2026-12-15T04:46:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-guy-assets-20261215-b",
