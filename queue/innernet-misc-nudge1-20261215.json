@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent misc nudge 1 to Kanav for Jonna's investor deck (promised 27 Nov call), Akshay in Cc; nudge 2 on 22 Dec (5 working days) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-8157-87fe-df8f7498c04b",
+  "at": "2026-12-15T04:46:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 4 misc chase nudge 1 (promise on the 27 Nov feature call, Gemini notes; nothing received in either inbox since); 7-day limit clear (Mail 5 to Kanav 8 Dec)",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "d79441c8-7ead-4a61-acaf-aae1984a0306",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-8157-87fe-df8f7498c04b",
+   "at": "2026-12-15T04:46:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "innernet-misc-nudge1-20261215",
