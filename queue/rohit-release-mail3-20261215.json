@@ -6,7 +6,9 @@
   "Claude note line '2026-12-15: episode live (YouTube 15 Dec), Akshay's release post up; release Mail 3 and WhatsApp 2 sent'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81ec83aed83609bf6106",
+  "at": "2026-12-15T08:55:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "FT Release v2 Mail 3 (decision 601; routines/zoya-day.md Release step 5): episode live on YouTube 15 Dec, Akshay's release post up 08:30Z",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "ddf00a2f-1970-48e6-b404-b97757971b78",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81ec83aed83609bf6106",
+   "at": "2026-12-15T08:55:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "rohit-release-mail3-20261215",
