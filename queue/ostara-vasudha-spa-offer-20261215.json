@@ -5,7 +5,9 @@
   "Claude note line '2026-12-15: Zoya sent the Sponsored + paid article offer to Deepa (Kommune) as a fresh mail, subject: Vasudha Madhavan <> Founder Thesis Podcast (batch decision 742)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81f8b308f42498c7e21d",
+  "at": "2026-12-15T12:51:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier Sponsored + paid article pick (decisions 736, 738); batch rule decision 742; wording 'Sponsored + paid article: no organic slot (via PR)'",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "b271fe4a-ece7-4f4f-b533-71514ae2d319",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81f8b308f42498c7e21d",
+   "at": "2026-12-15T12:51:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "ostara-vasudha-spa-offer-20261215",
