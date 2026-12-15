@@ -5,7 +5,9 @@
   "Claude note line '2026-12-15: Zoya sent the Tier 2 precall invite to Deepa (Kommune) as a fresh mail, subject: Ganesh Gopalan <> Founder Thesis Podcast (batch decision 742)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f812c91d8d0b3c082dcd9",
+  "at": "2026-12-15T12:51:50+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier 2 pick and Your call 'ask for precall' (decision 738); batch rule decision 742: own fresh mail to the pitcher; wording 'FT precall invite to PR' (Tier 2 line)",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "d36dfa26-5cd9-4bab-99d1-ce0591320eb0",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f812c91d8d0b3c082dcd9",
+   "at": "2026-12-15T12:51:50+00:00",
+   "event": "applied"
   }
  ],
  "id": "gnani-ganesh-precall-invite-20261215",
