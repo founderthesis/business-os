@@ -6,7 +6,7 @@
   "Claude note line '2026-12-15: chased Ranjita on WhatsApp for R.K. Patil's 3 Dec transcript (Akshay: keep chasing, 12 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Transcripts are Ranjita's (decisions 644, 646); Akshay, 12 Dec: 'keep chasing ranjita'",
@@ -17,15 +17,16 @@
    "at": "2026-12-15T03:57:50+00:00",
    "attempt": "att-msumntevwn",
    "owner": "cse_019pwcUzpscAYWiyopQK8Qcq",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-15T03:58:00+00:00",
+     "provider_id": "3EB06F3A342A4ECA431D62",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-15T03:57:50+00:00",
-  "attempt": "att-msumntevwn",
-  "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-msumntevwn",
    "event": "claimed",
    "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
+  },
+  {
+   "at": "2026-12-15T03:58:00+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB06F3A342A4ECA431D62",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-rkpatil-transcript-20261215",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-15T03:30:00+00:00",
  "rule_version": "zoya-day wake 15 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
