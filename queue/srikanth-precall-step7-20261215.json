@@ -1,0 +1,61 @@
+{
+ "action_key": "3fb19a301a7f816aa87ff74b7ed6e517:followup:seq-2-7:2026-12-15T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 7 to Deepika (Srikanth Velamakanni)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3fb19a301a7f816aa87ff74b7ed6e517:followup:seq-2-7:2026-12-15T00:00:00+09:00, Engagement 3fb19a301a7f816aa87ff74b7ed6e517, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup seq-2-7 2026-12-15T00:00:00+09:00]: precall step 7 on 15 Dec (Tier 1 weekly, decision 375)' with 'Zoya [followup seq-2-8 2026-12-22T00:00:00+09:00]: precall step 8 to Deepika on 22 Dec' (other segments stay)",
+  "Chase step = 7",
+  "Zoya date = 2026-12-22",
+  "Waiting on: Zoya and Guest or PR stay",
+  "Last activity = '15 Dec, Zoya to Deepika: precall step 7 (peers)'",
+  "Claude note line '2026-12-15: Zoya sent precall step 7 (peers: Rajendra S. Pawar, Sanjeev Bikhchandani, Bhavin Turakhia) to Deepika, Akshay in Cc; step 8 on 22 Dec (Tier 1 weekly) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 2 chain 1 (Tier 1) mail 8 'who's been on' as step 7 (milestone and timing angles already used 1 and 8 Dec); peers from the approved show credentials (verified guests); interest check, no promise (Akshay 3 Dec); Tier 1 weekly (decision 375)",
+  "evidence_ref": "notion:engagement:3fb19a301a7f816aa87ff74b7ed6e517"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Deepika,</p><p>Akshay has sat down with Rajendra S. Pawar (NIIT), Sanjeev Bikhchandani (Info Edge) and Bhavin Turakhia (Zeta) on Founder Thesis. would Srikanth still like to share his journey with our audience?</p><p>you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Guest Pitch: Srikanth Velamakanni, Chairperson of Nasscom | Founder Thesis",
+  "text": "hi Deepika,\n\nAkshay has sat down with Rajendra S. Pawar (NIIT), Sanjeev Bikhchandani (Info Edge) and Bhavin Turakhia (Zeta) on Founder Thesis. would Srikanth still like to share his journey with our audience?\n\nyou can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3fb19a301a7f816aa87ff74b7ed6e517",
+ "expect": [
+  {
+   "equals": "Booking",
+   "page": "3fb19a301a7f816aa87ff74b7ed6e517",
+   "property": "Status"
+  },
+  {
+   "equals": "6",
+   "page": "3fb19a301a7f816aa87ff74b7ed6e517",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-15T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T02:55:00+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "srikanth-precall-step7-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T03:00:00+00:00",
+ "recipient_note": "Reply on Zoya's 8 Dec step 6 (Sent 2224), latest on the Burson thread, nothing from Deepika since. To Deepika, Cc Akshay.",
+ "rule_version": "zoya-slow composer 15 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2224",
+ "to_refs": [
+  "people:3fb19a301a7f8138bbd9fd67ab91c777"
+ ],
+ "voice": "zoya"
+}
