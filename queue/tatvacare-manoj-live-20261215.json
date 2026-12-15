@@ -5,7 +5,7 @@
   "Row 3f019a301a7f81598b3dc1190a6c4a5e: Next action 'Ranjita: post Manoj's live article on Akshay's LinkedIn with Manoj as collaborator (live 10 Dec)' (Zoya's Mail 8 segment removed), Waiting on Ranjita, Claude note line '2026-12-15: Chandrayee asked for the timeline (INBOX:2035); Zoya sent the live link with Mail 8's lines, collab request to follow; Mail 8 done'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature Mail 8 (decision 759), adapted: the feature is live (10 Dec), Chandrayee asked when it publishes; Ranjita's collab post not yet up, so the collab line says it is coming",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-15T06:55:14+00:00",
    "attempt": "att-aknjjhyvwy",
+   "evidence": null,
    "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "7d953991-88dc-450c-9b6b-6048d04c0c87",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T06:55:14+00:00",
-  "attempt": "att-aknjjhyvwy",
-  "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ"
- },
  "content": {
   "html": "<p>hi Chandrayee,</p><p>good news, Manoj's feature is already live: <a href=\"https://www.founderthesis.com/p/manoj-balajis-tatvacare-bet-follow\">founderthesis.com/p/manoj-balajis-tatvacare-bet-follow</a></p><p>Akshay will share it on his LinkedIn with Manoj added as a collaborator. Manoj just needs to accept the collab request when it comes in.</p><p>if anything in the article is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Request for podcast feature_Manoj Balaji, CEO, TatvaCare",
@@ -53,6 +51,13 @@
    "attempt": "att-aknjjhyvwy",
    "event": "claimed",
    "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ"
+  },
+  {
+   "at": "2026-12-15T06:55:28+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "7d953991-88dc-450c-9b6b-6048d04c0c87",
+   "result": "accepted"
   }
  ],
  "id": "tatvacare-manoj-live-20261215",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on INBOX:2035 (Chandrayee to Zoya, Cc Poorva, ad@); To Chandrayee, Cc Poorva, Akshay.",
  "rule_version": "zoya-day wake 15 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2035",
  "to_refs": [
   "people:3ee19a301a7f8101aa56f7ae076ed3e6"
