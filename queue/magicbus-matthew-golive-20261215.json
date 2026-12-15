@@ -5,7 +5,7 @@
   "Row 3f019a301a7f81bd9ed6c7020bf96f3d: Claude note line '2026-12-15: Chandrayee asked for the timeline (INBOX:2033); Zoya told her Fri 18 Dec, link on the thread that day'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature Mail 5 timing line (decision 759): collab agreed 2 Dec, go-live on Ranjita's publishing calendar Fri 18 Dec (decision 758); Chandrayee asked for a timeline",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-15T06:54:31+00:00",
    "attempt": "att-nraetwwhex",
+   "evidence": null,
    "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "6a75608f-c1de-4013-aa6b-eca56a12e9f5",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T06:54:31+00:00",
-  "attempt": "att-nraetwwhex",
-  "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ"
- },
  "content": {
   "html": "<p>hi Chandrayee,</p><p>Matthew's feature on founderthesis.com is planned for Fri 18 Dec. we'll share the link on this thread the day it goes live.</p><p>when it's live, Akshay will share it on his LinkedIn with Matthew added as a collaborator, so Matthew just needs to accept the collab request.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Next Steps | Matthew Spacie @ Magic Bus India Foundation <> Founder Thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-nraetwwhex",
    "event": "claimed",
    "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ"
+  },
+  {
+   "at": "2026-12-15T06:54:47+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "6a75608f-c1de-4013-aa6b-eca56a12e9f5",
+   "result": "accepted"
   }
  ],
  "id": "magicbus-matthew-golive-20261215",
@@ -62,7 +67,7 @@
  "recipient_note": "Reply on INBOX:2033 (Chandrayee to Zoya, Cc Yugesh, Archana, ad@); To Chandrayee, Cc Yugesh, Archana, Akshay.",
  "rule_version": "zoya-day wake 15 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2033",
  "to_refs": [
   "people:3ee19a301a7f8101aa56f7ae076ed3e6"
