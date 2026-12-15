@@ -179,3 +179,7 @@ Revise, then deliver.
 
 - `references/akshay-voice.md`: how Akshay's own newsletter sounds, with hook and title examples. Read before drafting.
 - `references/voice-palette.md`: Akshay's plain voice (the default) and the named voices for when a story suits one.
+
+## Lessons
+
+- 2026-12-15: once an episode's working doc (copy or editing doc) exists, never write into it again without a yes from the doc's owner or Akshay; put the new text in chat or a note and ask first (Akshay, with Ranjita, Post-production chat: "make sure the docs is not updated by AI, it needs to ask permission befor updating after the first doc is created"; decision 797).

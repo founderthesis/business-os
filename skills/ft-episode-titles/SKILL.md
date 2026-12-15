@@ -73,3 +73,4 @@ That is a coverage checklist, not a quota. Four intents served well beats eight 
 
 ## Lessons
 - 2026-12-08: un# has no title skill of its own; use this one for un# with the un# rules in thumbnail-copy (decision 688 vocabulary, and "we want to win search traffic", Akshay, Ryan Louvar copy doc chat). Front-load the phrase people type (stablecoin yield, GENIUS Act, tokenized money market funds, BlackRock BUIDL); the thumbnail carries the hook. Paired with the "Why Wall Street is moving onchain?" thumbnail: "Why Wall Street Is Moving Onchain | Ryan Louvar, WisdomTree".
+- 2026-12-15: once an episode's working doc (copy or editing doc) exists, never write into it again without a yes from the doc's owner or Akshay; put the new text in chat or a note and ask first (Akshay, with Ranjita, Post-production chat: "make sure the docs is not updated by AI, it needs to ask permission befor updating after the first doc is created"; decision 797).

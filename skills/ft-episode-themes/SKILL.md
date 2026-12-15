@@ -65,3 +65,7 @@ Flag any theme that leans on a "what VCs look for" frame. It is the most reliabl
 - **No em dashes.** Use commas or simple dashes.
 - **Name the weak ones.** If a theme has broad appeal but thin transcript support, say so plainly and rate the alignment honestly. A theme that oversells produces a title that oversells, which produces a viewer who leaves at ninety seconds.
 - Do not write finished copy here. Themes are raw material.
+
+## Lessons
+
+- 2026-12-15: once an episode's working doc (copy or editing doc) exists, never write into it again without a yes from the doc's owner or Akshay; put the new text in chat or a note and ask first (Akshay, with Ranjita, Post-production chat: "make sure the docs is not updated by AI, it needs to ask permission befor updating after the first doc is created"; decision 797).

@@ -86,3 +86,7 @@ From the FT Channel Rules page (https://app.notion.com/p/3d219a301a7f813fa919fe4
 - **Accurate but generous.** These are people FT hosted.
 - Output ready-to-publish copy, not drafts with brackets, except for the episode link placeholder.
 - **Formatting in the copy doc:** headings bold and coloured (teal for sections and recommended picks, purple for alternates), a horizontal rule between posts, the recommended option marked ★.
+
+## Lessons
+
+- 2026-12-15: once an episode's working doc (copy or editing doc) exists, never write into it again without a yes from the doc's owner or Akshay; put the new text in chat or a note and ask first (Akshay, with Ranjita, Post-production chat: "make sure the docs is not updated by AI, it needs to ask permission befor updating after the first doc is created"; decision 797).

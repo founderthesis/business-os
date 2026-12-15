@@ -63,3 +63,4 @@ The same split that governs thumbnail copy applies to anything a viewer reads on
 
 ## Lessons
 - 2026-11-26: "we dont need cinematic title un#" (Akshay, in the Ryan Louvar copy doc chat; decision 684). un# editing docs have no title card tab.
+- 2026-12-15: once an episode's working doc (copy or editing doc) exists, never write into it again without a yes from the doc's owner or Akshay; put the new text in chat or a note and ask first (Akshay, with Ranjita, Post-production chat: "make sure the docs is not updated by AI, it needs to ask permission befor updating after the first doc is created"; decision 797).
