@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Zoya sent Vishal podm.in/30min for the intro call (Outbox vishal-parihar-intro-call-20261215)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81cf8c76f6648b7e4ee3",
+  "at": "2026-12-15T23:11:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's loop-in on the thread (15 Dec 14:16Z, INBOX:2057): \"thanks Vishal, adding Zoya to coordinate\"; slot asks are self-service with podm.in/30min (decision 425)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "9d0089d4-8f62-492c-ae0e-2c8c24211b90",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81cf8c76f6648b7e4ee3",
+   "at": "2026-12-15T23:11:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "vishal-parihar-intro-call-20261215",
