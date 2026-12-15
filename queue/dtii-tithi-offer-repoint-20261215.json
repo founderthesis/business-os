@@ -6,7 +6,9 @@
   "Claude note line '2026-12-15: Tithi (Adfactors) sent Rupesh's profile and themes on Akshay's 9 Dec loop-in (INBOX:2047), no word on the offer; Zoya restated the 12 Dec sponsored route'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81a0-85b5-e70522559156",
+  "at": "2026-12-15T10:54:36+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply owed; Akshay's Tier Sponsored + paid article (decision 736), the approved 'Sponsored + paid article: no organic slot (via PR)' wording restated as their mail missed the 12 Dec offer",
@@ -59,6 +61,11 @@
    "evidence": "sent via MCP Emails draft send 09:54Z",
    "provider_id": "8106af2d-b126-40d4-9cc8-1bc6c0c1cdc4",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81a0-85b5-e70522559156",
+   "at": "2026-12-15T10:54:36+00:00",
+   "event": "applied"
   }
  ],
  "id": "dtii-tithi-offer-repoint-20261215",
