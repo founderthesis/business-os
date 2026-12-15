@@ -29,6 +29,9 @@ Every command prints one JSON document on stdout. A failure prints
   mail <tool> [JSON]       the MCP Emails tool, same arguments as the connector
                            (inbox_list, email_read, email_compose, draft, ...)
 
+  notion upload <page> (--mail MSG[#i] [--inbox ADDR] | --file PATH) [--prop FILES] [--after TEXT] [--text CAPTION]
+                                         put a file on a page (Notion file upload, 20 MB max)
+
   wa ping
   wa send <chat_id> --text TEXT
   wa messages <chat_id> [--since ISO] [--until ISO] [--limit N] [--query TEXT]
@@ -441,6 +444,46 @@ def find_block(block_id, needle, depth=0):
         cursor = d["next_cursor"]
 
 
+def upload_file(name, mime, data):
+    """Notion file upload (single part, up to 20 MB) -> file_upload id."""
+    global _CTX
+    if _CTX is None:
+        _CTX = _ssl()
+    if len(data) > 20 * 1024 * 1024:
+        raise Fail(f"upload: {name} is {len(data)} bytes, over the 20 MB single-part limit")
+    fu = notion("POST", "/file_uploads", {"mode": "single_part", "filename": name, "content_type": mime})
+    b = "bosupload" + os.urandom(8).hex()
+    safe = name.replace('"', "'").replace("\r", " ").replace("\n", " ")
+    body = (f"--{b}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{safe}\"\r\n"
+            f"Content-Type: {mime}\r\n\r\n").encode() + data + f"\r\n--{b}--\r\n".encode()
+    h = {"Content-Type": f"multipart/form-data; boundary={b}", "Notion-Version": NOTION_VERSION}
+    for attempt in range(4):
+        req = urllib.request.Request(f"{NOTION}/file_uploads/{fu['id']}/send", data=body, method="POST", headers=h)
+        try:
+            with urllib.request.urlopen(req, context=_CTX, timeout=180) as r:
+                d = json.loads(r.read().decode())
+                break
+        except urllib.error.HTTPError as e:
+            raw = e.read().decode(errors="replace")
+            if e.code in (429, 500, 502, 503, 504) and attempt < 3:
+                time.sleep(2 ** attempt)
+                continue
+            raise Fail(f"upload send {name}: HTTP {e.code}: {raw[:300]}")
+    if d.get("status") != "uploaded":
+        raise Fail(f"upload {name}: status {d.get('status')}")
+    return fu["id"]
+
+
+def attachment_bytes(spec, inbox):
+    """--mail INBOX:2036 or INBOX:2036#1 -> (filename, mime, bytes) via MCP Emails."""
+    import base64
+    mid, _, idx = spec.partition("#")
+    d = mail_call("email_read", {"inbox": inbox, "action": "attachment", "message_id": mid, "attachment_index": int(idx or 0)})
+    if not d.get("data"):
+        raise Fail(f"no attachment data for {spec}")
+    return d["filename"], d.get("mime_type") or "application/octet-stream", base64.b64decode(d["data"])
+
+
 def cmd_notion(a):
     if a.op == "get":
         return flat_page(notion("GET", f"/pages/{nid(a.target)}"))
@@ -512,6 +555,40 @@ def cmd_notion(a):
         return {"id": pid, "removed_blocks": len(old_ids), "appended_blocks": len(blocks)}
     if a.op == "comment":
         return notion("POST", "/comments", {"parent": {"page_id": nid(a.target)}, "rich_text": rich(a.text or "")})
+    if a.op == "upload":
+        # upload one file onto a page: --mail <msg>[#index] (Zoya's inbox unless --inbox) or --file <path>;
+        # --prop <Files property> adds it to that property, else a file block (after --after text, or at the end)
+        import mimetypes
+        pid = nid(a.target)
+        if a.mail:
+            name, mime, data = attachment_bytes(a.mail, a.inbox or "zoya@myunnati.com")
+        elif a.file:
+            name = os.path.basename(a.file)
+            mime = mimetypes.guess_type(name)[0] or "application/octet-stream"
+            data = open(a.file, "rb").read()
+        else:
+            raise Fail("upload: give --mail or --file")
+        if a.name:
+            name = a.name
+        fid = upload_file(name, mime, data)
+        ref = {"type": "file_upload", "file_upload": {"id": fid}}
+        if a.prop:
+            cur = notion("GET", f"/pages/{pid}")["properties"][a.prop]["files"]
+            keep = [{"name": f["name"], "type": "external", "external": {"url": f["external"]["url"]}} for f in cur if f.get("type") == "external"]
+            keep += [{"name": f["name"], "type": "file_upload", "file_upload": {"id": f["file_upload"]["id"]}} for f in cur if f.get("type") == "file_upload"]
+            notion("PATCH", f"/pages/{pid}", {"properties": {a.prop: {"files": keep + [dict(ref, name=name)]}}})
+            back = notion("GET", f"/pages/{pid}")["properties"][a.prop]["files"]
+            return {"id": pid, "file": name, "bytes": len(data), "prop": a.prop, "files_now": [f["name"] for f in back]}
+        blk = {"type": "file", "file": dict(ref, caption=rich(a.text) if a.text else [], name=name)}
+        if a.after:
+            hit = find_block(pid, a.after)
+            if not hit:
+                raise Fail("upload: --after text not found on the page")
+            anchor, parent = hit
+            d = notion("PATCH", f"/blocks/{parent}/children", {"children": [blk], "position": {"type": "after_block", "after_block": {"id": anchor["id"]}}})
+        else:
+            d = notion("PATCH", f"/blocks/{pid}/children", {"children": [blk]})
+        return {"id": pid, "file": name, "bytes": len(data), "block": d["results"][0]["id"]}
     if a.op == "insert":
         # insert --markdown after the block containing --after (searched depth-first)
         pid = nid(a.target)
@@ -649,7 +726,7 @@ def main(argv=None):
     sub = p.add_subparsers(dest="svc", required=True)
 
     n = sub.add_parser("notion")
-    n.add_argument("op", choices=["get", "body", "schema", "query", "create", "page", "update", "append", "replace", "comment", "search", "trash", "files", "insert", "edit", "comments", "ds-update"])
+    n.add_argument("op", choices=["get", "body", "schema", "query", "create", "page", "update", "append", "replace", "comment", "search", "trash", "files", "insert", "edit", "comments", "ds-update", "upload"])
     n.add_argument("target")
     n.add_argument("--filter")
     n.add_argument("--sorts")
@@ -661,6 +738,11 @@ def main(argv=None):
     n.add_argument("--title")
     n.add_argument("--after", help="insert: text of the block to insert after")
     n.add_argument("--old", help="edit: text inside the block to rewrite")
+    n.add_argument("--mail", help="upload: mail attachment, <message_id>[#index]")
+    n.add_argument("--inbox", help="upload: mailbox for --mail (default Zoya's)")
+    n.add_argument("--file", help="upload: local file path")
+    n.add_argument("--name", help="upload: file name to show")
+    n.add_argument("--prop", help="upload: Files property to add it to, instead of a file block")
 
     m = sub.add_parser("mail")
     m.add_argument("tool")
