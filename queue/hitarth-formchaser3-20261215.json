@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent form chaser 3 (team version, photo offer) to Siddharth, Hitarth in Cc; chaser 4 on 22 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81f5-a270-c61bfffe5efc",
+  "at": "2026-12-15T04:46:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 5 mail 3 (team version, decision 523), 7 days after chaser 2 went (8 Dec); release planned 25 Mar 2027, more than two weeks away",
@@ -70,6 +72,11 @@
    "evidence": null,
    "provider_id": "7b4a6191-1646-4116-89ce-bc027c5af100",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81f5-a270-c61bfffe5efc",
+   "at": "2026-12-15T04:46:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "hitarth-formchaser3-20261215",
