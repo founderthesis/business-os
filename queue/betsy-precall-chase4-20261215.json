@@ -16,11 +16,23 @@
   "authority": "Routine 2 chain 1 (Tier 1) mail 7 'milestone' as chase 4 (Akshay-asked and timing angles already used), numbers from Show credentials, interest check (Akshay 3 Dec); Tier 1 weekly (decision 375)",
   "evidence_ref": "notion:engagement:3f019a301a7f81da9692d252d41f78a4"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T03:51:23+00:00",
+   "attempt": "att-qavtfftjxh",
+   "owner": "cse_019pwcUzpscAYWiyopQK8Qcq",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-15T03:51:23+00:00",
+  "attempt": "att-qavtfftjxh",
+  "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
+ },
  "content": {
   "html": "<p>hi Lauren,</p><p>Founder Thesis now has 1.25mn views on YouTube and 285k+ followers on LinkedIn. would Betsy still like to share her journey with our audience? you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: PODCAST GUEST: Your Board Might Be Costing You Capital",
@@ -44,6 +56,12 @@
   {
    "at": "2026-12-15T02:55:10+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T03:51:23+00:00",
+   "attempt": "att-qavtfftjxh",
+   "event": "claimed",
+   "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
   }
  ],
  "id": "betsy-precall-chase4-20261215",
@@ -52,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 8 Dec chase 3 (Sent 2215), latest, nothing from Lauren since 17 Nov. To Lauren (Betsy's chief of staff), Cc Akshay.",
  "rule_version": "zoya-slow composer 15 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2215",
  "to_refs": [
   "people:41a19a301a7f815a936ceb29f2bdc397"
