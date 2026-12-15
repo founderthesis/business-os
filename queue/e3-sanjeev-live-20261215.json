@@ -7,7 +7,9 @@
   "Claude note line '2026-12-15: Vanshika asked if the article is live (INBOX:2045); Zoya sent the link with Mail 8's lines, collab request to follow; Zoya's Mail 8 step closed, Ranjita's collab post step stays'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-8189-9f54-d56a4789dfef",
+  "at": "2026-12-15T10:54:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply owed (Vanshika asks if the article is live); Free feature Mail 8 lines with its bracketed line (decision 759), adapted because Ranjita's collab post is not up yet, as on TatvaCare 15 Dec",
@@ -60,6 +62,11 @@
    "evidence": "sent via MCP Emails draft send 09:55Z",
    "provider_id": "14c86063-fc25-462f-8feb-f8ec881c0293",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-8189-9f54-d56a4789dfef",
+   "at": "2026-12-15T10:54:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "e3-sanjeev-live-20261215",
