@@ -12,13 +12,25 @@
   "authority": "FT Release v2 Mail 3 (decision 601; routines/zoya-day.md Release step 5): episode live on YouTube 15 Dec, Akshay's release post up 08:30Z",
   "evidence_ref": "notion:engagement:3ed19a301a7f8151a3e6fdb196f14e6f"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T08:51:01+00:00",
+   "attempt": "att-pzcuxyhzwn",
+   "owner": "cse_019pwcV1CTeNWSuKd33E6Eis",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3ed19a301a7f8124a56cdeb2f7bb390c",
   "people:40719a301a7f81229cebf6ae22bfed51",
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-15T08:51:01+00:00",
+  "attempt": "att-pzcuxyhzwn",
+  "owner": "cse_019pwcV1CTeNWSuKd33E6Eis"
+ },
  "content": {
   "html": "<p>hey Rohit,</p><p>it's live! <a href=\"https://podm.in/infobay\">podm.in/infobay</a></p><p>Akshay's post, with you as collaborator: <a href=\"https://www.linkedin.com/posts/akshay-datt_your-data-could-be-worth-millions-call-activity-7538520778770755584-N6Z-\">https://www.linkedin.com/posts/akshay-datt_your-data-could-be-worth-millions-call-activity-7538520778770755584-N6Z-</a> (if the collab request is still pending, accepting it puts the post on your profile too)</p><p>1/ tomorrow, a post of your own, options here: <a href=\"https://docs.google.com/document/d/1EjRKQ_M3QzO5q0aHtaMrFpz-zLv4uGnIjbNEY0wD-YI/edit?tab=t.0\">post options</a></p><p>2/ a post from InfoBay.AI's page</p><p>3/ if your team can engage with it, even better</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: InfoBay Episode releasing Tuesday, 15 Dec | Founder Thesis pod",
@@ -37,6 +49,12 @@
   {
    "at": "2026-12-15T08:42:25+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T08:51:01+00:00",
+   "attempt": "att-pzcuxyhzwn",
+   "event": "claimed",
+   "owner": "cse_019pwcV1CTeNWSuKd33E6Eis"
   }
  ],
  "id": "rohit-release-mail3-20261215",
@@ -45,7 +63,7 @@
  "recipient_note": "Reply on the release thread (Akshay's Mail 1, INBOX:1961), as Mail 2: To Rohit, Cc as Mail 2 (stakeholder, Akshay, team@).",
  "rule_version": "zoya-day wake 15 Dec 17:38 JST (Release step 5), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1961",
  "to_refs": [
   "people:3ed19a301a7f817b8931e1902b746f9a"
