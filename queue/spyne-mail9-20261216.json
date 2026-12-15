@@ -1,0 +1,55 @@
+{
+ "action_key": "3ed19a301a7f81b68d05c102ba22adda:mail9:2026-12-16",
+ "after_send": [
+  "Activity 'Zoya sent: Mail 9 (podm.in/calendar) to Shrasti' (Kind Email out, Source MCP Emails, Engagement 3ed19a301a7f81b68d05c102ba22adda, body first line 'Action key: 3ed19a301a7f81b68d05c102ba22adda:mail9:2026-12-16')",
+  "Claude note line (top): '2026-12-16: Mail 9 sent (podm.in/calendar), one-time catch-up'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Mail 9 one-time catch-up (Akshay, 15 Dec: 'include sending of podm.in/calendar link to all FT features - especially once the call is done and publishing is pending with us')",
+  "evidence_ref": "routines/zoya-day.md FEATURE COLLAB"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ed19a301a7f81249ed1c8b940c0e76d",
+  "people:42919a301a7f81d0aa5aca6d0251c6c3",
+  "people:42b19a301a7f816bb7a7df700412f7be",
+  "people:42b19a301a7f81adbd87e6100cec3954",
+  "people:42b19a301a7f8131b7ebdd758f309ef1",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Shrasti,</p><p>thanks again for Sanjay's time with Akshay. we're working on the feature now.</p><p>you can see when it's planned to go live here: podm.in/calendar (dates there can still move, so do check it again closer to the day). we'll share the link on this thread once it's live.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Spyne Episode releasing on Mon 7 Dec | Founder Thesis pod",
+  "text": "hi Shrasti,\n\nthanks again for Sanjay's time with Akshay. we're working on the feature now.\n\nyou can see when it's planned to go live here: podm.in/calendar (dates there can still move, so do check it again closer to the day). we'll share the link on this thread once it's live.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3ed19a301a7f81b68d05c102ba22adda",
+ "expect": [
+  {
+   "equals": "Collab agreed",
+   "page": "3ed19a301a7f81b68d05c102ba22adda",
+   "property": "Feature"
+  }
+ ],
+ "expires": "2026-12-16T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T22:58:16+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "spyne-mail9-20261216",
+ "mode": "live",
+ "not_before": "2026-12-15T22:57:25+00:00",
+ "rule_version": "composer 16 Dec catch-up, wording page 'Free feature: the LinkedIn collab' Mail 9 read 15 Dec, decisions 759 and 799",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1780",
+ "to_refs": [
+  "people:3ed19a301a7f811abd5cc43cfa426f3e"
+ ],
+ "voice": "zoya"
+}
