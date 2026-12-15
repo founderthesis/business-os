@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent precall step 7 (peers: Rajendra S. Pawar, Sanjeev Bikhchandani, Bhavin Turakhia) to Deepika, Akshay in Cc; step 8 on 22 Dec (Tier 1 weekly) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-8121-8b96-ef2445235b82",
+  "at": "2026-12-15T10:54:55+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) mail 8 'who's been on' as step 7 (milestone and timing angles already used 1 and 8 Dec); peers from the approved show credentials (verified guests); interest check, no promise (Akshay 3 Dec); Tier 1 weekly (decision 375); requeued as a new record per the CTO note of 15 Dec (blocked record stays blocked)",
@@ -67,6 +69,11 @@
    "evidence": "sent via MCP Emails draft send 09:58Z",
    "provider_id": "19ae36d4-6ae7-499d-8bfd-5eb1b65462af",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-8121-8b96-ef2445235b82",
+   "at": "2026-12-15T10:54:55+00:00",
+   "event": "applied"
   }
  ],
  "id": "srikanth-precall-step7-20261215-b",
