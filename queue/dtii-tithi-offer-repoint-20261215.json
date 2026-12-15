@@ -6,7 +6,7 @@
   "Claude note line '2026-12-15: Tithi (Adfactors) sent Rupesh's profile and themes on Akshay's 9 Dec loop-in (INBOX:2047), no word on the offer; Zoya restated the 12 Dec sponsored route'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Reply owed; Akshay's Tier Sponsored + paid article (decision 736), the approved 'Sponsored + paid article: no organic slot (via PR)' wording restated as their mail missed the 12 Dec offer",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-15T09:54:24+00:00",
    "attempt": "att-bcnfzpcutb",
+   "evidence": "sent via MCP Emails draft send 09:54Z",
    "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1",
-   "parts": {}
+   "parts": {},
+   "provider_id": "8106af2d-b126-40d4-9cc8-1bc6c0c1cdc4",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T09:54:24+00:00",
-  "attempt": "att-bcnfzpcutb",
-  "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
- },
  "content": {
   "html": "<p>hi Tithi,</p><p>thanks for sending Rupesh's profile and the themes.</p><p>just to make sure you saw my note of 12 Dec on this thread: we can't offer an organic slot on Founder Thesis right now. the only way we can feature Rupesh is through our sponsored route, with pricing starting at INR 20,000 (or USD 250).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "RE: Exploring interaction opportunity for Mr. Rupesh Kuche, Founder & Managing Director, Digital Trust Infrastructure India ltd",
@@ -54,6 +52,13 @@
    "attempt": "att-bcnfzpcutb",
    "event": "claimed",
    "owner": "cse_019pwcV2P3QkiuAjrDFmZcX1"
+  },
+  {
+   "at": "2026-12-15T09:54:48+00:00",
+   "event": "outcome",
+   "evidence": "sent via MCP Emails draft send 09:54Z",
+   "provider_id": "8106af2d-b126-40d4-9cc8-1bc6c0c1cdc4",
+   "result": "accepted"
   }
  ],
  "id": "dtii-tithi-offer-repoint-20261215",
@@ -62,7 +67,7 @@
  "recipient_note": "Reply on INBOX:2047: To Tithi, Cc Ria and Akshay (all on her mail).",
  "rule_version": "zoya-day wake 15 Dec 17:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2047",
  "to_refs": [
   "people:43119a301a7f813b8f95d4d0393784f5"
