@@ -6,7 +6,7 @@
   "Claude note line '2026-12-15: episode live (YouTube 15 Dec), Akshay's release post up; release Mail 3 and WhatsApp 2 sent'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "FT Release v2 Mail 3 (decision 601; routines/zoya-day.md Release step 5): episode live on YouTube 15 Dec, Akshay's release post up 08:30Z",
@@ -16,8 +16,11 @@
   {
    "at": "2026-12-15T08:51:01+00:00",
    "attempt": "att-pzcuxyhzwn",
+   "evidence": null,
    "owner": "cse_019pwcV1CTeNWSuKd33E6Eis",
-   "parts": {}
+   "parts": {},
+   "provider_id": "ddf00a2f-1970-48e6-b404-b97757971b78",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T08:51:01+00:00",
-  "attempt": "att-pzcuxyhzwn",
-  "owner": "cse_019pwcV1CTeNWSuKd33E6Eis"
- },
  "content": {
   "html": "<p>hey Rohit,</p><p>it's live! <a href=\"https://podm.in/infobay\">podm.in/infobay</a></p><p>Akshay's post, with you as collaborator: <a href=\"https://www.linkedin.com/posts/akshay-datt_your-data-could-be-worth-millions-call-activity-7538520778770755584-N6Z-\">https://www.linkedin.com/posts/akshay-datt_your-data-could-be-worth-millions-call-activity-7538520778770755584-N6Z-</a> (if the collab request is still pending, accepting it puts the post on your profile too)</p><p>1/ tomorrow, a post of your own, options here: <a href=\"https://docs.google.com/document/d/1EjRKQ_M3QzO5q0aHtaMrFpz-zLv4uGnIjbNEY0wD-YI/edit?tab=t.0\">post options</a></p><p>2/ a post from InfoBay.AI's page</p><p>3/ if your team can engage with it, even better</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: InfoBay Episode releasing Tuesday, 15 Dec | Founder Thesis pod",
@@ -55,6 +53,13 @@
    "attempt": "att-pzcuxyhzwn",
    "event": "claimed",
    "owner": "cse_019pwcV1CTeNWSuKd33E6Eis"
+  },
+  {
+   "at": "2026-12-15T08:52:18+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "ddf00a2f-1970-48e6-b404-b97757971b78",
+   "result": "accepted"
   }
  ],
  "id": "rohit-release-mail3-20261215",
@@ -63,7 +68,7 @@
  "recipient_note": "Reply on the release thread (Akshay's Mail 1, INBOX:1961), as Mail 2: To Rohit, Cc as Mail 2 (stakeholder, Akshay, team@).",
  "rule_version": "zoya-day wake 15 Dec 17:38 JST (Release step 5), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1961",
  "to_refs": [
   "people:3ed19a301a7f817b8931e1902b746f9a"
