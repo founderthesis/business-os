@@ -5,7 +5,7 @@
   "Claude note line '2026-12-15: nudged Ranjita on WhatsApp for the Frame link, short link and posts doc (Mail 2 due today, release 16 Dec)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release step 4, Mail 2 waits on the team's links; team asks go by WhatsApp from 14 Dec (zoya-day Release; CTO, 14 Dec)",
@@ -16,15 +16,16 @@
    "at": "2026-12-15T03:57:44+00:00",
    "attempt": "att-xxhfhebhwz",
    "owner": "cse_019pwcUzpscAYWiyopQK8Qcq",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-15T03:57:58+00:00",
+     "provider_id": "3EB021D940ED0895332338",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-15T03:57:44+00:00",
-  "attempt": "att-xxhfhebhwz",
-  "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +46,13 @@
    "attempt": "att-xxhfhebhwz",
    "event": "claimed",
    "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
+  },
+  {
+   "at": "2026-12-15T03:57:58+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB021D940ED0895332338",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-guy-assets-20261215-b",
@@ -52,7 +60,7 @@
  "not_before": "2026-12-15T03:30:00+00:00",
  "rule_version": "zoya-day wake 15 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
