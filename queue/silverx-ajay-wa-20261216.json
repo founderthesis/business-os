@@ -1,0 +1,53 @@
+{
+ "action_key": "41119a301a7f81b3bf58cfaafc4c5fa1:akshay-wa:2026-12-16",
+ "after_send": [
+  "Activity 'Akshay sent (WhatsApp): check-in to Ajay Jain' (Kind WhatsApp out, Engagement 41119a301a7f81b3bf58cfaafc4c5fa1, body first line 'Action key: 41119a301a7f81b3bf58cfaafc4c5fa1:akshay-wa:2026-12-16')",
+  "Row: WhatsApp draft cleared, Waiting on Guest or PR, Next action 'Waiting on Ajay Jain: reply to Akshay's 16 Dec WhatsApp'",
+  "Claude note line '2026-12-16: WhatsApp sent from Akshay's number on his ask'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay",
+  "covers_revision": "WhatsApp draft on the row: 'GM sir, hope things are going well!'",
+  "evidence_ref": "notion:41119a301a7f81b3bf58cfaafc4c5fa1:Your call 'send a wa message to Ajay at 8am IST' (15 Dec)"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "GM sir, hope things are going well!"
+   }
+  ]
+ },
+ "engagement_ref": "41119a301a7f81b3bf58cfaafc4c5fa1",
+ "expect": [
+  {
+   "equals": "Decision pending",
+   "page": "41119a301a7f81b3bf58cfaafc4c5fa1",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T05:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T22:43:44+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "silverx-ajay-wa-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T02:30:00+00:00",
+ "recipient_note": "Akshay's own chat with Ajay Jain, number from People Phone; chat not found by name in Blueticks search 16 Dec 22:5xZ, so it opens by number.",
+ "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3ed19a301a7f8199b00cedcf17b881c7"
+ ],
+ "voice": "akshay"
+}
