@@ -6,7 +6,7 @@
   "Claude note line '2026-12-16: Zoya sent Sponsored + paid article: no organic slot (via PR) for Calvin on Akshay's Tier pick'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Sponsored + paid article: no organic slot (via PR), wording page (decision 736, 738)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-15T23:54:19+00:00",
    "attempt": "att-qtxucwwbxk",
+   "evidence": null,
    "owner": "cse_019pwcV1YryHLUWh8QJembXC",
-   "parts": {}
+   "parts": {},
+   "provider_id": "664765d0-3b9c-4fd4-856e-90140a364491",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T23:54:19+00:00",
-  "attempt": "att-qtxucwwbxk",
-  "owner": "cse_019pwcV1YryHLUWh8QJembXC"
- },
  "content": {
   "html": "<p>hi team,</p><p>thanks for proposing Calvin for Founder Thesis - Akshay loves what Calvin is building at Business Is F&#x27;n Hard.</p><p>unfortunately we can&#x27;t offer an organic slot on Founder Thesis right now. the only way we can feature Calvin is through our sponsored route, with pricing starting at USD 250 (or INR 20,000).</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Loved the Shailesh Dhuri episode + a guest idea",
@@ -53,6 +51,13 @@
    "attempt": "att-qtxucwwbxk",
    "event": "claimed",
    "owner": "cse_019pwcV1YryHLUWh8QJembXC"
+  },
+  {
+   "at": "2026-12-15T23:54:37+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "664765d0-3b9c-4fd4-856e-90140a364491",
+   "result": "accepted"
   }
  ],
  "id": "bifh-calvin-sa-20261216",
@@ -61,7 +66,7 @@
  "recipient_note": "Reply on the pitch thread's latest message msg:INBOX:2019 (Akshay's loop-in or the PR's reply, Zoya on it): To the PR, Cc Akshay. USD first: guest company invoices outside India.",
  "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full (Rules for Zoya 73317/73317, wording 99830/99830, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2019",
  "to_refs": [
   "people:43619a301a7f81689968d4885033df71"
