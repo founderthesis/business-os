@@ -6,7 +6,9 @@
   "Claude note line '2026-12-15: Akshay looped Zoya in on Jheel's 15 Dec mail (11:39Z); Zoya sent the holding reply, Akshay's timeline and India dates ask stays on his list'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81e5ad33ff7852326bd2",
+  "at": "2026-12-15T14:50:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): Jheel's 15 Dec ask (recording timeline, Akshay's January India dates) needs Akshay; his ask is already on the row. Akshay looped Zoya in on 15 Dec 11:39Z (INBOX:2053)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent-2473-278178c2-f2f9-4cf5-bd73-fac79a3cdf04",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81e5ad33ff7852326bd2",
+   "at": "2026-12-15T14:50:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "nuflower-jheel-hold-20261215",
