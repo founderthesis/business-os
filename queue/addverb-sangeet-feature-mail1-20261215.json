@@ -5,7 +5,9 @@
   "Row 43219a301a7f81d59242fc4f1fffe136: Status Interested, Feature Collab asked, Waiting on Guest or PR, Next action 'Waiting on Shubhangi: Sangeet books the 45-min feature call (podm.in/ft-feature) and confirms the LinkedIn collab (asked 15 Dec) | Zoya: collab Chaser 1 on 18 Dec if no confirmation', Next date 2026-12-18, Zoya date 2026-12-18, Claude note line '2026-12-15: Shubhangi picked the free feature (INBOX:2038); Zoya sent collab Mail 1 (decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f81958129fc6efec72bfd",
+  "at": "2026-12-15T06:56:05+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Option already offered (Rules for Zoya, Akshay 11 Dec): Shubhangi picked the free written feature from the repeat-guest options Akshay's Sponsored pick sent 12 Dec; 'Free feature: the LinkedIn collab' Mail 1 (decision 759)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "ae145ad2-afda-48ff-a959-98c0ace66f39",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f81958129fc6efec72bfd",
+   "at": "2026-12-15T06:56:05+00:00",
+   "event": "applied"
   }
  ],
  "id": "addverb-sangeet-feature-mail1-20261215",
