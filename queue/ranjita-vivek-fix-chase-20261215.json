@@ -6,7 +6,9 @@
   "Zoya date 2026-12-16"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81bb-9250-d3ea684192a4",
+  "at": "2026-12-15T05:02:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature correction, daily chase to Ranjita (decision 748, Akshay, 6 Dec)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0A74A872555E64F9238",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81bb-9250-d3ea684192a4",
+   "at": "2026-12-15T05:02:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261215",
