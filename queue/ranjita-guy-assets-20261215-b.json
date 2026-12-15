@@ -11,8 +11,20 @@
   "authority": "Release step 4, Mail 2 waits on the team's links; team asks go by WhatsApp from 14 Dec (zoya-day Release; CTO, 14 Dec)",
   "evidence_ref": "routines/zoya-day.md Duties: Release 4"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-15T03:57:44+00:00",
+   "attempt": "att-xxhfhebhwz",
+   "owner": "cse_019pwcUzpscAYWiyopQK8Qcq",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-15T03:57:44+00:00",
+  "attempt": "att-xxhfhebhwz",
+  "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-15T02:59:54+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T03:57:44+00:00",
+   "attempt": "att-xxhfhebhwz",
+   "event": "claimed",
+   "owner": "cse_019pwcUzpscAYWiyopQK8Qcq"
   }
  ],
  "id": "ranjita-guy-assets-20261215-b",
@@ -34,7 +52,7 @@
  "not_before": "2026-12-15T03:30:00+00:00",
  "rule_version": "zoya-day wake 15 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
