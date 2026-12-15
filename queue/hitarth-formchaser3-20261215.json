@@ -1,0 +1,64 @@
+{
+ "action_key": "3f019a301a7f81db8540d8a7bfeb377b:followup:seq-5-3:2026-12-15T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: form chaser 3 (team version) to Siddharth (Hitarth Dadia)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a301a7f81db8540d8a7bfeb377b:followup:seq-5-3:2026-12-15T00:00:00+09:00, Engagement 3f019a301a7f81db8540d8a7bfeb377b, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup seq-5-3 2026-12-15T00:00:00+09:00]: form chaser 3 on 15 Dec' with 'Zoya [followup seq-5-4 2026-12-22T00:00:00+09:00]: form chaser 4 on 22 Dec' (other segments stay)",
+  "Chase step = 3",
+  "Zoya date = 2026-12-22",
+  "Waiting on: Guest or PR and Zoya stay",
+  "Last activity = '15 Dec, Zoya to Siddharth: form chaser 3 (photo offer)'",
+  "Claude note line '2026-12-15: Zoya sent form chaser 3 (team version, photo offer) to Siddharth, Hitarth in Cc; chaser 4 on 22 Dec (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 5 mail 3 (team version, decision 523), 7 days after chaser 2 went (8 Dec); release planned 25 Mar 2027, more than two weeks away",
+  "evidence_ref": "notion:engagement:3f019a301a7f81db8540d8a7bfeb377b"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f019a301a7f8137ab22ea3ea4bee029",
+  "people:40219a301a7f81bca91fc1579973a85b",
+  "people:42919a301a7f81378ee8e656d6b35885",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Siddharth,</p><p>I can fill in the info and assets for Hitarth&#x27;s episode on your behalf. just reply with a hi-res photo of Hitarth (at least 1000 px wide, face clearly visible) and I&#x27;ll take the rest from Hitarth&#x27;s LinkedIn and NOFILTR.Group&#x27;s site.</p><p>or if you&#x27;d prefer to fill it in yourself: <a href=\"https://podm.in/thank-you\">podm.in/thank-you</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Gratitude! | Hitarth @ NOFILTR.Group <> Founder Thesis",
+  "text": "hi Siddharth,\n\nI can fill in the info and assets for Hitarth's episode on your behalf. just reply with a hi-res photo of Hitarth (at least 1000 px wide, face clearly visible) and I'll take the rest from Hitarth's LinkedIn and NOFILTR.Group's site.\n\nor if you'd prefer to fill it in yourself: podm.in/thank-you\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81db8540d8a7bfeb377b",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3f019a301a7f81db8540d8a7bfeb377b",
+   "property": "Status"
+  },
+  {
+   "equals": "2",
+   "page": "3f019a301a7f81db8540d8a7bfeb377b",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-15T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T02:55:11+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "hitarth-formchaser3-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T03:00:00+00:00",
+ "recipient_note": "Reply on Zoya's 8 Dec chaser 2 (Sent 2219), latest, nothing from Alphabet Media since. To Siddharth; Cc Hitarth, Shweta (Alphabet Media), team@ and Akshay, as on that message.",
+ "rule_version": "zoya-slow composer 15 Dec 11:44 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/Sent Mail:2219",
+ "to_refs": [
+  "people:3fa19a301a7f81d0ba1ce6a02381c019"
+ ],
+ "voice": "zoya"
+}
