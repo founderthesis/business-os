@@ -5,7 +5,9 @@
   "Row 42919a301a7f81eca19ce3e4461c7ddc: Claude note line '2026-12-15: Deepa: no slot for Neetish yet (travel); proposed Ganesh Gopalan (Gnani AI) and Vasudha Madhavan (Ostara Advisors); Zoya sent the decision 372 line; both on Akshay's list on their own rows'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f8157a8e3ccea9ff5932e",
+  "at": "2026-12-15T06:56:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "A different guest is proposed (decision 372): the only reply is the noted line; Akshay decides on Ganesh Gopalan and Vasudha Madhavan",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "b0f9bfa3-ae8c-4ec0-aaf7-1b251ba578b8",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f8157a8e3ccea9ff5932e",
+   "at": "2026-12-15T06:56:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "smartworks-deepa-newguests-holding-20261215b",
