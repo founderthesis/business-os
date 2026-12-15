@@ -5,7 +5,9 @@
   "Row 42019a301a7f81e7bbe3fd8e2d15640d: Claude note line '2026-12-15: Kanav sent Jonna's investor deck (INBOX:2036, innernet-deck 2M.pdf); Zoya thanked him; deck kept under From their team on this page'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f815c8537c3d22c67c5b6",
+  "at": "2026-12-15T06:56:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Acknowledgement of a file shared (decision 200); the deck was a courtesy (decision 792), nothing more asked",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "bcb4548a-85f7-4f75-8068-1feb635b1b88",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f815c8537c3d22c67c5b6",
+   "at": "2026-12-15T06:56:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "innernet-kanav-deck-thanks-20261215",
