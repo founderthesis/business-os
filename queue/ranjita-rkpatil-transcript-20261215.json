@@ -1,0 +1,43 @@
+{
+ "action_key": "3f019a301a7f81c88babf69213d5eba4:team:transcript:2026-12-15",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: transcript chase to Ranjita for R.K. Patil (3 Dec recording)' linked to the row 3f019a301a7f81c88babf69213d5eba4",
+  "Next action: in the segment 'Ranjita: send R.K. Patil's 3 Dec transcript (chased 12 Dec, Akshay: keep chasing)' change 'chased 12 Dec' to 'chased 12 and 15 Dec'",
+  "Claude note line '2026-12-15: chased Ranjita on WhatsApp for R.K. Patil's 3 Dec transcript (Akshay: keep chasing, 12 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Transcripts are Ranjita's (decisions 644, 646); Akshay, 12 Dec: 'keep chasing ranjita'",
+  "evidence_ref": "notion:page:3f019a301a7f81c88babf69213d5eba4"
+ },
+ "attempts": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Ranjita, still pending: the transcript of R.K. Patil @ Vayavya Labs (Founder Thesis), recorded 3 Dec. could you send it here or attach it to the Episode?"
+   }
+  ]
+ },
+ "engagement_ref": "3f019a301a7f81c88babf69213d5eba4",
+ "expires": "2026-12-15T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T02:59:38+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-rkpatil-transcript-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T03:30:00+00:00",
+ "rule_version": "zoya-day wake 15 Dec 11:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
