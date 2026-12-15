@@ -36,6 +36,12 @@
   {
    "at": "2026-12-15T06:46:05+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-15T06:47:04+00:00",
+   "by": "zoya-day 15:38 wake",
+   "event": "cancelled",
+   "reason": "wrong engagement id in record; requeued as smartworks-deepa-newguests-holding-20261215b"
   }
  ],
  "id": "smartworks-deepa-newguests-holding-20261215",
@@ -44,7 +50,7 @@
  "recipient_note": "Reply on INBOX:2039 (Deepa to Zoya, Cc ad@, Kirti, Pooja); To Deepa, Cc Kirti, Pooja, Akshay.",
  "rule_version": "zoya-day wake 15 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:2039",
  "to_refs": [
   "people:42919a301a7f81d98eb6cf86562112a1"
