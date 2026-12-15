@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya noted leave dates in the Video Team group: Ranjita 23 Dec to 1 Jan, Francis 24 Dec to 3 Jan' (Source WhatsApp, Source ID 'pp-reply:leaves-ranjita-francis:2026-12-15')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Answering team asks in the Zoya <> Video Team group (routines/post-production.md section T; decision 787). Akshay asked the team on 14 and 15 Dec to share leave dates there for the allocation.",
@@ -15,16 +15,17 @@
    "at": "2026-12-15T05:51:00+00:00",
    "attempt": "att-jbwgpremwu",
    "owner": "cse_019pwcV4cdmWeVfFFBmSZzos",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-15T05:51:13+00:00",
+     "provider_id": "3EB062235807829CFE95ED",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-15T05:51:00+00:00",
-  "attempt": "att-jbwgpremwu",
-  "owner": "cse_019pwcV4cdmWeVfFFBmSZzos"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-jbwgpremwu",
    "event": "claimed",
    "owner": "cse_019pwcV4cdmWeVfFFBmSZzos"
+  },
+  {
+   "at": "2026-12-15T05:51:13+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB062235807829CFE95ED",
+   "result": "accepted"
   }
  ],
  "id": "pp-reply-leaves-20261215",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-15T05:47:00+00:00",
  "rule_version": "routines/post-production.md at 60fa20a",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Video Team"
  ],
