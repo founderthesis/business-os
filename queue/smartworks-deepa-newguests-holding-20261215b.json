@@ -5,7 +5,7 @@
   "Row 42919a301a7f81eca19ce3e4461c7ddc: Claude note line '2026-12-15: Deepa: no slot for Neetish yet (travel); proposed Ganesh Gopalan (Gnani AI) and Vasudha Madhavan (Ostara Advisors); Zoya sent the decision 372 line; both on Akshay's list on their own rows'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "A different guest is proposed (decision 372): the only reply is the noted line; Akshay decides on Ganesh Gopalan and Vasudha Madhavan",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-15T06:54:49+00:00",
    "attempt": "att-bwgaprsnyq",
+   "evidence": null,
    "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b0f9bfa3-ae8c-4ec0-aaf7-1b251ba578b8",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T06:54:49+00:00",
-  "attempt": "att-bwgaprsnyq",
-  "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ"
- },
  "content": {
   "html": "<p>thanks Deepa, noted. will come back to you shortly.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Feature Opportunity | Smartworks \u2013 The Business of Building at Scale",
@@ -54,6 +52,13 @@
    "attempt": "att-bwgaprsnyq",
    "event": "claimed",
    "owner": "cse_019pwcV1mWjqk1ga2FzKufeJ"
+  },
+  {
+   "at": "2026-12-15T06:55:08+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "b0f9bfa3-ae8c-4ec0-aaf7-1b251ba578b8",
+   "result": "accepted"
   }
  ],
  "id": "smartworks-deepa-newguests-holding-20261215b",
@@ -62,7 +67,7 @@
  "recipient_note": "Reply on INBOX:2039 (Deepa to Zoya, Cc ad@, Kirti, Pooja); To Deepa, Cc Kirti, Pooja, Akshay.",
  "rule_version": "zoya-day wake 15 Dec 15:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2039",
  "to_refs": [
   "people:42919a301a7f81d98eb6cf86562112a1"
