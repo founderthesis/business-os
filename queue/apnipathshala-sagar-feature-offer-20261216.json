@@ -1,0 +1,54 @@
+{
+ "action_key": "3fa19a301a7f8102a628fef7079e98b3:akshay-call:feature-offer:2026-12-16",
+ "after_send": [
+  "Activity 'Zoya sent: free feature offer to Sagar (Apni Pathshala), podm.in/ft-feature, collab ask' (Kind Email out, Engagement 3fa19a301a7f8102a628fef7079e98b3, body first line 'Action key: 3fa19a301a7f8102a628fef7079e98b3:akshay-call:feature-offer:2026-12-16')",
+  "Next action: 'Waiting on Sagar: book the 45-minute feature call at podm.in/ft-feature and confirm the collab (Zoya sent 16 Dec)'; Waiting on Guest or PR; Feature Collab asked; Zoya date 19 Dec (Chaser 1)",
+  "Claude note line '2026-12-16: Zoya sent Sagar the free feature offer (Akshay's call 15 Dec), fresh thread since Zoya isn't on the ad@ thread (decision 380)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay",
+  "evidence_ref": "notion:3fa19a301a7f8102a628fef7079e98b3:Your call 'send them the ft write up feature offer - Akshay would be happy to publish a text feature about Apnipathshala built off a conversation' (15 Dec)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:43319a301a7f8173b886ebd6e929362d",
+  "people:43719a301a7f810f9611c537ab299a9a",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Sagar,</p><p>writing on behalf of Akshay, picking up from your note to him yesterday.</p><p>Akshay would be happy to publish a free written feature on Apni Pathshala on founderthesis.com (~300k monthly search impressions), built from a 45-minute conversation with you. you can pick a slot that suits you here: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a></p><p>when the article goes live, Akshay will share it on his LinkedIn with you as a collaborator, so it shows on both profiles. could you confirm you&#x27;ll accept the collab request when it comes in? that&#x27;s the only thing we ask in return.</p><p>best,<br>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "Sagar @ Apni Pathshala <> Founder Thesis",
+  "text": "hi Sagar,\n\nwriting on behalf of Akshay, picking up from your note to him yesterday.\n\nAkshay would be happy to publish a free written feature on Apni Pathshala on founderthesis.com (~300k monthly search impressions), built from a 45-minute conversation with you. you can pick a slot that suits you here: podm.in/ft-feature\n\nwhen the article goes live, Akshay will share it on his LinkedIn with you as a collaborator, so it shows on both profiles. could you confirm you'll accept the collab request when it comes in? that's the only thing we ask in return.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3fa19a301a7f8102a628fef7079e98b3",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3fa19a301a7f8102a628fef7079e98b3",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T13:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T22:43:14+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "apnipathshala-sagar-feature-offer-20261216",
+ "mode": "live",
+ "not_before": "2026-12-15T22:55:00+00:00",
+ "recipient_note": "Fresh mail from Zoya (decision 380: Zoya not on Sagar's ad@ thread, loop-in paused): To Sagar, Cc Saurav, Malpani (both on Sagar's 15 Dec mail) and Akshay.",
+ "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full (Rules for Zoya 73317/73317, wording 99830/99830, Cadences 6834/6834, Client show mails 31004/31004)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "to_refs": [
+  "people:3fa19a301a7f8117bc68f2f6ece404de"
+ ],
+ "voice": "zoya"
+}
