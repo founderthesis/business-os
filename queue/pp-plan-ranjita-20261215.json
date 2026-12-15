@@ -1,0 +1,41 @@
+{
+ "action_key": "pp-plan-ranjita:2026-12-15",
+ "after_send": [
+  "Activity Note 'Zoya mailed Ranjita the work plan, 16 Dec to 8 Jan' (Source Email, Source ID 'pp-plan-ranjita-20261215', People 3f119a30-1a7f-81e5-a8c8-d907e62035d2)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay, 15 Dec, Post-production chat: \"make sure you tell chaandini or ranjita their work... make sure you let her know prior if she have to work beforehand\"; decision 787 (team mail about post-production), decision 786 (Ranjita and Chaandini by email)",
+  "evidence_ref": "notion:page:43719a301a7f816ab2b9e1d27c82c28d"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Ranjita,</p><p>sharing your plan up to your leave, and what&#x27;s waiting when you&#x27;re back. Akshay has seen it.</p><p>the four working docs are the ones everything else waits on: Nandini records the VO the day after each doc, and Francis cuts the trailer the day after that, before he goes on leave on 24 Dec. each doc carries the trailer plan, the VO script and the cinematic title.</p><p>day by day:</p><div>Tue 15 Dec: Ramki Gaddipati intro script and copy. Rohit Manglik Substack article</div><div>Wed 16 Dec: Vineet Agarwal working doc. Ankush Tiwari feature</div><div>Thu 17 Dec: Niraj Hutheesing working doc. Ramki social posts. Richa Jaggi&#x27;s feature is with Chaandini, please do it together with her as her walkthrough</div><div>Fri 18 Dec: Mayank Kumar working doc. Naresh Kumar Kumawat feature. schedule Rohit&#x27;s LinkedIn newsletter for Sat 19 Dec</div><div>Mon 21 Dec: Ankit Anand working doc. Ramki release: YouTube, LinkedIn post, Substack article</div><div>Tue 22 Dec: Matthew (Magic Bus) feature. Vineet social posts</div><p>one ask before you go: Chaandini runs the publishing from 23 Dec to 3 Jan and it&#x27;s new to her. please give her an hour by Mon 21 Dec on the feature steps, the release-day steps, the newsletter and the logins.</p><p>what changed today, from Akshay: final package is no longer a task. there is no insight post any more, each episode gets the release post and one newsletter on the weekend after it. a release day carries only the release post on Akshay&#x27;s LinkedIn, and features go one a day on the other weekdays.</p><p>when you&#x27;re back:</p><div>Mon 4 Jan: Bhaskar Sunkara working doc. Niraj release: YouTube, LinkedIn post, Substack article</div><div>Tue 5 Jan: Mayank social posts. Varun Mukhi feature</div><div>Wed 6 Jan: Ankit Anand social posts. Shashwath TR feature</div><div>Thu 7 Jan: Bhaskar social posts. Mayank release: YouTube, LinkedIn post, Substack article</div><div>Fri 8 Jan: Abhinav Parashar working doc. Sandeep Shah feature</div><p>the same list is on your tab of the Team tasks board in Notion, named Ranjita. if a day looks too heavy, tell me and I&#x27;ll move it.</p><p>best,</p><p>Zoya \u2728</p>",
+  "new_thread": true,
+  "subject": "your work plan before leave, and from 4 Jan",
+  "text": "hey Ranjita,\nsharing your plan up to your leave, and what's waiting when you're back. Akshay has seen it.\nthe four working docs are the ones everything else waits on: Nandini records the VO the day after each doc, and Francis cuts the trailer the day after that, before he goes on leave on 24 Dec. each doc carries the trailer plan, the VO script and the cinematic title.\nday by day:\n  Tue 15 Dec: Ramki Gaddipati intro script and copy. Rohit Manglik Substack article\n  Wed 16 Dec: Vineet Agarwal working doc. Ankush Tiwari feature\n  Thu 17 Dec: Niraj Hutheesing working doc. Ramki social posts. Richa Jaggi's feature is with Chaandini, please do it together with her as her walkthrough\n  Fri 18 Dec: Mayank Kumar working doc. Naresh Kumar Kumawat feature. schedule Rohit's LinkedIn newsletter for Sat 19 Dec\n  Mon 21 Dec: Ankit Anand working doc. Ramki release: YouTube, LinkedIn post, Substack article\n  Tue 22 Dec: Matthew (Magic Bus) feature. Vineet social posts\none ask before you go: Chaandini runs the publishing from 23 Dec to 3 Jan and it's new to her. please give her an hour by Mon 21 Dec on the feature steps, the release-day steps, the newsletter and the logins.\nwhat changed today, from Akshay: final package is no longer a task. there is no insight post any more, each episode gets the release post and one newsletter on the weekend after it. a release day carries only the release post on Akshay's LinkedIn, and features go one a day on the other weekdays.\nwhen you're back:\n  Mon 4 Jan: Bhaskar Sunkara working doc. Niraj release: YouTube, LinkedIn post, Substack article\n  Tue 5 Jan: Mayank social posts. Varun Mukhi feature\n  Wed 6 Jan: Ankit Anand social posts. Shashwath TR feature\n  Thu 7 Jan: Bhaskar social posts. Mayank release: YouTube, LinkedIn post, Substack article\n  Fri 8 Jan: Abhinav Parashar working doc. Sandeep Shah feature\nthe same list is on your tab of the Team tasks board in Notion, named Ranjita. if a day looks too heavy, tell me and I'll move it.\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "notion:page:43719a301a7f816ab2b9e1d27c82c28d",
+ "expect": [],
+ "expires": "2026-12-16T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-15T12:46:03+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pp-plan-ranjita-20261215",
+ "mode": "live",
+ "not_before": "2026-12-15T12:46:00+00:00",
+ "rule_version": "routines/post-production.md at 0f0fa4b",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a30-1a7f-81e5-a8c8-d907e62035d2"
+ ],
+ "voice": "zoya"
+}
