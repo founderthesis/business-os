@@ -34,7 +34,7 @@ Release rhythm (decision 790, Akshay, 14 Dec; this replaces the rhythm in step 0
 
 Step 2 above, from "When Sarika or Akshay confirms": this chat sets Planned release, logs it and replies in the group; the release mails that follow are the wakes' (zoya-day.md step 2 now says so). Confirmation asks and date talk with Sarika happen in the Zoya <> Team group as before.
 
-Release Mail 1 trigger (decision 789, Akshay, 14 Dec): the wakes send release Mail 1 at 7 days before release with no approval, on every show, once Planned release is filled and the Release calendar row carries the same date. So both must be exact at all times: move them together in the same write, read both back, and tell the CTO session the same run when a date moves inside 7 days of release (the wake sends the correction). Before an episode comes within 8 days of release, its date must be confirmed by Sarika or Akshay; if it isn't, chase in Zoya <> Team that run and put it in the run record.
+Release Mail 1 trigger (decision 789, Akshay, 14 Dec): the wakes put release Mail 1 to Ranjita in her WhatsApp chat 8 days before release and send it from ad@ at 7 days on her ok (Akshay doesn't approve it), on every show, once Planned release is filled and the Release calendar row carries the same date. So both must be exact at all times: move them together in the same write, read both back, and tell the CTO session the same run when a date moves inside 7 days of release (the wake sends the correction). Before an episode comes within 8 days of release, its date must be confirmed by Sarika or Akshay; if it isn't, chase in Zoya <> Team that run and put it in the run record.
 
 ## C. Publishing calendar (moved from the wakes)
 
