@@ -5,7 +5,7 @@
   "Claude note line '2026-12-16: Zoya sent Vishal podm.in/30min for the intro call (Outbox vishal-parihar-intro-call-20261215)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's loop-in on the thread (15 Dec 14:16Z, INBOX:2057): \"thanks Vishal, adding Zoya to coordinate\"; slot asks are self-service with podm.in/30min (decision 425)",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-15T14:53:01+00:00",
    "attempt": "att-rdhpgfdvfm",
+   "evidence": null,
    "owner": "cse_019pwcV4xWMVJsKPNSAivosC",
-   "parts": {}
+   "parts": {},
+   "provider_id": "9d0089d4-8f62-492c-ae0e-2c8c24211b90",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-15T14:53:01+00:00",
-  "attempt": "att-rdhpgfdvfm",
-  "owner": "cse_019pwcV4xWMVJsKPNSAivosC"
- },
  "content": {
   "html": "<p>hey Vishal,</p><p>thanks for the invite. you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a>, and we can fix the recording date from there.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Invitation | Akshay Datt \u00d7 Vishal Parihar",
@@ -52,6 +50,13 @@
    "attempt": "att-rdhpgfdvfm",
    "event": "claimed",
    "owner": "cse_019pwcV4xWMVJsKPNSAivosC"
+  },
+  {
+   "at": "2026-12-15T14:53:42+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "9d0089d4-8f62-492c-ae0e-2c8c24211b90",
+   "result": "accepted"
   }
  ],
  "id": "vishal-parihar-intro-call-20261215",
@@ -60,7 +65,7 @@
  "recipient_note": "Reply on INBOX:2057 (Akshay's loop-in): To Vishal, Cc Akshay.",
  "rule_version": "zoya-day wake 15 Dec 23:38 JST (FAST STEP 1), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2057",
  "to_refs": [
   "people:43719a301a7f8162a3dae305553bf0f0"
