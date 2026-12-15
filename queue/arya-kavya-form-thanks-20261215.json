@@ -5,7 +5,9 @@
   "Claude note line '2026-12-15: Kavya confirmed the form (INBOX:2048); Zoya thanked her, nothing more needed until release'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-81cd-96ab-ed3c585159b9",
+  "at": "2026-12-15T10:54:31+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Form-filled reply (decision 622): Guest form already in (row Form filled)",
@@ -59,6 +61,11 @@
    "evidence": "sent via MCP Emails draft send 09:53Z",
    "provider_id": "b6d36095-9fc8-4849-8e79-5a46f0010c32",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-81cd-96ab-ed3c585159b9",
+   "at": "2026-12-15T10:54:31+00:00",
+   "event": "applied"
   }
  ],
  "id": "arya-kavya-form-thanks-20261215",
