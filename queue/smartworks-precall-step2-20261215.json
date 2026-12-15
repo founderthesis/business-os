@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent precall step 2 (chain 1, Tier 1, warm) to Deepa, Akshay in Cc; step 3 on 18 Dec (Tier 1 inbound, 3 working days) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-8167-8416-fc44cd223b55",
+  "at": "2026-12-15T04:47:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) mail 2, adapted (Tier 1 warm, no fit test, decision of 9 Dec; no promise of the appearance, Akshay 3 Dec); Tier 1 inbound 3 working days after the 10 Dec exchange (decision 375); travel alone doesn't stop a check with the coordinator",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "20272d4a-57d8-4753-bfd4-d0b55877a3b8",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-8167-8416-fc44cd223b55",
+   "at": "2026-12-15T04:47:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "smartworks-precall-step2-20261215",
