@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya replied to Durva (Vicara PR): next step is Sanket's 30-minute call with Akshay at podm.in/30min, commercials answer (decision 396)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a301a7f8176bed5e93a18428f2b",
+  "at": "2026-12-15T23:11:50+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Commercials asked before the precall, full answer (decision 396; wording page): Akshay's call on this row is Sanket's 30-minute call (asked 8 Dec), and his 15 Dec 14:16Z loop-in on Durva's re-pitch hands the thread to Zoya (option already offered, Akshay 11 Dec; decision 585)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "bff337a9-e50d-48f7-a241-958559b9df4b",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a301a7f8176bed5e93a18428f2b",
+   "at": "2026-12-15T23:11:50+00:00",
+   "event": "applied"
   }
  ],
  "id": "nutrifresh-durva-call-20261215",
