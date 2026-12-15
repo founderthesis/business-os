@@ -10,7 +10,9 @@
   "Claude note line '2026-12-15: Zoya sent precall step 5 (timing) to Kanika, Cc Jaspreet and Akshay; step 6 on 22 Dec (PR cadence) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43719a30-1a7f-8173-a904-c215999c5505",
+  "at": "2026-12-15T04:47:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 (Tier 1.5) mail 5 'timing'; PR coordination 5 working days after the 8 Dec step 4 (Kanika wrote 18 Nov: November or December at the latest)",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "0f586873-a00b-4444-a8d1-39b4d7160132",
    "result": "accepted"
+  },
+  {
+   "activity": "43719a30-1a7f-8173-a904-c215999c5505",
+   "at": "2026-12-15T04:47:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "saurabhk-precall-step5-20261215",
