@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: precall invite sent to Mehak (Tier 2), Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f815ab6bfc8f1a16d6e66",
+  "at": "2026-12-16T15:03:56+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's call 'ask for precall' (Your call, 16 Dec), Tier 2; FT precall invite to PR (wording page); decisions 235, 654",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpmail c23bf7a0-d559-4254-938a-fb485bbc6c70",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f815ab6bfc8f1a16d6e66",
+   "at": "2026-12-16T15:03:56+00:00",
+   "event": "applied"
   }
  ],
  "id": "sova-tanveer-precall-invite-20261216",
