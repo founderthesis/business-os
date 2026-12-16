@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya told Jheel Akshay has no India visit planned and asked about the sponsored option (Akshay's call)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8127-8c2f-c516266c7bb5",
+  "at": "2026-12-16T00:48:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "3e3f8292-439c-453b-9bf9-bd4cfe7bbb19",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8127-8c2f-c516266c7bb5",
+   "at": "2026-12-16T00:48:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "nuflower-jheel-sponsored-ask-20261216",
