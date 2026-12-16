@@ -11,9 +11,21 @@
   "authority": "Feature correction check (decision 748, Akshay, 6 Dec): Ranjita saying done is not proof; reply to her 05:54Z 'Done - tell them'",
   "evidence_ref": "routines/zoya-day.md Duties: free written feature, step 5"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T06:52:34+00:00",
+   "attempt": "att-cjsfgnbdxq",
+   "owner": "cse_019pwcV31EmMMCUB9xcbYRi7",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-16T06:52:34+00:00",
+  "attempt": "att-cjsfgnbdxq",
+  "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
+ },
  "content": {
   "parts": [
    {
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-16T06:50:10+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T06:52:34+00:00",
+   "attempt": "att-cjsfgnbdxq",
+   "event": "claimed",
+   "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
   }
  ],
  "id": "ranjita-hosmac-notlive-20261216",
@@ -36,7 +54,7 @@
  "not_before": "2026-12-16T06:50:00+00:00",
  "rule_version": "zoya-day wake 16 Dec 15:38 JST (cse_019pwcV35wXSWw4eTwbPVJSx), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
