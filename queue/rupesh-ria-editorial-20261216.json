@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Ria asked for an editorial interaction; Zoya replied: no organic slot, sponsored route from INR 20,000 (S+A wording, decision 736)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8113-b5c0-f817960e706b",
+  "at": "2026-12-16T08:48:54+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored + paid article (12 Dec, decision 736): editorial ask answered with the approved 'Sponsored + paid article: no organic slot (via PR)' wording plus the approved influencer line (decision 196), adapted under 40% (decision 152)",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "1f4f5f14-7f1d-4be2-9db1-9ca9fd5be067",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8113-b5c0-f817960e706b",
+   "at": "2026-12-16T08:48:54+00:00",
+   "event": "applied"
   }
  ],
  "id": "rupesh-ria-editorial-20261216",
