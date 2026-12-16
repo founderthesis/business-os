@@ -16,7 +16,14 @@
   "authority": "Routine 2 chain 1 (Tier 1) mail 1; Tier 1 inbound PR cadence, 3 working days after the 12 Dec ask (decision 375); link named as a 30-minute planning call (decision 569)",
   "evidence_ref": "notion:engagement:43119a301a7f810c868ff2614263a7f4"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T02:56:57+00:00",
+   "attempt": "att-sxaasuandq",
+   "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:43319a301a7f813a9c5ed4beccdd658f",
   "people:3f019a301a7f81a1b879c1c794b267ce",
@@ -24,6 +31,11 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-16T02:56:57+00:00",
+  "attempt": "att-sxaasuandq",
+  "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
+ },
  "content": {
   "html": "<p>hi Deepa,</p><p>any update on a pre-recording planning call with Satish? it's 30 minutes with Akshay to shape the conversation, and you can book the 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: MediBuddy founders on building India's largest digital healthcare company | Founder Thesis",
@@ -47,6 +59,12 @@
   {
    "at": "2026-12-16T02:49:18+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T02:56:57+00:00",
+   "attempt": "att-sxaasuandq",
+   "event": "claimed",
+   "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
   }
  ],
  "id": "medibuddy-precall-step1-20261216",
@@ -55,7 +73,7 @@
  "recipient_note": "Reply on Zoya's 11 Dec 23:58Z precall invite (the thread's latest, nothing from Digitalflake since). To Deepa (Via), Cc Shreya, Shree, Prateeti (Digitalflake) and Akshay, as on the latest message.",
  "rule_version": "zoya-slow composer 16 Dec 11:40 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/All Mail:7027",
  "to_refs": [
   "people:3ed19a301a7f815aa995d4618983d727"
