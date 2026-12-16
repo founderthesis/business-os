@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent Sagar the free feature offer (Akshay's call 15 Dec), fresh thread since Zoya isn't on the ad@ thread (decision 380)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81a7-8989-cf675b014059",
+  "at": "2026-12-16T00:47:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "b9719cdd-a7c0-4b52-8817-b809fa83f3b7",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81a7-8989-cf675b014059",
+   "at": "2026-12-16T00:47:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "apnipathshala-sagar-feature-offer-20261216",
