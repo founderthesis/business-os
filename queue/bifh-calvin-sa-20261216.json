@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent Sponsored + paid article: no organic slot (via PR) for Calvin on Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8189-9b03-e844f0f5d20c",
+  "at": "2026-12-16T00:47:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored + paid article: no organic slot (via PR), wording page (decision 736, 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "664765d0-3b9c-4fd4-856e-90140a364491",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8189-9b03-e844f0f5d20c",
+   "at": "2026-12-16T00:47:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "bifh-calvin-sa-20261216",
