@@ -5,7 +5,7 @@
   "Claude note line '2026-12-16: precall invite sent to Mehak (Tier 2), Akshay's call'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's call 'ask for precall' (Your call, 16 Dec), Tier 2; FT precall invite to PR (wording page); decisions 235, 654",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-16T14:53:31+00:00",
    "attempt": "att-ndumthhkkk",
+   "evidence": null,
    "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpmail c23bf7a0-d559-4254-938a-fb485bbc6c70",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T14:53:31+00:00",
-  "attempt": "att-ndumthhkkk",
-  "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7"
- },
  "content": {
   "html": "<p>hey Mehak!</p><p>thanks for sending Tanveer's profile our way.</p><p>we'd love to kick this off with an informal 30 min call with Tanveer. it's how we start with every guest: it helps us understand his journey and venture and find the angle our audience will enjoy most.</p><p>Could you grab a slot here? <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>just add Tanveer's email when you book, and everyone gets a calendar invite with a Meet link.</p><p>A bit about us, for the team there:</p><ul><li>600+ founders interviewed so far (<a href=\"https://podm.in/guest-list\">podm.in/guest-list</a>), including Manish Sabharwal, Sanjeev Bikhchandani, Amit Jain (CarDekho), Jaydeep Barman (Rebel Foods), Dinesh Agarwal (IndiaMART), Bhavin Turakhia (Zeta) and Rajendra S. Pawar (NIIT)</li><li>285k+ followers on LinkedIn, 50k+ of them director level and above</li><li>1.25mn views on YouTube, and 250k+ downloads across 20+ audio apps</li><li>55% of our mobile listeners are on an iPhone</li><li>300k+ Google search impressions a month for guest profiles on founderthesis.com</li></ul><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Guest Recommendation | Tanveer Singh, Co-founder & CEO, Sova",
@@ -52,6 +50,13 @@
    "attempt": "att-ndumthhkkk",
    "event": "claimed",
    "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7"
+  },
+  {
+   "at": "2026-12-16T14:54:08+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpmail c23bf7a0-d559-4254-938a-fb485bbc6c70",
+   "result": "accepted"
   }
  ],
  "id": "sova-tanveer-precall-invite-20261216",
@@ -60,7 +65,7 @@
  "recipient_note": "Latest INBOX:2065 from Akshay (ad@), To Mehak and Zoya: To Mehak, Cc Akshay.",
  "rule_version": "rules-gate wake 16 Dec 23:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2065",
  "to_refs": [
   "people:43719a301a7f81c7819ecff0079d835e"
