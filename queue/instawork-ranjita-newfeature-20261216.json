@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent: new feature ask to Ranjita for Vaibhav Pandey (16 Dec)' linked to 41e19a301a7f810aa1e7d8b7fafc7ca5"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f81e3b680d99eeebecdf8",
+  "at": "2026-12-16T15:03:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature after the call: Zoya WhatsApps Ranjita 'new feature for founderthesis.com' (routines/zoya-day.md, free written feature 3/, decisions 636, 641, 645)",
@@ -60,6 +62,11 @@
    "part": 1,
    "provider_id": "3EB0D4B5769E2C58F55464",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f81e3b680d99eeebecdf8",
+   "at": "2026-12-16T15:03:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "instawork-ranjita-newfeature-20261216",
