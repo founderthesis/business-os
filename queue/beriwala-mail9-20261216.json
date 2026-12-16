@@ -5,7 +5,9 @@
   "Claude note line (top): '2026-12-16: Mail 9 sent (podm.in/calendar), one-time catch-up'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8175-94d7-c4787714ab2a",
+  "at": "2026-12-16T00:47:34+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Mail 9 one-time catch-up (Akshay, 15 Dec: 'include sending of podm.in/calendar link to all FT features - especially once the call is done and publishing is pending with us')",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "8b42448a-9afd-47d7-abc2-850d8e6f649d",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8175-94d7-c4787714ab2a",
+   "at": "2026-12-16T00:47:34+00:00",
+   "event": "applied"
   }
  ],
  "id": "beriwala-mail9-20261216",
