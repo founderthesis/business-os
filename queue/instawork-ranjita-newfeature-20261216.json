@@ -10,9 +10,21 @@
   "authority": "Free feature after the call: Zoya WhatsApps Ranjita 'new feature for founderthesis.com' (routines/zoya-day.md, free written feature 3/, decisions 636, 641, 645)",
   "evidence_ref": "notion:engagement:41e19a301a7f810aa1e7d8b7fafc7ca5"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T11:53:39+00:00",
+   "attempt": "att-juhgfxnuce",
+   "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN",
+   "parts": {}
+  }
+ ],
  "cc_refs": null,
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-16T11:53:39+00:00",
+  "attempt": "att-juhgfxnuce",
+  "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN"
+ },
  "content": {
   "parts": [
    {
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-16T10:50:52+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T11:53:39+00:00",
+   "attempt": "att-juhgfxnuce",
+   "event": "claimed",
+   "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN"
   }
  ],
  "id": "instawork-ranjita-newfeature-20261216",
@@ -41,7 +59,7 @@
  "not_before": "2026-12-16T10:45:00+00:00",
  "rule_version": "rules-gate wake 16 Dec 19:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
