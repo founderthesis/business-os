@@ -5,7 +5,9 @@
   "Claude note line (top): '2026-12-16: Mail 9 sent (podm.in/calendar), one-time catch-up'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81c7-ac6c-d0dd37c37c85",
+  "at": "2026-12-16T00:48:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Mail 9 one-time catch-up (Akshay, 15 Dec: 'include sending of podm.in/calendar link to all FT features - especially once the call is done and publishing is pending with us')",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "c21e5a18-3251-487e-90c3-0e46159a6759",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81c7-ac6c-d0dd37c37c85",
+   "at": "2026-12-16T00:48:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "spyne-mail9-20261216",
