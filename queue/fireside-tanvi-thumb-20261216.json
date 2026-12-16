@@ -1,0 +1,51 @@
+{
+ "action_key": "42819a301a7f812d803cf7a1d839e196:reply:msg-INBOX-2081",
+ "after_send": [
+  "Activity 'Zoya sent: emoji acknowledgement to Tanvi (Dipanjan Basu, Fireside)' (Kind Email out, Source ID msgid of the send, body first line 'Action key: 42819a301a7f812d803cf7a1d839e196:reply:msg-INBOX-2081', Engagement 42819a301a7f812d803cf7a1d839e196)",
+  "Claude note line '2026-12-16: Tanvi: shared the calendar link with Fireside, they'll book on Dipanjan's availability; Zoya sent the emoji acknowledgement (decision 404); precall step 2 stays on 21 Dec'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement of an update with no ask (decision 404)",
+  "evidence_ref": "notion:engagement:42819a301a7f812d803cf7a1d839e196"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p>",
+  "subject": "Re: Podcast Guest Opportunity | Fireside Ventures",
+  "text": "\ud83d\udc4d"
+ },
+ "engagement_ref": "42819a301a7f812d803cf7a1d839e196",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "42819a301a7f812d803cf7a1d839e196",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T08:43:39+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "fireside-tanvi-thumb-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T08:45:00+00:00",
+ "recipient_note": "Reply on Tanvi (Dipanjan Basu, Fireside)'s mail (msg:INBOX:2081), To and Cc as on that message.",
+ "rule_version": "zoya-day wake 16 Dec 17:38 JST (cse_019pwcV3t1iNn3iQTHjSm3Ta), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2081",
+ "to_refs": [
+  "people:3f019a301a7f814a938bdbb254ffa91c"
+ ],
+ "voice": "zoya"
+}
