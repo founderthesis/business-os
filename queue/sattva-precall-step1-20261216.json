@@ -1,0 +1,56 @@
+{
+ "action_key": "3f019a30-1a7f-8155-8469-c5656555b14a:followup:seq-2-1:2026-12-09T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 1 to Paritosh (Adrija Agarwal, Sattva Ventures)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a30-1a7f-8155-8469-c5656555b14a:followup:seq-2-1:2026-12-09T00:00:00+09:00, Engagement 3f019a301a7f81558469c5656555b14a, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup seq-2-1 2026-12-09T00:00:00+09:00]: precall step 1 to Paritosh on 16 Dec' with 'Zoya [followup seq-2-2 2026-12-23T00:00:00+09:00]: precall step 2 to Paritosh on 23 Dec' (other segments stay)",
+  "Chase step = 1",
+  "Zoya date = 2026-12-23",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '16 Dec, Zoya to Paritosh: precall step 1 (Adrija Agarwal)'",
+  "Claude note line '2026-12-16: Zoya sent precall step 1 (chain 2, interest check) to Paritosh, Cc Akshay; step 2 on 23 Dec (7-day per thread, PR cadence) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 2 chain 2 (Tier 2) mail 1, interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); PR weekly limit has room this week (decision 354: Paritosh 0 of 2 since Mon 14 Dec)",
+  "evidence_ref": "notion:engagement:3f019a301a7f81558469c5656555b14a"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Paritosh,</p><p>any update from Adrija on the prelim call? if she'd still like to share her journey with our audience, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Editorial Feature / Podcast Proposal: Adrija Agarwal (President & Founder, Sattva Ventures)",
+  "text": "hi Paritosh,\n\nany update from Adrija on the prelim call? if she'd still like to share her journey with our audience, you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81558469c5656555b14a",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81558469c5656555b14a",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T02:47:07+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "sattva-precall-step1-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T02:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 7 Dec thumbs-up (the thread's latest; Paritosh's 7 Dec 'will check with Adrija' before it, nothing since). To Paritosh (Communicate India, Via), Cc Akshay, as on the latest message. Second Paritosh mail today is Emiza on its own thread (2 a week, decision 354).",
+ "rule_version": "zoya-slow composer 16 Dec 11:40 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:6326",
+ "to_refs": [
+  "people:42919a301a7f8199b9efd4e44d2ffe60"
+ ],
+ "voice": "zoya"
+}
