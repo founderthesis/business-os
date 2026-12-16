@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent Sponsored + paid article: no organic slot (via PR) for Rob on Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8136-9ae2-dada720c7216",
+  "at": "2026-12-16T00:49:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored + paid article: no organic slot (via PR), wording page (decision 736, 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "28a97afa-e950-4d7b-9691-b27a0599b344",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8136-9ae2-dada720c7216",
+   "at": "2026-12-16T00:49:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "tokenminds-rob-sa-20261216",
