@@ -1,0 +1,61 @@
+{
+ "action_key": "3f019a30-1a7f-81d8-8f11-e41f19abe30a:followup:seq-2-6:2026-12-16T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 6 to Narendra Sen (RackBank and NeevCloud)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a30-1a7f-81d8-8f11-e41f19abe30a:followup:seq-2-6:2026-12-16T00:00:00+09:00, Engagement 3f019a301a7f81d88f11e41f19abe30a, body the sent plain text)",
+  "Next action: keep 'Waiting on Narendra: book the 30-minute call with Akshay (podm.in/30min) (direct invite sent 3 Dec)' and append ' | Zoya [followup seq-2-7 2026-12-23T00:00:00+09:00]: precall step 7 to Narendra on 23 Dec'",
+  "Chase step = 6",
+  "Zoya date = 2026-12-23",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '16 Dec, Zoya to Narendra: precall step 6 (timing)'",
+  "Claude note line '2026-12-16: Zoya sent precall step 6 (timing, direct to Narendra) on the 3 Dec invite thread, Cc Akshay; step 7 on 23 Dec (weekly, Tier 1) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 2 chain 1 (Tier 1) mail 6 'timing', adapted to the founder directly after Adfactors stepped away (decision 633 direct route); link named as a 30-minute planning call (decision 569); Tier 1: warm, no fit test",
+  "evidence_ref": "notion:engagement:3f019a301a7f81d88f11e41f19abe30a"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Narendra,</p><p>following up on my note from 3 Dec. if the next few months are packed, just tell us a month that suits you and we'll come back then. or you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Narendra Sen <> Founder Thesis",
+  "text": "hi Narendra,\n\nfollowing up on my note from 3 Dec. if the next few months are packed, just tell us a month that suits you and we'll come back then. or you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81d88f11e41f19abe30a",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81d88f11e41f19abe30a",
+   "property": "Status"
+  },
+  {
+   "equals": "5",
+   "page": "3f019a301a7f81d88f11e41f19abe30a",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-16T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T02:50:24+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "rackbank-narendra-precall-step6-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T02:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 3 Dec direct invite 'Narendra Sen <> Founder Thesis' (its only message, no reply). To Narendra, Cc Akshay; Adfactors stepped away 1 Dec and is not copied.",
+ "rule_version": "zoya-slow composer 16 Dec 11:40 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:5959",
+ "to_refs": [
+  "people:3f019a301a7f81749507f34f59563607"
+ ],
+ "voice": "zoya"
+}
