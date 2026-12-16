@@ -10,9 +10,21 @@
   "authority": "Sarika's ask in the Hissa internal group, 16 Dec 13:50Z ('I also need status updates on this'); answering Sarika's asks is a standing duty in routines/post-production.md",
   "evidence_ref": "notion:page:43019a301a7f81a5820fd1a87ea29529"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T14:54:15+00:00",
+   "attempt": "att-qrhgbehgzu",
+   "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-16T14:54:15+00:00",
+  "attempt": "att-qrhgbehgzu",
+  "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-16T14:46:18+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T14:54:15+00:00",
+   "attempt": "att-qrhgbehgzu",
+   "event": "claimed",
+   "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7"
   }
  ],
  "id": "pp-vo-satya-sarika-20261216",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-16T14:46:00+00:00",
  "rule_version": "routines/post-production.md at 9d0039c",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
