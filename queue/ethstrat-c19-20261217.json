@@ -5,7 +5,7 @@
   "Claude note line '2026-12-17: C19 decline sent to Mervs (Akshay's Hard Decline)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Tier pick Hard Decline (un#): C19 with {show} = un# (decision 738; Client show mails C19)",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-16T23:54:10+00:00",
    "attempt": "att-xzetetdmsm",
+   "evidence": null,
    "owner": "cse_019pwcUzswuDi9oZPDQHtkxv",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent f7c5cdaa-ad03-4f46-a005-4c5e8a2744fe",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T23:54:10+00:00",
-  "attempt": "att-xzetetdmsm",
-  "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
- },
  "content": {
   "html": "<p>hi Mervs,</p><p>thanks for proposing ETH Strat for un#. we've gone through the profile, it isn't the right fit for the show right now, so we'll pass this time.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Guest pitch for The un# podcast: ETH Strat",
@@ -52,6 +50,13 @@
    "attempt": "att-xzetetdmsm",
    "event": "claimed",
    "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
+  },
+  {
+   "at": "2026-12-16T23:54:25+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent f7c5cdaa-ad03-4f46-a005-4c5e8a2744fe",
+   "result": "accepted"
   }
  ],
  "id": "ethstrat-c19-20261217",
@@ -59,7 +64,7 @@
  "not_before": "2026-12-16T23:05:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2483",
  "to_refs": [
   "people:43719a301a7f813eae1cde37c133e7b9"
