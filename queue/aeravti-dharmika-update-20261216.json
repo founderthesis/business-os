@@ -11,11 +11,23 @@
   "authority": "Reply owed, answering every open question (decision 623): article, group and recording from Akshay's 30 Nov call and WhatsApp (record in a couple of months, article, community); podm.in/calendar for feature dates (decision 799)",
   "evidence_ref": "zoya:INBOX:2086"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T11:52:05+00:00",
+   "attempt": "att-ramxwyjeeg",
+   "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-16T11:52:05+00:00",
+  "attempt": "att-ramxwyjeeg",
+  "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN"
+ },
  "content": {
   "html": "<p>hi Dharmika,</p><p>thanks for checking in. on the three points:</p><p>1/ the article: we're writing Shubham's feature for founderthesis.com now. once it's scheduled, you'll see its go-live date at <a href=\"https://podm.in/calendar\">podm.in/calendar</a>, and we'll share the link on this thread once it's live.</p><p>2/ the WhatsApp group: Akshay will add Shubham to the group of his past guests.</p><p>3/ the recording: Akshay's calendar is full for the next couple of months, so it will be after January. we'll come back to you to set it up.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Suggestion: Beyond the next unicorn: Where is the real opportunity for India's next generation of startups?",
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-16T10:50:48+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T11:52:05+00:00",
+   "attempt": "att-ramxwyjeeg",
+   "event": "claimed",
+   "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN"
   }
  ],
  "id": "aeravti-dharmika-update-20261216",
@@ -42,7 +60,7 @@
  "recipient_note": "Dharmika 09:42Z: From Dharmika, To Zoya, Cc ad@: To Dharmika, Cc Akshay.",
  "rule_version": "rules-gate wake 16 Dec 19:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2086",
  "to_refs": [
   "people:3fb19a301a7f811d8cf2eca662829d22"
