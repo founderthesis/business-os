@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Zoya sent podm.in/30min to Chirag to rebook Pratik's precall this week (decision 398); recheck 23 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f81ae893dfe8b359dcc71",
+  "at": "2026-12-16T06:51:47+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Slot asks are self-service (decision 425) and guest side can't make a booked call (decision 398): Zoya replies with podm.in/30min; Tier 2, not today or tomorrow, so not Akshay's",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "264dce68-ccaf-41af-b15a-dac83fa2b20f",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f81ae893dfe8b359dcc71",
+   "at": "2026-12-16T06:51:47+00:00",
+   "event": "applied"
   }
  ],
  "id": "pratik-chirag-rebook-20261216",
