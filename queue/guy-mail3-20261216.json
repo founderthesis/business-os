@@ -1,0 +1,49 @@
+{
+ "action_key": "3f119a301a7f8196ac99de24b5dd4797:release:mail3:2026-12-16",
+ "after_send": [
+  "Activity 'Zoya sent: release Mail 3 to Guy (live, Satish's post, built2share.in/guy)' (Kind Email out, Source ID msgid of the send, body first line 'Action key: 3f119a301a7f8196ac99de24b5dd4797:release:mail3:2026-12-16', Engagement 3f119a301a7f8196ac99de24b5dd4797)",
+  "Next action: drop the 'Zoya, SEND TODAY (16 Dec)' Mail 3 segment; add 'Zoya: release check +24h 17 Dec (LinkedIn post by Guy or CHEQ)'; Zoya date 2026-12-17",
+  "Claude note line '2026-12-16: Zoya sent release Mail 3 (live 12:00 IST, Satish's post, short link, posts doc and Frame link); +24h check 17 Dec'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release v3 Mail 3 (decisions 638, 719), Built to Share Mails 2 to 5 are Zoya's; text approved by Chaandini on the row (16 Dec), links repeated per decision 666",
+  "evidence_ref": "notion:engagement:3f119a301a7f8196ac99de24b5dd4797:Next action 16 Dec"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f8101908de0445ca1003a",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:42919a301a7f81378ee8e656d6b35885",
+  "people:3f119a301a7f81d0bba2cc99680ce306"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Guy,</p><p>your episode is live! \ud83c\udf89</p><p>Satish just posted about it on LinkedIn: <a href=\"https://lnkd.in/p/g4zqWegh\">lnkd.in/p/g4zqWegh</a></p><p>a quick repost from you and the CHEQ page in the next few hours would really help, since early engagement is what gets the episode picked up. if you can also post from your own handle, here's the link to share: <a href=\"https://built2share.in/guy\">built2share.in/guy</a></p><p>post options for Guy and CHEQ: <a href=\"https://docs.google.com/document/d/1xP_APGZLt9CH8JBTR_l6l0ZNPcElh-peIePPlc9OEow/edit?usp=sharing\">post options doc</a> and the trailer and thumbnails: <a href=\"https://f.io/rgNUtr_T\">f.io/rgNUtr_T</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: CHEQ Episode releasing Wed 16 Dec | Built to Share pod",
+  "text": "hey Guy,\n\nyour episode is live! \ud83c\udf89\n\nSatish just posted about it on LinkedIn: https://lnkd.in/p/g4zqWegh\n\na quick repost from you and the CHEQ page in the next few hours would really help, since early engagement is what gets the episode picked up. if you can also post from your own handle, here's the link to share: built2share.in/guy\n\npost options for Guy and CHEQ: https://docs.google.com/document/d/1xP_APGZLt9CH8JBTR_l6l0ZNPcElh-peIePPlc9OEow/edit?usp=sharing and the trailer and thumbnails: f.io/rgNUtr_T\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f119a301a7f8196ac99de24b5dd4797",
+ "expect": [],
+ "expires": "2026-12-16T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T06:51:13+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "guy-mail3-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T06:50:00+00:00",
+ "recipient_note": "Reply on Lital's 15 Dec 09:11Z mail (INBOX:2049), the release thread's latest: To Guy, Cc Lital, Akshay, team@ and Chaandini as on that message. Claire (dropped by their side) stays off (decision 702); Satish is on Mail 1 only (Release v3 table).",
+ "rule_version": "zoya-day wake 16 Dec 15:38 JST (cse_019pwcV35wXSWw4eTwbPVJSx), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2049",
+ "to_refs": [
+  "people:3ee19a301a7f817ea7fde78c0a56f229"
+ ],
+ "voice": "zoya"
+}
