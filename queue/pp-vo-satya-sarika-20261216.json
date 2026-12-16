@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya told Sarika that Satya's VO script went to Nandini' (Source ID 'pp-vo-status:43019a301a7f81a5820fd1a87ea29529', Episode 42819a301a7f81d5b69fd8f8c4e7b0ba)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Sarika's ask in the Hissa internal group, 16 Dec 13:50Z ('I also need status updates on this'); answering Sarika's asks is a standing duty in routines/post-production.md",
@@ -15,16 +15,17 @@
    "at": "2026-12-16T14:54:15+00:00",
    "attempt": "att-qrhgbehgzu",
    "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-16T14:54:48+00:00",
+     "provider_id": "3EB07ADF59A8BBC865B29B",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-16T14:54:15+00:00",
-  "attempt": "att-qrhgbehgzu",
-  "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-qrhgbehgzu",
    "event": "claimed",
    "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7"
+  },
+  {
+   "at": "2026-12-16T14:54:48+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB07ADF59A8BBC865B29B",
+   "result": "accepted"
   }
  ],
  "id": "pp-vo-satya-sarika-20261216",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-16T14:46:00+00:00",
  "rule_version": "routines/post-production.md at 9d0039c",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
