@@ -1,0 +1,52 @@
+{
+ "action_key": "43219a301a7f81d59242fc4f1fffe136:reply:msg-INBOX-2083",
+ "after_send": [
+  "Activity 'Zoya sent: emoji acknowledgement to Shubhangi (Sangeet Kumar, Addverb)' (Kind Email out, Source ID msgid of the send, body first line 'Action key: 43219a301a7f81d59242fc4f1fffe136:reply:msg-INBOX-2083', Engagement 43219a301a7f81d59242fc4f1fffe136)",
+  "Claude note line '2026-12-16: Shubhangi: will check with the team and get back on the feature call and collab; Zoya sent the emoji acknowledgement (decision 404); collab Chaser 1 stays on 18 Dec'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement of an update with no ask (decision 404)",
+  "evidence_ref": "notion:engagement:43219a301a7f81d59242fc4f1fffe136"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:43319a301a7f81ea8695ef4705ab9252",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p>",
+  "subject": "Re: Exploring Podcast Opportunity || Sangeet Kumar, Co-founder & CEO, Addverb || The Founder Thesis Podcast",
+  "text": "\ud83d\udc4d"
+ },
+ "engagement_ref": "43219a301a7f81d59242fc4f1fffe136",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "43219a301a7f81d59242fc4f1fffe136",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T08:43:32+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "addverb-shubhangi-thumb-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T08:45:00+00:00",
+ "recipient_note": "Reply on Shubhangi (Sangeet Kumar, Addverb)'s mail (msg:INBOX:2083), To and Cc as on that message.",
+ "rule_version": "zoya-day wake 16 Dec 17:38 JST (cse_019pwcV3t1iNn3iQTHjSm3Ta), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2083",
+ "to_refs": [
+  "people:43219a301a7f811ca245c028358eba5a"
+ ],
+ "voice": "zoya"
+}
