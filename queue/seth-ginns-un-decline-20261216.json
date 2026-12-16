@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent un# C19 decline to Hugh for Seth Ginns on Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-814d-9ffa-df809840be79",
+  "at": "2026-12-16T00:48:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "C19 Decline, no sponsored offer, {show} = un# (Akshay's Hard Decline, decision 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "a491ef27-005e-4d53-a3f0-e37051be9385",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-814d-9ffa-df809840be79",
+   "at": "2026-12-16T00:48:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "seth-ginns-un-decline-20261216",
