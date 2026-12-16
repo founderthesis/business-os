@@ -11,11 +11,23 @@
   "authority": "Akshay's Tier pick Sponsored (Tier set 16 Dec, Tier acted empty, Status Decision pending): 'Sponsored: no organic slot (via PR)' on the wording page; decisions 235, 636, 738",
   "evidence_ref": "notion:43819a301a7f81bdb940efbf382fa293:Tier"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T14:51:07+00:00",
+   "attempt": "att-utrmjzqsvj",
+   "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-16T14:51:07+00:00",
+  "attempt": "att-utrmjzqsvj",
+  "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7"
+ },
  "content": {
   "html": "<p>hey Shravan!</p><p>thanks for proposing Maanoj for Founder Thesis - Akshay loves what Maanoj is building at AFC Furniture Solutions, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but there are two ways we can feature Maanoj:</p><p>1/ a free written feature on founderthesis.com (~300k monthly search impressions).</p><p>2/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested in either?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: The Founder Who Bet on Certification in India's Most Price-Driven Industry I AFC Furniture Solutions",
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-16T14:41:44+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T14:51:07+00:00",
+   "attempt": "att-utrmjzqsvj",
+   "event": "claimed",
+   "owner": "cse_019pwcV2jdu2xuoNr2YmtqY7"
   }
  ],
  "id": "afc-maanoj-sponsored-offer-20261216",
@@ -42,7 +60,7 @@
  "recipient_note": "Latest INBOX:2085 from Shravan, To ad@, Cc Zoya: To Shravan, Cc Akshay.",
  "rule_version": "rules-gate wake 16 Dec 23:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2085",
  "to_refs": [
   "people:43819a301a7f81f89692c0d30d9f177d"
