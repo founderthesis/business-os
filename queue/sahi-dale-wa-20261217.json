@@ -1,0 +1,55 @@
+{
+ "action_key": "41219a301a7f81ffa50ac8406a0b3d72:yourcall:wa-dale:2026-12-17",
+ "after_send": [
+  "Activity WhatsApp 'Akshay (sent by Zoya): 1-on-1 call ask to Dale' (Source WhatsApp, Engagement 41219a301a7f81ffa50ac8406a0b3d72, body first line 'Action key: <key>')",
+  "Next action: remove the segment 'Akshay: message Dale to set a 1-on-1 call with Saurabh...'; Claude note line '2026-12-17: WhatsApp to Dale sent 08:00 IST (Akshay's call)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay",
+  "covers_revision": "WhatsApp draft on the row: '1/Hi Dale 2/ Me and Saurabh wanted to have a 1 on 1 call with you - basis our last call, wanted to share some thoughts'",
+  "evidence_ref": "notion:41219a301a7f81ffa50ac8406a0b3d72:Your call 'send wa message tomorrow at 8am IST' (16 Dec)"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Hi Dale"
+   },
+   {
+    "seq": 2,
+    "text": "Me and Saurabh wanted to have a 1 on 1 call with you - basis our last call, wanted to share some thoughts"
+   }
+  ]
+ },
+ "engagement_ref": "41219a301a7f81ffa50ac8406a0b3d72",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "41219a301a7f81ffa50ac8406a0b3d72",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-17T04:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T23:04:48+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "sahi-dale-wa-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T02:30:00+00:00",
+ "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3ed19a301a7f8192a219e37bcad0d71a"
+ ],
+ "voice": "akshay"
+}
