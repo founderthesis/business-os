@@ -1,0 +1,51 @@
+{
+ "action_key": "41a19a301a7f811baf2dde788cfff13d:reply:msg-INBOX-2080",
+ "after_send": [
+  "Activity 'Zoya sent: emoji acknowledgement to Smita (Lavish Soni, IAte Fashion)' (Kind Email out, Source ID msgid of the send, body first line 'Action key: 41a19a301a7f811baf2dde788cfff13d:reply:msg-INBOX-2080', Engagement 41a19a301a7f811baf2dde788cfff13d)",
+  "Claude note line '2026-12-16: Smita: Lavish will take it up in January (brand launch and fundraise), she'll circle back in January 2027; Zoya sent the emoji acknowledgement (decision 404); Chaser 2 dropped, check-in 11 Jan'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement of an update with no ask (decision 404)",
+  "evidence_ref": "notion:engagement:41a19a301a7f811baf2dde788cfff13d"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p>",
+  "subject": "Re: Seeking Podcast Opportunity | From Corporate Leadership to Entrepreneurship",
+  "text": "\ud83d\udc4d"
+ },
+ "engagement_ref": "41a19a301a7f811baf2dde788cfff13d",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "41a19a301a7f811baf2dde788cfff13d",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T08:43:42+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "lavish-smita-thumb-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T08:45:00+00:00",
+ "recipient_note": "Reply on Smita (Lavish Soni, IAte Fashion)'s mail (msg:INBOX:2080), To and Cc as on that message.",
+ "rule_version": "zoya-day wake 16 Dec 17:38 JST (cse_019pwcV3t1iNn3iQTHjSm3Ta), release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2080",
+ "to_refs": [
+  "people:41a19a301a7f81f89267f22393ce7d93"
+ ],
+ "voice": "zoya"
+}
