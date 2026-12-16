@@ -15,16 +15,14 @@
   {
    "at": "2026-12-16T04:51:00+00:00",
    "attempt": "att-gmadxgwfte",
+   "evidence": "superseded by newer message: Ranjita wrote 'Ok' in her chat 2026-12-16T02:05Z, after the record was composed (22:49Z 15 Dec). Wake chat recomposes.",
    "owner": "cse_019pwcV4w15VTZUmUhPDxf4Y",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-16T04:51:00+00:00",
-  "attempt": "att-gmadxgwfte",
-  "owner": "cse_019pwcV4w15VTZUmUhPDxf4Y"
- },
  "content": {
   "parts": [
    {
@@ -45,6 +43,13 @@
    "attempt": "att-gmadxgwfte",
    "event": "claimed",
    "owner": "cse_019pwcV4w15VTZUmUhPDxf4Y"
+  },
+  {
+   "at": "2026-12-16T04:51:04+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita wrote 'Ok' in her chat 2026-12-16T02:05Z, after the record was composed (22:49Z 15 Dec). Wake chat recomposes.",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261216",
@@ -52,7 +57,7 @@
  "not_before": "2026-12-16T04:30:00+00:00",
  "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
