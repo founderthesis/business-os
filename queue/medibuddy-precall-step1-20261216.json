@@ -10,7 +10,9 @@
   "Claude note line '2026-12-16: Zoya sent precall step 1 (chain 1, Tier 1) to Deepa, Cc Shreya, Shree, Prateeti and Akshay; step 2 on 21 Dec (Tier 1 inbound, 3 working days) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81f8-bc30-f97285dc1cf7",
+  "at": "2026-12-16T02:59:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) mail 1; Tier 1 inbound PR cadence, 3 working days after the 12 Dec ask (decision 375); link named as a 30-minute planning call (decision 569)",
@@ -70,6 +72,11 @@
    "evidence": "sent via draft send",
    "provider_id": "14d9ecfb-2f54-46ae-9c4e-6f6cb48bcb7b",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81f8-bc30-f97285dc1cf7",
+   "at": "2026-12-16T02:59:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "medibuddy-precall-step1-20261216",
