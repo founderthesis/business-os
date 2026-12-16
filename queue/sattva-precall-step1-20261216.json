@@ -10,7 +10,7 @@
   "Claude note line '2026-12-16: Zoya sent precall step 1 (chain 2, interest check) to Paritosh, Cc Akshay; step 2 on 23 Dec (7-day per thread, PR cadence) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Routine 2 chain 2 (Tier 2) mail 1, interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); PR weekly limit has room this week (decision 354: Paritosh 0 of 2 since Mon 14 Dec)",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-16T02:57:43+00:00",
    "attempt": "att-tfcgxeqvgt",
+   "evidence": "sent via draft send",
    "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "453b127d-17f6-4c75-a3eb-7b46408a20fc",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T02:57:43+00:00",
-  "attempt": "att-tfcgxeqvgt",
-  "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
- },
  "content": {
   "html": "<p>hi Paritosh,</p><p>any update from Adrija on the prelim call? if she'd still like to share her journey with our audience, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Editorial Feature / Podcast Proposal: Adrija Agarwal (President & Founder, Sattva Ventures)",
@@ -57,6 +55,13 @@
    "attempt": "att-tfcgxeqvgt",
    "event": "claimed",
    "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
+  },
+  {
+   "at": "2026-12-16T02:58:05+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send",
+   "provider_id": "453b127d-17f6-4c75-a3eb-7b46408a20fc",
+   "result": "accepted"
   }
  ],
  "id": "sattva-precall-step1-20261216",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 7 Dec thumbs-up (the thread's latest; Paritosh's 7 Dec 'will check with Adrija' before it, nothing since). To Paritosh (Communicate India, Via), Cc Akshay, as on the latest message. Second Paritosh mail today is Emiza on its own thread (2 a week, decision 354).",
  "rule_version": "zoya-slow composer 16 Dec 11:40 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/All Mail:6326",
  "to_refs": [
   "people:42919a301a7f8199b9efd4e44d2ffe60"
