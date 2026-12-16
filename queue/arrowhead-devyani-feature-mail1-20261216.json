@@ -6,7 +6,9 @@
   "Claude note lines 'subject: Arrowhead AI <> Founder Thesis Podcast' and '2026-12-16: Pritha picked the free feature (call first); Zoya sent feature Mail 1 (decision 759), Feature Collab asked'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8125-8f0f-c47ae91c3bd3",
+  "at": "2026-12-16T08:59:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Option already offered (Akshay, 11 Dec): Pritha picks the free written feature from the 16 Dec offer; 'Free feature: the LinkedIn collab' Mail 1 (decision 759)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent-mail-2522",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8125-8f0f-c47ae91c3bd3",
+   "at": "2026-12-16T08:59:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "arrowhead-devyani-feature-mail1-20261216",
