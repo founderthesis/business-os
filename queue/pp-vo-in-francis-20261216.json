@@ -28,6 +28,12 @@
   {
    "at": "2026-12-16T15:46:18+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T16:57:03+00:00",
+   "by": "post-production",
+   "event": "cancelled",
+   "reason": "would send at 04:20 IST on the 07:50 JST pass; re-queued for 09:20 IST"
   }
  ],
  "id": "pp-vo-in-francis-20261216",
@@ -35,7 +41,7 @@
  "not_before": "2026-12-16T15:46:00+00:00",
  "rule_version": "routines/post-production.md at 9d0039c",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "cancelled",
  "to_refs": [
   "group:Zoya <> Video Team"
  ],
