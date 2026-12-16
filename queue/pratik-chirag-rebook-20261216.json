@@ -1,0 +1,51 @@
+{
+ "action_key": "3f019a301a7f81a0aa13d0fb8bc338bc:reply:msg-INBOX-2063",
+ "after_send": [
+  "Activity 'Zoya sent: rebook link to Chirag after Pratik cancelled the 16 Dec precall' (Kind Email out, Source ID msgid of the send, body first line 'Action key: 3f019a301a7f81a0aa13d0fb8bc338bc:reply:msg-INBOX-2063', Engagement 3f019a301a7f81a0aa13d0fb8bc338bc)",
+  "Claude note line '2026-12-16: Zoya sent podm.in/30min to Chirag to rebook Pratik's precall this week (decision 398); recheck 23 Dec'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Slot asks are self-service (decision 425) and guest side can't make a booked call (decision 398): Zoya replies with podm.in/30min; Tier 2, not today or tomorrow, so not Akshay's",
+  "evidence_ref": "notion:engagement:3f019a301a7f81a0aa13d0fb8bc338bc"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Chirag,</p><p>no worries, hope all is well at Pratik's end.</p><p>you can pick any slot that suits him this week for the 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a>. just add Pratik's email when you book, so he gets the invite too.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Podcast Opportunity | Pratik Kamdar, Co-Founder & CEO, Neuron Energy \u2013 Building India's EV Battery Business",
+  "text": "hi Chirag,\n\nno worries, hope all is well at Pratik's end.\n\nyou can pick any slot that suits him this week for the 30-minute planning call with Akshay here: podm.in/30min. just add Pratik's email when you book, so he gets the invite too.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81a0aa13d0fb8bc338bc",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f81a0aa13d0fb8bc338bc",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T04:44:25+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pratik-chirag-rebook-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T04:55:00+00:00",
+ "recipient_note": "Reply on Chirag's 16 Dec 04:24Z mail (INBOX:2063): To Chirag (Benedict PR, Via), Cc Akshay, as on that message.",
+ "rule_version": "zoya-day wake 16 Dec 13:38 JST, release b6c2dd0, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2063",
+ "to_refs": [
+  "people:3f819a301a7f81fabfd6ecacf8b07762"
+ ],
+ "voice": "zoya"
+}
