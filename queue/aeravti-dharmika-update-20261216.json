@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Dharmika asked about the article, the group and the recording (09:42Z); Zoya answered all three, podm.in/calendar (decision 799)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f81559adec312577cc1a9",
+  "at": "2026-12-16T15:03:47+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply owed, answering every open question (decision 623): article, group and recording from Akshay's 30 Nov call and WhatsApp (record in a couple of months, article, community); podm.in/calendar for feature dates (decision 799)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "2dc3f21e-2df3-4fd4-94f1-a81b3b607314",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f81559adec312577cc1a9",
+   "at": "2026-12-16T15:03:47+00:00",
+   "event": "applied"
   }
  ],
  "id": "aeravti-dharmika-update-20261216",
