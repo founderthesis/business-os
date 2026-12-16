@@ -16,8 +16,11 @@
   {
    "at": "2026-12-16T06:53:52+00:00",
    "attempt": "att-thbxstfmpp",
+   "evidence": "superseded by newer message: Sent INBOX Sent Mail:2517 at 06:52:40Z to Guy (Re: CHEQ Episode releasing) already says the episode is live; our side answered, wake chat recomposes",
    "owner": "cse_019pwcV31EmMMCUB9xcbYRi7",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T06:53:52+00:00",
-  "attempt": "att-thbxstfmpp",
-  "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
- },
  "content": {
   "html": "<p>hey Guy,</p><p>your episode is live! \ud83c\udf89</p><p>Satish just posted about it on LinkedIn: <a href=\"https://lnkd.in/p/g4zqWegh\">lnkd.in/p/g4zqWegh</a></p><p>a quick repost from you and the CHEQ page in the next few hours would really help, since early engagement is what gets the episode picked up. if you can also post from your own handle, here's the link to share: <a href=\"https://built2share.in/guy\">built2share.in/guy</a></p><p>post options for Guy and CHEQ: <a href=\"https://docs.google.com/document/d/1xP_APGZLt9CH8JBTR_l6l0ZNPcElh-peIePPlc9OEow/edit?usp=sharing\">post options doc</a> and the trailer and thumbnails: <a href=\"https://f.io/rgNUtr_T\">f.io/rgNUtr_T</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: CHEQ Episode releasing Wed 16 Dec | Built to Share pod",
@@ -50,6 +48,13 @@
    "attempt": "att-thbxstfmpp",
    "event": "claimed",
    "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
+  },
+  {
+   "at": "2026-12-16T06:53:59+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Sent INBOX Sent Mail:2517 at 06:52:40Z to Guy (Re: CHEQ Episode releasing) already says the episode is live; our side answered, wake chat recomposes",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "guy-mail3-20261216",
@@ -58,7 +63,7 @@
  "recipient_note": "Reply on Lital's 15 Dec 09:11Z mail (INBOX:2049), the release thread's latest: To Guy, Cc Lital, Akshay, team@ and Chaandini as on that message. Claire (dropped by their side) stays off (decision 702); Satish is on Mail 1 only (Release v3 table).",
  "rule_version": "zoya-day wake 16 Dec 15:38 JST (cse_019pwcV35wXSWw4eTwbPVJSx), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:2049",
  "to_refs": [
   "people:3ee19a301a7f817ea7fde78c0a56f229"
