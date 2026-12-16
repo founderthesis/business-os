@@ -10,7 +10,9 @@
   "Claude note line '2026-12-16: Zoya sent recording step 1 (podm.in/book) to Renu, Cc Akshay; step 2 on 21 Dec (Tier 1 inbound, 3 working days) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-814b-913e-ddf175905b46",
+  "at": "2026-12-16T02:59:41+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 3 mail 1 (Tier 1, after the 12 Dec precall where the recording was agreed); Tier 1 inbound PR cadence, 3 working days after the last exchange (decision 375); no recording on Akshay's calendar",
@@ -67,6 +69,11 @@
    "evidence": "sent via draft send",
    "provider_id": "5768b0de-e6e9-4f1b-a96c-17f93fdc1134",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-814b-913e-ddf175905b46",
+   "at": "2026-12-16T02:59:41+00:00",
+   "event": "applied"
   }
  ],
  "id": "stockgro-recording-step1-20261216",
