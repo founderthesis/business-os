@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Akshay said yes to one feature for Abheet and Chirag; Zoya told Gauri (podm.in/ft-feature, collab ask)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81cc-a96a-f5a8e6748ae2",
+  "at": "2026-12-16T00:47:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "5ec7fe1a-f381-47dc-be27-20bad5d128c3",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81cc-a96a-f5a8e6748ae2",
+   "at": "2026-12-16T00:47:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "enrji-gauri-joint-feature-20261216",
