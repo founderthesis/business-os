@@ -9,7 +9,9 @@
   "Claude note line '2026-12-16: free feature offered, no chase (661); Park proposals 15 Jan if no reply (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81e0-a39b-c8430c2f2cc0",
+  "at": "2026-12-16T02:59:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Wording page 'Free feature offer: silent sponsored lead (FT)', approved (decision 661), once per lead; the 8 Nov offer didn't name the free feature (5c, decision 716); no reply since the 9 Dec check-in",
@@ -66,6 +68,11 @@
    "evidence": "sent via draft send",
    "provider_id": "bff39711-4f4a-4c66-9435-5dfe186e6391",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81e0-a39b-c8430c2f2cc0",
+   "at": "2026-12-16T02:59:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "tuvsud-suvodeep-free-feature-20261216",
