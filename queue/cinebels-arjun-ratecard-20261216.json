@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: rate card (video and article) sent to Abhishek, Akshay's call'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-819e-9c02-c710eed8a8c7",
+  "at": "2026-12-16T23:19:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 16 Dec: 'share the standard rate card - article or video, both paid'; Tier Sponsored + paid article; 'Sponsored + paid article: the two options' (wording page, decision 736)",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "006fe674-95a1-4cf6-b967-e61a907ac073",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-819e-9c02-c710eed8a8c7",
+   "at": "2026-12-16T23:19:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "cinebels-arjun-ratecard-20261216",
