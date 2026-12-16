@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya told Chandrayee the go-live date moved, podm.in/calendar (decision 799), draft for review still before go-live'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f81b0aa19f961c58e7e10",
+  "at": "2026-12-16T10:52:28+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature date moved, one line pointing to podm.in/calendar to a side given a date before 15 Dec (decision 799); Mail 9 with its 'date has moved' first line (decision 759 as amended 15 Dec); preview kept per decision 796",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "3c0ab1db-c3a8-4fd5-ad47-0135999ef953",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f81b0aa19f961c58e7e10",
+   "at": "2026-12-16T10:52:28+00:00",
+   "event": "applied"
   }
  ],
  "id": "magicbus-date-moved-20261216",
