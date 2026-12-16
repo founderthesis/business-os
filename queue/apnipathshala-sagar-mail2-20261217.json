@@ -5,7 +5,7 @@
   "Claude note line '2026-12-17: feature Mail 2 sent (call booked Wed 23 Dec, 12:45 pm IST, collab still asked)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 2 (the feature call is booked), decision 759; podm.in/calendar line, decision 799",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-16T23:55:24+00:00",
    "attempt": "att-dechrpmqce",
+   "evidence": null,
    "owner": "cse_019pwcUzswuDi9oZPDQHtkxv",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent 5b0bef1e-e611-41f4-a7e0-a6e9043d91df",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T23:55:24+00:00",
-  "attempt": "att-dechrpmqce",
-  "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
- },
  "content": {
   "html": "<p>thanks, Sagar! your call with Akshay is set for Wed 23 Dec, 12:45 pm IST. the invite is already in the calendar. once the article is scheduled, you'll see its go-live date at podm.in/calendar.</p><p>and could you confirm you'll accept the LinkedIn collab request once the article is live?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Sagar @ Apni Pathshala <> Founder Thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-dechrpmqce",
    "event": "claimed",
    "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
+  },
+  {
+   "at": "2026-12-16T23:55:38+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent 5b0bef1e-e611-41f4-a7e0-a6e9043d91df",
+   "result": "accepted"
   }
  ],
  "id": "apnipathshala-sagar-mail2-20261217",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-16T23:40:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate passed in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2478",
  "to_refs": [
   "people:3fa19a301a7f8117bc68f2f6ece404de"
