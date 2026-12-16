@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya asked Kiran how we can help (Akshay's call); new thread from Zoya'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81ab-a1f1-eb5801fbd7ce",
+  "at": "2026-12-16T00:49:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "6f5425a1-4501-4b57-82a9-16729047f7d8",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81ab-a1f1-eb5801fbd7ce",
+   "at": "2026-12-16T00:49:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "unnati-kiran-chawla-howhelp-20261216",
