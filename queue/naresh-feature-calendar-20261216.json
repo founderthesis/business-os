@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Ruchika asked again for the feature timeline (10:32Z); Zoya pointed her to podm.in/calendar (decision 799)'. Next action unchanged."
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f81c3a660cdc2ae7c955b",
+  "at": "2026-12-16T15:03:54+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Reply owed; feature go-live asks get podm.in/calendar, never a date (decision 799, Akshay, 15 Dec)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "632e3e09-a631-49ad-b338-6fa7ed8f787b",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f81c3a660cdc2ae7c955b",
+   "at": "2026-12-16T15:03:54+00:00",
+   "event": "applied"
   }
  ],
  "id": "naresh-feature-calendar-20261216",
