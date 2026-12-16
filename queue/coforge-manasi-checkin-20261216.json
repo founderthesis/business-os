@@ -1,0 +1,62 @@
+{
+ "action_key": "40c19a30-1a7f-8115-9624-c397a677ece9:followup:seq-1-2:2026-11-23T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored check-in to Manasi (Anuradha Sehgal, Coforge)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 40c19a30-1a7f-8115-9624-c397a677ece9:followup:seq-1-2:2026-11-23T00:00:00+09:00, Engagement 40c19a301a7f81159624c397a677ece9, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup seq-1-2 2026-11-23T00:00:00+09:00]: one warm check-in to Manasi on 16 Dec (they're reviewing, paused 30 days)' with 'Zoya [followup seq-1-3 2027-01-15T00:00:00+09:00]: no reply to the 16 Dec check-in: Park proposals on 15 Jan (5c)' (other segments stay)",
+  "Chase step = 2",
+  "Zoya date = 2027-01-15",
+  "Waiting on: Zoya and Guest or PR stay",
+  "Last activity = '16 Dec, Zoya to Manasi: warm check-in on the sponsored offer (both options)'",
+  "Claude note line '2026-12-16: Zoya sent the one warm check-in to Manasi after the 30-day pause, sponsored appearance and the free written feature named, Cc Deepika and Akshay; nothing more unless they write, Park proposals 15 Jan (5c) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Rules for Zoya: follow-ups 5c pause table (money: 30 days from their 16 Nov 'team is reviewing', then one short warm check-in on the primary thread, decision 625); each follow-up names both options (decision 664)",
+  "evidence_ref": "notion:engagement:40c19a301a7f81159624c397a677ece9"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3fb19a301a7f8138bbd9fd67ab91c777",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Manasi,</p><p>hope you're well. checking in on Anuradha's sponsored appearance on the pod. has the team had a chance to review it?</p><p>if a video episode isn't the right fit right now, we'd also be happy to publish a free written feature on Anuradha on founderthesis.com, built from a 45-minute call with Akshay.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: The Coforge Public Library | Building a public learning space for a screen-first generation",
+  "text": "hi Manasi,\n\nhope you're well. checking in on Anuradha's sponsored appearance on the pod. has the team had a chance to review it?\n\nif a video episode isn't the right fit right now, we'd also be happy to publish a free written feature on Anuradha on founderthesis.com, built from a 45-minute call with Akshay.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "40c19a301a7f81159624c397a677ece9",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "40c19a301a7f81159624c397a677ece9",
+   "property": "Status"
+  },
+  {
+   "equals": "1",
+   "page": "40c19a301a7f81159624c397a677ece9",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-16T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T02:46:30+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "coforge-manasi-checkin-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T02:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 16 Nov thumbs-up (the thread's latest; Manasi's 16 Nov 'larger team reviewing' before it, nothing from Burson since). To Manasi (Burson, Via), Cc Deepika (Burson) and Akshay, as on the latest message.",
+ "rule_version": "zoya-slow composer 16 Dec 11:40 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:3404",
+ "to_refs": [
+  "people:40c19a301a7f818ab976e554b3e6d4ee"
+ ],
+ "voice": "zoya"
+}
