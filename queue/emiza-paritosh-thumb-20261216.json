@@ -15,19 +15,17 @@
   {
    "at": "2026-12-16T06:54:04+00:00",
    "attempt": "att-xdznmcapgu",
+   "evidence": "content has no acknowledgement, only the sign-off (emoji for decision 404 missing); wake chat recomposes",
    "owner": "cse_019pwcV31EmMMCUB9xcbYRi7",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T06:54:04+00:00",
-  "attempt": "att-xdznmcapgu",
-  "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
- },
  "content": {
   "html": "<p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Organic Feature / Podcast Pitch | Ajay Rao, Founder & CEO, Emiza | The Founder Thesis",
@@ -52,6 +50,13 @@
    "attempt": "att-xdznmcapgu",
    "event": "claimed",
    "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
+  },
+  {
+   "at": "2026-12-16T06:55:23+00:00",
+   "event": "outcome",
+   "evidence": "content has no acknowledgement, only the sign-off (emoji for decision 404 missing); wake chat recomposes",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "emiza-paritosh-thumb-20261216",
@@ -60,7 +65,7 @@
  "recipient_note": "Reply on Paritosh's 16 Dec 05:32Z mail (INBOX:2071): To Paritosh, Cc Akshay, as on that message.",
  "rule_version": "zoya-day wake 16 Dec 15:38 JST (cse_019pwcV35wXSWw4eTwbPVJSx), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:2071",
  "to_refs": [
   "people:42919a301a7f8199b9efd4e44d2ffe60"
