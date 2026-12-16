@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: asked Ritu to book Girish's own informal precall (podm.in/30min)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-810a-b3c7-ed9176d6f76a",
+  "at": "2026-12-16T23:19:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Agreed on Akshay's 16 Dec 20:30 JST comms-team call (Gemini notes Activity 43819a301a7f8169bbffd2e4860bf234): Girish's own informal precall next; slot asks are self-service at podm.in/30min (decision 425); Tier 1 wording (Akshay, 9 Dec)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "1feefb46-cfa0-469f-b2cc-0cb40661296d",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-810a-b3c7-ed9176d6f76a",
+   "at": "2026-12-16T23:19:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "greythr-girish-precall-ask-20261216",
