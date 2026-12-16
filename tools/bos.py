@@ -135,7 +135,14 @@ def nid(s):
     return f"{h[:8]}-{h[8:12]}-{h[12:16]}-{h[16:20]}-{h[20:]}"
 
 
+# CLAUDE.md: never read or write the Credentials page from any routine.
+BLOCKED_IDS = ("e5ccd27acb8b436e82692dcd4210b1a7",)
+
+
 def notion(method, path, body=None):
+    flat_path = path.replace("-", "").lower()
+    if any(b in flat_path for b in BLOCKED_IDS):
+        raise Fail("blocked: the Credentials data source is never read or written")
     _, raw = http(method, NOTION + path, body, {"Notion-Version": NOTION_VERSION})
     return json.loads(raw) if raw else {}
 
