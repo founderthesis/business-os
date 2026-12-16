@@ -6,7 +6,9 @@
   "Next action: remove the segment 'Zoya: tell his side on the go-live date thread (told 14 Dec) the feature date has moved and that the current date is always at podm.in/calendar (one line, no date in the mail, decision 799)' (keep every other segment as read at send time)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8149-a7ff-d7a11376649d",
+  "at": "2026-12-16T00:48:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Mail 9 one-time catch-up (Akshay, 15 Dec: 'include sending of podm.in/calendar link to all FT features - especially once the call is done and publishing is pending with us')",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "5174a7cb-43d6-4425-9b85-a0e74f1a41ad",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8149-a7ff-d7a11376649d",
+   "at": "2026-12-16T00:48:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "hero-mail9-20261216",
