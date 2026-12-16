@@ -1,0 +1,45 @@
+{
+ "action_key": "3f219a301a7f815e8d20d3583af31ee2:fix-check-reply:2026-12-16",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: HOSMAC fix not live yet, reply to Ranjita (16 Dec)' linked to the row",
+  "Claude note line '2026-12-16: Ranjita said done 05:54Z; live page checked 06:45Z still carries the revenue line in description, body and Fast facts; told her (decision 748)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Feature correction check (decision 748, Akshay, 6 Dec): Ranjita saying done is not proof; reply to her 05:54Z 'Done - tell them'",
+  "evidence_ref": "routines/zoya-day.md Duties: free written feature, step 5"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 thanks Ranjita! I checked Vivek's live page at 15:45 JST and the \u20b950 to 60 crore line still shows: 1/ the description (post settings, SEO and social), 2/ the body (\"by his account, \u20b950 to 60 crore in annual revenue\" and \"Today Vivek puts revenue at \u20b950 to 60 crore\"), 3/ Fast facts (the Status line). could you check the edit was published? I'll tell their side the moment it's live. https://www.founderthesis.com/p/vivek-desais-hosmac-the-doctor-who"
+   }
+  ]
+ },
+ "engagement_ref": "3f219a301a7f815e8d20d3583af31ee2",
+ "expect": [],
+ "expires": "2026-12-16T13:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T06:50:10+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "ranjita-hosmac-notlive-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T06:50:00+00:00",
+ "rule_version": "zoya-day wake 16 Dec 15:38 JST (cse_019pwcV35wXSWw4eTwbPVJSx), release b6c2dd0, rules pages read in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
