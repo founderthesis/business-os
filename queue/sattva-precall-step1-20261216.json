@@ -10,7 +10,9 @@
   "Claude note line '2026-12-16: Zoya sent precall step 1 (chain 2, interest check) to Paritosh, Cc Akshay; step 2 on 23 Dec (7-day per thread, PR cadence) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8179-badb-db92d3993a00",
+  "at": "2026-12-16T02:59:37+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 (Tier 2) mail 1, interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); PR weekly limit has room this week (decision 354: Paritosh 0 of 2 since Mon 14 Dec)",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send",
    "provider_id": "453b127d-17f6-4c75-a3eb-7b46408a20fc",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8179-badb-db92d3993a00",
+   "at": "2026-12-16T02:59:37+00:00",
+   "event": "applied"
   }
  ],
  "id": "sattva-precall-step1-20261216",
