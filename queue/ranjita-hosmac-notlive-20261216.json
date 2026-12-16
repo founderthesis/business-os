@@ -5,7 +5,7 @@
   "Claude note line '2026-12-16: Ranjita said done 05:54Z; live page checked 06:45Z still carries the revenue line in description, body and Fast facts; told her (decision 748)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature correction check (decision 748, Akshay, 6 Dec): Ranjita saying done is not proof; reply to her 05:54Z 'Done - tell them'",
@@ -16,16 +16,17 @@
    "at": "2026-12-16T06:52:34+00:00",
    "attempt": "att-cjsfgnbdxq",
    "owner": "cse_019pwcV31EmMMCUB9xcbYRi7",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-16T06:52:59+00:00",
+     "provider_id": "3EB0FC012D816732D98FD2",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-16T06:52:34+00:00",
-  "attempt": "att-cjsfgnbdxq",
-  "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +48,13 @@
    "attempt": "att-cjsfgnbdxq",
    "event": "claimed",
    "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
+  },
+  {
+   "at": "2026-12-16T06:52:59+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0FC012D816732D98FD2",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-hosmac-notlive-20261216",
@@ -54,7 +62,7 @@
  "not_before": "2026-12-16T06:50:00+00:00",
  "rule_version": "zoya-day wake 16 Dec 15:38 JST (cse_019pwcV35wXSWw4eTwbPVJSx), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": null,
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
