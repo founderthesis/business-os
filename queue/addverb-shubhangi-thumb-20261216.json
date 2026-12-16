@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Shubhangi: will check with the team and get back on the feature call and collab; Zoya sent the emoji acknowledgement (decision 404); collab Chaser 1 stays on 18 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81c8-b8dc-f04d0ed47502",
+  "at": "2026-12-16T08:59:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of an update with no ask (decision 404)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent-mail-2521",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81c8-b8dc-f04d0ed47502",
+   "at": "2026-12-16T08:59:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "addverb-shubhangi-thumb-20261216",
