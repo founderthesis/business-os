@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: WhatsApp sent from Akshay's number on his ask'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f81ffb63bcfb7eaaaecaa",
+  "at": "2026-12-16T06:53:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -63,6 +65,11 @@
    "part": 1,
    "provider_id": "3EB06300D9072B6FA1290C",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f81ffb63bcfb7eaaaecaa",
+   "at": "2026-12-16T06:53:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "assiduus-som-wa-20261216",
