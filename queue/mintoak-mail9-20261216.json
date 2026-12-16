@@ -5,7 +5,9 @@
   "Claude note line (top): '2026-12-16: Mail 9 sent (podm.in/calendar), one-time catch-up'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81ef-a707-f11ebd8c9814",
+  "at": "2026-12-16T00:48:21+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Mail 9 one-time catch-up (Akshay, 15 Dec: 'include sending of podm.in/calendar link to all FT features - especially once the call is done and publishing is pending with us')",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "e6567ef3-5f57-4efe-af3b-a0e0dcb46744",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81ef-a707-f11ebd8c9814",
+   "at": "2026-12-16T00:48:21+00:00",
+   "event": "applied"
   }
  ],
  "id": "mintoak-mail9-20261216",
