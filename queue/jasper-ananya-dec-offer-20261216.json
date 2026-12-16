@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent Akshay's December offer (FT 70k or Spotlight 35k + GST, full upfront, valid if paid in December)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81f4-a440-ef56bb35f9be",
+  "at": "2026-12-16T00:48:10+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "1fb5e915-a512-43eb-a5b1-d7b1ebb76b4a",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81f4-a440-ef56bb35f9be",
+   "at": "2026-12-16T00:48:10+00:00",
+   "event": "applied"
   }
  ],
  "id": "jasper-ananya-dec-offer-20261216",
