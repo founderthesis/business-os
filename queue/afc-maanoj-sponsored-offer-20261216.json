@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: sponsored offer (two options, free feature and sponsored video) sent to Shravan, Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f81078977f37e41e53b6a",
+  "at": "2026-12-16T15:03:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored (Tier set 16 Dec, Tier acted empty, Status Decision pending): 'Sponsored: no organic slot (via PR)' on the wording page; decisions 235, 636, 738",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2530 6627c84f-ac20-4072-8c13-8b58ddca1421",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f81078977f37e41e53b6a",
+   "at": "2026-12-16T15:03:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "afc-maanoj-sponsored-offer-20261216",
