@@ -155,6 +155,8 @@ A tool call the safety check refuses at once is not a stall: skip that action, p
 
 At the end of each wake, one Activity in collection://290f715d-fd45-4203-ade6-3642c2326c6c: Kind Note, Summary "Run zoya-day <YYYY-MM-DD HH:MM> JST: <Completed|Partial|Failed>", Source ID "run:zoya-day:<session id>:<HH>", Date the wake start, Captured today, linked to nothing. Body: each prompt run with its status, per phase its start and end, selected, completed, held, remaining and the age of its oldest open item, the composer and engagement chat links, and the input, output, cache and cost figures you can see (else "unknown", never an estimate). Completed: every due prompt Completed or No-op. Partial: some carried or Partial with a reason. Failed otherwise.
 
+Closing line (CTO, 17 Dec, after the launcher skipped 15 Dec 09:38, 16 Dec 21:38 and 17 Dec 07:38). The launcher starts the next wake only when this chat reads as finished, and it reads a last message that names someone's ask as a question still waiting for this chat. So every reply this chat writes, the wake report and every later turn (a late eval or composer report, a CTO message), ends with this line, word for word: "Wake closed. Nothing in this chat waits on input; Akshay's asks are on his rows." Describe an ask as done ("put on Akshay's list: <row>"), never as a question or as "waiting on his decision", and never end on a question.
+
 ## Never
 
 - Fork or spawn subagents that write to Notion or send anything. One writer: you.
