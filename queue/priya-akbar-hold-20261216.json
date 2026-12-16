@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Zoya sent the holding reply to Akbar; Akshay's ask on the row (decision 707)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81cf-a3b4-e081ef533a16",
+  "at": "2026-12-16T08:48:41+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571, 707): a Spotlight counter-offer below INR 50,000 goes to Akshay (decisions 237, 749); his ask is on the row",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "4cae3486-409d-437c-8b89-b30689d03cc7",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81cf-a3b4-e081ef533a16",
+   "at": "2026-12-16T08:48:41+00:00",
+   "event": "applied"
   }
  ],
  "id": "priya-akbar-hold-20261216",
