@@ -10,7 +10,9 @@
   "Claude note line '2026-12-16: Zoya sent the one warm check-in to Manasi after the 30-day pause, sponsored appearance and the free written feature named, Cc Deepika and Akshay; nothing more unless they write, Park proposals 15 Jan (5c) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8169-b85c-fb91da8b1af2",
+  "at": "2026-12-16T02:57:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Rules for Zoya: follow-ups 5c pause table (money: 30 days from their 16 Nov 'team is reviewing', then one short warm check-in on the primary thread, decision 625); each follow-up names both options (decision 664)",
@@ -68,6 +70,11 @@
    "evidence": "sent via draft send",
    "provider_id": "c2824a89-6916-4714-bc38-fc206a9ed522",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8169-b85c-fb91da8b1af2",
+   "at": "2026-12-16T02:57:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "coforge-manasi-checkin-20261216",
