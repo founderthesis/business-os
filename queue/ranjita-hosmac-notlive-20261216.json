@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Ranjita said done 05:54Z; live page checked 06:45Z still carries the revenue line in description, body and Fast facts; told her (decision 748)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8115-b5fd-c05757dac18c",
+  "at": "2026-12-16T08:48:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature correction check (decision 748, Akshay, 6 Dec): Ranjita saying done is not proof; reply to her 05:54Z 'Done - tell them'",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "3EB0FC012D816732D98FD2",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8115-b5fd-c05757dac18c",
+   "at": "2026-12-16T08:48:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-hosmac-notlive-20261216",
