@@ -16,6 +16,7 @@ Data source IDs are what scripts and routines use.
 | Activities | `collection://290f715d-fd45-4203-ade6-3642c2326c6c` |
 | Queue | `collection://af59132c-92cb-4e87-85f0-266bd07309c4` |
 | Templates | `collection://b2976a03-9983-49e1-96cf-d237a395148d` |
+| Vendor Pitches (vendor form rows, decision 753) | `collection://d4ca5f98-d7e7-4002-9ff3-a7b3a200953d` |
 | Credentials | `collection://e5ccd27a-cb8b-436e-8269-2dcd4210b1a7` (never read by routines) |
 
 Akshay's dashboard (page 3ee19a301a7f81c58589cc9ce372f86e): agent switches (Mode, Sending, cap), morning brief, Decide, Reminders, Heads-up, My move, In production. Queue gained Thread ID and Sent.
