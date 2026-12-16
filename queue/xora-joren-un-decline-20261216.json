@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent un# C19 decline to Joren (XORA test read) on Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8132-8100-eceeaf414966",
+  "at": "2026-12-16T00:49:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "C19 Decline, adapted to an ad offer, {show} = un# (Akshay's Hard Decline, decision 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "0df9e0b8-01d5-4ed0-9a75-519d6ad5ad37",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8132-8100-eceeaf414966",
+   "at": "2026-12-16T00:49:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "xora-joren-un-decline-20261216",
