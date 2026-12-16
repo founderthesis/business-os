@@ -1,0 +1,50 @@
+{
+ "action_key": "41e19a301a7f810aa1e7d8b7fafc7ca5:team:ranjita-new-feature:2026-12-16",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent: new feature ask to Ranjita for Vaibhav Pandey (16 Dec)' linked to 41e19a301a7f810aa1e7d8b7fafc7ca5"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature after the call: Zoya WhatsApps Ranjita 'new feature for founderthesis.com' (routines/zoya-day.md, free written feature 3/, decisions 636, 641, 645)",
+  "evidence_ref": "notion:engagement:41e19a301a7f810aa1e7d8b7fafc7ca5"
+ },
+ "attempts": [],
+ "cc_refs": null,
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 new feature for founderthesis.com: Vaibhav Pandey (Instawork), from Akshay's 16 Dec precall. call notes: https://docs.google.com/document/d/1mfvL92hEWEcDeJENStclRcMXq-76ShkyitfbqYNj2P8 . collab not confirmed yet, I've asked Pratibha (Veritas)"
+   }
+  ]
+ },
+ "engagement_ref": "41e19a301a7f810aa1e7d8b7fafc7ca5",
+ "expect": [
+  {
+   "equals": "Precall done",
+   "page": "41e19a301a7f810aa1e7d8b7fafc7ca5",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-16T15:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T10:50:52+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "instawork-ranjita-newfeature-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T10:45:00+00:00",
+ "rule_version": "rules-gate wake 16 Dec 19:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "voice": "zoya"
+}
