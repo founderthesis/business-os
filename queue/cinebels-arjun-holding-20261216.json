@@ -37,6 +37,12 @@
   {
    "at": "2026-12-16T14:56:24+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T15:01:52+00:00",
+   "by": "cse_019pwcV1RzjTA3QhPPz99j7w",
+   "event": "cancelled",
+   "reason": "superseded: Akshay's Your call asks for the rate card (Sponsored + paid article: the two options)"
   }
  ],
  "id": "cinebels-arjun-holding-20261216",
@@ -45,7 +51,7 @@
  "recipient_note": "Latest INBOX:2095 from Akshay (ad@) To Abhishek and Zoya, Cc Atul, Aanchal, Ayush: To Abhishek, Cc the three and Akshay.",
  "rule_version": "rules-gate wake 16 Dec 23:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:2095",
  "to_refs": [
   "people:43819a301a7f8188afe2fac683858787"
