@@ -10,7 +10,7 @@
   "Claude note line '2026-12-16: Zoya sent recording step 1 (podm.in/book) to Renu, Cc Akshay; step 2 on 21 Dec (Tier 1 inbound, 3 working days) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Routine 3 mail 1 (Tier 1, after the 12 Dec precall where the recording was agreed); Tier 1 inbound PR cadence, 3 working days after the last exchange (decision 375); no recording on Akshay's calendar",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-16T02:58:09+00:00",
    "attempt": "att-xztxebgyag",
+   "evidence": "sent via draft send",
    "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "5768b0de-e6e9-4f1b-a96c-17f93fdc1134",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T02:58:09+00:00",
-  "attempt": "att-xztxebgyag",
-  "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
- },
  "content": {
   "html": "<p>hi Renu,</p><p>any update on a date for Ajay's recording? it's a 2-hour slot, and you can pick any slot that suits Ajay here: <a href=\"https://podm.in/book\">podm.in/book</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Discussing the possibility of considering Ajay Lakhotia, Founder & CEO of StockGro in the The Founder Thesis podcast",
@@ -62,6 +60,13 @@
    "attempt": "att-xztxebgyag",
    "event": "claimed",
    "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
+  },
+  {
+   "at": "2026-12-16T02:58:29+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send",
+   "provider_id": "5768b0de-e6e9-4f1b-a96c-17f93fdc1134",
+   "result": "accepted"
   }
  ],
  "id": "stockgro-recording-step1-20261216",
@@ -70,7 +75,7 @@
  "recipient_note": "Reply on Zoya's 9 Dec 22:57Z note (the booking thread's latest; recording agreed at the 12 Dec precall, Renu to fix the date). To Renu (Adfactors, Via), Cc Akshay, as on the latest message. Nishat's Alt Lens thread is not used for this (Akshay 12 Dec: replies to Nishat stay on her own thread).",
  "rule_version": "zoya-slow composer 16 Dec 11:40 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/All Mail:6719",
  "to_refs": [
   "people:41e19a301a7f819babd6d7f4f6949163"
