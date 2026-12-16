@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent the C3 holding reply to Mervs'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81ac-ab22-df786b2a6d57",
+  "at": "2026-12-16T00:47:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "C3 Holding reply to a PR pitch (Client show mails), fresh pitch to Zoya with Akshay in Cc (Rules for Zoya section 3; un# inbox forward, Akshay 15 Dec)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "151cb712-7d8a-45b4-b694-31d1d17fb6d4",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81ac-ab22-df786b2a6d57",
+   "at": "2026-12-16T00:47:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "ethstrat-mervs-holding-20261216",
