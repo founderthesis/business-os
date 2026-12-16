@@ -12,11 +12,23 @@
   "authority": "Agreed on Akshay's 16 Dec 20:30 JST comms-team call (Gemini notes Activity 43819a301a7f8169bbffd2e4860bf234): Girish's own informal precall next; slot asks are self-service at podm.in/30min (decision 425); Tier 1 wording (Akshay, 9 Dec)",
   "evidence_ref": "notion:43819a301a7f8169bbffd2e4860bf234"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T22:52:09+00:00",
+   "attempt": "att-fmnvcmdetw",
+   "owner": "cse_019pwcV4T15XSVgRFBqgSKxG",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-16T22:52:09+00:00",
+  "attempt": "att-fmnvcmdetw",
+  "owner": "cse_019pwcV4T15XSVgRFBqgSKxG"
+ },
  "content": {
   "html": "<p>hey Ritu,</p><p>thanks for setting up today's call with the greytHR team.</p><p>as discussed, the next step is Girish's own informal call with Akshay. you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a> (just add Girish's email when you book, so everyone gets the invite).</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Re: Request to be part of The Podium Podcast: Girish Rowjee, Co-founder & CEO, greytHR",
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-16T14:56:09+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T22:52:09+00:00",
+   "attempt": "att-fmnvcmdetw",
+   "event": "claimed",
+   "owner": "cse_019pwcV4T15XSVgRFBqgSKxG"
   }
  ],
  "id": "greythr-girish-precall-ask-20261216",
@@ -43,7 +61,7 @@
  "recipient_note": "Latest outside message INBOX:1928 from Ritu To Zoya Cc ad@; our 10 Dec reply was last: To Ritu, Cc Akshay.",
  "rule_version": "rules-gate wake 16 Dec 23:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:1928",
  "to_refs": [
   "people:3f019a301a7f81e4b8c4ff40fd624454"
