@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Zoya sent Form received (podm.in/calendar) to Melissa'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-814a-884a-e25c33e1a576",
+  "at": "2026-12-16T08:48:36+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Form-filled reply (decision 622) with 'Form received, release timeline' (Akshay, 15 Dec: podm.in/calendar)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "dc721b9c-03c5-40f8-8658-2139bebb1cb8",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-814a-884a-e25c33e1a576",
+   "at": "2026-12-16T08:48:36+00:00",
+   "event": "applied"
   }
  ],
  "id": "ankur-melissa-form-20261216",
