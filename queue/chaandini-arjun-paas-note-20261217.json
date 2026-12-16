@@ -1,0 +1,43 @@
+{
+ "action_key": "43819a301a7f816ba28ecae1b08c03f7:yourcall:chaandini-paas-note:2026-12-17",
+ "after_send": [
+  "Activity WhatsApp 'Zoya asked Chaandini: PaaS pitch note for Arjun Gupta' (Source WhatsApp, Engagement 43819a301a7f816ba28ecae1b08c03f7, body first line 'Action key: <key>')"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Your call 17 Dec: 'ask chaandini to prep the PAAS pitch note based off the call transcript'",
+  "evidence_ref": "notion:43819a301a7f816ba28ecae1b08c03f7:Your call"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 hi Chaandini, Akshay asks: please prep the PaaS pitch note for Arjun Gupta (Matraco Capital), based on his 16 Dec call with Akshay. he's raising a search fund and said of a search fund podcast \"if it clicks, let's do it\". call notes and transcript: https://app.notion.com/p/43819a301a7f80928591ec839e3fc975 . task row: https://app.notion.com/p/43819a301a7f816ba28ecae1b08c03f7 . please reply here once it's ready"
+   }
+  ]
+ },
+ "engagement_ref": "43819a301a7f816ba28ecae1b08c03f7",
+ "expect": [],
+ "expires": "2026-12-17T12:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T23:04:40+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "chaandini-arjun-paas-note-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T03:30:00+00:00",
+ "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81d0bba2cc99680ce306"
+ ],
+ "voice": "zoya"
+}
