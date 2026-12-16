@@ -13,9 +13,21 @@
   "covers_revision": "WhatsApp draft on the row: 'GM sir, hope things are going well!'",
   "evidence_ref": "notion:41119a301a7f81b3bf58cfaafc4c5fa1:Your call 'send a wa message to Ajay at 8am IST' (15 Dec)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T02:51:22+00:00",
+   "attempt": "att-vpxuhahpse",
+   "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-16T02:51:22+00:00",
+  "attempt": "att-vpxuhahpse",
+  "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
+ },
  "content": {
   "parts": [
    {
@@ -37,6 +49,12 @@
   {
    "at": "2026-12-15T22:43:44+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T02:51:22+00:00",
+   "attempt": "att-vpxuhahpse",
+   "event": "claimed",
+   "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
   }
  ],
  "id": "silverx-ajay-wa-20261216",
@@ -45,7 +63,7 @@
  "recipient_note": "Akshay's own chat with Ajay Jain, number from People Phone; chat not found by name in Blueticks search 16 Dec 22:5xZ, so it opens by number.",
  "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3ed19a301a7f8199b00cedcf17b881c7"
  ],
