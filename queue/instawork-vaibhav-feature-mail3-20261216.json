@@ -6,7 +6,7 @@
   "Claude note line '2026-12-16: Zoya sent Mail 3 to Pratibha: free feature from the precall, LinkedIn collab ask, podm.in/calendar (decision 759)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 3 after a precall with no video (decision 759, approved 7 Dec; podm.in/calendar line, decision 799); feature agreed on the 16 Dec precall (Gemini notes)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-16T11:53:12+00:00",
    "attempt": "att-ugetuxdatd",
+   "evidence": null,
    "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b6d3fd10-a92a-414c-a142-7c0e51621604",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T11:53:12+00:00",
-  "attempt": "att-ugetuxdatd",
-  "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN"
- },
  "content": {
   "html": "<p>hey Pratibha,</p><p>thanks again for making time for the call with Akshay, you and Vaibhav both.</p><p>as discussed, we'll publish a free written feature on Vaibhav on founderthesis.com (~300k monthly search impressions), built from that conversation. no new call needed.</p><p>when it goes live, Akshay will share it on his LinkedIn with Vaibhav as a collaborator. could you confirm Vaibhav will accept the collab request? once the article is scheduled, you'll see its go-live date at <a href=\"https://podm.in/calendar\">podm.in/calendar</a>.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Opportunity | Instawork \u2013 Sumir Meghani, Co-Founder, CEO,",
@@ -53,6 +51,13 @@
    "attempt": "att-ugetuxdatd",
    "event": "claimed",
    "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN"
+  },
+  {
+   "at": "2026-12-16T11:53:18+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "b6d3fd10-a92a-414c-a142-7c0e51621604",
+   "result": "accepted"
   }
  ],
  "id": "instawork-vaibhav-feature-mail3-20261216",
@@ -61,7 +66,7 @@
  "recipient_note": "Pratibha 08:30Z (INBOX:2084): From Pratibha, To Zoya, Cc ad@: To Pratibha, Cc Akshay.",
  "rule_version": "rules-gate wake 16 Dec 19:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2084",
  "to_refs": [
   "people:42319a301a7f8152ac07c64fd4099879"
