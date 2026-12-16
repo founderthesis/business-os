@@ -5,7 +5,7 @@
   "Claude note line '2026-12-17: sponsored offer (two options) sent to Mia'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored (16 Dec): 'Sponsored: no organic slot (via PR)' (wording page, decision 636)",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-16T23:54:53+00:00",
    "attempt": "att-mdugvhveya",
+   "evidence": null,
    "owner": "cse_019pwcUzswuDi9oZPDQHtkxv",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent c1220bb3-8423-41bf-859d-00dd194c82b1",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T23:54:53+00:00",
-  "attempt": "att-mdugvhveya",
-  "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
- },
  "content": {
   "html": "<p>hey Mia!</p><p>thanks for proposing Aastha and Tanay for Founder Thesis - Akshay loves what they're building at Offline by Happy Hour, and we'd love to support it.</p><p>unfortunately this story does not meet our bar for a video episode right now, but there are two ways we can feature Aastha and Tanay:</p><p>1/ a free written feature on founderthesis.com (~300k monthly search impressions).<br>2/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above) and 1.25mn YouTube views.</p><p>interested in either?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: A Shark Tank pitch, no deal, and 800+ events later \ud83c\udf99\ufe0f",
@@ -52,6 +50,13 @@
    "attempt": "att-mdugvhveya",
    "event": "claimed",
    "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
+  },
+  {
+   "at": "2026-12-16T23:55:14+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent c1220bb3-8423-41bf-859d-00dd194c82b1",
+   "result": "accepted"
   }
  ],
  "id": "offline-hh-sponsored-20261217",
@@ -59,7 +64,7 @@
  "not_before": "2026-12-16T23:05:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2096",
  "to_refs": [
   "people:43819a301a7f8167a1e4e17eb2984c43"
