@@ -11,11 +11,23 @@
   "authority": "Free feature: the LinkedIn collab, Mail 2 (the feature call is booked), decision 759; podm.in/calendar line, decision 799",
   "evidence_ref": "wording page: Free feature: the LinkedIn collab, Mail 2"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T23:55:41+00:00",
+   "attempt": "att-kjaurehuzv",
+   "owner": "cse_019pwcUzswuDi9oZPDQHtkxv",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-16T23:55:41+00:00",
+  "attempt": "att-kjaurehuzv",
+  "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
+ },
  "content": {
   "html": "<p>thanks, Pritha! Devyani's call with Akshay is set for Tue 29 Dec, 2:00 pm IST. the invite is already in the calendar. once the article is scheduled, you'll see its go-live date at podm.in/calendar.</p><p>and could you confirm Devyani will accept the LinkedIn collab request once the article is live?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Arrowhead AI <> Founder Thesis Podcast",
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-16T23:20:54+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T23:55:41+00:00",
+   "attempt": "att-kjaurehuzv",
+   "event": "claimed",
+   "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
   }
  ],
  "id": "arrowhead-devyani-mail2-20261217",
@@ -41,7 +59,7 @@
  "not_before": "2026-12-16T23:40:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate passed in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2522",
  "to_refs": [
   "people:3ee19a301a7f81a39089c9ba0338a894"
