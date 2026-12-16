@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Paritosh: will get back by end of this week; Zoya sent the emoji acknowledgement (decision 404); precall step 2 stays on 23 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8182-928e-faea9c1ed7e0",
+  "at": "2026-12-16T08:59:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of an update with no ask (decision 404)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent-mail-2523",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8182-928e-faea9c1ed7e0",
+   "at": "2026-12-16T08:59:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "emiza-paritosh-thumb-20261216-rq",
