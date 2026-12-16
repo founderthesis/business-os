@@ -11,8 +11,20 @@
   "authority": "Feature correction, daily chase to Ranjita (decision 748, Akshay, 6 Dec)",
   "evidence_ref": "routines/zoya-day.md Duties: free written feature, step 5"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T05:52:23+00:00",
+   "attempt": "att-uuaunjkmmq",
+   "owner": "cse_019pwcV3i5uUoYRxUGjAK7J8",
+   "parts": {}
+  }
+ ],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-16T05:52:23+00:00",
+  "attempt": "att-uuaunjkmmq",
+  "owner": "cse_019pwcV3i5uUoYRxUGjAK7J8"
+ },
  "content": {
   "parts": [
    {
@@ -27,6 +39,12 @@
   {
    "at": "2026-12-16T04:54:20+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T05:52:23+00:00",
+   "attempt": "att-uuaunjkmmq",
+   "event": "claimed",
+   "owner": "cse_019pwcV3i5uUoYRxUGjAK7J8"
   }
  ],
  "id": "ranjita-vivek-fix-chase-20261216-rq",
@@ -35,7 +53,7 @@
  "recipient_note": " Requeued by the 13:38 JST wake: Ranjita's 02:05Z \"Ok\" answered Akshay's own EV-feature feedback, not this fix; the live page (checked 04:55Z) still has the revenue line in description, body and Fast facts.",
  "rule_version": "zoya-day wake 16 Dec 07:38 JST (cse_019pwcV3YCMJoPqL5DeEfJvi), release b6c2dd0, rules pages read in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
