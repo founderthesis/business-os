@@ -5,7 +5,7 @@
   "Claude note line '2026-12-17: Akshay held the Spotlight price: INR 30,000 + GST if paid in December, INR 50,000 from Jan; sent to Akbar'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Your call 17 Dec: 'hold, and tell him 30k is only valid if paid in December, price hike in Jan to 50k'",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-16T23:51:26+00:00",
    "attempt": "att-mhvnxgjqvp",
+   "evidence": null,
    "owner": "cse_019pwcUzswuDi9oZPDQHtkxv",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2535 b24d7327-dd48-4d95-90c4-dfc6e99de0a0",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T23:51:26+00:00",
-  "attempt": "att-mhvnxgjqvp",
-  "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
- },
  "content": {
   "html": "<p>hey Akbar,</p><p>thanks for coming back on this. the price for The Spotlight Podcast is INR 30,000 + GST, and it holds only for a booking paid in December. from 1 January it moves to INR 50,000 + GST, so we can't go down to INR 18,000.</p><p>if Priya would like to lock it in at INR 30,000 + GST this month, just let me know and I'll share the next steps.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: A gentle reminder- How a digital marketing agency makes money when AI does half the work: an episode idea with Priya Goutham",
@@ -52,6 +50,13 @@
    "attempt": "att-mhvnxgjqvp",
    "event": "claimed",
    "owner": "cse_019pwcUzswuDi9oZPDQHtkxv"
+  },
+  {
+   "at": "2026-12-16T23:53:01+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2535 b24d7327-dd48-4d95-90c4-dfc6e99de0a0",
+   "result": "accepted"
   }
  ],
  "id": "bunjy-priya-spotlight-hold-20261217",
@@ -59,7 +64,7 @@
  "not_before": "2026-12-16T23:05:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2519",
  "to_refs": [
   "people:41719a301a7f81378cf8c98b8fbd32e5"
