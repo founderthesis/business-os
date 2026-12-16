@@ -10,7 +10,9 @@
   "Claude note line '2026-12-16: Zoya sent precall step 1 (chain 2, interest check) to Jyoti, Cc Akshay; step 2 on 23 Dec (7-day per person) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8196-b5c0-cdd22c865f72",
+  "at": "2026-12-16T02:57:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 (Tier 1.5) mail 1 (ask 6 Dec JST, day 3 passed), interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); no mail to Jyoti in the last 7 days",
@@ -62,6 +64,11 @@
    "evidence": "sent via draft send",
    "provider_id": "66f79e3a-0108-4199-a2df-db6f317d8b63",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8196-b5c0-cdd22c865f72",
+   "at": "2026-12-16T02:57:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "blazel-zain-precall-step1-20261216",
