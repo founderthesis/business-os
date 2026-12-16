@@ -5,7 +5,7 @@
   "Claude note line '2026-12-16: Ruchika asked again for the feature timeline (10:32Z); Zoya pointed her to podm.in/calendar (decision 799)'. Next action unchanged."
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Reply owed; feature go-live asks get podm.in/calendar, never a date (decision 799, Akshay, 15 Dec)",
@@ -15,19 +15,17 @@
   {
    "at": "2026-12-16T11:53:21+00:00",
    "attempt": "att-rcfguuvsvc",
+   "evidence": null,
    "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN",
-   "parts": {}
+   "parts": {},
+   "provider_id": "632e3e09-a631-49ad-b338-6fa7ed8f787b",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T11:53:21+00:00",
-  "attempt": "att-rcfguuvsvc",
-  "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN"
- },
  "content": {
   "html": "<p>hi Ruchika,</p><p>you can see when Naresh's feature is planned to go live here: <a href=\"https://podm.in/calendar\">podm.in/calendar</a> (dates there can still move, so do check it again closer to the day). we'll share the link on this thread once it's live.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Podcast Guest Opportunity | Shri Naresh Kumar Kumawat \u2013 The Internationally Acclaimed Master Sculptor Bringing India's Spiritual Heritage to Life",
@@ -52,6 +50,13 @@
    "attempt": "att-rcfguuvsvc",
    "event": "claimed",
    "owner": "cse_019pwcUzXY5VbP3T7vFMyFgN"
+  },
+  {
+   "at": "2026-12-16T11:53:27+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "632e3e09-a631-49ad-b338-6fa7ed8f787b",
+   "result": "accepted"
   }
  ],
  "id": "naresh-feature-calendar-20261216",
@@ -60,7 +65,7 @@
  "recipient_note": "Ruchika 10:32Z: From Ruchika, To Zoya, Cc ad@: To Ruchika, Cc Akshay.",
  "rule_version": "rules-gate wake 16 Dec 19:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2089",
  "to_refs": [
   "people:41719a301a7f81af9d9cfdae8fb8b1ce"
