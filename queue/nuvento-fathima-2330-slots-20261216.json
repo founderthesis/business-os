@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya proposed 23:30 JST (8:30 AM CT) on 16, 17 or 18 Dec per Akshay's call; calendar free on all three'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-812c-bcb7-ea9c130c0981",
+  "at": "2026-12-16T00:48:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "d825d253-18a4-42c0-ba82-f5541589a324",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-812c-bcb7-ea9c130c0981",
+   "at": "2026-12-16T00:48:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "nuvento-fathima-2330-slots-20261216",
