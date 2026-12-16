@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent Mail 3 to Pratibha: free feature from the precall, LinkedIn collab ask, podm.in/calendar (decision 759)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a301a7f813998fbdb4954955232",
+  "at": "2026-12-16T15:03:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 3 after a precall with no video (decision 759, approved 7 Dec; podm.in/calendar line, decision 799); feature agreed on the 16 Dec precall (Gemini notes)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "b6d3fd10-a92a-414c-a142-7c0e51621604",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a301a7f813998fbdb4954955232",
+   "at": "2026-12-16T15:03:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "instawork-vaibhav-feature-mail3-20261216",
