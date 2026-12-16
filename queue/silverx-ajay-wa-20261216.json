@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: WhatsApp sent from Akshay's number on his ask'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8103-851e-ede89624b291",
+  "at": "2026-12-16T02:57:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -63,6 +65,11 @@
    "part": 1,
    "provider_id": "3EB0B2C7F4642707DDABA5",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8103-851e-ede89624b291",
+   "at": "2026-12-16T02:57:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "silverx-ajay-wa-20261216",
