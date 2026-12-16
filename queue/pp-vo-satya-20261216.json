@@ -1,0 +1,46 @@
+{
+ "action_key": "pp-vo:43019a301a7f81a5820fd1a87ea29529",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent Nandini the approved VO script for Satya Chakravarthy (Built to Share), due Thu 17 Dec' (Source ID 'pp-vo:43019a301a7f81a5820fd1a87ea29529', Episode 42819a301a7f81d5b69fd8f8c4e7b0ba)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "VO handoff to Nandini, routines/post-production.md (Akshay, 15 Dec, runs whatever TASK HOLD says); script text is the final approved VO Sarika posted in the Hissa internal group on 16 Dec 13:50Z, the same text Akshay wrote there at 13:09Z",
+  "evidence_ref": "notion:page:43019a301a7f81a5820fd1a87ea29529"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "mentions": [
+     "people:43719a30-1a7f-8101-8d1d-d40475177bf3"
+    ],
+    "seq": 1,
+    "text": "Zoya \u2728 Nandini, VO for Satya Chakravarthy @ ePlane Company (Built to Share). this is the final approved script, from Sarika:\n\n\"Satya Chakravarthy is an IIT Madras professor and founder of ePlane. A driving force behind Agnikul and GalaxEye, he joins Built 2 Share to discuss why grit, not just genius, defines great teams.\"\n\ndue Thu 17 Dec. reply here with the audio file or a Drive link, and done once it's sent"
+   }
+  ]
+ },
+ "engagement_ref": "notion:page:42819a301a7f81d5b69fd8f8c4e7b0ba",
+ "expect": [],
+ "expires": "2026-12-17T06:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-16T14:46:15+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pp-vo-satya-20261216",
+ "mode": "live",
+ "not_before": "2026-12-16T14:46:00+00:00",
+ "rule_version": "routines/post-production.md at 9d0039c",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Team Podium (Core group)"
+ ],
+ "voice": "zoya"
+}
