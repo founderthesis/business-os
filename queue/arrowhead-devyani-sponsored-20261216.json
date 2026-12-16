@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent Sponsored: no organic slot (via PR) to Pritha for Devyani on Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8139-8d75-c1e005415ca2",
+  "at": "2026-12-16T00:47:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored: no organic slot (via PR), wording page (decision 738)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "7aa518a1-95b0-456c-9b0d-19a3b64ee8f8",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8139-8d75-c1e005415ca2",
+   "at": "2026-12-16T00:47:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "arrowhead-devyani-sponsored-20261216",
