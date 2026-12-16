@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Tanvi: shared the calendar link with Fireside, they'll book on Dipanjan's availability; Zoya sent the emoji acknowledgement (decision 404); precall step 2 stays on 21 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-819d-a486-c30336f21d2e",
+  "at": "2026-12-16T08:59:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of an update with no ask (decision 404)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent-mail-2524",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-819d-a486-c30336f21d2e",
+   "at": "2026-12-16T08:59:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "fireside-tanvi-thumb-20261216",
