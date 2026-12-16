@@ -6,7 +6,9 @@
   "Next action: remove the segment 'Zoya: tell Ananya (Richa's PR) on thread INBOX:1948, today if the wake can the feature date has moved and that the current date is always at podm.in/calendar (one line, no date in the mail, decision 799)' (keep every other segment as read at send time)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-81f7-b007-c5027ceead65",
+  "at": "2026-12-16T00:47:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Mail 9 one-time catch-up (Akshay, 15 Dec: 'include sending of podm.in/calendar link to all FT features - especially once the call is done and publishing is pending with us')",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "522b75a5-ba13-477e-8d27-48812ba5ec2f",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-81f7-b007-c5027ceead65",
+   "at": "2026-12-16T00:47:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "awshad-mail9-20261216",
