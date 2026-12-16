@@ -10,7 +10,7 @@
   "Claude note line '2026-12-16: Zoya sent the one warm check-in to Manasi after the 30-day pause, sponsored appearance and the free written feature named, Cc Deepika and Akshay; nothing more unless they write, Park proposals 15 Jan (5c) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Rules for Zoya: follow-ups 5c pause table (money: 30 days from their 16 Nov 'team is reviewing', then one short warm check-in on the primary thread, decision 625); each follow-up names both options (decision 664)",
@@ -20,8 +20,11 @@
   {
    "at": "2026-12-16T02:56:00+00:00",
    "attempt": "att-edxcgdzech",
+   "evidence": "sent via draft send",
    "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": "c2824a89-6916-4714-bc38-fc206a9ed522",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -29,11 +32,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T02:56:00+00:00",
-  "attempt": "att-edxcgdzech",
-  "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
- },
  "content": {
   "html": "<p>hi Manasi,</p><p>hope you're well. checking in on Anuradha's sponsored appearance on the pod. has the team had a chance to review it?</p><p>if a video episode isn't the right fit right now, we'd also be happy to publish a free written feature on Anuradha on founderthesis.com, built from a 45-minute call with Akshay.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: The Coforge Public Library | Building a public learning space for a screen-first generation",
@@ -63,6 +61,13 @@
    "attempt": "att-edxcgdzech",
    "event": "claimed",
    "owner": "cse_019pwcV2BDkcYi5HdrU1QpsZ"
+  },
+  {
+   "at": "2026-12-16T02:56:16+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send",
+   "provider_id": "c2824a89-6916-4714-bc38-fc206a9ed522",
+   "result": "accepted"
   }
  ],
  "id": "coforge-manasi-checkin-20261216",
@@ -71,7 +76,7 @@
  "recipient_note": "Reply on Zoya's 16 Nov thumbs-up (the thread's latest; Manasi's 16 Nov 'larger team reviewing' before it, nothing from Burson since). To Manasi (Burson, Via), Cc Deepika (Burson) and Akshay, as on the latest message.",
  "rule_version": "zoya-slow composer 16 Dec 11:40 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/All Mail:3404",
  "to_refs": [
   "people:40c19a301a7f818ab976e554b3e6d4ee"
