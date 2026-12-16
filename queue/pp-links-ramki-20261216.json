@@ -10,9 +10,21 @@
   "authority": "Links ping 5 days before release, routines/post-production.md section P (decision 793, Akshay, 15 Dec: \"Zoya to ping in the video group for social posts (google doc link) and frame link (for thumbnails/ trailers etc) and short link 5 days prior\")",
   "evidence_ref": "notion:page:43719a301a7f8190b72cc166e4fa02ce"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T03:51:18+00:00",
+   "attempt": "att-nyudnmfpcn",
+   "owner": "cse_019pwcV1LuteWEmKsWGQM5J8",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-16T03:51:18+00:00",
+  "attempt": "att-nyudnmfpcn",
+  "owner": "cse_019pwcV1LuteWEmKsWGQM5J8"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-16T03:46:14+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T03:51:18+00:00",
+   "attempt": "att-nyudnmfpcn",
+   "event": "claimed",
+   "owner": "cse_019pwcV1LuteWEmKsWGQM5J8"
   }
  ],
  "id": "pp-links-ramki-20261216",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-16T03:46:00+00:00",
  "rule_version": "routines/post-production.md at 551e0c6",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Video Team"
  ],
