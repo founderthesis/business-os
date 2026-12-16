@@ -12,13 +12,25 @@
   "authority": "Akshay's Tier pick Sponsored + paid article (12 Dec, decision 736): editorial ask answered with the approved 'Sponsored + paid article: no organic slot (via PR)' wording plus the approved influencer line (decision 196), adapted under 40% (decision 152)",
   "evidence_ref": "notion:engagement:43119a301a7f81ed94f7c2f41a55a617"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-16T06:54:08+00:00",
+   "attempt": "att-dhcpppchgz",
+   "owner": "cse_019pwcV31EmMMCUB9xcbYRi7",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:43819a301a7f811fa2a3d100199ec69a",
   "people:43119a301a7f813b8f95d4d0393784f5",
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-16T06:54:08+00:00",
+  "attempt": "att-dhcpppchgz",
+  "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
+ },
  "content": {
   "html": "<p>hi Ria,</p><p>thanks for the note, and for the themes.</p><p>unfortunately we can&#x27;t offer an organic slot on Founder Thesis right now. the only way we can feature Rupesh is through our sponsored route, with pricing starting at INR 20,000 (or USD 250).</p><p>Think of Akshay as a B2B influencer: a sponsored appearance on the pod works like influencer marketing: it puts Rupesh in front of founders, CXOs and investors. It&#x27;s also what lets us keep doing the work we love, sustainably.</p><p>would that be of interest?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring interaction opportunity for Mr. Rupesh Kuche, Founder & Managing Director, Digital Trust Infrastructure India ltd",
@@ -37,6 +49,12 @@
   {
    "at": "2026-12-16T06:50:12+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-16T06:54:08+00:00",
+   "attempt": "att-dhcpppchgz",
+   "event": "claimed",
+   "owner": "cse_019pwcV31EmMMCUB9xcbYRi7"
   }
  ],
  "id": "rupesh-ria-editorial-20261216",
@@ -45,7 +63,7 @@
  "recipient_note": "Reply on Ria's 16 Dec 05:06Z mail (INBOX:2068): To Ria (Via), Cc Aditya Rao and Tithi (Adfactors, Stakeholders) and Akshay, as on that message.",
  "rule_version": "zoya-day wake 16 Dec 15:38 JST (cse_019pwcV35wXSWw4eTwbPVJSx), release b6c2dd0, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2068",
  "to_refs": [
   "people:43119a301a7f81f6847bc246a4c7021d"
