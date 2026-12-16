@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent Nandini the approved VO script for Satya Chakravarthy (Built to Share), due Thu 17 Dec' (Source ID 'pp-vo:43019a301a7f81a5820fd1a87ea29529', Episode 42819a301a7f81d5b69fd8f8c4e7b0ba)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-816b-ae58-e4a451822fdd",
+  "at": "2026-12-16T14:55:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "VO handoff to Nandini, routines/post-production.md (Akshay, 15 Dec, runs whatever TASK HOLD says); script text is the final approved VO Sarika posted in the Hissa internal group on 16 Dec 13:50Z, the same text Akshay wrote there at 13:09Z",
@@ -57,6 +59,11 @@
    "part": 1,
    "provider_id": "3EB00A4828006ED672D770",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-816b-ae58-e4a451822fdd",
+   "at": "2026-12-16T14:55:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "pp-vo-satya-20261216",
