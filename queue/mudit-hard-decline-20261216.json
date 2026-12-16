@@ -6,7 +6,9 @@
   "Claude note line '2026-12-16: Zoya sent Hard Decline: plain no (FT) to Mudit on Akshay's Tier pick'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-815d-bdde-ef119edebab1",
+  "at": "2026-12-16T00:48:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Hard Decline: plain no (FT), wording page (decision 738)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "1b1e60be-ca13-4df7-8d8c-f82e0c715795",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-815d-bdde-ef119edebab1",
+   "at": "2026-12-16T00:48:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "mudit-hard-decline-20261216",
