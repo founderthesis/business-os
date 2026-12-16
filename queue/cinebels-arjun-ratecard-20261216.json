@@ -5,7 +5,7 @@
   "Claude note line '2026-12-16: rate card (video and article) sent to Abhishek, Akshay's call'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Your call 16 Dec: 'share the standard rate card - article or video, both paid'; Tier Sponsored + paid article; 'Sponsored + paid article: the two options' (wording page, decision 736)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-16T22:53:25+00:00",
    "attempt": "att-ykbwysbmty",
+   "evidence": null,
    "owner": "cse_019pwcV4T15XSVgRFBqgSKxG",
-   "parts": {}
+   "parts": {},
+   "provider_id": "006fe674-95a1-4cf6-b967-e61a907ac073",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-16T22:53:25+00:00",
-  "attempt": "att-ykbwysbmty",
-  "owner": "cse_019pwcV4T15XSVgRFBqgSKxG"
- },
  "content": {
   "html": "<p>hey Abhishek!</p><p>thanks for proposing Arjun for Founder Thesis. there are two ways to do it:</p><p>1/ a sponsored video episode with Akshay: the full Founder Thesis episode on YouTube, Spotify, Apple Podcasts and 20+ apps, promoted to our 285k+ LinkedIn followers (50k+ of them director level and above). INR 1,00,000 + GST (USD 1,200).</p><p>2/ a sponsored article: a written feature on founderthesis.com (~300k monthly search impressions), built from a 45-minute call with Akshay. INR 20,000 + GST (USD 250).</p><p>everything that's included is here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>which one works for Arjun?</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Collaboration Enquiry: Cinebels x Arjun Agarwal | Founder Thesis",
@@ -55,6 +53,13 @@
    "attempt": "att-ykbwysbmty",
    "event": "claimed",
    "owner": "cse_019pwcV4T15XSVgRFBqgSKxG"
+  },
+  {
+   "at": "2026-12-16T22:53:59+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "006fe674-95a1-4cf6-b967-e61a907ac073",
+   "result": "accepted"
   }
  ],
  "id": "cinebels-arjun-ratecard-20261216",
@@ -63,7 +68,7 @@
  "recipient_note": "Latest INBOX:2095 from Akshay (ad@) To Abhishek and Zoya, Cc Atul, Aanchal, Ayush: To Abhishek, Cc the three and Akshay.",
  "rule_version": "rules-gate wake 16 Dec 23:38 JST (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2095",
  "to_refs": [
   "people:43819a301a7f8188afe2fac683858787"
