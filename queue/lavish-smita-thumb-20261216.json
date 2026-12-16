@@ -5,7 +5,9 @@
   "Claude note line '2026-12-16: Smita: Lavish will take it up in January (brand launch and fundraise), she'll circle back in January 2027; Zoya sent the emoji acknowledgement (decision 404); Chaser 2 dropped, check-in 11 Jan'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8193-98a9-c81d138021e0",
+  "at": "2026-12-16T08:59:25+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement of an update with no ask (decision 404)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent-mail-2525",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8193-98a9-c81d138021e0",
+   "at": "2026-12-16T08:59:25+00:00",
+   "event": "applied"
   }
  ],
  "id": "lavish-smita-thumb-20261216",
