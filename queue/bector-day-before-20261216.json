@@ -5,7 +5,9 @@
   "Claude note line (top): '2026-12-16: Zoya sent the day-before note with the prep note for the 17 Dec recording (decision 126)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43819a30-1a7f-8132-a04d-e50f7409c525",
+  "at": "2026-12-16T00:47:28+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Calendar STEP 3b day-before note (decision 126, 462), wording 'Recording tomorrow: looking forward, prep note', prep note pasted in full in the third person (decision 143)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "e02cd3ad-4eaf-4a45-b321-bf9319234e1e",
    "result": "accepted"
+  },
+  {
+   "activity": "43819a30-1a7f-8132-a04d-e50f7409c525",
+   "at": "2026-12-16T00:47:28+00:00",
+   "event": "applied"
   }
  ],
  "id": "bector-day-before-20261216",
