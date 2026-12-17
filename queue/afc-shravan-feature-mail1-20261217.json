@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: feature Mail 1 to Shravan (Maanoj Tomar)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43819a301a7f81bdb940efbf382fa293, body first line 'Action key: 43819a301a7f81bdb940efbf382fa293:reply:uid-zoya-INBOX-2118')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f816883f7c58af20ed75a",
+  "at": "2026-12-17T08:58:29+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 1 (decision 759): their side picked the free feature Akshay offered (option already offered, Akshay 11 Dec)",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "sent:2564 489fde45-4563-4349-b68e-e1d50a545e8f",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f816883f7c58af20ed75a",
+   "at": "2026-12-17T08:58:29+00:00",
+   "event": "applied"
   }
  ],
  "id": "afc-shravan-feature-mail1-20261217",
