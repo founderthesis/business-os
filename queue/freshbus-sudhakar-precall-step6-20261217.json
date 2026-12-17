@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent precall step 6 (interest check; the represent mail already went 27 Nov) to Nabomalikaa, Cc Akshay; step 7 on 24 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81b38adfe6fc742eaa06",
+  "at": "2026-12-17T03:03:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 step 6; the bypass (mail 6) already went as step 5 on 27 Nov, so an interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); nothing since 27 Nov",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "9447eae2-373b-4d3c-9a35-d7a0bc25d23f",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81b38adfe6fc742eaa06",
+   "at": "2026-12-17T03:03:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "freshbus-sudhakar-precall-step6-20261217",
