@@ -1,0 +1,50 @@
+{
+ "action_key": "43819a301a7f81bdb940efbf382fa293:hinglish-answer:uid-zoya-INBOX-2127",
+ "after_send": [
+  "Activity 'Zoya sent: Hinglish is fine, to Shravan (Maanoj Tomar, AFC)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43819a301a7f81bdb940efbf382fa293, body first line 'Action key: 43819a301a7f81bdb940efbf382fa293:hinglish-answer:uid-zoya-INBOX-2127')",
+  "Engagement 43819a301a7f81bdb940efbf382fa293: Claude note line '2026-12-18: Hinglish ok (Akshay's Your call) sent to Shravan'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay's Your call 'yes' (17 Dec) on the Hinglish ask; the missing answer goes the same wake (decision 623)",
+  "evidence_ref": "notion:engagement:43819a301a7f81bdb940efbf382fa293:your-call"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Shravan,</p><p>on Hinglish: that's fine, Maanoj is welcome to speak in Hinglish on the call with Akshay.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: The Founder Who Bet on Certification in India's Most Price-Driven Industry I AFC Furniture Solutions",
+  "text": "hi Shravan,\n\non Hinglish: that's fine, Maanoj is welcome to speak in Hinglish on the call with Akshay.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "43819a301a7f81bdb940efbf382fa293",
+ "expect": [
+  {
+   "equals": "Interested",
+   "page": "43819a301a7f81bdb940efbf382fa293",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-18T14:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T22:41:14+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "afc-shravan-hinglish-20261218",
+ "mode": "live",
+ "not_before": "2026-12-17T22:45:00+00:00",
+ "rule_version": "zoya-day wake 18 Dec 07:38 JST (cse_019pwcV26BtkUL5aJYusoFkV, step 3 Akshay's calls), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2127",
+ "to_refs": [
+  "people:43819a301a7f81f89692c0d30d9f177d"
+ ],
+ "voice": "zoya"
+}
