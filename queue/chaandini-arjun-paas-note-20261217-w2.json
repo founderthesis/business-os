@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya asked Chaandini: PaaS pitch note for Arjun Gupta' (Source WhatsApp, Engagement 43819a301a7f816ba28ecae1b08c03f7, body first line 'Action key: <key>')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81359c51dccc363d179e",
+  "at": "2026-12-17T04:57:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 17 Dec: 'ask chaandini to prep the PAAS pitch note based off the call transcript'",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0798AEF339C5DCF6825",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81359c51dccc363d179e",
+   "at": "2026-12-17T04:57:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "chaandini-arjun-paas-note-20261217-w2",
