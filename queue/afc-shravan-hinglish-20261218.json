@@ -5,7 +5,9 @@
   "Engagement 43819a301a7f81bdb940efbf382fa293: Claude note line '2026-12-18: Hinglish ok (Akshay's Your call) sent to Shravan'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f811982f8fe6d48605306",
+  "at": "2026-12-17T22:57:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 'yes' (17 Dec) on the Hinglish ask; the missing answer goes the same wake (decision 623)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "4058a968-1e5d-4146-86d9-370c5d714045",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f811982f8fe6d48605306",
+   "at": "2026-12-17T22:57:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "afc-shravan-hinglish-20261218",
