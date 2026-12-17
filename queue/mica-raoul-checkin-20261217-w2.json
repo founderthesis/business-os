@@ -9,7 +9,9 @@
   "Claude note line '2026-12-17: Zoya sent the one warm check-in (decision 625) to Jessica, Cc Aditi and Akshay, 30 days after her 17 Nov 'Raoul is taking time to confirm'; no other chase, Park proposals on 31 Dec if silent (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f814e9ec9db43584cb572",
+  "at": "2026-12-17T04:57:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Pause on their word, money pending (decision 625, 5c pause table): Jessica 17 Nov WhatsApp, Raoul taking time to confirm; nothing for 30 days, then one short warm check-in on the primary thread; plain English 'sponsored appearance on the pod' (decision 392)",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "b8f93942-8125-4bd2-b812-c4786364c590",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f814e9ec9db43584cb572",
+   "at": "2026-12-17T04:57:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "mica-raoul-checkin-20261217-w2",
