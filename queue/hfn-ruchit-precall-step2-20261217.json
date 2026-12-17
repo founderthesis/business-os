@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent precall step 2 (interest check, rebook) to Riya, Cc Ruchit, Swati, Akshay; step 3 on 24 Dec (7-day rule) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81159710c35db2138174",
+  "at": "2026-12-17T03:03:32+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 2 adapted (plain English, no idiom), interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); Zoya's 10 Dec rebook chase unanswered; 5 working days (PR coordination) and the 7-day rule met",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "b95db5d9-c376-4c2f-b10a-f36e76944eed",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81159710c35db2138174",
+   "at": "2026-12-17T03:03:32+00:00",
+   "event": "applied"
   }
  ],
  "id": "hfn-ruchit-precall-step2-20261217",
