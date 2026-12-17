@@ -11,9 +11,21 @@
   "authority": "Decision 748 (Akshay, 6 Dec): chase Ranjita daily, one DM a day, until the correction is live",
   "evidence_ref": "notion:3f219a301a7f815e8d20d3583af31ee2:Claude note 16 Dec"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T05:51:17+00:00",
+   "attempt": "att-rvsswwtydv",
+   "owner": "cse_019pwcV1DkGxJciDyrzphbfg",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-17T05:51:17+00:00",
+  "attempt": "att-rvsswwtydv",
+  "owner": "cse_019pwcV1DkGxJciDyrzphbfg"
+ },
  "content": {
   "parts": [
    {
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-17T04:56:47+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T05:51:17+00:00",
+   "attempt": "att-rvsswwtydv",
+   "event": "claimed",
+   "owner": "cse_019pwcV1DkGxJciDyrzphbfg"
   }
  ],
  "id": "ranjita-hosmac-chase-20261217-w2",
@@ -36,7 +54,7 @@
  "not_before": "2026-12-17T05:00:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 13:38 JST (cse_019pwcUzrKRTRw1Ui4ypSMNc), release b6c2dd0, rules gate passed in full; recomposed after block: Ranjita's 02:19Z DM was about Akshay's LinkedIn collab request, not this fix; live page rechecked 04:45Z",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
