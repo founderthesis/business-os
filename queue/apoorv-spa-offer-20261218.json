@@ -5,7 +5,9 @@
   "Engagement 43519a301a7f8121aae9d7a93f184e65: Status Sponsored offered; Waiting on Guest or PR; Next action 'Waiting on Apoorv: reply to the sponsored offer (sent <D Mon>); silent by <send+7>: close or follow-up per Rules for Zoya: follow-ups, 5c'; Next date and Zoya date send date + 7; Claude note line '<date>: Sponsored + paid article offer sent (Akshay's Tier pick)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f814eb8a3d517570cc07b",
+  "at": "2026-12-17T22:57:41+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored + paid article (decision 738 status (a), decision 736): 'Sponsored + paid article: no organic slot (founder wrote directly)'",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "692c0e7c-0164-4b9a-97bd-3c0a8a6e21de",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f814eb8a3d517570cc07b",
+   "at": "2026-12-17T22:57:41+00:00",
+   "event": "applied"
   }
  ],
  "id": "apoorv-spa-offer-20261218",
