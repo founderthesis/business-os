@@ -14,17 +14,15 @@
   {
    "at": "2026-12-17T03:52:29+00:00",
    "attempt": "att-nmrpwfdudg",
+   "evidence": "superseded by newer message: Chaandini wrote in her chat at 03:07Z 17 Dec, after the record was composed (23:04Z 16 Dec); wake chat to recompose",
    "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-17T03:52:29+00:00",
-  "attempt": "att-nmrpwfdudg",
-  "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +44,13 @@
    "attempt": "att-nmrpwfdudg",
    "event": "claimed",
    "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ"
+  },
+  {
+   "at": "2026-12-17T03:52:34+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Chaandini wrote in her chat at 03:07Z 17 Dec, after the record was composed (23:04Z 16 Dec); wake chat to recompose",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "chaandini-arjun-paas-note-20261217",
@@ -53,7 +58,7 @@
  "not_before": "2026-12-17T03:30:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
