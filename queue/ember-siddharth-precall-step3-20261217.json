@@ -10,7 +10,7 @@
   "Claude note line '2026-12-17: Zoya sent precall step 3 (chain 2 mail 3, who listens, interest check) to Divyanshi, Cc Akshay; step 4 on 24 Dec (7-day rule) (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 3 (who listens, podm.in/note), interest check not a promise (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); step 2 went 10 Dec, nothing from their side since; 7-day rule met; Divyanshi 0 mails from us since Mon 14 Dec (decision 354)",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-17T02:55:39+00:00",
    "attempt": "att-srmzzncucv",
+   "evidence": null,
    "owner": "cse_019pwcV13hHmw4PWN6gG3aG8",
-   "parts": {}
+   "parts": {},
+   "provider_id": "9c221513-e83b-44e0-ae3b-c0779f932cb0",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T02:55:39+00:00",
-  "attempt": "att-srmzzncucv",
-  "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
- },
  "content": {
   "html": "<p>hi Divyanshi,</p><p>in case it helps Siddharth decide, here's more on who watches Founder Thesis: <a href=\"https://podm.in/note\">podm.in/note</a></p><p>if Siddharth would still like to share his journey with our audience, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Podcast Guest Suggestion | Siddharth Gadodia, Founder & CEO, Ember Cookware",
@@ -62,6 +60,13 @@
    "attempt": "att-srmzzncucv",
    "event": "claimed",
    "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
+  },
+  {
+   "at": "2026-12-17T02:56:45+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "9c221513-e83b-44e0-ae3b-c0779f932cb0",
+   "result": "accepted"
   }
  ],
  "id": "ember-siddharth-precall-step3-20261217",
@@ -70,7 +75,7 @@
  "recipient_note": "Reply on Zoya's 10 Dec step 2 (the thread's latest, nothing from their side since). To Divyanshi (Via), Cc Akshay, as on the latest message.",
  "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/All Mail:6856",
  "to_refs": [
   "people:3ed19a301a7f81899d47e9344de3c49f"
