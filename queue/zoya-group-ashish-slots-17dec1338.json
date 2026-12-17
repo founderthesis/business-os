@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya posted in the Zoya group: Ashish call slots from Anita' (Source WhatsApp, Engagement 43819a301a7f814682b8c8503b99add0, body first line 'Action key: <key>')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Zoya posts what needs Akshay in the Zoya group (decision 304)",
@@ -15,16 +15,17 @@
    "at": "2026-12-17T04:53:39+00:00",
    "attempt": "att-mpheszyhec",
    "owner": "cse_019pwcV41vDCsd2St436qWMG",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-17T04:53:55+00:00",
+     "provider_id": "3EB0B3460B381E1F9846BC",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-17T04:53:39+00:00",
-  "attempt": "att-mpheszyhec",
-  "owner": "cse_019pwcV41vDCsd2St436qWMG"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-mpheszyhec",
    "event": "claimed",
    "owner": "cse_019pwcV41vDCsd2St436qWMG"
+  },
+  {
+   "at": "2026-12-17T04:53:55+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0B3460B381E1F9846BC",
+   "result": "accepted"
   }
  ],
  "id": "zoya-group-ashish-slots-17dec1338",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-17T04:50:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 13:38 JST, release b6c2dd0, rules gate passed in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya"
  ],
