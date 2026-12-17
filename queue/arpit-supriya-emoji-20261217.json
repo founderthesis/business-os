@@ -5,7 +5,9 @@
   "Row 3f019a301a7f811bbd58ec3962ea3d6a: Claude note line '2026-12-17: Supriya: still coordinates for Arpit, will come back after speaking to him in a few days (INBOX:2104); Zoya replied thumbs-up (decision 404); precall step 7 stays 24 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f816b9950f562bd462b3e",
+  "at": "2026-12-17T04:57:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "37592a91-56c3-4ccf-a8e9-7e64394fe67b",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f816b9950f562bd462b3e",
+   "at": "2026-12-17T04:57:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "arpit-supriya-emoji-20261217",
