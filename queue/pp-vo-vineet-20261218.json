@@ -1,0 +1,46 @@
+{
+ "action_key": "pp-vo:43019a301a7f81d6ac9eff591e160d1a",
+ "after_send": [
+  "Activity WhatsApp 'Zoya sent Nandini the final VO script for Vineet Agarwal (Founder Thesis), due Fri 18 Dec' (Source ID 'pp-vo:43019a301a7f81d6ac9eff591e160d1a', Episode 3ed19a301a7f81568494c6ce42504109)"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay in the CTO chat, 17 Dec 16:15Z: 'TCIL intro - ask Nandini to record VO', with the doc link; VO text read from the doc's Final intro tab (block 'VOICEOVER TO RECORD'). VO handoff rule in routines/post-production.md runs whatever TASK HOLD says",
+  "evidence_ref": "notion:page:43019a301a7f81d6ac9eff591e160d1a"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "mentions": [
+     "people:43719a30-1a7f-8101-8d1d-d40475177bf3"
+    ],
+    "seq": 1,
+    "text": "Zoya \u2728 Nandini, VO for Vineet Agarwal @ Transport Corporation of India (Founder Thesis). this is the final script from Akshay:\n\n\"How does a 68-year-old family business keep reinventing itself? In this episode of Founder Thesis, I speak to Vineet Agarwal, the third-generation entrepreneur running Transport Corporation of India.\"\n\nit sits in the \"Final intro\" tab here: https://docs.google.com/document/d/1cjZvrBy-WTQdfwX-4fz9iywecOARTllsD32SAw-ZA00/edit?tab=t.6s9wv9eophx0\ndue today, Fri 18 Dec, since the trailer is being cut today. reply here with the audio file or a Drive link, and done once it's sent"
+   }
+  ]
+ },
+ "engagement_ref": "notion:page:3ed19a301a7f81568494c6ce42504109",
+ "expect": [],
+ "expires": "2026-12-18T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T16:16:08+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pp-vo-vineet-20261218",
+ "mode": "live",
+ "not_before": "2026-12-18T03:30:00+00:00",
+ "rule_version": "routines/post-production.md at 344bd19",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Team Podium (Core group)"
+ ],
+ "voice": "zoya"
+}
