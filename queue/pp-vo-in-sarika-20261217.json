@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya told Sarika that Satya's VO is recorded and with Francis' (Source ID 'pp-vo-in-status:satya:2026-12-16')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Sarika's ask in the Hissa internal group, 16 Dec 13:50Z ('I also need status updates on this')",
@@ -15,16 +15,17 @@
    "at": "2026-12-17T03:52:12+00:00",
    "attempt": "att-ujteekehaf",
    "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-17T03:52:27+00:00",
+     "provider_id": "3EB01B40C755EE15DA4B94",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-17T03:52:12+00:00",
-  "attempt": "att-ujteekehaf",
-  "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-ujteekehaf",
    "event": "claimed",
    "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ"
+  },
+  {
+   "at": "2026-12-17T03:52:27+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB01B40C755EE15DA4B94",
+   "result": "accepted"
   }
  ],
  "id": "pp-vo-in-sarika-20261217",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-17T03:30:00+00:00",
  "rule_version": "routines/post-production.md at 9d0039c",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Zoya <> Team"
  ],
