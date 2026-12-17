@@ -10,9 +10,21 @@
   "authority": "Sarika's ask in the Hissa internal group, 16 Dec 13:50Z ('I also need status updates on this')",
   "evidence_ref": "notion:page:43019a301a7f81a5820fd1a87ea29529"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T03:52:12+00:00",
+   "attempt": "att-ujteekehaf",
+   "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-17T03:52:12+00:00",
+  "attempt": "att-ujteekehaf",
+  "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-16T16:57:10+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T03:52:12+00:00",
+   "attempt": "att-ujteekehaf",
+   "event": "claimed",
+   "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ"
   }
  ],
  "id": "pp-vo-in-sarika-20261217",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-17T03:30:00+00:00",
  "rule_version": "routines/post-production.md at 9d0039c",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya <> Team"
  ],
