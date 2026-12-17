@@ -5,7 +5,9 @@
   "Engagement 43619a301a7f8165a8d8ca59bf696494: Status They declined; Waiting on empty; Next action 'Closed: Babs (PR) declined the sponsored route 17 Dec, wants editorial only; no chase or revival (decision 379)'; Next date and Zoya date cleared; Claude note line '2026-12-17: Babs declined sponsored (unpaid editorial only); close note sent; PR no, so no revival (decision 379)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f819ab86deb04d6bfd20a",
+  "at": "2026-12-17T22:57:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored turned down: close note with the influencer line (decisions 196, 379); Sponsored + paid article gets no free feature line (decision 736)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "a0564806-6e06-4e74-abfe-24572505e609",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f819ab86deb04d6bfd20a",
+   "at": "2026-12-17T22:57:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "cloud23-babs-close-20261217",
