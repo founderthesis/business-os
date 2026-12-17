@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: calendar clash note to Akshay (Ashish Limaye, Anita's slots)' (Kind Email out, Source Gmail, Engagement 43819a301a7f814682b8c8503b99add0, body first line 'Action key: 43819a301a7f814682b8c8503b99add0:slotcheck:uid-zoya-INBOX-2106')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81728031dda550de54f0",
+  "at": "2026-12-17T04:57:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Slot check (decision 407): every slot offered is checked against Akshay's calendar and a clash goes to him by mail from Zoya, To Akshay only, before anything else",
@@ -49,6 +51,11 @@
    "evidence": null,
    "provider_id": "0f974ae9-fd57-410f-812e-21fb9d707c4e",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81728031dda550de54f0",
+   "at": "2026-12-17T04:57:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "ashish-clash-akshay-20261217",
