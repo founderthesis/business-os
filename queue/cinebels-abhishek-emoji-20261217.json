@@ -5,7 +5,9 @@
   "Engagement 43819a301a7f81ad9610c198a015bf96: Claude note line '2026-12-17: Abhishek reviewing internally, will come back (his mail 13:37Z); thumbs-up sent; 24 Dec check stands'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f815b925dff91dade5eee",
+  "at": "2026-12-17T22:57:33+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Abhishek's update asks nothing (reviewing internally, will get back); no thumbs-up on this thread in the last 7 days",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "14cc9a7d-0635-4084-b484-26c4e57a22e2",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f815b925dff91dade5eee",
+   "at": "2026-12-17T22:57:33+00:00",
+   "event": "applied"
   }
  ],
  "id": "cinebels-abhishek-emoji-20261217",
