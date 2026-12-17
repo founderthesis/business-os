@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thumbs-up to Nabomalikaa (update for Sudhakar Chirra)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f811bbc5bc042f545d9c9, body first line 'Action key: 3f019a301a7f811bbc5bc042f545d9c9:reply:uid-zoya-INBOX-2109')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81109773d12e2a71cb33",
+  "at": "2026-12-17T08:58:33+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "sent:2566 dd142095-31c3-4751-bbc9-a889ba6cb6e0",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81109773d12e2a71cb33",
+   "at": "2026-12-17T08:58:33+00:00",
+   "event": "applied"
   }
  ],
  "id": "freshbus-nabomalikaa-emoji-20261217",
