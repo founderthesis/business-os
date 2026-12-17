@@ -15,17 +15,15 @@
   {
    "at": "2026-12-17T04:53:05+00:00",
    "attempt": "att-svpppmkrgy",
+   "evidence": "superseded by newer message: Ranjita wrote at 02:19Z 17 Dec (LI collab request) and our side answered at 02:57Z, both after the record was composed at 23:06Z 16 Dec",
    "owner": "cse_019pwcV41vDCsd2St436qWMG",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-17T04:53:05+00:00",
-  "attempt": "att-svpppmkrgy",
-  "owner": "cse_019pwcV41vDCsd2St436qWMG"
- },
  "content": {
   "parts": [
    {
@@ -47,6 +45,13 @@
    "attempt": "att-svpppmkrgy",
    "event": "claimed",
    "owner": "cse_019pwcV41vDCsd2St436qWMG"
+  },
+  {
+   "at": "2026-12-17T04:53:10+00:00",
+   "event": "outcome",
+   "evidence": "superseded by newer message: Ranjita wrote at 02:19Z 17 Dec (LI collab request) and our side answered at 02:57Z, both after the record was composed at 23:06Z 16 Dec",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "ranjita-hosmac-chase-20261217",
@@ -54,7 +59,7 @@
  "not_before": "2026-12-17T04:00:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate passed in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "blocked",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
