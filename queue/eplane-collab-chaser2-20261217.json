@@ -1,0 +1,55 @@
+{
+ "action_key": "41019a30-1a7f-8178-8649-c571a099af77:followup:feature-c2:2026-12-17T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: feature collab chaser 2 to Priya (Satya Chakravarthy, ePlane)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 41019a30-1a7f-8178-8649-c571a099af77:followup:feature-c2:2026-12-17T00:00:00+09:00, Engagement 41019a301a7f81788649c571a099af77, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup feature-c2 2026-12-17T00:00:00+09:00]: feature collab chaser 2 to Priya on 17 Dec if no confirmation' with 'Zoya [followup feature-c3 2026-12-21T00:00:00+09:00]: no collab confirmation after two nudges: Akshay's list on 21 Dec' (other segments stay)",
+  "Zoya date = 2026-12-21",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '17 Dec, Zoya: feature collab chaser 2 to Priya (Satya Chakravarthy, ePlane)'",
+  "Claude note line '2026-12-17: Zoya sent feature collab chaser 2 to Priya (her 10 Dec 'will check with Satya and revert' unanswered 7 days), Cc Akshay; no confirmation by 21 Dec: Akshay's list (decision 759) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn collab, Chaser 2 (approved 7 Dec, decision 759), 'article is ready' and hold clauses dropped as the article isn't written yet; Priya's 10 Dec 'will check and revert' is a pending free feature, one check-in 7 days after it (5c pause table)",
+  "evidence_ref": "notion:engagement:41019a301a7f81788649c571a099af77"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Priya,</p><p>following up once more on Satya's feature on founderthesis.com.</p><p>the LinkedIn collab is the one thing we ask in return. could you confirm Satya will accept the collab request from Akshay when the article goes live?</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Founder Thesis guest idea: the decisions behind building ePlane",
+  "text": "hi Priya,\n\nfollowing up once more on Satya's feature on founderthesis.com.\n\nthe LinkedIn collab is the one thing we ask in return. could you confirm Satya will accept the collab request from Akshay when the article goes live?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41019a301a7f81788649c571a099af77",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "41019a301a7f81788649c571a099af77",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-17T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T02:56:05+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "eplane-collab-chaser2-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T02:50:00+00:00",
+ "recipient_note": "Reply on the thread's latest message (ours, nothing from their side since). To and Cc as on that message, Akshay in Cc; the PR person has had no mail from us since Mon 14 Dec (decision 354).",
+ "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:6887",
+ "to_refs": [
+  "people:41019a301a7f8193bb4ae9d69cc9dce9"
+ ],
+ "voice": "zoya"
+}
