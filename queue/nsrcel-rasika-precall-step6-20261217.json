@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent precall step 6 (do you still represent Rasika?) to Hasti (Brand-It), Cc Akshay; step 7 on 24 Dec; if they no longer represent her, Park proposals (Tier 2, decision 366) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81bdb7c7efd41f99846d",
+  "at": "2026-12-17T03:03:37+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 6 (do you still represent them?), only to a PR firm (Brand-It); Zoya's 27 Nov answer to Hasti unanswered since",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "cdb49900-4a49-4c6f-88bf-cecc31a2793c",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81bdb7c7efd41f99846d",
+   "at": "2026-12-17T03:03:37+00:00",
+   "event": "applied"
   }
  ],
  "id": "nsrcel-rasika-precall-step6-20261217",
