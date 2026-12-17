@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: feature Mail 5 to Pritha (collab confirmed for Devyani)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43619a301a7f8178a5c1eab48654a4bb, body first line 'Action key: 43619a301a7f8178a5c1eab48654a4bb:reply:uid-zoya-INBOX-2113')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81fb947bdff63c16cfd7",
+  "at": "2026-12-17T08:58:31+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 5 (decision 759), before-the-call variant (no date, decision 799)",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "sent:2565 087294a6-6829-4082-bed8-5bb1d67f94d1",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81fb947bdff63c16cfd7",
+   "at": "2026-12-17T08:58:31+00:00",
+   "event": "applied"
   }
  ],
  "id": "arrowhead-pritha-mail5-20261217",
