@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: feature Mail 1 and sponsored commercials to Mia (Offline by Happy Hour)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43819a301a7f81448a5dfb9e9a38de50, body first line 'Action key: 43819a301a7f81448a5dfb9e9a38de50:reply:uid-zoya-INBOX-2126')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81f39267e51e98215f14",
+  "at": "2026-12-17T10:52:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Option already offered (Akshay, 11 Dec): Mia picked the free feature from the offer, so Free feature: the LinkedIn collab, Mail 1 (decision 759); her sponsored video question gets Sponsored commercials (FT) (decision 227)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2574",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81f39267e51e98215f14",
+   "at": "2026-12-17T10:52:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "offlinehh-mia-feature-commercials-20261217",
