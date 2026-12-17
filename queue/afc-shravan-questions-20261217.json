@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: feature call questions answer and Hinglish holding line to Shravan (Maanoj Tomar, AFC)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43819a301a7f81bdb940efbf382fa293, body first line 'Action key: 43819a301a7f81bdb940efbf382fa293:reply:uid-zoya-INBOX-2127')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f815fb63ec46b87fe12d3",
+  "at": "2026-12-17T12:53:50+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "What the prelim call covers (decision 426) adapted to the feature call (no set questions); answer every open question (decision 623): the Hinglish question has no standard answer, so a holding line and Akshay's list (decision 707)",
@@ -56,6 +58,11 @@
    "evidence": "sent 11:53Z; Sent copy [Gmail]/Sent Mail:2577; mcpemails id a9bc963d-294a-4898-bf3d-4a3f3f0f7760",
    "provider_id": "a9bc963d-294a-4898-bf3d-4a3f3f0f7760",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f815fb63ec46b87fe12d3",
+   "at": "2026-12-17T12:53:50+00:00",
+   "event": "applied"
   }
  ],
  "id": "afc-shravan-questions-20261217",
