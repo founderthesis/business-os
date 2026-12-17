@@ -5,7 +5,7 @@
   "Engagement 43819a301a7f81ad9610c198a015bf96: Claude note line '2026-12-17: Abhishek reviewing internally, will come back (his mail 13:37Z); thumbs-up sent; 24 Dec check stands'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Abhishek's update asks nothing (reviewing internally, will get back); no thumbs-up on this thread in the last 7 days",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-17T14:51:44+00:00",
    "attempt": "att-fxdrtwwsgv",
+   "evidence": null,
    "owner": "cse_019pwcV3iroBrdSt31vE3TR2",
-   "parts": {}
+   "parts": {},
+   "provider_id": "14cc9a7d-0635-4084-b484-26c4e57a22e2",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T14:51:44+00:00",
-  "attempt": "att-fxdrtwwsgv",
-  "owner": "cse_019pwcV3iroBrdSt31vE3TR2"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: Podcast Collaboration Enquiry: Cinebels x Arjun Agarwal | Founder Thesis",
@@ -55,6 +53,13 @@
    "attempt": "att-fxdrtwwsgv",
    "event": "claimed",
    "owner": "cse_019pwcV3iroBrdSt31vE3TR2"
+  },
+  {
+   "at": "2026-12-17T14:52:27+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "14cc9a7d-0635-4084-b484-26c4e57a22e2",
+   "result": "accepted"
   }
  ],
  "id": "cinebels-abhishek-emoji-20261217",
@@ -62,7 +67,7 @@
  "not_before": "2026-12-17T14:45:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 23:38 JST (cse_019pwcV1E96k8m23sqvU83w6, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2131",
  "to_refs": [
   "people:43819a301a7f8188afe2fac683858787"
