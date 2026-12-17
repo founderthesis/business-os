@@ -5,7 +5,9 @@
   "Next action: remove the segments 'Ranjita: post the pi-labs article...' and 'Zoya: Mail 8 ...'; Ranjita off Waiting on; Claude note line"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81ca9e26cd8565ad1d93",
+  "at": "2026-12-17T12:53:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 8 (decision 759): article live 16 Dec and Ranjita's collab post up on Akshay's LinkedIn 17 Dec 06:00Z; row agreed to the old post (3 Dec), so the bracketed line goes; Ranjita in Cc",
@@ -59,6 +61,11 @@
    "evidence": "sent 11:55Z; Sent copy [Gmail]/Sent Mail:2578",
    "provider_id": "fc1ba9d7-5c12-4de1-b550-41c0adce0528",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81ca9e26cd8565ad1d93",
+   "at": "2026-12-17T12:53:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "pilabs-feature-mail8-20261217",
