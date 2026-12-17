@@ -1,0 +1,49 @@
+{
+ "action_key": "43719a301a7f81799943d4f813f0e751:reply:uid-zoya-INBOX-2124",
+ "after_send": [
+  "Activity 'Zoya sent: thumbs-up to Mehak (booking Tanveer's precall)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43719a301a7f81799943d4f813f0e751, body first line 'Action key: 43719a301a7f81799943d4f813f0e751:reply:uid-zoya-INBOX-2124')"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
+  "evidence_ref": "notion:engagement:43719a301a7f81799943d4f813f0e751"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p>",
+  "subject": "Re: Podcast Guest Recommendation | Tanveer Singh, Co-founder & CEO, Sova",
+  "text": "\ud83d\udc4d"
+ },
+ "engagement_ref": "43719a301a7f81799943d4f813f0e751",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "43719a301a7f81799943d4f813f0e751",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-17T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T08:56:20+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "sova-mehak-emoji-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T08:50:00+00:00",
+ "rule_version": "zoya-day wake 17 Dec 17:38 JST (cse_019pwcV4aLMxXyoPZyRnfkxe, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2124",
+ "to_refs": [
+  "people:43719a301a7f81c7819ecff0079d835e"
+ ],
+ "voice": "zoya"
+}
