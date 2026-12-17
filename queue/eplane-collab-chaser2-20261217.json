@@ -9,7 +9,9 @@
   "Claude note line '2026-12-17: Zoya sent feature collab chaser 2 to Priya (her 10 Dec 'will check with Satya and revert' unanswered 7 days), Cc Akshay; no confirmation by 21 Dec: Akshay's list (decision 759) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f8158a39ff69b8d3315d4",
+  "at": "2026-12-17T03:03:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Chaser 2 (approved 7 Dec, decision 759), 'article is ready' and hold clauses dropped as the article isn't written yet; Priya's 10 Dec 'will check and revert' is a pending free feature, one check-in 7 days after it (5c pause table)",
@@ -61,6 +63,11 @@
    "evidence": null,
    "provider_id": "c147183c-445f-47b9-a9dd-0c51278fecde",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f8158a39ff69b8d3315d4",
+   "at": "2026-12-17T03:03:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "eplane-collab-chaser2-20261217",
