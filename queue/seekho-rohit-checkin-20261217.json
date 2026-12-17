@@ -10,7 +10,7 @@
   "Claude note line '2026-12-17: Zoya sent the one warm check-in to Saurav after their 17 Nov pause (Rohit travelling), podm.in/30min, Cc Akshay; no more chases, no reply by 31 Dec: Park proposals (zoya-slow)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Pause on their word (follow-ups 5c, work file PAUSES ON THEIR WORD): Saurav 17 Nov, Rohit travelling, will book when back; 30 days from that mail, then one short warm check-in on the primary thread. Routine 2 interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569). Nothing to Saurav from us since 17 Nov",
@@ -20,19 +20,17 @@
   {
    "at": "2026-12-17T02:52:33+00:00",
    "attempt": "att-etukxtpyeh",
+   "evidence": null,
    "owner": "cse_019pwcV13hHmw4PWN6gG3aG8",
-   "parts": {}
+   "parts": {},
+   "provider_id": "4a20395e-ecc7-40fd-8d8b-10c652b3896a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T02:52:33+00:00",
-  "attempt": "att-etukxtpyeh",
-  "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
- },
  "content": {
   "html": "<p>hi Saurav,</p><p>hope Rohit's travels went well. checking in on the prelim call: if he'd still like to share his journey with our audience, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Founder's Thesis Podcast with Seekho\u2019s Rohit Choudhary o",
@@ -57,6 +55,13 @@
    "attempt": "att-etukxtpyeh",
    "event": "claimed",
    "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
+  },
+  {
+   "at": "2026-12-17T02:55:17+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "4a20395e-ecc7-40fd-8d8b-10c652b3896a",
+   "result": "accepted"
   }
  ],
  "id": "seekho-rohit-checkin-20261217",
@@ -65,7 +70,7 @@
  "recipient_note": "Reply on Zoya's 17 Nov reply (the thread's latest; Saurav's 17 Nov 'Rohit travelling, later' before it, nothing since). To Saurav (High Hopes, Via), Cc Akshay, as on the latest message.",
  "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/All Mail:3516",
  "to_refs": [
   "people:40e19a301a7f818e8e51f516918e4c82"
