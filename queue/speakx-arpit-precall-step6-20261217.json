@@ -16,11 +16,23 @@
   "authority": "Routine 2 chain 2 mail 6 (do you still represent them?), only to a PR firm (Ivy Pods); step 5 went 27 Nov, nothing since",
   "evidence_ref": "notion:engagement:3f019a301a7f811bbd58ec3962ea3d6a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T03:01:11+00:00",
+   "attempt": "att-pwhhxecehy",
+   "owner": "cse_019pwcV13hHmw4PWN6gG3aG8",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-17T03:01:11+00:00",
+  "attempt": "att-pwhhxecehy",
+  "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
+ },
  "content": {
   "html": "<p>hi Supriya,</p><p>do you still represent Arpit Mittal? if not, happy to coordinate with Arpit directly.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Founder Thesis",
@@ -39,6 +51,12 @@
   {
    "at": "2026-12-17T02:56:16+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T03:01:11+00:00",
+   "attempt": "att-pwhhxecehy",
+   "event": "claimed",
+   "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
   }
  ],
  "id": "speakx-arpit-precall-step6-20261217",
@@ -47,7 +65,7 @@
  "recipient_note": "Reply on the thread's latest message (ours, nothing from their side since). To and Cc as on that message, Akshay in Cc; the PR person has had no mail from us since Mon 14 Dec (decision 354).",
  "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/All Mail:4972",
  "to_refs": [
   "people:3f019a301a7f81abae25e04500fc101f"
