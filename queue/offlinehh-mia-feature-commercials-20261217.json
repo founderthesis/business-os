@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: feature Mail 1 and sponsored commercials to Mia (Offline by Happy Hour)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43819a301a7f81448a5dfb9e9a38de50, body first line 'Action key: 43819a301a7f81448a5dfb9e9a38de50:reply:uid-zoya-INBOX-2126')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Option already offered (Akshay, 11 Dec): Mia picked the free feature from the offer, so Free feature: the LinkedIn collab, Mail 1 (decision 759); her sponsored video question gets Sponsored commercials (FT) (decision 227)",
@@ -14,8 +14,11 @@
   {
    "at": "2026-12-17T09:56:21+00:00",
    "attempt": "att-khyyvbxtgp",
+   "evidence": null,
    "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT",
-   "parts": {}
+   "parts": {},
+   "provider_id": "[Gmail]/Sent Mail:2574",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -23,11 +26,6 @@
   "people:43919a301a7f814db599c62095f38cdb"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T09:56:21+00:00",
-  "attempt": "att-khyyvbxtgp",
-  "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT"
- },
  "content": {
   "html": "<p>hi Mia,</p><p>great, thanks!</p><p>for the written feature: we write every feature from a 45-minute conversation between Akshay and the founders, so the call comes first. could Aastha and Tanay pick a slot here: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a>?</p><p>when the article goes live, Akshay will share it on his LinkedIn with Aastha and Tanay added as collaborators, so it shows on their profiles too. could you confirm they will accept the collab request when it comes in? that's the only thing we ask in return.</p><p>on the sponsored video episode: the fee is INR 1,00,000 + GST (or USD 1,200 for dollar invoicing). the easiest way to think about it is B2B influencer spend: an hour of attention from the founders, CXOs and investors who follow us, 285k+ on LinkedIn, 50k+ of them director level and above. all the numbers and what's included are here: <a href=\"https://podm.in/why-sponsor\">podm.in/why-sponsor</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: A Shark Tank pitch, no deal, and 800+ events later \ud83c\udf99\ufe0f",
@@ -52,6 +50,13 @@
    "attempt": "att-khyyvbxtgp",
    "event": "claimed",
    "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT"
+  },
+  {
+   "at": "2026-12-17T09:56:39+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "[Gmail]/Sent Mail:2574",
+   "result": "accepted"
   }
  ],
  "id": "offlinehh-mia-feature-commercials-20261217",
@@ -59,7 +64,7 @@
  "not_before": "2026-12-17T08:50:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 17:38 JST (cse_019pwcV4aLMxXyoPZyRnfkxe, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2126",
  "to_refs": [
   "people:43819a301a7f8167a1e4e17eb2984c43"
