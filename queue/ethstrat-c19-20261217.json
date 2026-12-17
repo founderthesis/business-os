@@ -5,7 +5,9 @@
   "Claude note line '2026-12-17: C19 decline sent to Mervs (Akshay's Hard Decline)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a30-1a7f-8106-9928-cbd62f1652d4",
+  "at": "2026-12-17T00:45:22+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Hard Decline (un#): C19 with {show} = un# (decision 738; Client show mails C19)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent f7c5cdaa-ad03-4f46-a005-4c5e8a2744fe",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a30-1a7f-8106-9928-cbd62f1652d4",
+   "at": "2026-12-17T00:45:22+00:00",
+   "event": "applied"
   }
  ],
  "id": "ethstrat-c19-20261217",
