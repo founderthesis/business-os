@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thumbs-up to Mehak (booking Tanveer's precall)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43719a301a7f81799943d4f813f0e751, body first line 'Action key: 43719a301a7f81799943d4f813f0e751:reply:uid-zoya-INBOX-2124')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81d1ae3af16610081d49",
+  "at": "2026-12-17T10:52:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2573",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81d1ae3af16610081d49",
+   "at": "2026-12-17T10:52:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "sova-mehak-emoji-20261217",
