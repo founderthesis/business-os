@@ -5,7 +5,9 @@
   "Claude note line '2026-12-17: Akshay would love Sumir on a video episode; asked Pratibha for Sumir's call at podm.in/30min'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a30-1a7f-8187-af4c-fb787d47e456",
+  "at": "2026-12-17T00:45:24+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call on Vaibhav Pandey's row 17 Dec: 'Write to the team that we would love have Sumit on the podcast (video feed)'; precall first (decision 654)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent 320ed749-d77f-4e82-b9e8-f74004e459c3",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a30-1a7f-8187-af4c-fb787d47e456",
+   "at": "2026-12-17T00:45:24+00:00",
+   "event": "applied"
   }
  ],
  "id": "instawork-sumir-video-20261217",
