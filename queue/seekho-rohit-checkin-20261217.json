@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent the one warm check-in to Saurav after their 17 Nov pause (Rohit travelling), podm.in/30min, Cc Akshay; no more chases, no reply by 31 Dec: Park proposals (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81669b6fde116a0ae649",
+  "at": "2026-12-17T03:03:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Pause on their word (follow-ups 5c, work file PAUSES ON THEIR WORD): Saurav 17 Nov, Rohit travelling, will book when back; 30 days from that mail, then one short warm check-in on the primary thread. Routine 2 interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569). Nothing to Saurav from us since 17 Nov",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "4a20395e-ecc7-40fd-8d8b-10c652b3896a",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81669b6fde116a0ae649",
+   "at": "2026-12-17T03:03:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "seekho-rohit-checkin-20261217",
