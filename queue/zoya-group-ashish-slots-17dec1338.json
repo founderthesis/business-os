@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya posted in the Zoya group: Ashish call slots from Anita' (Source WhatsApp, Engagement 43819a301a7f814682b8c8503b99add0, body first line 'Action key: <key>')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f815bab01f21198626604",
+  "at": "2026-12-17T04:57:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Zoya posts what needs Akshay in the Zoya group (decision 304)",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0B3460B381E1F9846BC",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f815bab01f21198626604",
+   "at": "2026-12-17T04:57:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "zoya-group-ashish-slots-17dec1338",
