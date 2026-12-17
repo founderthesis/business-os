@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: reply to Mannat: precall on 21 Dec 12:30 IST confirmed' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42819a301a7f81a19ecedeb3d54332d8, body first line 'Action key: 42819a301a7f81a19ecedeb3d54332d8:reply:uid-zoya-INBOX-2111')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f819c86a7f1708db34809",
+  "at": "2026-12-17T08:58:40+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine reply (Rules for Zoya section 4: fact checks, did the invite arrive); the precall invite exists on ad@ (event grbm97mp7dtrieorbi4plhhg84, Mon 21 Dec 16:00 JST)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "sent:2569 1d21fb3b-6c16-42dd-8db8-d8c6f201c3a9",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f819c86a7f1708db34809",
+   "at": "2026-12-17T08:58:40+00:00",
+   "event": "applied"
   }
  ],
  "id": "minimines-mannat-confirm-20261217",
