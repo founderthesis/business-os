@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: reply to Pratibha: link once live, collab ask restated; Sumir request noted' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 41e19a301a7f810aa1e7d8b7fafc7ca5, body first line 'Action key: 41e19a301a7f810aa1e7d8b7fafc7ca5:reply:uid-zoya-INBOX-2112')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f812eb0fffb81ee192ece",
+  "at": "2026-12-17T08:58:38+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab (decision 759): her reply asks for the link once live but doesn't confirm the collab, so the collab ask is restated with the Mail 1 wording; 2114 (Sumir: on it) acknowledged in the same mail",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "sent:2568 0b0f3969-5862-4f97-b6a2-608410e3aeaa",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f812eb0fffb81ee192ece",
+   "at": "2026-12-17T08:58:38+00:00",
+   "event": "applied"
   }
  ],
  "id": "instawork-pratibha-collab-20261217",
