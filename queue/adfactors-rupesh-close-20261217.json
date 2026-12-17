@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: sponsored close note to Ria (Rupesh Kuche)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43119a301a7f81ed94f7c2f41a55a617, body first line 'Action key: 43119a301a7f81ed94f7c2f41a55a617:reply:uid-zoya-INBOX-2116')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Sponsored turned down: close note with the influencer line (decisions 196, 379); Tier Sponsored + paid article gets no free feature line (decision 736); a PR's no: no revival",
@@ -14,8 +14,11 @@
   {
    "at": "2026-12-17T07:51:55+00:00",
    "attempt": "att-mbsssmtmqa",
+   "evidence": null,
    "owner": "cse_019pwcUzsye6kAXvHHAbnPGM",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2563 a3ecedd2-8adc-4e16-81db-cfce0f6fd812",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T07:51:55+00:00",
-  "attempt": "att-mbsssmtmqa",
-  "owner": "cse_019pwcUzsye6kAXvHHAbnPGM"
- },
  "content": {
   "html": "<p>hi Ria,</p><p>sorry to hear that, and thanks for letting us know.</p><p>Think of Akshay as a B2B influencer: a sponsored appearance on the pod works like influencer marketing, as it puts Rupesh in front of founders, CXOs and investors. It's also what lets us keep doing the work we love, sustainably.</p><p>if plans change, do get in touch.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "RE: Exploring interaction opportunity for Mr. Rupesh Kuche, Founder & Managing Director, Digital Trust Infrastructure India ltd",
@@ -53,6 +51,13 @@
    "attempt": "att-mbsssmtmqa",
    "event": "claimed",
    "owner": "cse_019pwcUzsye6kAXvHHAbnPGM"
+  },
+  {
+   "at": "2026-12-17T07:53:26+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2563 a3ecedd2-8adc-4e16-81db-cfce0f6fd812",
+   "result": "accepted"
   }
  ],
  "id": "adfactors-rupesh-close-20261217",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-17T07:00:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 15:38 JST (cse_019pwcUzz2nKZRQKb6Kiggnc, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2116",
  "to_refs": [
   "people:43119a301a7f81f6847bc246a4c7021d"
