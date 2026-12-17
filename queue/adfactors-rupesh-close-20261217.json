@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: sponsored close note to Ria (Rupesh Kuche)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43119a301a7f81ed94f7c2f41a55a617, body first line 'Action key: 43119a301a7f81ed94f7c2f41a55a617:reply:uid-zoya-INBOX-2116')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81acaafde24687c27745",
+  "at": "2026-12-17T08:58:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored turned down: close note with the influencer line (decisions 196, 379); Tier Sponsored + paid article gets no free feature line (decision 736); a PR's no: no revival",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent:2563 a3ecedd2-8adc-4e16-81db-cfce0f6fd812",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81acaafde24687c27745",
+   "at": "2026-12-17T08:58:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "adfactors-rupesh-close-20261217",
