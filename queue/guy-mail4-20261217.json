@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: release Mail 4 to Guy Tytunovich (+24h, no post found)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f119a301a7f8196ac99de24b5dd4797, body first line 'Action key: 3f119a301a7f8196ac99de24b5dd4797:release:mail4:2026-12-17')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81109128d4b48f743f1b",
+  "at": "2026-12-17T08:58:35+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Release v3 Mail 4 (+24h, nothing found), Built to Share runs Mails 2 to 5 (decision 719); host Cc on Mail 1 only (Release v3 table); posts doc is the guest-facing doc from Mail 2 (decision 722), opens logged out",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "sent:2567 9d9da05c-8eeb-4004-9913-b482316165aa",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81109128d4b48f743f1b",
+   "at": "2026-12-17T08:58:35+00:00",
+   "event": "applied"
   }
  ],
  "id": "guy-mail4-20261217",
