@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thumbs-up to Fathima (Suraj travelling, dates to follow)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f8195b7f8e8d9361221ff, body first line 'Action key: 3f019a301a7f8195b7f8e8d9361221ff:reply:uid-zoya-INBOX-2129')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f8133b5c9dbba367c6949",
+  "at": "2026-12-17T14:49:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Fathima's update asks nothing (Suraj travelling, she will send alternative dates); no thumbs-up on this thread in the last 7 days",
@@ -56,6 +58,11 @@
    "evidence": null,
    "provider_id": "ecc87564-6809-4b73-beb9-146fe186c8a2",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f8133b5c9dbba367c6949",
+   "at": "2026-12-17T14:49:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "nuvento-fathima-emoji-20261217",
