@@ -5,7 +5,9 @@
   "Row 41b19a301a7f81e3aa48f92783b96718: Claude note line '2026-12-17: Dharmika: thanks for the update, waiting for next steps (INBOX:2105); Zoya replied thumbs-up (decision 404)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81eb8355cf4736fc5ad1",
+  "at": "2026-12-17T04:57:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "2bcd35f2-7821-438e-83b1-a38f89a1942f",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81eb8355cf4736fc5ad1",
+   "at": "2026-12-17T04:57:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "aeravti-dharmika-emoji-20261217",
