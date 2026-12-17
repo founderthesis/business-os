@@ -5,7 +5,9 @@
   "Engagement 43819a301a7f81ba81e8e019f69aea6b: Status Sponsored offered; Waiting on Guest or PR; Next action 'Waiting on Anvi: reply to the sponsored offer (sent <D Mon>); silent by <send+7>: free feature offer or close per Rules for Zoya: follow-ups, 5c'; Next date and Zoya date send date + 7; Claude note line '<date>: Sponsored offer sent to Anvi (Akshay's pick, 16 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81198193cf80f6d9bad9",
+  "at": "2026-12-17T22:57:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored on 16 Dec (decision 738 status (a)): 'Sponsored: no organic slot (via PR)'; Akshay added Zoya to the thread himself 17 Dec 15:25Z",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "5d643cf6-8f2a-478e-9b85-a879ef07b6ef",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81198193cf80f6d9bad9",
+   "at": "2026-12-17T22:57:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "case-anvi-sponsored-offer-20261218",
