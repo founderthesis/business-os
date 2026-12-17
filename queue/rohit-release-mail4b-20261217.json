@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: release Mail 4b to Rohit Manglik (InfoBay.AI), own post found at +48h' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3ed19a301a7f8151a3e6fdb196f14e6f, Episode 3ed19a301a7f81c09fcbeb5d8be8e6a0, body first line 'Action key: 3ed19a301a7f8151a3e6fdb196f14e6f:release:mail4b:2026-12-17')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "FT Release v2 Mail 4b (decision 601): the +48h check found Rohit's own post of 16 Dec on the episode",
@@ -14,8 +14,11 @@
   {
    "at": "2026-12-17T11:55:13+00:00",
    "attempt": "att-eugksyzyag",
+   "evidence": "sent 11:56Z; Sent copy in Sent Mail",
    "owner": "cse_019pwcV1TBAesn3dx1UQovsB",
-   "parts": {}
+   "parts": {},
+   "provider_id": "65472dcc-bf7d-47f2-a90e-2c24f70eba1f",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T11:55:13+00:00",
-  "attempt": "att-eugksyzyag",
-  "owner": "cse_019pwcV1TBAesn3dx1UQovsB"
- },
  "content": {
   "html": "<p>hey Rohit,</p><p>saw your post, thank you! \ud83d\ude4f</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: InfoBay Episode releasing Tuesday, 15 Dec | Founder Thesis pod",
@@ -53,6 +51,13 @@
    "attempt": "att-eugksyzyag",
    "event": "claimed",
    "owner": "cse_019pwcV1TBAesn3dx1UQovsB"
+  },
+  {
+   "at": "2026-12-17T11:56:12+00:00",
+   "event": "outcome",
+   "evidence": "sent 11:56Z; Sent copy in Sent Mail",
+   "provider_id": "65472dcc-bf7d-47f2-a90e-2c24f70eba1f",
+   "result": "accepted"
   }
  ],
  "id": "rohit-release-mail4b-20261217",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-17T10:50:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 19:38 JST (cse_019pwcUzUfBrzR3Fj8r15Ghk, Release step 6), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1961",
  "to_refs": [
   "people:3ed19a301a7f817b8931e1902b746f9a"
