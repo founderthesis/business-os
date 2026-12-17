@@ -1,0 +1,52 @@
+{
+ "action_key": "3f019a301a7f812d8f24e8b4b7dbec9a:feature:mail8:2026-12-17",
+ "after_send": [
+  "Activity 'Zoya sent: feature Mail 8 to Ankush Tiwari (pi-labs), article live, accept the collab' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f812d8f24e8b4b7dbec9a, body first line 'Action key: 3f019a301a7f812d8f24e8b4b7dbec9a:feature:mail8:2026-12-17')",
+  "Next action: remove the segments 'Ranjita: post the pi-labs article...' and 'Zoya: Mail 8 ...'; Ranjita off Waiting on; Claude note line"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn collab, Mail 8 (decision 759): article live 16 Dec and Ranjita's collab post up on Akshay's LinkedIn 17 Dec 06:00Z; row agreed to the old post (3 Dec), so the bracketed line goes; Ranjita in Cc",
+  "evidence_ref": "notion:engagement:3f019a301a7f812d8f24e8b4b7dbec9a"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f8100875ddec26dcd481c",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:3f119a301a7f81e5a8c8d907e62035d2"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Ankush,</p><p>your feature is live: <a href=\"https://www.founderthesis.com/p/ankush-tiwaris-pi-labs-builds-for\">https://www.founderthesis.com/p/ankush-tiwaris-pi-labs-builds-for</a></p><p>Akshay has shared it on his LinkedIn with you as a collaborator. you just need to accept the collab request.</p><p>no need for a post from you any more, the collab replaces it.</p><p>if anything in the article is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Exploring Podcast | Deepfakes, Synthetic Identities & the New Age of Cyber Threats| pi-labs",
+  "text": "hi Ankush,\n\nyour feature is live: https://www.founderthesis.com/p/ankush-tiwaris-pi-labs-builds-for\n\nAkshay has shared it on his LinkedIn with you as a collaborator. you just need to accept the collab request.\n\nno need for a post from you any more, the collab replaces it.\n\nif anything in the article is factually off, tell us and we'll correct it.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f812d8f24e8b4b7dbec9a",
+ "expect": [
+  {
+   "equals": "https://www.founderthesis.com/p/ankush-tiwaris-pi-labs-builds-for",
+   "page": "3f019a301a7f812d8f24e8b4b7dbec9a",
+   "property": "Published feature"
+  }
+ ],
+ "expires": "2026-12-18T01:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T10:54:14+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "pilabs-feature-mail8-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T10:50:00+00:00",
+ "rule_version": "zoya-day wake 17 Dec 19:38 JST (cse_019pwcUzUfBrzR3Fj8r15Ghk, feature duty 4), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:1935",
+ "to_refs": [
+  "people:3f019a301a7f815b9974fb3be3e5f712"
+ ],
+ "voice": "zoya"
+}
