@@ -1,0 +1,58 @@
+{
+ "action_key": "41e19a30-1a7f-81d7-98f8-d42aead30145:followup:seq-2-2:2026-12-17T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 2 to Riya (Ruchit Garg, Harvesting Farmer Network)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 41e19a30-1a7f-81d7-98f8-d42aead30145:followup:seq-2-2:2026-12-17T00:00:00+09:00, Engagement 41e19a301a7f81d798f8d42aead30145, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup seq-2-2 2026-12-17T00:00:00+09:00]: precall step 2 to Riya on 17 Dec' with 'Zoya [followup seq-2-3 2026-12-24T00:00:00+09:00]: precall step 3 to Riya on 24 Dec' (other segments stay)",
+  "Chase step = 2",
+  "Zoya date = 2026-12-24",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '17 Dec, Zoya: precall step 2 to Riya (Ruchit Garg, Harvesting Farmer Network)'",
+  "Claude note line '2026-12-17: Zoya sent precall step 2 (interest check, rebook) to Riya, Cc Ruchit, Swati, Akshay; step 3 on 24 Dec (7-day rule) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 2 chain 2 mail 2 adapted (plain English, no idiom), interest check (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); Zoya's 10 Dec rebook chase unanswered; 5 working days (PR coordination) and the 7-day rule met",
+  "evidence_ref": "notion:engagement:41e19a301a7f81d798f8d42aead30145"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:41e19a301a7f8128a087ee69ea8ddc1e",
+  "people:41e19a301a7f8177a1b0c41d92027a70",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Riya,</p><p>just checking in on Ruchit's prelim call. if he'd still like to share the Harvesting Farmer Network story with our audience, you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Founder Thesis: what changes when the customer is a smallholder farmer?",
+  "text": "hi Riya,\n\njust checking in on Ruchit's prelim call. if he'd still like to share the Harvesting Farmer Network story with our audience, you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41e19a301a7f81d798f8d42aead30145",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "41e19a301a7f81d798f8d42aead30145",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-17T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T02:55:57+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "hfn-ruchit-precall-step2-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T02:50:00+00:00",
+ "recipient_note": "Reply on the thread's latest message (ours, nothing from their side since). To and Cc as on that message, Akshay in Cc; the PR person has had no mail from us since Mon 14 Dec (decision 354).",
+ "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:6773",
+ "to_refs": [
+  "people:41e19a301a7f8176a865ffd8c0acbdc2"
+ ],
+ "voice": "zoya"
+}
