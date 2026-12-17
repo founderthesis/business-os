@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent precall step 5 to Saahil, Cc Muskaan and Akshay (who's-been-on angle: Dinesh Agarwal, Amit Jain, Bhavin Turakhia; the bypass mail is skipped, no PR); step 6 on 24 Dec, weekly (Tier 1 inbound to 5 Jan) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f810ea4dad82ebd8c4238",
+  "at": "2026-12-17T03:04:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1), mail 8 who's-been-on angle in place of the skipped bypass mail (no PR, founder direct), peers from the approved Show credentials list (GUEST EXAMPLES), interest check, warm (Tier 1, 9 Dec); weekly Tier 1 inbound (decision 375); step 4 went 10 Dec",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "96df7237-d1ee-491b-879e-516902dd4e82",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f810ea4dad82ebd8c4238",
+   "at": "2026-12-17T03:04:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "shiprocket-saahil-precall-step5-20261217",
