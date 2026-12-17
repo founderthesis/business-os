@@ -5,7 +5,9 @@
   "Claude note line '2026-12-17: feature Mail 2 sent (call booked Wed 23 Dec, 12:45 pm IST, collab still asked)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a30-1a7f-8105-a78e-c503ddf5bc3c",
+  "at": "2026-12-17T00:45:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 2 (the feature call is booked), decision 759; podm.in/calendar line, decision 799",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "sent 5b0bef1e-e611-41f4-a7e0-a6e9043d91df",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a30-1a7f-8105-a78e-c503ddf5bc3c",
+   "at": "2026-12-17T00:45:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "apnipathshala-sagar-mail2-20261217",
