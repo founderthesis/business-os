@@ -8,7 +8,9 @@
   "Claude note line '2026-12-17: Zoya sent the sponsored close note (influencer line, no free feature on Sponsored + paid article, decision 736) to Julien, Cc Akshay; his 10 Dec reply came from his .com address and reached ad@ only, so the note replies on Zoya's 9 Dec offer (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f8137825ee80e9ae8340e",
+  "at": "2026-12-17T03:03:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored turned down: close note with the influencer line (wording page, live, decisions 196, 379); Tier Sponsored + paid article gets no free feature line (decision 736); a reply to their latest message, not a chase",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "ab9efd34-1135-4484-a471-96eab9f3e6f3",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f8137825ee80e9ae8340e",
+   "at": "2026-12-17T03:03:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "euroremote-julien-close-20261217",
