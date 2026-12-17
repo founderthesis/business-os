@@ -5,7 +5,9 @@
   "Engagement 3f019a301a7f81b68a3ccac523059a12: Status Form filled; remove the 'Waiting on Surabhi (EvoluteIQ): key info and assets form' segment and the 'Zoya [followup seq-5-5 ...]: form chaser 5 on 31 Dec' segment; Waiting on: drop Guest or PR and Zoya if no other segment of theirs; Zoya date cleared if no Zoya segment left; Claude note line '2026-12-17: Surabhi filled the guest form (her mail 17 Dec 13:07Z); Zoya replied (form received, podm.in/calendar); form chasers stopped'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81fcac21c98d4a50b0f8",
+  "at": "2026-12-17T22:57:37+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Form or assets received (Akshay, 15 Dec): 'Form received, release timeline' with podm.in/calendar; Rules for Zoya section 4 routine reply",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "3c8ffba1-c374-47e6-acd2-b9d48310bb62",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81fcac21c98d4a50b0f8",
+   "at": "2026-12-17T22:57:37+00:00",
+   "event": "applied"
   }
  ],
  "id": "evoluteiq-surabhi-formreceived-20261217",
