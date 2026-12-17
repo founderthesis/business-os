@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent form chaser 4 (team version, form or photo) to Surabhi, Cc Himanshu, Sameet and Akshay; chaser 5 on 31 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f813f8a19c38a8849914a",
+  "at": "2026-12-17T10:52:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 5 guest form, Mail 4 (week 4) team version (decision 523, live), 7 days after form chaser 3 (10 Dec); Surabhi (EvoluteIQ marketing) took the form over from Dhruv on 10 Dec",
@@ -74,6 +76,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2575",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f813f8a19c38a8849914a",
+   "at": "2026-12-17T10:52:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "evoluteiq-form-chaser4-20261217",
