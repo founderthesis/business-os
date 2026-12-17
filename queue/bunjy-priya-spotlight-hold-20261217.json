@@ -5,7 +5,9 @@
   "Claude note line '2026-12-17: Akshay held the Spotlight price: INR 30,000 + GST if paid in December, INR 50,000 from Jan; sent to Akbar'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a30-1a7f-81d6-acd8-cf3eadd5d61e",
+  "at": "2026-12-17T00:45:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call 17 Dec: 'hold, and tell him 30k is only valid if paid in December, price hike in Jan to 50k'",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent:2535 b24d7327-dd48-4d95-90c4-dfc6e99de0a0",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a30-1a7f-81d6-acd8-cf3eadd5d61e",
+   "at": "2026-12-17T00:45:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "bunjy-priya-spotlight-hold-20261217",
