@@ -15,8 +15,11 @@
   {
    "at": "2026-12-17T22:52:05+00:00",
    "attempt": "att-rdabvnfdsr",
+   "evidence": "expect: Status: expected 'Decision pending', now 'Interested'",
    "owner": "cse_019pwcV4V75uooqVmYgtTvbZ",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T22:52:05+00:00",
-  "attempt": "att-rdabvnfdsr",
-  "owner": "cse_019pwcV4V75uooqVmYgtTvbZ"
- },
  "content": {
   "html": "<p>hi Ishgun,</p><p>Akshay is happy to go ahead with an article on XLR8 AI on founderthesis.com.</p><p>we write every feature from a 45-minute conversation with Akshay, so the call comes first. could you pick a slot here: <a href=\"https://podm.in/ft-feature\">podm.in/ft-feature</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Juicebox got 4,500+ sign-ups from AI search, Unnati is next",
@@ -54,6 +52,13 @@
    "attempt": "att-rdabvnfdsr",
    "event": "claimed",
    "owner": "cse_019pwcV4V75uooqVmYgtTvbZ"
+  },
+  {
+   "at": "2026-12-17T22:52:25+00:00",
+   "event": "outcome",
+   "evidence": "expect: Status: expected 'Decision pending', now 'Interested'",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "xlr8-ishgun-article-yes-20261218",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-17T22:45:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 07:38 JST (cse_019pwcV26BtkUL5aJYusoFkV, step 3 Akshay's calls), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:INBOX:2101",
  "to_refs": [
   "people:42919a301a7f812fbffee9a850f19774"
