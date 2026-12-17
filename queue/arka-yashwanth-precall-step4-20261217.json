@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent precall step 4 to Sanah (timing angle; no verified sector peer for the peers mail), Cc Akshay; step 5 on 24 Dec (7-day rule) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f817ea3ebe018cc976817",
+  "at": "2026-12-17T03:02:54+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2, step 4 with the mail 5 timing angle (no verified sector peer for mail 4, GUEST EXAMPLES), link named as a 30-minute planning call (decision 569); step 3 went 10 Dec, nothing since; 7-day rule met",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "e691c8ed-95e3-4b36-b142-3aa8e779792f",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f817ea3ebe018cc976817",
+   "at": "2026-12-17T03:02:54+00:00",
+   "event": "applied"
   }
  ],
  "id": "arka-yashwanth-precall-step4-20261217",
