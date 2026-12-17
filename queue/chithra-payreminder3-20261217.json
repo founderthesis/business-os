@@ -1,0 +1,63 @@
+{
+ "action_key": "40519a30-1a7f-817c-9709-c431a8e46176:team:seq-pay1-3:2026-12-17T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: payment reminder 3 to Nikki (Dr. Chithra Kannan, Skin Centrick)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 40519a30-1a7f-817c-9709-c431a8e46176:team:seq-pay1-3:2026-12-17T00:00:00+09:00, Engagement 40519a301a7f817c9709c431a8e46176, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [team seq-pay1-3 2026-12-17T00:00:00+09:00]: payment reminder 3 (last) to Nikki on invoice 1 on 17 Dec' with 'Akshay: Skin Centrick hasn't paid invoice 1 (sent 21 Nov, 3 reminders) (17 Dec)' (other segments stay)",
+  "Waiting on: add Akshay (Guest or PR stays; Zoya leaves if no other Zoya segment is open)",
+  "Chase step = 3",
+  "Next date = 2026-12-17 (Akshay's step)",
+  "Last activity = '17 Dec, Zoya to Nikki: payment reminder 3 on invoice 1'",
+  "Claude note line '2026-12-17: Zoya sent payment reminder 3 (last) on invoice 1 (sent 21 Nov) to Nikki, Cc Akshay, Jaya, Sarika; unpaid after 3 reminders, on Akshay's list (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Payment reminder (wording page, approved, decision 227); Cadences payment reminders working days 3, 7 and 14 after the invoice; reminder 3 is the last; reminders 1 (3 Dec) and 2 (10 Dec) unanswered, nothing from Nikki in either inbox since",
+  "evidence_ref": "notion:engagement:40519a301a7f817c9709c431a8e46176"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:3f219a301a7f81e9b73bd96ddcc60514",
+  "people:3ee19a301a7f818a989af9ecb090d680"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Nikki,</p><p>checking in once more on invoice 1 for Dr. Chithra's Founder Thesis feature, sent 21 Nov. could you share when it's likely to be processed?</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Dr. Chithra Kannan for Founder Thesis",
+  "text": "hey Nikki,\n\nchecking in once more on invoice 1 for Dr. Chithra's Founder Thesis feature, sent 21 Nov. could you share when it's likely to be processed?\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "40519a301a7f817c9709c431a8e46176",
+ "expect": [
+  {
+   "equals": "Invoice 1 sent",
+   "page": "40519a301a7f817c9709c431a8e46176",
+   "property": "Payment"
+  },
+  {
+   "equals": "2",
+   "page": "40519a301a7f817c9709c431a8e46176",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-17T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T02:47:24+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "chithra-payreminder3-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T02:50:00+00:00",
+ "recipient_note": "Reply on Zoya's 10 Dec reminder 2 (the thread's latest; nothing from Nikki since 20 Nov). To Nikki, Cc Akshay, Jaya, Sarika, as on that message (revenue mail).",
+ "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:6750",
+ "to_refs": [
+  "people:40519a301a7f81a784fcea014496377e"
+ ],
+ "voice": "zoya"
+}
