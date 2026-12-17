@@ -5,7 +5,7 @@
   "Engagement 3f219a301a7f815e8d20d3583af31ee2: Claude note line '2026-12-18: live page rechecked 07:50 JST, revenue line still in description, body and Fast facts; Ranjita chased (decision 748)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature correction daily chase (decision 748): first wake of the day, one DM naming only what is still wrong",
@@ -16,16 +16,17 @@
    "at": "2026-12-17T22:53:01+00:00",
    "attempt": "att-rcjayvjkwu",
    "owner": "cse_019pwcV4V75uooqVmYgtTvbZ",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-17T22:53:15+00:00",
+     "provider_id": "3EB00A5BCFD48B78C7312A",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-17T22:53:01+00:00",
-  "attempt": "att-rcjayvjkwu",
-  "owner": "cse_019pwcV4V75uooqVmYgtTvbZ"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-rcjayvjkwu",
    "event": "claimed",
    "owner": "cse_019pwcV4V75uooqVmYgtTvbZ"
+  },
+  {
+   "at": "2026-12-17T22:53:15+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB00A5BCFD48B78C7312A",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-hosmac-chase-20261218",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-17T22:45:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 07:38 JST (cse_019pwcV26BtkUL5aJYusoFkV), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
