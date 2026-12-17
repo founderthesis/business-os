@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent payment reminder 3 (last) on invoice 1 (sent 21 Nov) to Nikki, Cc Akshay, Jaya, Sarika; unpaid after 3 reminders, on Akshay's list (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f813bbec7d9ef9121dc9d",
+  "at": "2026-12-17T03:02:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Payment reminder (wording page, approved, decision 227); Cadences payment reminders working days 3, 7 and 14 after the invoice; reminder 3 is the last; reminders 1 (3 Dec) and 2 (10 Dec) unanswered, nothing from Nikki in either inbox since",
@@ -69,6 +71,11 @@
    "evidence": null,
    "provider_id": "7107161b-65a0-42c3-8b36-72c500cbdeab",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f813bbec7d9ef9121dc9d",
+   "at": "2026-12-17T03:02:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "chithra-payreminder3-20261217",
