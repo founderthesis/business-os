@@ -10,9 +10,21 @@
   "authority": "Akshay's Your call 17 Dec: 'ask chaandini to prep the PAAS pitch note based off the call transcript'",
   "evidence_ref": "notion:43819a301a7f816ba28ecae1b08c03f7:Your call"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T03:52:29+00:00",
+   "attempt": "att-nmrpwfdudg",
+   "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-17T03:52:29+00:00",
+  "attempt": "att-nmrpwfdudg",
+  "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-16T23:04:40+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T03:52:29+00:00",
+   "attempt": "att-nmrpwfdudg",
+   "event": "claimed",
+   "owner": "cse_019pwcUzQ8avkxKZtWpXaJaZ"
   }
  ],
  "id": "chaandini-arjun-paas-note-20261217",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-17T03:30:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
