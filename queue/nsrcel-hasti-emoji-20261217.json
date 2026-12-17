@@ -14,19 +14,17 @@
   {
    "at": "2026-12-17T09:55:11+00:00",
    "attempt": "att-spgkrfunnh",
+   "evidence": "draft error before send",
    "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "failed_retryable"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T09:55:11+00:00",
-  "attempt": "att-spgkrfunnh",
-  "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: Podcast Opportunity | Rasika Prashant, CEO, NSRCEL \u2013 The Changing Face of India's Startup Ecosystem",
@@ -51,6 +49,13 @@
    "attempt": "att-spgkrfunnh",
    "event": "claimed",
    "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT"
+  },
+  {
+   "at": "2026-12-17T09:55:13+00:00",
+   "event": "outcome",
+   "evidence": "draft error before send",
+   "provider_id": null,
+   "result": "failed_retryable"
   }
  ],
  "id": "nsrcel-hasti-emoji-20261217",
@@ -58,7 +63,7 @@
  "not_before": "2026-12-17T08:50:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 17:38 JST (cse_019pwcV4aLMxXyoPZyRnfkxe, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "queued",
  "thread_ref": "msg:INBOX:2121",
  "to_refs": [
   "people:3f019a301a7f814d8dadd8e374946630"
