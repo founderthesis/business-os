@@ -1,0 +1,52 @@
+{
+ "action_key": "3f019a301a7f81b68a3ccac523059a12:reply:uid-zoya-INBOX-2130",
+ "after_send": [
+  "Activity 'Zoya sent: reply to Surabhi Shastry: form received, release timeline' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f81b68a3ccac523059a12, body first line 'Action key: 3f019a301a7f81b68a3ccac523059a12:reply:uid-zoya-INBOX-2130')",
+  "Engagement 3f019a301a7f81b68a3ccac523059a12: Status Form filled; remove the 'Waiting on Surabhi (EvoluteIQ): key info and assets form' segment and the 'Zoya [followup seq-5-5 ...]: form chaser 5 on 31 Dec' segment; Waiting on: drop Guest or PR and Zoya if no other segment of theirs; Zoya date cleared if no Zoya segment left; Claude note line '2026-12-17: Surabhi filled the guest form (her mail 17 Dec 13:07Z); Zoya replied (form received, podm.in/calendar); form chasers stopped'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Form or assets received (Akshay, 15 Dec): 'Form received, release timeline' with podm.in/calendar; Rules for Zoya section 4 routine reply",
+  "evidence_ref": "notion:engagement:3f019a301a7f81b68a3ccac523059a12"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3f119a301a7f81679e81c949753b9a1e",
+  "people:3f019a301a7f81459960ce7b86a33782",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Surabhi,</p><p>thank you for the update and for completing the form! really appreciate your support.</p><p>you can track when the episode is planned to go live here: <a href=\"https://podm.in/calendar\">podm.in/calendar</a>. the dates there can still change, so do check the link again closer to the release.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Next Steps | Sameet Gupte @ EvoluteIQ <> Founder Thesis",
+  "text": "hi Surabhi,\n\nthank you for the update and for completing the form! really appreciate your support.\n\nyou can track when the episode is planned to go live here: podm.in/calendar. the dates there can still change, so do check the link again closer to the release.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81b68a3ccac523059a12",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3f019a301a7f81b68a3ccac523059a12",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-18T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T14:41:59+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "evoluteiq-surabhi-formreceived-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T14:45:00+00:00",
+ "rule_version": "zoya-day wake 17 Dec 23:38 JST (cse_019pwcV1E96k8m23sqvU83w6, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2130",
+ "to_refs": [
+  "people:3ee19a301a7f813ea5b2fc565afa36d9"
+ ],
+ "voice": "zoya"
+}
