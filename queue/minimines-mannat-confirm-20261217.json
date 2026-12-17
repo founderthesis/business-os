@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: reply to Mannat: precall on 21 Dec 12:30 IST confirmed' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42819a301a7f81a19ecedeb3d54332d8, body first line 'Action key: 42819a301a7f81a19ecedeb3d54332d8:reply:uid-zoya-INBOX-2111')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Routine reply (Rules for Zoya section 4: fact checks, did the invite arrive); the precall invite exists on ad@ (event grbm97mp7dtrieorbi4plhhg84, Mon 21 Dec 16:00 JST)",
@@ -14,8 +14,11 @@
   {
    "at": "2026-12-17T07:55:56+00:00",
    "attempt": "att-wjzwwvjeqv",
+   "evidence": null,
    "owner": "cse_019pwcUzsye6kAXvHHAbnPGM",
-   "parts": {}
+   "parts": {},
+   "provider_id": "sent:2569 1d21fb3b-6c16-42dd-8db8-d8c6f201c3a9",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T07:55:56+00:00",
-  "attempt": "att-wjzwwvjeqv",
-  "owner": "cse_019pwcUzsye6kAXvHHAbnPGM"
- },
  "content": {
   "html": "<p>hi Mannat,</p><p>yes, all aligned. Anupam's call with Akshay is on Mon 21 Dec at 12:30 pm IST, and the calendar invite is in place.</p><p>looking forward to it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: MiniMines <> Founder Thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-wjzwwvjeqv",
    "event": "claimed",
    "owner": "cse_019pwcUzsye6kAXvHHAbnPGM"
+  },
+  {
+   "at": "2026-12-17T07:56:15+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "sent:2569 1d21fb3b-6c16-42dd-8db8-d8c6f201c3a9",
+   "result": "accepted"
   }
  ],
  "id": "minimines-mannat-confirm-20261217",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-17T07:00:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 15:38 JST (cse_019pwcUzz2nKZRQKb6Kiggnc, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2111",
  "to_refs": [
   "people:43919a301a7f81fe9bd0ed44da2b1d38"
