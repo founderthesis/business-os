@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thumbs-up to Lital (Guy travelling, post to follow)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f119a301a7f8196ac99de24b5dd4797, body first line 'Action key: 3f119a301a7f8196ac99de24b5dd4797:reply:uid-zoya-INBOX-2122')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81dda9e6f8727c57b8a4",
+  "at": "2026-12-17T10:52:14+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "Sent Mail:2571",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81dda9e6f8727c57b8a4",
+   "at": "2026-12-17T10:52:14+00:00",
+   "event": "applied"
   }
  ],
  "id": "cheq-lital-emoji-20261217",
