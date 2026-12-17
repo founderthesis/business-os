@@ -1,0 +1,49 @@
+{
+ "action_key": "3f019a301a7f8195b7f8e8d9361221ff:reply:uid-zoya-INBOX-2129",
+ "after_send": [
+  "Activity 'Zoya sent: thumbs-up to Fathima (Suraj travelling, dates to follow)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f8195b7f8e8d9361221ff, body first line 'Action key: 3f019a301a7f8195b7f8e8d9361221ff:reply:uid-zoya-INBOX-2129')"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement (decision 404): Fathima's update asks nothing (Suraj travelling, she will send alternative dates); no thumbs-up on this thread in the last 7 days",
+  "evidence_ref": "notion:engagement:3f019a301a7f8195b7f8e8d9361221ff"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p>",
+  "subject": "Re: Re: Potential Podcast Conversation with Suraj Arukil",
+  "text": "\ud83d\udc4d"
+ },
+ "engagement_ref": "3f019a301a7f8195b7f8e8d9361221ff",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f8195b7f8e8d9361221ff",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-18T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T12:46:58+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "nuvento-fathima-emoji-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T13:50:00+00:00",
+ "rule_version": "zoya-day wake 17 Dec 21:38 JST (cse_019pwcV4p8a2MKmGKbwh9k6S, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2129",
+ "to_refs": [
+  "people:3f019a301a7f8103b9f3c93ba0793d12"
+ ],
+ "voice": "zoya"
+}
