@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya told Francis that Nandini's VO for Ramki and Satya is in' (Source ID 'pp-vo-in:ramki-satya:2026-12-16')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a30-1a7f-8165-8006-c7aee05dda5a",
+  "at": "2026-12-17T04:02:55+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "VO handoff, routines/post-production.md: her reply with the file is passed to the intro row's owner in the Video Team group (Akshay, 15 Dec; runs whatever TASK HOLD says). Two-day trailer dates applied on Akshay's go-ahead, 16 Dec",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB0B22964F3A4D35663B3",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a30-1a7f-8165-8006-c7aee05dda5a",
+   "at": "2026-12-17T04:02:55+00:00",
+   "event": "applied"
   }
  ],
  "id": "pp-vo-in-francis-20261217",
