@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thumbs-up to Hasti (Rasika on hold)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f8151a27bc0f45e145a19, body first line 'Action key: 3f019a301a7f8151a27bc0f45e145a19:reply:uid-zoya-INBOX-2121')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81c4800bfacc2df0e115",
+  "at": "2026-12-17T10:52:20+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
@@ -78,6 +80,11 @@
    "evidence": null,
    "provider_id": "sent 2026-12-17T09:55:34.946Z",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81c4800bfacc2df0e115",
+   "at": "2026-12-17T10:52:20+00:00",
+   "event": "applied"
   }
  ],
  "id": "nsrcel-hasti-emoji-20261217",
