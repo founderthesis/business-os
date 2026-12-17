@@ -1,0 +1,54 @@
+{
+ "action_key": "42f19a30-1a7f-81ce-b770-cae12ba44cdf:followup:call-42f19a301a7f81ceb770cae12ba44cdf:2026-12-10T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: sponsored close to Julien Sicard (Euro Remote Talent)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 42f19a30-1a7f-81ce-b770-cae12ba44cdf:followup:call-42f19a301a7f81ceb770cae12ba44cdf:2026-12-10T00:00:00+09:00, Engagement 42f19a301a7f81ceb770cae12ba44cdf, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya: send the sponsored close note to Julien (passed on sponsored + paid article, open to organic later, 10 Dec)' with 'None: close note sent 17 Dec; he is open to an organic slot later' (Status They declined stays)",
+  "Waiting on: remove Zoya (closed row, nothing else open)",
+  "Last activity = '17 Dec, Zoya to Julien: sponsored close note'",
+  "Claude note line '2026-12-17: Zoya sent the sponsored close note (influencer line, no free feature on Sponsored + paid article, decision 736) to Julien, Cc Akshay; his 10 Dec reply came from his .com address and reached ad@ only, so the note replies on Zoya's 9 Dec offer (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Sponsored turned down: close note with the influencer line (wording page, live, decisions 196, 379); Tier Sponsored + paid article gets no free feature line (decision 736); a reply to their latest message, not a chase",
+  "evidence_ref": "notion:engagement:42f19a301a7f81ceb770cae12ba44cdf"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Julien,</p><p>sorry to hear that, and thanks for letting us know.</p><p>Think of Akshay as a B2B influencer: a sponsored appearance on the pod is a lot like influencer marketing, as it puts you in front of founders, CXOs and investors. It's also what lets us keep doing the work we love, sustainably.</p><p>if plans change, do get in touch.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Your episode with Shailesh Dhuri",
+  "text": "hi Julien,\n\nsorry to hear that, and thanks for letting us know.\n\nThink of Akshay as a B2B influencer: a sponsored appearance on the pod is a lot like influencer marketing, as it puts you in front of founders, CXOs and investors. It's also what lets us keep doing the work we love, sustainably.\n\nif plans change, do get in touch.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "42f19a301a7f81ceb770cae12ba44cdf",
+ "expect": [
+  {
+   "equals": "They declined",
+   "page": "42f19a301a7f81ceb770cae12ba44cdf",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-17T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T02:49:57+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "euroremote-julien-close-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T02:50:00+00:00",
+ "recipient_note": "Julien's 10 Dec 07:06Z reply (To Zoya, Cc ad@, from his .com address) is in ad@ but not in Zoya's inbox, so this replies on Zoya's 9 Dec offer, the thread's latest in her inbox. To Julien (People row address, which his 10 Dec reply quoted as received), Cc Akshay, as on his latest message.",
+ "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:6710",
+ "to_refs": [
+  "people:42f19a301a7f81c48479e932531fa17e"
+ ],
+ "voice": "zoya"
+}
