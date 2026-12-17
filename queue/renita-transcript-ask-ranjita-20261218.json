@@ -11,9 +11,21 @@
   "authority": "Recording-day transcript ask (Akshay, 29 Nov; routines/zoya-day.md Duties; decision 746 Riverside line); scheduled ahead (Akshay, 28 Nov)",
   "evidence_ref": "routines/zoya-day.md Duties: Recording-day transcript ask"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T23:51:11+00:00",
+   "attempt": "att-bymrgrtkdd",
+   "owner": "cse_019pwcV3t5vaKrBCMCv1yNrS",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-17T23:51:11+00:00",
+  "attempt": "att-bymrgrtkdd",
+  "owner": "cse_019pwcV3t5vaKrBCMCv1yNrS"
+ },
  "content": {
   "parts": [
    {
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-16T15:05:10+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T23:51:11+00:00",
+   "attempt": "att-bymrgrtkdd",
+   "event": "claimed",
+   "owner": "cse_019pwcV3t5vaKrBCMCv1yNrS"
   }
  ],
  "id": "renita-transcript-ask-ranjita-20261218",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-17T23:00:00+00:00",
  "rule_version": "rules-gate wake 16 Dec 23:38 JST, release b6c2dd0",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
