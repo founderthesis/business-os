@@ -12,9 +12,21 @@
   "covers_revision": "WhatsApp draft on the row: '1/Hi Dale 2/ Me and Saurabh wanted to have a 1 on 1 call with you - basis our last call, wanted to share some thoughts'",
   "evidence_ref": "notion:41219a301a7f81ffa50ac8406a0b3d72:Your call 'send wa message tomorrow at 8am IST' (16 Dec)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T02:51:28+00:00",
+   "attempt": "att-uzabstrcqj",
+   "owner": "cse_019pwcV13hHmw4PWN6gG3aG8",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-17T02:51:28+00:00",
+  "attempt": "att-uzabstrcqj",
+  "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
+ },
  "content": {
   "parts": [
    {
@@ -40,6 +52,12 @@
   {
    "at": "2026-12-16T23:04:48+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T02:51:28+00:00",
+   "attempt": "att-uzabstrcqj",
+   "event": "claimed",
+   "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
   }
  ],
  "id": "sahi-dale-wa-20261217",
@@ -47,7 +65,7 @@
  "not_before": "2026-12-17T02:30:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3ed19a301a7f8192a219e37bcad0d71a"
  ],
