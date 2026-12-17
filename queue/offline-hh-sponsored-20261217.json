@@ -5,7 +5,9 @@
   "Claude note line '2026-12-17: sponsored offer (two options) sent to Mia'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a30-1a7f-81c1-b5f0-f4e763c9edd2",
+  "at": "2026-12-17T00:45:26+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Tier pick Sponsored (16 Dec): 'Sponsored: no organic slot (via PR)' (wording page, decision 636)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "sent c1220bb3-8423-41bf-859d-00dd194c82b1",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a30-1a7f-81c1-b5f0-f4e763c9edd2",
+   "at": "2026-12-17T00:45:26+00:00",
+   "event": "applied"
   }
  ],
  "id": "offline-hh-sponsored-20261217",
