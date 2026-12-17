@@ -696,9 +696,22 @@ def chat(c):
     return urllib.parse.quote(c, safe="@.")
 
 
+def wa_engine():
+    """Blueticks answers api ok with no WhatsApp engine; reads then return [] (17 Dec, Mac mini down
+    all afternoon while wakes logged 'nothing new'). Every wa op except get fails loudly instead."""
+    d = wa("GET", "/v1/ping")
+    if isinstance(d, dict) and "whatsappConnections" in d and not d["whatsappConnections"]:
+        raise Fail("wa: no WhatsApp engine connected (Blueticks ping: "
+                   + str(d.get("message") or "whatsappConnections empty")
+                   + "); WhatsApp reads are not real and sends won't go. Ask Akshay to check the Mac mini")
+    return d
+
+
 def cmd_wa(a):
     if a.op == "ping":
-        return wa("GET", "/v1/ping")
+        return wa_engine()
+    if a.op in ("send", "messages", "chats", "participants"):
+        wa_engine()
     if a.op == "send":
         if not a.text:
             raise Fail("wa send needs --text")
