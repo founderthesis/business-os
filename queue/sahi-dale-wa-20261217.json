@@ -17,7 +17,13 @@
    "at": "2026-12-17T02:51:28+00:00",
    "attempt": "att-uzabstrcqj",
    "owner": "cse_019pwcV13hHmw4PWN6gG3aG8",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-17T02:51:58+00:00",
+     "provider_id": "3EB075F92CF5177C9D1102",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
@@ -58,6 +64,13 @@
    "attempt": "att-uzabstrcqj",
    "event": "claimed",
    "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
+  },
+  {
+   "at": "2026-12-17T02:51:58+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB075F92CF5177C9D1102",
+   "result": "accepted"
   }
  ],
  "id": "sahi-dale-wa-20261217",
