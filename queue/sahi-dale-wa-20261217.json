@@ -5,7 +5,7 @@
   "Next action: remove the segment 'Akshay: message Dale to set a 1-on-1 call with Saurabh...'; Claude note line '2026-12-17: WhatsApp to Dale sent 08:00 IST (Akshay's call)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay",
@@ -22,17 +22,17 @@
      "at": "2026-12-17T02:51:58+00:00",
      "provider_id": "3EB075F92CF5177C9D1102",
      "result": "accepted"
+    },
+    "2": {
+     "at": "2026-12-17T02:52:06+00:00",
+     "provider_id": "3EB0AA9D7BC0A42BC1786D",
+     "result": "accepted"
     }
    }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-17T02:51:28+00:00",
-  "attempt": "att-uzabstrcqj",
-  "owner": "cse_019pwcV13hHmw4PWN6gG3aG8"
- },
  "content": {
   "parts": [
    {
@@ -71,6 +71,13 @@
    "part": 1,
    "provider_id": "3EB075F92CF5177C9D1102",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-17T02:52:06+00:00",
+   "event": "part_outcome",
+   "part": 2,
+   "provider_id": "3EB0AA9D7BC0A42BC1786D",
+   "result": "accepted"
   }
  ],
  "id": "sahi-dale-wa-20261217",
@@ -78,7 +85,7 @@
  "not_before": "2026-12-17T02:30:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 07:38 JST (cse_019pwcV1hYNLBSPPmecGEcWD), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3ed19a301a7f8192a219e37bcad0d71a"
  ],
