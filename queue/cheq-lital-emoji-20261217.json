@@ -10,7 +10,14 @@
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
   "evidence_ref": "notion:engagement:3f119a301a7f8196ac99de24b5dd4797"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T09:53:33+00:00",
+   "attempt": "att-kpeqmfaesw",
+   "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3ee19a301a7f817ea7fde78c0a56f229",
   "people:41f19a301a7f812d8f26cd8cbdd3a2b0",
@@ -19,6 +26,11 @@
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-17T09:53:33+00:00",
+  "attempt": "att-kpeqmfaesw",
+  "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT"
+ },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: CHEQ Episode releasing Wed 16 Dec | Built to Share pod",
@@ -37,6 +49,12 @@
   {
    "at": "2026-12-17T08:56:13+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T09:53:33+00:00",
+   "attempt": "att-kpeqmfaesw",
+   "event": "claimed",
+   "owner": "cse_019pwcV1qdH4p4Ezd9KTMcZT"
   }
  ],
  "id": "cheq-lital-emoji-20261217",
@@ -44,7 +62,7 @@
  "not_before": "2026-12-17T08:50:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 17:38 JST (cse_019pwcV4aLMxXyoPZyRnfkxe, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2122",
  "to_refs": [
   "people:3ee19a301a7f8101908de0445ca1003a"
