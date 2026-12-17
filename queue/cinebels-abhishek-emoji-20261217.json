@@ -1,0 +1,53 @@
+{
+ "action_key": "43819a301a7f81ad9610c198a015bf96:reply:uid-zoya-INBOX-2131",
+ "after_send": [
+  "Activity 'Zoya sent: thumbs-up to Abhishek Uniyal (reviewing internally)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43819a301a7f81ad9610c198a015bf96, body first line 'Action key: 43819a301a7f81ad9610c198a015bf96:reply:uid-zoya-INBOX-2131')",
+  "Engagement 43819a301a7f81ad9610c198a015bf96: Claude note line '2026-12-17: Abhishek reviewing internally, will come back (his mail 13:37Z); thumbs-up sent; 24 Dec check stands'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Emoji acknowledgement (decision 404): Abhishek's update asks nothing (reviewing internally, will get back); no thumbs-up on this thread in the last 7 days",
+  "evidence_ref": "notion:engagement:43819a301a7f81ad9610c198a015bf96"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:43819a301a7f8161958df4eacffa524c",
+  "people:43819a301a7f812b997cdfb44800307b",
+  "people:43819a301a7f816d92a6f9a8d25b35a4",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>\ud83d\udc4d</p>",
+  "subject": "Re: Podcast Collaboration Enquiry: Cinebels x Arjun Agarwal | Founder Thesis",
+  "text": "\ud83d\udc4d"
+ },
+ "engagement_ref": "43819a301a7f81ad9610c198a015bf96",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "43819a301a7f81ad9610c198a015bf96",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-18T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T14:41:55+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "cinebels-abhishek-emoji-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T14:45:00+00:00",
+ "rule_version": "zoya-day wake 17 Dec 23:38 JST (cse_019pwcV1E96k8m23sqvU83w6, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2131",
+ "to_refs": [
+  "people:43819a301a7f8188afe2fac683858787"
+ ],
+ "voice": "zoya"
+}
