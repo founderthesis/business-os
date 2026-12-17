@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thumbs-up to Jaspreet (revenue as a range noted)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f019a301a7f816bbadbe521996cf527, body first line 'Action key: 3f019a301a7f816bbadbe521996cf527:reply:uid-zoya-INBOX-2115')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f814e9500ce1cf940b16d",
+  "at": "2026-12-17T08:58:42+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us; no thumbs-up on this thread in the last 7 days",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "sent:2570 1b2c8a07-fe0f-4558-a24e-61b085287fe0",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f814e9500ce1cf940b16d",
+   "at": "2026-12-17T08:58:42+00:00",
+   "event": "applied"
   }
  ],
  "id": "renita-jaspreet-emoji-20261217",
