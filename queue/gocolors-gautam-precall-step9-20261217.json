@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent precall step 9 to Debanjali (timing angle; no verified news for mail 9), Cc Dhruvi and Akshay; step 10 on 24 Dec, weekly (Tier 1 inbound to 5 Jan) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81fd9ceed177d77f63e1",
+  "at": "2026-12-17T03:03:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) step 9; no verified news for mail 9, so the timing angle (mail 6 wording), warm, no fit test (Tier 1, 9 Dec); Tier 1 inbound weekly cadence (decision 375); step 8 went 10 Dec, nothing since",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "555dca8a-dab9-448c-a649-acf8433ac9fb",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81fd9ceed177d77f63e1",
+   "at": "2026-12-17T03:03:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "gocolors-gautam-precall-step9-20261217",
