@@ -10,7 +10,14 @@
   "authority": "Release v3 Mail 4 (+24h, nothing found), Built to Share runs Mails 2 to 5 (decision 719); host Cc on Mail 1 only (Release v3 table); posts doc is the guest-facing doc from Mail 2 (decision 722), opens logged out",
   "evidence_ref": "notion:engagement:3f119a301a7f8196ac99de24b5dd4797"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T07:55:16+00:00",
+   "attempt": "att-mcacrzuzuu",
+   "owner": "cse_019pwcUzsye6kAXvHHAbnPGM",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3ee19a301a7f8101908de0445ca1003a",
   "people:41f19a301a7f812d8f26cd8cbdd3a2b0",
@@ -19,6 +26,11 @@
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-17T07:55:16+00:00",
+  "attempt": "att-mcacrzuzuu",
+  "owner": "cse_019pwcUzsye6kAXvHHAbnPGM"
+ },
  "content": {
   "html": "<p>hey Guy,</p><p>in case it slipped through, the post options to boost engagement on the episode are here: <a href=\"https://docs.google.com/document/d/1xP_APGZLt9CH8JBTR_l6l0ZNPcElh-peIePPlc9OEow/edit?usp=sharing\">post options for Guy and CHEQ</a></p><p>link: <a href=\"https://built2share.in/guy\">built2share.in/guy</a></p><p>or a quick repost of Satish's post works too: <a href=\"https://lnkd.in/p/g4zqWegh\">https://lnkd.in/p/g4zqWegh</a></p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: CHEQ Episode releasing Wed 16 Dec | Built to Share pod",
@@ -37,6 +49,12 @@
   {
    "at": "2026-12-17T06:47:38+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T07:55:16+00:00",
+   "attempt": "att-mcacrzuzuu",
+   "event": "claimed",
+   "owner": "cse_019pwcUzsye6kAXvHHAbnPGM"
   }
  ],
  "id": "guy-mail4-20261217",
@@ -44,7 +62,7 @@
  "not_before": "2026-12-17T07:00:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 15:38 JST (cse_019pwcUzz2nKZRQKb6Kiggnc, Release step 6), release b6c2dd0, rules gate passed in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/Sent Mail:2517",
  "to_refs": [
   "people:3ee19a301a7f817ea7fde78c0a56f229"
