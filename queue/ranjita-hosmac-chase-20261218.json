@@ -11,9 +11,21 @@
   "authority": "Feature correction daily chase (decision 748): first wake of the day, one DM naming only what is still wrong",
   "evidence_ref": "routines/zoya-day.md Duties: free written feature 5/ step 3"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T22:53:01+00:00",
+   "attempt": "att-rcjayvjkwu",
+   "owner": "cse_019pwcV4V75uooqVmYgtTvbZ",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-17T22:53:01+00:00",
+  "attempt": "att-rcjayvjkwu",
+  "owner": "cse_019pwcV4V75uooqVmYgtTvbZ"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-17T22:44:01+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T22:53:01+00:00",
+   "attempt": "att-rcjayvjkwu",
+   "event": "claimed",
+   "owner": "cse_019pwcV4V75uooqVmYgtTvbZ"
   }
  ],
  "id": "ranjita-hosmac-chase-20261218",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-17T22:45:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 07:38 JST (cse_019pwcV26BtkUL5aJYusoFkV), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
