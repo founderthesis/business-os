@@ -5,7 +5,9 @@
   "Row 42419a301a7f813cb33ce82f95ce1ec0: Claude note line '2026-12-17: Divyanshi: reminded Siddharth, he'll say whether now or January 2027 (INBOX:2108); Zoya replied thumbs-up (decision 404); precall step 4 stays 24 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f8182a168c168a093491d",
+  "at": "2026-12-17T04:57:46+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing; no thumbs-up on this thread in the last 7 days",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "4e44d8fa-3692-46d5-974c-845cc817b0f7",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f8182a168c168a093491d",
+   "at": "2026-12-17T04:57:46+00:00",
+   "event": "applied"
   }
  ],
  "id": "ember-divyanshi-emoji-20261217",
