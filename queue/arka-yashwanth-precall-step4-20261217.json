@@ -1,0 +1,56 @@
+{
+ "action_key": "41c19a30-1a7f-81fa-b937-fe3c7f8dd4b6:followup:seq-2-4:2026-12-17T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 4 to Sanah (Yashwanth Hemaraj, Arka)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 41c19a30-1a7f-81fa-b937-fe3c7f8dd4b6:followup:seq-2-4:2026-12-17T00:00:00+09:00, Engagement 41c19a301a7f81fab937fe3c7f8dd4b6, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup seq-2-4 2026-12-17T00:00:00+09:00]: precall step 4 to Sanah on 17 Dec' with 'Zoya [followup seq-2-5 2026-12-24T00:00:00+09:00]: precall step 5 to Sanah on 24 Dec' (other segments stay)",
+  "Chase step = 4",
+  "Zoya date = 2026-12-24",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '17 Dec, Zoya: precall step 4 to Sanah (Yashwanth Hemaraj, Arka)'",
+  "Claude note line '2026-12-17: Zoya sent precall step 4 to Sanah (timing angle; no verified sector peer for the peers mail), Cc Akshay; step 5 on 24 Dec (7-day rule) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 2 chain 2, step 4 with the mail 5 timing angle (no verified sector peer for mail 4, GUEST EXAMPLES), link named as a 30-minute planning call (decision 569); step 3 went 10 Dec, nothing since; 7-day rule met",
+  "evidence_ref": "notion:engagement:41c19a301a7f81fab937fe3c7f8dd4b6"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Sanah,</p><p>if now isn't a good time for Yashwanth to do the prelim call, just tell us a month that suits and we'll check back then. or you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Exploring Podcast Opportunity for Arka | Yashwanth Hemaraj",
+  "text": "hi Sanah,\n\nif now isn't a good time for Yashwanth to do the prelim call, just tell us a month that suits and we'll check back then. or you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "41c19a301a7f81fab937fe3c7f8dd4b6",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "41c19a301a7f81fab937fe3c7f8dd4b6",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-17T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T02:56:02+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "arka-yashwanth-precall-step4-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T02:50:00+00:00",
+ "recipient_note": "Reply on the thread's latest message (ours, nothing from their side since). To and Cc as on that message, Akshay in Cc; the PR person has had no mail from us since Mon 14 Dec (decision 354).",
+ "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:6862",
+ "to_refs": [
+  "people:3f019a301a7f8132ba60d7a1784f915a"
+ ],
+ "voice": "zoya"
+}
