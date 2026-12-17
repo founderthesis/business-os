@@ -5,7 +5,7 @@
   "Next action: remove the segments 'Ranjita: post the pi-labs article...' and 'Zoya: Mail 8 ...'; Ranjita off Waiting on; Claude note line"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Mail 8 (decision 759): article live 16 Dec and Ranjita's collab post up on Akshay's LinkedIn 17 Dec 06:00Z; row agreed to the old post (3 Dec), so the bracketed line goes; Ranjita in Cc",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-17T11:54:15+00:00",
    "attempt": "att-jmuhkpemdx",
+   "evidence": "sent 11:55Z; Sent copy [Gmail]/Sent Mail:2578",
    "owner": "cse_019pwcV1TBAesn3dx1UQovsB",
-   "parts": {}
+   "parts": {},
+   "provider_id": "fc1ba9d7-5c12-4de1-b550-41c0adce0528",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-17T11:54:15+00:00",
-  "attempt": "att-jmuhkpemdx",
-  "owner": "cse_019pwcV1TBAesn3dx1UQovsB"
- },
  "content": {
   "html": "<p>hi Ankush,</p><p>your feature is live: <a href=\"https://www.founderthesis.com/p/ankush-tiwaris-pi-labs-builds-for\">https://www.founderthesis.com/p/ankush-tiwaris-pi-labs-builds-for</a></p><p>Akshay has shared it on his LinkedIn with you as a collaborator. you just need to accept the collab request.</p><p>no need for a post from you any more, the collab replaces it.</p><p>if anything in the article is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Podcast | Deepfakes, Synthetic Identities & the New Age of Cyber Threats| pi-labs",
@@ -54,6 +52,13 @@
    "attempt": "att-jmuhkpemdx",
    "event": "claimed",
    "owner": "cse_019pwcV1TBAesn3dx1UQovsB"
+  },
+  {
+   "at": "2026-12-17T11:55:10+00:00",
+   "event": "outcome",
+   "evidence": "sent 11:55Z; Sent copy [Gmail]/Sent Mail:2578",
+   "provider_id": "fc1ba9d7-5c12-4de1-b550-41c0adce0528",
+   "result": "accepted"
   }
  ],
  "id": "pilabs-feature-mail8-20261217",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-17T10:50:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 19:38 JST (cse_019pwcUzUfBrzR3Fj8r15Ghk, feature duty 4), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:1935",
  "to_refs": [
   "people:3f019a301a7f815b9974fb3be3e5f712"
