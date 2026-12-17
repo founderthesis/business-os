@@ -13,7 +13,14 @@
   "covers_revision": "Revision r1 (9 Dec), text on the task row",
   "evidence_ref": "notion:43119a301a7f81a7b121d4951be7257c (Your call, 17 Dec: 'done: recorded 17 Dec. Send the thank-you.'; decision 765)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-17T13:51:35+00:00",
+   "attempt": "att-zhgeakueps",
+   "owner": "cse_019pwcV3WpFe55b4KL251JyN",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f019a301a7f81519b6ad171659fc5e6",
   "people:3f019a301a7f81b38272c82dfa9fdda6",
@@ -22,6 +29,11 @@
   "people:42919a301a7f81378ee8e656d6b35885"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-17T13:51:35+00:00",
+  "attempt": "att-zhgeakueps",
+  "owner": "cse_019pwcV3WpFe55b4KL251JyN"
+ },
  "content": {
   "html": "<p>Dear Akshay!</p><p>Thank you so much for recording with me. I loved the conversation!</p><p>Episodes that are jointly promoted get 5x more views and engagement. Here's how you can help the episode do well when it's out:</p><p>1/ Publish a personal post on LinkedIn/ X plugging the episode<br>2/ Publish posts from Cremica Foods's pages (we'll share the copy)<br>3/ Ask your team to watch, like and comment<br>4/ Repost my posts about the episode</p><p>One more thing, no pressure at all: Founder Thesis earns very little from ads. Some guests become patrons and cover their episode's production cost. Patron episodes go live in 3 to 4 weeks instead of the usual 3-4 months. Let me know if interested.</p><p>Dear Shoaib, thank you for your support.</p><p>We will share the episode transcript for your review shortly.</p><p>Regards,<br>Akshay</p>",
   "new_thread": true,
@@ -41,6 +53,12 @@
   {
    "at": "2026-12-17T12:52:20+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-17T13:51:35+00:00",
+   "attempt": "att-zhgeakueps",
+   "event": "claimed",
+   "owner": "cse_019pwcV3WpFe55b4KL251JyN"
   }
  ],
  "id": "bector-thankyou-r1-20261217",
@@ -48,7 +66,7 @@
  "not_before": "2026-12-17T12:50:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 21:38 JST (cse_019pwcV4p8a2MKmGKbwh9k6S), release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "ad@",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": null,
  "to_refs": [
   "people:3f019a301a7f81eaab0af492a233d2c8",
