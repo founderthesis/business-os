@@ -6,7 +6,9 @@
   "Engagement 3f019a301a7f81358e21d007f1f92760: Claude note line '2026-12-17: thank-you r1 sent from ad@ (decision 765)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81d7ade2e7d8d1901312",
+  "at": "2026-12-17T14:48:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -64,6 +66,11 @@
    "evidence": null,
    "provider_id": "1a28446152c058b2",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81d7ade2e7d8d1901312",
+   "at": "2026-12-17T14:48:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "bector-thankyou-r1-20261217",
