@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent precall step 3 (chain 2 mail 3, who listens, interest check) to Aastha, Cc Akshay; step 4 on 24 Dec (7-day rule) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f8172b932eb81c8097026",
+  "at": "2026-12-17T03:03:03+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 mail 3 (who listens, podm.in/note), interest check not a promise (Akshay 3 Dec), link named as a 30-minute planning call (decision 569); step 2 went 10 Dec, nothing from their side since; 7-day rule met; Aastha 0 mails from us since Mon 14 Dec (decision 354)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "12f37e66-a7f8-4ce8-8475-f56970daa1ee",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f8172b932eb81c8097026",
+   "at": "2026-12-17T03:03:03+00:00",
+   "event": "applied"
   }
  ],
  "id": "duroply-akhilesh-precall-step3-20261217",
