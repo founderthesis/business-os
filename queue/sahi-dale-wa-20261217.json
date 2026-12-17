@@ -5,7 +5,9 @@
   "Next action: remove the segment 'Akshay: message Dale to set a 1-on-1 call with Saurabh...'; Claude note line '2026-12-17: WhatsApp to Dale sent 08:00 IST (Akshay's call)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81da8cd4f0e5992f08c5",
+  "at": "2026-12-17T03:03:52+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -78,6 +80,11 @@
    "part": 2,
    "provider_id": "3EB0AA9D7BC0A42BC1786D",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81da8cd4f0e5992f08c5",
+   "at": "2026-12-17T03:03:52+00:00",
+   "event": "applied"
   }
  ],
  "id": "sahi-dale-wa-20261217",
