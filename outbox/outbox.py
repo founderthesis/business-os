@@ -103,7 +103,17 @@ def validate(rec):
     if rec.get("channel") not in ("email", "whatsapp"):
         errs.append("channel must be email or whatsapp")
     c = rec.get("content", {})
-    if rec.get("channel") == "email":
+    if rec.get("channel") == "email" and c.get("forward"):
+        # Forward (CTO, 18 Dec, CX-20261218-02): an ad@ mail forwarded as is, e.g. Gemini
+        # notes to Saurabh (decision 574). thread_ref is the Gmail message to forward;
+        # content.text is an optional one-line note; no subject or html.
+        if rec.get("sender_identity") != "ad@":
+            errs.append("forward is sent from ad@ only")
+        if not str(rec.get("thread_ref", "")).startswith("msg:gmail:"):
+            errs.append("forward needs thread_ref msg:gmail:<the message to forward>")
+        if set(c) - {"forward", "text"}:
+            errs.append("forward content takes only forward and text")
+    elif rec.get("channel") == "email":
         for k in ("subject", "html", "text"):
             if not c.get(k):
                 errs.append(f"email content needs {k}")
