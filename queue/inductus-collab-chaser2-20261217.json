@@ -9,7 +9,9 @@
   "Claude note line '2026-12-17: Zoya sent feature collab chaser 2 to Anand, Cc Krishna and Akshay; no confirmation by 21 Dec: Akshay's list, drop the feature or publish anyway (decision 759) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f8143a6d8f8c454ebd2d8",
+  "at": "2026-12-17T10:52:18+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Chaser 2 (approved 7 Dec, decision 759), 7 days after Chaser 1 (10 Dec) with no confirmation; 'the article is ready' clause dropped (Feature is Collab asked, not Ready to publish) and the hold line adapted to 'we'll start writing once you do' (writing waits for their agreement)",
@@ -72,6 +74,11 @@
    "evidence": null,
    "provider_id": "[Gmail]/Sent Mail:2576",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f8143a6d8f8c454ebd2d8",
+   "at": "2026-12-17T10:52:18+00:00",
+   "event": "applied"
   }
  ],
  "id": "inductus-collab-chaser2-20261217",
