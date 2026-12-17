@@ -10,7 +10,9 @@
   "Claude note line '2026-12-17: Zoya sent precall step 7 to Aniket (timing angle; no verified milestone figure to hand), Cc Akshay; step 8 on 24 Dec, weekly (Tier 1 inbound to 5 Jan) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f8118a81ac113411d37b3",
+  "at": "2026-12-17T03:02:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) step 7, timing angle (mail 6 wording) as no verified milestone was to hand, warm (Tier 1, 9 Dec); weekly Tier 1 inbound (decision 375); step 6 went 10 Dec, nothing since",
@@ -62,6 +64,11 @@
    "evidence": null,
    "provider_id": "3846cccf-6e0a-4b3a-882f-6f5efaa2f7d6",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f8118a81ac113411d37b3",
+   "at": "2026-12-17T03:02:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "accel-subrata-precall-step7-20261217",
