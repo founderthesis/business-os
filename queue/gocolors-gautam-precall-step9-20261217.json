@@ -1,0 +1,57 @@
+{
+ "action_key": "3f019a30-1a7f-8120-be93-f84d3ae3730f:followup:seq-2-9:2026-12-17T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 9 to Debanjali (Gautam Saraugi, Go Colors)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a30-1a7f-8120-be93-f84d3ae3730f:followup:seq-2-9:2026-12-17T00:00:00+09:00, Engagement 3f019a301a7f8120be93f84d3ae3730f, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup seq-2-9 2026-12-17T00:00:00+09:00]: precall step 9 on 17 Dec' with 'Zoya [followup seq-2-10 2026-12-24T00:00:00+09:00]: precall step 10 on 24 Dec' (other segments stay)",
+  "Chase step = 9",
+  "Zoya date = 2026-12-24",
+  "Waiting on: add Zoya (Guest or PR stays)",
+  "Last activity = '17 Dec, Zoya: precall step 9 to Debanjali (Gautam Saraugi, Go Colors)'",
+  "Claude note line '2026-12-17: Zoya sent precall step 9 to Debanjali (timing angle; no verified news for mail 9), Cc Dhruvi and Akshay; step 10 on 24 Dec, weekly (Tier 1 inbound to 5 Jan) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 2 chain 1 (Tier 1) step 9; no verified news for mail 9, so the timing angle (mail 6 wording), warm, no fit test (Tier 1, 9 Dec); Tier 1 inbound weekly cadence (decision 375); step 8 went 10 Dec, nothing since",
+  "evidence_ref": "notion:engagement:3f019a301a7f8120be93f84d3ae3730f"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f8173b378c7371eb85530",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Debanjali,</p><p>if the next few weeks are busy for Gautam, just tell us a month that suits and we'll come back then. or you can book a 30-minute planning call with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "RE: Founder Thesis",
+  "text": "hi Debanjali,\n\nif the next few weeks are busy for Gautam, just tell us a month that suits and we'll come back then. or you can book a 30-minute planning call with Akshay here: podm.in/30min\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f8120be93f84d3ae3730f",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f8120be93f84d3ae3730f",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-17T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T02:56:13+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "gocolors-gautam-precall-step9-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T02:50:00+00:00",
+ "recipient_note": "Reply on the thread's latest message (ours, nothing from their side since). To and Cc as on that message, Akshay in Cc; the PR person has had no mail from us since Mon 14 Dec (decision 354).",
+ "rule_version": "zoya-slow composer 17 Dec 11:42 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:6753",
+ "to_refs": [
+  "people:3ed19a301a7f81e38aaaf1fdc28083ac"
+ ],
+ "voice": "zoya"
+}
