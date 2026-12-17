@@ -1,0 +1,66 @@
+{
+ "action_key": "3f019a30-1a7f-81df-bf03-e2afa5999b1e:followup:feature-c2:2026-12-17T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: feature collab chaser 2 to Anand (Inductus) (Alouk Kumar)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a30-1a7f-81df-bf03-e2afa5999b1e:followup:feature-c2:2026-12-17T00:00:00+09:00, Engagement 3f019a301a7f81dfbf03e2afa5999b1e, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup feature-c2 2026-12-17T00:00:00+09:00]: feature collab chaser 2 to Anand on 17 Dec if no confirmation' with 'Zoya [followup feature-c3 2026-12-21T00:00:00+09:00]: no collab confirmation after two nudges: Akshay's list on 21 Dec' (other segments stay)",
+  "Zoya date = 2026-12-21",
+  "Waiting on: Zoya stays (Guest or PR stays)",
+  "Last activity = '17 Dec, Zoya to Anand: feature collab chaser 2 (Alouk Kumar)'",
+  "Claude note line '2026-12-17: Zoya sent feature collab chaser 2 to Anand, Cc Krishna and Akshay; no confirmation by 21 Dec: Akshay's list, drop the feature or publish anyway (decision 759) (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Free feature: the LinkedIn collab, Chaser 2 (approved 7 Dec, decision 759), 7 days after Chaser 1 (10 Dec) with no confirmation; 'the article is ready' clause dropped (Feature is Collab asked, not Ready to publish) and the hold line adapted to 'we'll start writing once you do' (writing waits for their agreement)",
+  "evidence_ref": "notion:engagement:3f019a301a7f81dfbf03e2afa5999b1e"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f81e4b1cff2db52ddbf80",
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Anand,</p><p>following up once more on Alouk's feature on founderthesis.com.</p><p>the LinkedIn collab is the one thing we ask in return. could you confirm Alouk will accept the collab request from Akshay when the article goes live? we'll start writing once you do.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Re: Organic Podcast Guest Suggestion: Visionary Entrepreneur & Author Mr. Alouk Kumar",
+  "text": "hi Anand,\n\nfollowing up once more on Alouk's feature on founderthesis.com.\n\nthe LinkedIn collab is the one thing we ask in return. could you confirm Alouk will accept the collab request from Akshay when the article goes live? we'll start writing once you do.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f81dfbf03e2afa5999b1e",
+ "expect": [
+  {
+   "equals": "Sponsored offered",
+   "page": "3f019a301a7f81dfbf03e2afa5999b1e",
+   "property": "Status"
+  },
+  {
+   "equals": "Collab asked",
+   "page": "3f019a301a7f81dfbf03e2afa5999b1e",
+   "property": "Feature"
+  },
+  {
+   "equals": "2026-12-17",
+   "page": "3f019a301a7f81dfbf03e2afa5999b1e",
+   "property": "Zoya date"
+  }
+ ],
+ "expires": "2026-12-17T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-17T09:06:46+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "inductus-collab-chaser2-20261217",
+ "mode": "live",
+ "not_before": "2026-12-17T09:50:00+00:00",
+ "recipient_note": "Reply on the thread's latest message (our 10 Dec chaser 1; nothing from their side since 29 Nov). To Anand, Cc Krishna and Akshay as on that message; Tanushya was not on it and stays off. Anand's only row; last mail to him 10 Dec (7-day gap met).",
+ "rule_version": "zoya-slow composer 17 Dec 18:00 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:6829",
+ "to_refs": [
+  "people:3f119a301a7f81af9731e8a99c29f177"
+ ],
+ "voice": "zoya"
+}
