@@ -5,7 +5,9 @@
   "Engagement 3f219a301a7f815e8d20d3583af31ee2: Claude note line '2026-12-18: live page rechecked 07:50 JST, revenue line still in description, body and Fast facts; Ranjita chased (decision 748)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f81caa04ddf3f0450922f",
+  "at": "2026-12-17T22:57:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature correction daily chase (decision 748): first wake of the day, one DM naming only what is still wrong",
@@ -54,6 +56,11 @@
    "part": 1,
    "provider_id": "3EB00A5BCFD48B78C7312A",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f81caa04ddf3f0450922f",
+   "at": "2026-12-17T22:57:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-hosmac-chase-20261218",
