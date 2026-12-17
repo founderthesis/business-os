@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya asked Chaandini: PaaS pitch note for Arjun Gupta' (Source WhatsApp, Engagement 43819a301a7f816ba28ecae1b08c03f7, body first line 'Action key: <key>')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay's Your call 17 Dec: 'ask chaandini to prep the PAAS pitch note based off the call transcript'",
@@ -15,16 +15,17 @@
    "at": "2026-12-17T04:53:14+00:00",
    "attempt": "att-ybucmpgssb",
    "owner": "cse_019pwcV41vDCsd2St436qWMG",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-17T04:53:37+00:00",
+     "provider_id": "3EB0798AEF339C5DCF6825",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-17T04:53:14+00:00",
-  "attempt": "att-ybucmpgssb",
-  "owner": "cse_019pwcV41vDCsd2St436qWMG"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-ybucmpgssb",
    "event": "claimed",
    "owner": "cse_019pwcV41vDCsd2St436qWMG"
+  },
+  {
+   "at": "2026-12-17T04:53:37+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0798AEF339C5DCF6825",
+   "result": "accepted"
   }
  ],
  "id": "chaandini-arjun-paas-note-20261217-w2",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-17T04:45:00+00:00",
  "rule_version": "zoya-day wake 17 Dec 13:38 JST (cse_019pwcUzrKRTRw1Ui4ypSMNc), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004; recomposed after block: Chaandini 03:07Z \"Okay\" answers Akshay's own link to her, not this ask",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
