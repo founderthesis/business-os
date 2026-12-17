@@ -5,7 +5,9 @@
   "Next action: remove the segment 'Zoya: holding reply to Ishgun (decision 390)'; Claude note line '2026-12-17: Zoya sent the holding reply to Ishgun; Akshay's ask on the row'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43919a301a7f8182b943d515818a2f72",
+  "at": "2026-12-17T02:44:27+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply when the ask waits on Akshay (decisions 390, 571, 707); his ask is on the row",
@@ -53,6 +55,11 @@
    "evidence": null,
    "provider_id": "e25c3f35-7996-4ee8-b583-a348cd7ce3c5",
    "result": "accepted"
+  },
+  {
+   "activity": "43919a301a7f8182b943d515818a2f72",
+   "at": "2026-12-17T02:44:27+00:00",
+   "event": "applied"
   }
  ],
  "id": "xlr8-ishgun-holding-20261217-rq",
