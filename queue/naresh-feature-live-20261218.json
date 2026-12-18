@@ -5,7 +5,7 @@
   "Engagement 3f019a301a7f8143ad15c89c1bcd4418: Claude note line '2026-12-18: feature live link sent to Ruchika (Mail 8 first and last lines, collab-exempt)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Feature live, collab-exempt guest: Mail 8's first and last lines only (Free feature: the LinkedIn collab; Akshay 29 Nov, Naresh exempt; zoya-day features step 4); founderthesis.com is an approved link",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-18T11:57:50+00:00",
    "attempt": "att-pjkrdekyrj",
+   "evidence": null,
    "owner": "cse_019pwcV4MdcypKGtu4HQWThV",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:e883b731-f048-4b26-a428-c8aa9bd0045c",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T11:57:50+00:00",
-  "attempt": "att-pjkrdekyrj",
-  "owner": "cse_019pwcV4MdcypKGtu4HQWThV"
- },
  "content": {
   "html": "<p>hi Ruchika,</p><p>Naresh Kumar Kumawat's feature is live: <a href=\"https://www.founderthesis.com/p/prestige-over-price-naresh-kumar\">www.founderthesis.com/p/prestige-over-price-naresh-kumar</a></p><p>if anything in the article is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Podcast Guest Opportunity | Shri Naresh Kumar Kumawat \u2013 The Internationally Acclaimed Master Sculptor Bringing India's Spiritual Heritage to Life",
@@ -53,6 +51,13 @@
    "attempt": "att-pjkrdekyrj",
    "event": "claimed",
    "owner": "cse_019pwcV4MdcypKGtu4HQWThV"
+  },
+  {
+   "at": "2026-12-18T11:58:29+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:e883b731-f048-4b26-a428-c8aa9bd0045c",
+   "result": "accepted"
   }
  ],
  "id": "naresh-feature-live-20261218",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-18T11:10:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 19:38 JST (cse_019pwcV4LUvhNgx1dKz2iCyV), release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2091",
  "to_refs": [
   "people:41719a301a7f81af9d9cfdae8fb8b1ce"
