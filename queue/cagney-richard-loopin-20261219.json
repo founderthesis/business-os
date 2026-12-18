@@ -13,11 +13,23 @@
   "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
   "evidence_ref": "Rules for Zoya section 1, Akshay's automation (loop-in)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-18T23:51:04+00:00",
+   "attempt": "att-nczvrqjfwm",
+   "owner": "cse_019pwcV4FhCBuKrmWgF2fsbm",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-18T23:51:04+00:00",
+  "attempt": "att-nczvrqjfwm",
+  "owner": "cse_019pwcV4FhCBuKrmWgF2fsbm"
+ },
  "content": {
   "html": "<p>thanks Richard, adding Zoya to coordinate</p>",
   "subject": "Re: Re: Mike Cagney @ Figure",
@@ -36,6 +48,12 @@
   {
    "at": "2026-12-18T23:48:24+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-18T23:51:04+00:00",
+   "attempt": "att-nczvrqjfwm",
+   "event": "claimed",
+   "owner": "cse_019pwcV4FhCBuKrmWgF2fsbm"
   }
  ],
  "id": "cagney-richard-loopin-20261219",
@@ -44,7 +62,7 @@
  "recipient_note": "Loop-in on Richard's 18 Dec 18:12Z message (to ad@ only): To Richard, Cc Zoya (sender adds per loop-in rule), nobody else was on it.",
  "rule_version": "zoya-day wake 19 Dec 08:38 JST (cse_019pwcV3Xg6EZxEpAK3D5on3), release b6c2dd0, rules pages read in full",
  "sender_identity": "ad@",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:gmail:1a28a5ba405a9fe6",
  "to_refs": [
   "people:3ee19a301a7f8165a8fcfdd1289d9d6c"
