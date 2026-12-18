@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 3 (chain 1, timing angle) to Deepa, Cc Kirti, Pooja and Akshay; step 4 on 23 Dec (Tier 1 inbound, 3 working days) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-81bd-b4d6-c18745305e1f",
+  "at": "2026-12-18T04:50:16+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 1 (Tier 1) step 3, timing angle (Mail 6 wording; no verified peers picked), Tier 1 inbound 3-working-day rule (decision 375); Akshay's call 'keep chasing neetish' (15 Dec)",
@@ -69,6 +71,11 @@
    "evidence": null,
    "provider_id": "d232916f-7a00-4c27-b3f5-c77dbf6eda50",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-81bd-b4d6-c18745305e1f",
+   "at": "2026-12-18T04:50:16+00:00",
+   "event": "applied"
   }
  ],
  "id": "smartworks-precall-step3-20261218",
