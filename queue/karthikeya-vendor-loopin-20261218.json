@@ -5,7 +5,7 @@
   "Engagement: Claude note line '2026-12-18: ad@ loop-in sent, Zoya on the thread (decision 801)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (decisions 420, 421; vendor one-liner, Rules for Zoya section 3)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-18T11:51:44+00:00",
    "attempt": "att-canvpzggkt",
+   "evidence": null,
    "owner": "cse_019pwcV4MdcypKGtu4HQWThV",
-   "parts": {}
+   "parts": {},
+   "provider_id": "gmail:1a288feb138cb856",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T11:51:44+00:00",
-  "attempt": "att-canvpzggkt",
-  "owner": "cse_019pwcV4MdcypKGtu4HQWThV"
- },
  "content": {
   "html": "<p>thanks Karthikeya, pls could you fill out this form for us to evaluate your offering: podm.in/pitch-to-us</p>",
   "subject": "Re: Quick question",
@@ -53,6 +51,13 @@
    "attempt": "att-canvpzggkt",
    "event": "claimed",
    "owner": "cse_019pwcV4MdcypKGtu4HQWThV"
+  },
+  {
+   "at": "2026-12-18T11:52:11+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "gmail:1a288feb138cb856",
+   "result": "accepted"
   }
  ],
  "id": "karthikeya-vendor-loopin-20261218",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-18T10:55:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 19:38 JST (cse_019pwcV4LUvhNgx1dKz2iCyV), release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:gmail:1a2879e3cbd9931d",
  "to_refs": [
   "people:43a19a301a7f81c0be00e2baa9843fbf"
