@@ -10,9 +10,21 @@
   "authority": "Akshay in the CTO chat, 17 Dec 16:15Z: 'TCIL intro - ask Nandini to record VO', with the doc link; VO text read from the doc's Final intro tab (block 'VOICEOVER TO RECORD'). VO handoff rule in routines/post-production.md runs whatever TASK HOLD says",
   "evidence_ref": "notion:page:43019a301a7f81d6ac9eff591e160d1a"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-18T03:51:05+00:00",
+   "attempt": "att-xefmbfspnz",
+   "owner": "cse_019pwcUzyPq6vBq6ESXXztAV",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-18T03:51:05+00:00",
+  "attempt": "att-xefmbfspnz",
+  "owner": "cse_019pwcUzyPq6vBq6ESXXztAV"
+ },
  "content": {
   "parts": [
    {
@@ -31,6 +43,12 @@
   {
    "at": "2026-12-17T16:16:08+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-18T03:51:05+00:00",
+   "attempt": "att-xefmbfspnz",
+   "event": "claimed",
+   "owner": "cse_019pwcUzyPq6vBq6ESXXztAV"
   }
  ],
  "id": "pp-vo-vineet-20261218",
@@ -38,7 +56,7 @@
  "not_before": "2026-12-18T03:30:00+00:00",
  "rule_version": "routines/post-production.md at 344bd19",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Team Podium (Core group)"
  ],
