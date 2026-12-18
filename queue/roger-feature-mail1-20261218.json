@@ -5,7 +5,9 @@
   "Engagement 43819a301a7f81ba81e8e019f69aea6b: Status Interested; Feature Collab asked; Waiting on [Guest or PR]; Next action 'Waiting on Anvi: Roger's feature call booking at podm.in/ft-feature and the collab confirmation (asked 18 Dec)'; Zoya date 21 Dec for Chaser 1 (3 days, decision 759); Claude note line '2026-12-18: Zoya replied (free feature collab Mail 1 to Anvi; Feature Collab asked)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f81fd977ce615b17e1e0b",
+  "at": "2026-12-18T13:00:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Option already offered (Rules for Zoya section 4, Akshay 11 Dec): Anvi picked the free written feature from the 18 Dec sponsored offer (Akshay's Sponsored pick, 16 Dec); next standard mail is 'Free feature: the LinkedIn collab' Mail 1 (decision 759)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:40312f76-678c-4262-a9f6-e604bbf33eb7",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f81fd977ce615b17e1e0b",
+   "at": "2026-12-18T13:00:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "roger-feature-mail1-20261218",
