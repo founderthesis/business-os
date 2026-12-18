@@ -5,7 +5,9 @@
   "Engagement 40d19a301a7f81e3870ee6bdbeb01854: Waiting on [Guest or PR]; Next action 'Waiting on Pooja: book the 30-min call with Akshay (Pando first, Vineet later) (answered 18 Dec)'; Chase step 0; Zoya date empty (no open Zoya segment); Claude note line '2026-12-18: Zoya replied (prelim link explained; Pando may book 30 mins with Akshay first)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f81c2aa63ec0f7df1e789",
+  "at": "2026-12-18T12:59:51+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "'FT precall, PR wants to talk first' (wording page, approved) plus the link clarification (What the prelim call covers, decision 426)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "mcpemails:98439ce1-08ae-43fa-94fa-d8bdcdf17261",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f81c2aa63ec0f7df1e789",
+   "at": "2026-12-18T12:59:51+00:00",
+   "event": "applied"
   }
  ],
  "id": "fleetx-pr-first-20261218",
