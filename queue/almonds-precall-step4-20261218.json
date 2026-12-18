@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 4 to Shruti (interest only, no link, decision 569); step 5 on 4 Jan (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-814d-9be8-cb8f959066e8",
+  "at": "2026-12-18T04:49:39+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 step 4, old-lead interest check with no link until a yes (decision 569)",
@@ -72,6 +74,11 @@
    "evidence": null,
    "provider_id": "09b19241-a939-4450-b52c-daefc610bf1b",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-814d-9be8-cb8f959066e8",
+   "at": "2026-12-18T04:49:39+00:00",
+   "event": "applied"
   }
  ],
  "id": "almonds-precall-step4-20261218",
