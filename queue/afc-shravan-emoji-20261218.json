@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: thumbs-up to Shravan (checking Maanoj's slot)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43819a301a7f81bdb940efbf382fa293, body first line 'Action key: 43819a301a7f81bdb940efbf382fa293:reply:uid-zoya-INBOX-2140')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing, under 48 hours old; no thumbs-up on this thread in the last 7 days",
@@ -14,19 +14,17 @@
   {
    "at": "2026-12-18T02:51:44+00:00",
    "attempt": "att-wqmjtuvnxv",
+   "evidence": "sent via draft send; Sent copy 2590 checked",
    "owner": "cse_019pwcV1WfXDao3Td995K713",
-   "parts": {}
+   "parts": {},
+   "provider_id": "8b757b94-cc82-448f-abfc-3b27484aa0bf",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T02:51:44+00:00",
-  "attempt": "att-wqmjtuvnxv",
-  "owner": "cse_019pwcV1WfXDao3Td995K713"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: The Founder Who Bet on Certification in India's Most Price-Driven Industry I AFC Furniture Solutions",
@@ -51,6 +49,13 @@
    "attempt": "att-wqmjtuvnxv",
    "event": "claimed",
    "owner": "cse_019pwcV1WfXDao3Td995K713"
+  },
+  {
+   "at": "2026-12-18T02:52:50+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send; Sent copy 2590 checked",
+   "provider_id": "8b757b94-cc82-448f-abfc-3b27484aa0bf",
+   "result": "accepted"
   }
  ],
  "id": "afc-shravan-emoji-20261218",
@@ -58,7 +63,7 @@
  "not_before": "2026-12-18T02:50:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 11:38 JST (session_019pwcV4yeKtTSBSgyw7HCwy, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2140",
  "to_refs": [
   "people:43819a301a7f81f89692c0d30d9f177d"
