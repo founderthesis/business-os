@@ -1,0 +1,56 @@
+{
+ "action_key": "3f019a301a7f816bbadbe521996cf527:thankyou:2026-12-18",
+ "after_send": [
+  "Activity 'Akshay sent: thank-you to Renita Rajan (CHOSEN)' (Kind Email out, Engagement 3f019a301a7f816bbadbe521996cf527, Action key)",
+  "Engagement: drop 'Zoya: thank-you r1 from ad@ ...' segment from Next action; Claude note line '2026-12-18: thank-you r1 sent from ad@ on Akshay's confirmation (decision 765)'",
+  "Task 43919a301a7f81248b1ef9dff3bcf907: Your call cleared, Waiting on empty, Task state Done, Claude note line 'thank-you r1 sent'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Akshay",
+  "covers_revision": "Revision r1 (18 Dec), text on task 43919a301a7f81248b1ef9dff3bcf907",
+  "evidence_ref": "notion:43919a301a7f81248b1ef9dff3bcf907 Your call: 'done: recording with Renita finished 18 Dec (Akshay, CTO chat). Send r1 as written.' (decision 765)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:42919a301a7f810fa2cccd7d37f6b21b",
+  "people:3f019a301a7f81d5aac6e0b17283d49f",
+  "people:40b19a301a7f8191b28aea35a41a26c4",
+  "people:42919a301a7f81378ee8e656d6b35885"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>Dear Renita!</p><p>Thank you so much for recording with me. I loved the conversation!</p><p>Episodes that are jointly promoted get 5x more views and engagement. Here's how you can help the episode do well when it's out:</p><p>1/ Publish a personal post on LinkedIn/ X plugging the episode<br>2/ Publish posts from CHOSEN's pages (we'll share the copy)<br>3/ Ask your team to watch, like and comment<br>4/ Repost my posts about the episode</p><p>One more thing, no pressure at all: Founder Thesis earns very little from ads. Some guests become patrons and cover their episode's production cost. Patron episodes go live in 3 to 4 weeks instead of the usual 3-4 months. Let me know if interested.</p><p>We will share the episode transcript for your review shortly.</p><p>Regards,<br>Akshay</p>",
+  "new_thread": true,
+  "subject": "Gratitude! | Renita @ CHOSEN <> Founder Thesis",
+  "text": "Dear Renita!\n\nThank you so much for recording with me. I loved the conversation!\n\nEpisodes that are jointly promoted get 5x more views and engagement. Here's how you can help the episode do well when it's out:\n\n1/ Publish a personal post on LinkedIn/ X plugging the episode\n2/ Publish posts from CHOSEN's pages (we'll share the copy)\n3/ Ask your team to watch, like and comment\n4/ Repost my posts about the episode\n\nOne more thing, no pressure at all: Founder Thesis earns very little from ads. Some guests become patrons and cover their episode's production cost. Patron episodes go live in 3 to 4 weeks instead of the usual 3-4 months. Let me know if interested.\n\nWe will share the episode transcript for your review shortly.\n\nRegards,\nAkshay"
+ },
+ "engagement_ref": "3f019a301a7f816bbadbe521996cf527",
+ "expect": [
+  {
+   "equals": "Recorded",
+   "page": "3f019a301a7f816bbadbe521996cf527",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-19T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-18T10:42:38+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "renita-thankyou-r1-20261218",
+ "mode": "live",
+ "not_before": "2026-12-18T10:55:00+00:00",
+ "rule_version": "zoya-day wake 18 Dec 19:38 JST (cse_019pwcV4LUvhNgx1dKz2iCyV), release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
+ "sender_identity": "ad@",
+ "status": "queued",
+ "thread_ref": null,
+ "to_refs": [
+  "people:3f019a301a7f81b8b2f5f3cd288865ba"
+ ],
+ "voice": "akshay"
+}
