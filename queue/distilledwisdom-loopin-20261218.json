@@ -5,7 +5,9 @@
   "Engagement 43a19a301a7f8178a2c9f7603096b6a8: Claude note line '2026-12-18: ad@ loop-in sent (decision 801); the loop-in serves as the acknowledgement, so the Zoya holding reply step is dropped; the clip permission stays on Akshay's list'; drop the 'Zoya: holding reply to Prasad' segment and Zoya from Waiting on"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f8121b3e6d4a4d3c04078",
+  "at": "2026-12-18T12:59:47+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (decisions 420, 421, 801): the thread reached ad@ only (via hello@), so Zoya must be on it before her holding reply",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "gmail:1a288ffdfd8bdac7",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f8121b3e6d4a4d3c04078",
+   "at": "2026-12-18T12:59:47+00:00",
+   "event": "applied"
   }
  ],
  "id": "distilledwisdom-loopin-20261218",
