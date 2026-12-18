@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent C2 for un# chase 3 (themes offer) to Rachel and Michalina, Cc Akshay; C24 every 6 to 8 weeks next, L1 on 29 Jan (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-8124-bb67-d8e7a04f1f80",
+  "at": "2026-12-18T04:49:48+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Client show mails: C2 for un# follow-up 3 (approved 10 Nov, decision 540); show check on the un# sheet passed (no Founder Thesis words, subject Bitfury <> un# Podcast)",
@@ -72,6 +74,11 @@
    "evidence": null,
    "provider_id": "34ef8123-a86f-4bf2-988a-08b9545d6f5d",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-8124-bb67-d8e7a04f1f80",
+   "at": "2026-12-18T04:49:48+00:00",
+   "event": "applied"
   }
  ],
  "id": "bitfury-c2-chase3-20261218",
