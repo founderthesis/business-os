@@ -54,10 +54,19 @@
    "part": 1,
    "provider_id": "3EB089A2A44D254C947BAA",
    "result": "accepted"
+  },
+  {
+   "at": "2026-12-18T13:54:06+00:00",
+   "attempt": "att-quyvrgguwj",
+   "event": "late_outcome_from_stale_owner",
+   "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR",
+   "provider_id": "3EB089A2A44D254C947BAA",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-richa-fix-20261218",
  "mode": "live",
+ "needs_reconcile": true,
  "not_before": "2026-12-18T13:10:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 21:38 JST (cse_019pwcV2QrJ8EgG8U9Xgp1vG), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "whatsapp",
