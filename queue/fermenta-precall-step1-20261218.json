@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 1 (chain 2) to Sharon, Cc Akshay; not before 23:00 JST so Clarity Comms stays within 2 mails a week (11 and 12 Dec mails on other guests); step 2 on 25 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f81ff9aabc38e1fe994e8",
+  "at": "2026-12-18T14:55:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 (Tier 2) Mail 1 (chains v2, decision 365; call named per decision 569), PR coordination gap met (last exchange 10 Dec)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "d5a8c3dd-f2ae-4cd8-bc04-46755b6e038a",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f81ff9aabc38e1fe994e8",
+   "at": "2026-12-18T14:55:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "fermenta-precall-step1-20261218",
