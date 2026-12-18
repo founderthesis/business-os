@@ -5,7 +5,7 @@
   "Engagement 42b19a301a7f81a79d26c1264385b908: Claude note line '2026-12-18: Ragini (12:30Z): will revert with Dinakara's slot and check the collab; thumbs-up sent (decision 404); collab Chaser 2 stays 25 Dec'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Ragini's update (will revert with Dinakara's slot, will check the collab) asks nothing of us; no thumbs-up on this thread in the last 7 days",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-18T13:51:17+00:00",
    "attempt": "att-xzarhgrzcp",
+   "evidence": null,
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR",
-   "parts": {}
+   "parts": {},
+   "provider_id": "709a60e3-d7bc-470f-b6b7-2925ed46e18f",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -26,11 +29,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T13:51:17+00:00",
-  "attempt": "att-xzarhgrzcp",
-  "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: Building a Support System for Mental Well-being - Menthra AI",
@@ -55,6 +53,13 @@
    "attempt": "att-xzarhgrzcp",
    "event": "claimed",
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
+  },
+  {
+   "at": "2026-12-18T13:52:46+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "709a60e3-d7bc-470f-b6b7-2925ed46e18f",
+   "result": "accepted"
   }
  ],
  "id": "menthra-ragini-emoji-20261218",
@@ -62,7 +67,7 @@
  "not_before": "2026-12-18T13:00:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 21:38 JST (cse_019pwcV2QrJ8EgG8U9Xgp1vG), FAST pass, release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2155",
  "to_refs": [
   "people:3ee19a301a7f81bcb3f1d995cac69daf"
