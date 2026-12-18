@@ -5,7 +5,7 @@
   "Engagement 41a19a301a7f81608140e7ec3ee900af: remove the 'Ranjita: fix Richa's feature' segment and Ranjita from Waiting on if nothing else of hers; Claude note line '2026-12-18: corrections live, Ananya told (decision 748)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Decision 748 step 4 (corrections live: tell their side on the newest thread the same wake); fix verified on the live page 18 Dec 23:58 JST after Ranjita's 'Done' (13:57Z)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-18T22:51:15+00:00",
    "attempt": "att-jepherbcac",
+   "evidence": "sent 22:52Z, mcpemails id 4b9d21f2-a83d-4465-a199-b6c8d29c87a2",
    "owner": "cse_019pwcV3odn2LLXTCcN4pVqD",
-   "parts": {}
+   "parts": {},
+   "provider_id": "Sent Mail:2616",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T22:51:15+00:00",
-  "attempt": "att-jepherbcac",
-  "owner": "cse_019pwcV3odn2LLXTCcN4pVqD"
- },
  "content": {
   "html": "<p>hi Ananya, the corrections are live: <a href=\"https://www.founderthesis.com/p/richa-jaggis-awshad-legal-to-sell\">https://www.founderthesis.com/p/richa-jaggis-awshad-legal-to-sell</a></p><p>Shivam Singhee is now in the Fast facts as CEO.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Podcast Opportunity | Richa Jaggi \u2013 From Personal Loss to Building a Business in India's Medical Cannabis Industry",
@@ -53,6 +51,13 @@
    "attempt": "att-jepherbcac",
    "event": "claimed",
    "owner": "cse_019pwcV3odn2LLXTCcN4pVqD"
+  },
+  {
+   "at": "2026-12-18T22:52:48+00:00",
+   "event": "outcome",
+   "evidence": "sent 22:52Z, mcpemails id 4b9d21f2-a83d-4465-a199-b6c8d29c87a2",
+   "provider_id": "Sent Mail:2616",
+   "result": "accepted"
   }
  ],
  "id": "richa-fix-live-20261218",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-18T14:55:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 23:38 JST (cse_019pwcV2zXMTa7NnK6gbsZJQ), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:[Gmail]/Sent Mail:2613",
  "to_refs": [
   "people:3f019a301a7f81b7ba32fbc52296c6f4"
