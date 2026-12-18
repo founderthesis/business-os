@@ -5,7 +5,9 @@
   "Engagement 3f019a301a7f813a99e8e2d14db13458: Claude note line '2026-12-18: thumbs-up to Shruti (decision 404)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f81cb984be93c28498679",
+  "at": "2026-12-18T12:59:45+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing of us; no thumbs-up on this thread in the last 7 days",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:d19f1d6d-e566-4d79-918d-248523e23f4b",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f81cb984be93c28498679",
+   "at": "2026-12-18T12:59:45+00:00",
+   "event": "applied"
   }
  ],
  "id": "almond-shruti-emoji-20261218",
