@@ -5,7 +5,7 @@
   "Engagement 41a19a301a7f81608140e7ec3ee900af: Claude note line '2026-12-18: Mail 8 sent to Ananya; designation kept as founder (26 Nov rule); CEO fix with Ranjita (decision 748)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Free feature Mail 8 (decision 759; bracketed line for a row that agreed to the old post) plus the co-founder answer (Akshay to Meghna, 26 Nov, on the wording page) and the post-publish fix acknowledgement (decision 748)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-18T13:55:10+00:00",
    "attempt": "att-sxjnhweaxp",
+   "evidence": null,
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR",
-   "parts": {}
+   "parts": {},
+   "provider_id": "b2d50291-4419-4558-b3b8-ce555e3fe301",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T13:55:10+00:00",
-  "attempt": "att-sxjnhweaxp",
-  "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
- },
  "content": {
   "html": "<p>hi Ananya,</p><p>thanks for reading it closely. Richa's feature is live: <a href=\"https://www.founderthesis.com/p/richa-jaggis-awshad-legal-to-sell\">https://www.founderthesis.com/p/richa-jaggis-awshad-legal-to-sell</a></p><p>Akshay has shared it on his LinkedIn with Richa as a collaborator. Richa just needs to accept the collab request.</p><p>no need for a post from Richa any more, the collab replaces it.</p><p>on the designation: we prefer to position people as founders, and technically, a co-founder is also a founder. Founder Thesis stands for founder profiles, so \"founder\" stays. we're adding Shivam Singhee as CEO in the Fast facts and will tell you once it's live.</p><p>if anything else in the article is factually off, tell us and we'll correct it.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Podcast Opportunity | Richa Jaggi \u2013 From Personal Loss to Building a Business in India's Medical Cannabis Industry",
@@ -53,6 +51,13 @@
    "attempt": "att-sxjnhweaxp",
    "event": "claimed",
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
+  },
+  {
+   "at": "2026-12-18T13:55:56+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "b2d50291-4419-4558-b3b8-ce555e3fe301",
+   "result": "accepted"
   }
  ],
  "id": "richa-mail8-fix-20261218",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-18T13:10:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 21:38 JST (cse_019pwcV2QrJ8EgG8U9Xgp1vG), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2156",
  "to_refs": [
   "people:3f019a301a7f81b7ba32fbc52296c6f4"
