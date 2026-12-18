@@ -5,7 +5,7 @@
   "Engagement 43a19a301a7f81f9984afd8536a3aa8c: Claude note line '2026-12-18: ad@ loop-in to Akshika sent (decision 801)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (decisions 420, 421)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-18T14:53:00+00:00",
    "attempt": "att-cdzzkcdzee",
+   "evidence": null,
    "owner": "cse_019pwcV2cq8Gatw9DrLSFLbB",
-   "parts": {}
+   "parts": {},
+   "provider_id": "1a289a4a95024f9a",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T14:53:00+00:00",
-  "attempt": "att-cdzzkcdzee",
-  "owner": "cse_019pwcV2cq8Gatw9DrLSFLbB"
- },
  "content": {
   "html": "<p>thanks Akshika, adding Zoya to coordinate</p>",
   "subject": "Re: Podcast collaboration with Tensor School of CS & AI",
@@ -53,6 +51,13 @@
    "attempt": "att-cdzzkcdzee",
    "event": "claimed",
    "owner": "cse_019pwcV2cq8Gatw9DrLSFLbB"
+  },
+  {
+   "at": "2026-12-18T14:53:23+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "1a289a4a95024f9a",
+   "result": "accepted"
   }
  ],
  "id": "tensor-loopin-20261218",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-18T14:49:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 23:38 JST (cse_019pwcV2zXMTa7NnK6gbsZJQ), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:gmail:1a2893e5f4f2e75e",
  "to_refs": [
   "people:43a19a301a7f810295f7c220e176880f"
