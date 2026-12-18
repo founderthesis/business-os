@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 5 (do you still represent Vineet?) to Pooja, Cc Honeydeep, Deepika and Akshay; step 6 on 7 Jan (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-8155-b02d-f87b8244346a",
+  "at": "2026-12-18T04:49:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2, \"do you still represent them?\" (Mail 6 wording) as step 5, since step 4 used timing; Pando is a PR firm (bypass mail allowed)",
@@ -74,6 +76,11 @@
    "evidence": null,
    "provider_id": "96449901-d8c4-4287-856a-7c65ef8fae89",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-8155-b02d-f87b8244346a",
+   "at": "2026-12-18T04:49:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "fleetx-precall-step5-20261218",
