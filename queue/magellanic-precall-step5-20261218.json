@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 5 (do you still represent Joseph?) to Betsy, Cc Akshay; step 6 on 7 Jan (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-817d-b6b5-db400bd9c459",
+  "at": "2026-12-18T04:50:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2, \"do you still represent them?\" (Mail 6 wording) as step 5, since step 4 used timing; Concept PR is a PR firm",
@@ -72,6 +74,11 @@
    "evidence": null,
    "provider_id": "e509c918-3db5-4818-b922-a199899de178",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-817d-b6b5-db400bd9c459",
+   "at": "2026-12-18T04:50:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "magellanic-precall-step5-20261218",
