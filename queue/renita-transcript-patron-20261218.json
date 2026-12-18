@@ -5,7 +5,9 @@
   "Engagement 3f019a301a7f816bbadbe521996cf527: drop the 'Zoya: transcript for review to Renita ...' segment; Waiting on drops Zoya (Ranjita stays for the Riverside confirmation; add Guest or PR for the form); Next action adds 'Guest or PR: guest form at podm.in/thank-you (asked 18 Dec)'; Claude note line '2026-12-18: transcript sent for review with the patron cost (INR 50,000 + GST or USD 600, decision 701); form ask to Jaspreet and Kanika'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f818fbf70e7e9f3dbdf6c",
+  "at": "2026-12-18T14:55:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Transcript for review (wording page, Founder Thesis, approved 6 Nov) and the fixed patron-cost answer (decision 701: always send the patron cost, never an Akshay ask)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "30503e9f-3d16-4965-b850-1c43eeb2fb4d",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f818fbf70e7e9f3dbdf6c",
+   "at": "2026-12-18T14:55:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "renita-transcript-patron-20261218",
