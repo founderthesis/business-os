@@ -6,7 +6,9 @@
   "Task 43919a301a7f81248b1ef9dff3bcf907: Your call cleared, Waiting on empty, Task state Done, Claude note line 'thank-you r1 sent'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f8140baf2f711bef63590",
+  "at": "2026-12-18T13:00:04+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay",
@@ -63,6 +65,11 @@
    "evidence": null,
    "provider_id": "gmail:1a288ff4ba276917",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f8140baf2f711bef63590",
+   "at": "2026-12-18T13:00:04+00:00",
+   "event": "applied"
   }
  ],
  "id": "renita-thankyou-r1-20261218",
