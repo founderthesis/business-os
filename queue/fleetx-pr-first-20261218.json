@@ -5,7 +5,7 @@
   "Engagement 40d19a301a7f81e3870ee6bdbeb01854: Waiting on [Guest or PR]; Next action 'Waiting on Pooja: book the 30-min call with Akshay (Pando first, Vineet later) (answered 18 Dec)'; Chase step 0; Zoya date empty (no open Zoya segment); Claude note line '2026-12-18: Zoya replied (prelim link explained; Pando may book 30 mins with Akshay first)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "'FT precall, PR wants to talk first' (wording page, approved) plus the link clarification (What the prelim call covers, decision 426)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-18T11:55:56+00:00",
    "attempt": "att-uvcpkapkux",
+   "evidence": null,
    "owner": "cse_019pwcV4MdcypKGtu4HQWThV",
-   "parts": {}
+   "parts": {},
+   "provider_id": "mcpemails:98439ce1-08ae-43fa-94fa-d8bdcdf17261",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -25,11 +28,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T11:55:56+00:00",
-  "attempt": "att-uvcpkapkux",
-  "owner": "cse_019pwcV4MdcypKGtu4HQWThV"
- },
  "content": {
   "html": "<p>hey Pooja,</p><p>the podm.in/30min link is for the preliminary call with Akshay, not the recording. we usually start with a quick, informal chat with Vineet, so we can get to know his story and find the themes for a great conversation.</p><p>but if you'd like to talk to us first, you can grab 30 mins with Akshay here: podm.in/30min, and Vineet can join the call after that.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Vineet Sharma (fleetx) for Founder Thesis",
@@ -54,6 +52,13 @@
    "attempt": "att-uvcpkapkux",
    "event": "claimed",
    "owner": "cse_019pwcV4MdcypKGtu4HQWThV"
+  },
+  {
+   "at": "2026-12-18T11:56:28+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "mcpemails:98439ce1-08ae-43fa-94fa-d8bdcdf17261",
+   "result": "accepted"
   }
  ],
  "id": "fleetx-pr-first-20261218",
@@ -61,7 +66,7 @@
  "not_before": "2026-12-18T11:00:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 19:38 JST (cse_019pwcV4LUvhNgx1dKz2iCyV), FAST pass, release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2146",
  "to_refs": [
   "people:40d19a301a7f81dca5adc4f734314b92"
