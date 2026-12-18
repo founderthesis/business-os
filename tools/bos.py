@@ -715,6 +715,10 @@ def cmd_wa(a):
     if a.op == "send":
         if not a.text:
             raise Fail("wa send needs --text")
+        # never send a file path as a message (18 Dec: message 5 of two FT Community invites went out as "@/tmp/.../kit_list.txt")
+        t = a.text.strip()
+        if t.startswith(("/", "@/", "@.", "~/")) or "/tmp/" in t or "scratchpad" in t:
+            raise Fail("wa send refused: the text looks like a file path, not a message; pass the text itself or a readable @file")
         body = {"type": "text", "text": a.text}
         if a.mentions:
             # group @tags (Akshay, 14 Dec: "tag people there when allocating tasks"); the visible @name stays in --text

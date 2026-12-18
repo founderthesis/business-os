@@ -75,3 +75,7 @@ One SOURCES line per fact. No fact without a source; never guess a number. If Ak
 For an edit, keep what he didn't comment on, change what he asked, and return the next version in the same format.
 
 This skill writes nothing to Notion and sends nothing. Whoever asked for the blurb places it.
+
+## Lessons
+
+- 18 Dec 2026 (CTO, relaying the Zoya wake; Akshay's screenshot "Bug"): message 5 of the Set A invites to Renita Rajan and Akshay Bector went out as a scratchpad path ("@/tmp/.../kit_list.txt") instead of the member list. Cause: the file was never written (the command that built it had been blocked), and the chat ran an old copy of tools/bos.py that sent a missing @file as literal text. Rules for this chat's community sends: work from the current branch's bos.py; build any long message from the kit in the same command that sends it and stop if it is empty; read back every message's exact text before sending; bos.py now refuses a body that looks like a path.
