@@ -4,7 +4,7 @@
   "Activity WhatsApp 'Zoya sent Nandini the final VO script for Vineet Agarwal (Founder Thesis), due Fri 18 Dec' (Source ID 'pp-vo:43019a301a7f81d6ac9eff591e160d1a', Episode 3ed19a301a7f81568494c6ce42504109)"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Akshay in the CTO chat, 17 Dec 16:15Z: 'TCIL intro - ask Nandini to record VO', with the doc link; VO text read from the doc's Final intro tab (block 'VOICEOVER TO RECORD'). VO handoff rule in routines/post-production.md runs whatever TASK HOLD says",
@@ -15,16 +15,17 @@
    "at": "2026-12-18T03:51:05+00:00",
    "attempt": "att-xefmbfspnz",
    "owner": "cse_019pwcUzyPq6vBq6ESXXztAV",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-18T03:51:42+00:00",
+     "provider_id": "3EB01413EF4C26288D99F8",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-18T03:51:05+00:00",
-  "attempt": "att-xefmbfspnz",
-  "owner": "cse_019pwcUzyPq6vBq6ESXXztAV"
- },
  "content": {
   "parts": [
    {
@@ -49,6 +50,13 @@
    "attempt": "att-xefmbfspnz",
    "event": "claimed",
    "owner": "cse_019pwcUzyPq6vBq6ESXXztAV"
+  },
+  {
+   "at": "2026-12-18T03:51:42+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB01413EF4C26288D99F8",
+   "result": "accepted"
   }
  ],
  "id": "pp-vo-vineet-20261218",
@@ -56,7 +64,7 @@
  "not_before": "2026-12-18T03:30:00+00:00",
  "rule_version": "routines/post-production.md at 344bd19",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "group:Team Podium (Core group)"
  ],
