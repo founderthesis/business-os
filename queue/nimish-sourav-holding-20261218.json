@@ -5,7 +5,9 @@
   "Engagement 41d19a301a7f81b4b6bfe223693cb2af: drop the 'Zoya: holding reply to Sourav (decision 390)' segment; Waiting on drops Zoya; Claude note line '2026-12-18: holding reply sent to Sourav (decision 390); BG pick stays on Akshay's list'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f816789e1ef92e5a7833f",
+  "at": "2026-12-18T12:59:57+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Holding reply (decisions 390, 571): Sourav's BG question answers Akshay's own 13 Dec mail and waits on him (decision 448); none on the thread in 7 days; the ask is on Akshay's list (decision 707)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:1bda3e69-0b71-4d86-bde5-ed2eab7b5e84",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f816789e1ef92e5a7833f",
+   "at": "2026-12-18T12:59:57+00:00",
+   "event": "applied"
   }
  ],
  "id": "nimish-sourav-holding-20261218",
