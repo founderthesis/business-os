@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 1 (chain 2) to Sonal, Cc Akshay, on the 8 Dec thread: the founder call with Harshal after her leave; step 2 on 25 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f811f9086dcdeac5334cd",
+  "at": "2026-12-18T13:00:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 (no Tier) Mail 1: Sonal agreed on the 11 Dec precall to book Akshay's call with founder Harshal Pendse after her leave; row selected by its Next date 18 Dec (no Zoya date yet, SLOW SELECT)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "mcpemails:e4e7dba2-80ef-458e-92f3-6add2a7a6ac9",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f811f9086dcdeac5334cd",
+   "at": "2026-12-18T13:00:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "sonal-precall-step1-20261218",
