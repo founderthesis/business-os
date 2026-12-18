@@ -1,0 +1,51 @@
+{
+ "action_key": "43a19a301a7f8124ab87e4e41926d74c:loopin:gmail-1a2885bd33ccd211",
+ "after_send": [
+  "Activity 'Zoya loop-in sent: Yogita Agarwal (Verdant Impact)' (Kind Email out, Engagement 43a19a301a7f8124ab87e4e41926d74c, Action key)",
+  "Engagement: Claude note line '2026-12-18: ad@ loop-in sent, Zoya on the thread (decision 801)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Standing loop-in from ad@ (decisions 420, 421)",
+  "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
+  "evidence_ref": "Rules for Zoya section 1 (ad@ loop-in) and section 3; capture 19:44 JST report, loop-in due (decision 801)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40b19a301a7f8191b28aea35a41a26c4"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Yogita, adding Zoya to coordinate</p>",
+  "subject": "Re: Podcast with Verdant Impact",
+  "text": "thanks Yogita, adding Zoya to coordinate"
+ },
+ "engagement_ref": "43a19a301a7f8124ab87e4e41926d74c",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "43a19a301a7f8124ab87e4e41926d74c",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-19T15:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-18T10:54:43+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "verdant-loopin-20261218",
+ "mode": "live",
+ "not_before": "2026-12-18T10:55:00+00:00",
+ "rule_version": "zoya-day wake 18 Dec 19:38 JST (cse_019pwcV4LUvhNgx1dKz2iCyV), release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
+ "sender_identity": "ad@",
+ "status": "queued",
+ "thread_ref": "msg:gmail:1a2885bd33ccd211",
+ "to_refs": [
+  "people:43a19a301a7f815b9f1bcde230b49f34"
+ ],
+ "voice": "akshay"
+}
