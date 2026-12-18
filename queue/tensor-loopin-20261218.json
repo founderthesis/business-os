@@ -5,7 +5,9 @@
   "Engagement 43a19a301a7f81f9984afd8536a3aa8c: Claude note line '2026-12-18: ad@ loop-in to Akshika sent (decision 801)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f819b938df5be7286d0b5",
+  "at": "2026-12-18T14:55:13+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (decisions 420, 421)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "1a289a4a95024f9a",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f819b938df5be7286d0b5",
+   "at": "2026-12-18T14:55:13+00:00",
+   "event": "applied"
   }
  ],
  "id": "tensor-loopin-20261218",
