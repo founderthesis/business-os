@@ -4,7 +4,7 @@
   "Activity 'Zoya sent: thumbs-up to Ishgun (found time next Wednesday)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42919a301a7f81f08a9cca107505aa6a, body first line 'Action key: 42919a301a7f81f08a9cca107505aa6a:reply:uid-zoya-INBOX-2138')"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing, under 48 hours old; no thumbs-up on this thread in the last 7 days",
@@ -14,8 +14,11 @@
   {
    "at": "2026-12-18T02:52:57+00:00",
    "attempt": "att-fxrxhzpxpk",
+   "evidence": "sent via draft send",
    "owner": "cse_019pwcV1WfXDao3Td995K713",
-   "parts": {}
+   "parts": {},
+   "provider_id": "1989cc8d-5124-41d7-8fb4-87346e7e94ae",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -24,11 +27,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T02:52:57+00:00",
-  "attempt": "att-fxrxhzpxpk",
-  "owner": "cse_019pwcV1WfXDao3Td995K713"
- },
  "content": {
   "html": "<p>\ud83d\udc4d</p>",
   "subject": "Re: Juicebox got 4,500+ sign-ups from AI search, Unnati is next",
@@ -53,6 +51,13 @@
    "attempt": "att-fxrxhzpxpk",
    "event": "claimed",
    "owner": "cse_019pwcV1WfXDao3Td995K713"
+  },
+  {
+   "at": "2026-12-18T02:53:22+00:00",
+   "event": "outcome",
+   "evidence": "sent via draft send",
+   "provider_id": "1989cc8d-5124-41d7-8fb4-87346e7e94ae",
+   "result": "accepted"
   }
  ],
  "id": "xlr8-ishgun-emoji-20261218-r",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-18T02:50:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 11:38 JST (session_019pwcV4yeKtTSBSgyw7HCwy, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2138",
  "to_refs": [
   "people:42919a301a7f812fbffee9a850f19774"
