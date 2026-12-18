@@ -5,7 +5,9 @@
   "Engagement 41a19a301a7f81608140e7ec3ee900af: Next action 'Ranjita: fix Richa Jaggi's feature: add Shivam Singhee as CEO in Fast facts (asked 18 Dec)'; Waiting on Ranjita; Zoya date 2026-12-19"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f810f8e9cf05c82b7b263",
+  "at": "2026-12-18T14:55:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Post-publish correction, instant DM to Ranjita (decision 748)",
@@ -62,6 +64,11 @@
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR",
    "provider_id": "3EB089A2A44D254C947BAA",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f810f8e9cf05c82b7b263",
+   "at": "2026-12-18T14:55:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-richa-fix-20261218",
