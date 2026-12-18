@@ -35,6 +35,12 @@
   {
    "at": "2026-12-18T02:45:11+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-18T02:46:15+00:00",
+   "by": "session_019pwcV4yeKtTSBSgyw7HCwy",
+   "event": "cancelled",
+   "reason": "row moved to Precall requested (feature call booked) after queueing; requeued with the new expect"
   }
  ],
  "id": "xlr8-ishgun-emoji-20261218",
@@ -42,7 +48,7 @@
  "not_before": "2026-12-18T02:50:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 11:38 JST (session_019pwcV4yeKtTSBSgyw7HCwy, FAST STEP 1), release b6c2dd0, rules gate: Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "cancelled",
  "thread_ref": "msg:INBOX:2138",
  "to_refs": [
   "people:42919a301a7f812fbffee9a850f19774"
