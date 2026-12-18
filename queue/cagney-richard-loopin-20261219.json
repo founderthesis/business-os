@@ -17,19 +17,17 @@
   {
    "at": "2026-12-18T23:51:04+00:00",
    "attempt": "att-nczvrqjfwm",
+   "evidence": "send not attempted: auto mode classifier denied the mail draft/send tool call; nothing left the building",
    "owner": "cse_019pwcV4FhCBuKrmWgF2fsbm",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "failed_retryable"
   }
  ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T23:51:04+00:00",
-  "attempt": "att-nczvrqjfwm",
-  "owner": "cse_019pwcV4FhCBuKrmWgF2fsbm"
- },
  "content": {
   "html": "<p>thanks Richard, adding Zoya to coordinate</p>",
   "subject": "Re: Re: Mike Cagney @ Figure",
@@ -54,6 +52,13 @@
    "attempt": "att-nczvrqjfwm",
    "event": "claimed",
    "owner": "cse_019pwcV4FhCBuKrmWgF2fsbm"
+  },
+  {
+   "at": "2026-12-18T23:51:48+00:00",
+   "event": "outcome",
+   "evidence": "send not attempted: auto mode classifier denied the mail draft/send tool call; nothing left the building",
+   "provider_id": null,
+   "result": "failed_retryable"
   }
  ],
  "id": "cagney-richard-loopin-20261219",
@@ -62,7 +67,7 @@
  "recipient_note": "Loop-in on Richard's 18 Dec 18:12Z message (to ad@ only): To Richard, Cc Zoya (sender adds per loop-in rule), nobody else was on it.",
  "rule_version": "zoya-day wake 19 Dec 08:38 JST (cse_019pwcV3Xg6EZxEpAK3D5on3), release b6c2dd0, rules pages read in full",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "queued",
  "thread_ref": "msg:gmail:1a28a5ba405a9fe6",
  "to_refs": [
   "people:3ee19a301a7f8165a8fcfdd1289d9d6c"
