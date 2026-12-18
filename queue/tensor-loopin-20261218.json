@@ -12,11 +12,23 @@
   "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
   "evidence_ref": "Rules for Zoya section 1 (ad@ loop-in) and section 3; capture 23:40 JST report, loop-in due (decision 801)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-18T14:53:00+00:00",
+   "attempt": "att-cdzzkcdzee",
+   "owner": "cse_019pwcV2cq8Gatw9DrLSFLbB",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-18T14:53:00+00:00",
+  "attempt": "att-cdzzkcdzee",
+  "owner": "cse_019pwcV2cq8Gatw9DrLSFLbB"
+ },
  "content": {
   "html": "<p>thanks Akshika, adding Zoya to coordinate</p>",
   "subject": "Re: Podcast collaboration with Tensor School of CS & AI",
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-18T14:48:16+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-18T14:53:00+00:00",
+   "attempt": "att-cdzzkcdzee",
+   "event": "claimed",
+   "owner": "cse_019pwcV2cq8Gatw9DrLSFLbB"
   }
  ],
  "id": "tensor-loopin-20261218",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-18T14:49:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 23:38 JST (cse_019pwcV2zXMTa7NnK6gbsZJQ), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "ad@",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:gmail:1a2893e5f4f2e75e",
  "to_refs": [
   "people:43a19a301a7f810295f7c220e176880f"
