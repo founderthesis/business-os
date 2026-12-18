@@ -12,11 +12,23 @@
   "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
   "evidence_ref": "Rules for Zoya section 1 (ad@ loop-in) and section 3; capture 19:44 JST report, loop-in due (decision 801)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-18T11:52:47+00:00",
+   "attempt": "att-mmsysqvbxa",
+   "owner": "cse_019pwcV4MdcypKGtu4HQWThV",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-18T11:52:47+00:00",
+  "attempt": "att-mmsysqvbxa",
+  "owner": "cse_019pwcV4MdcypKGtu4HQWThV"
+ },
  "content": {
   "html": "<p>thanks Yogita, adding Zoya to coordinate</p>",
   "subject": "Re: Podcast with Verdant Impact",
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-18T10:54:43+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-18T11:52:47+00:00",
+   "attempt": "att-mmsysqvbxa",
+   "event": "claimed",
+   "owner": "cse_019pwcV4MdcypKGtu4HQWThV"
   }
  ],
  "id": "verdant-loopin-20261218",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-18T10:55:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 19:38 JST (cse_019pwcV4LUvhNgx1dKz2iCyV), release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "ad@",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:gmail:1a2885bd33ccd211",
  "to_refs": [
   "people:43a19a301a7f815b9f1bcde230b49f34"
