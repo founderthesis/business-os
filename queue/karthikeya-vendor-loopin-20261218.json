@@ -5,7 +5,9 @@
   "Engagement: Claude note line '2026-12-18: ad@ loop-in sent, Zoya on the thread (decision 801)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f81819a53e97741d0d553",
+  "at": "2026-12-18T12:59:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (decisions 420, 421; vendor one-liner, Rules for Zoya section 3)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "gmail:1a288feb138cb856",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f81819a53e97741d0d553",
+   "at": "2026-12-18T12:59:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "karthikeya-vendor-loopin-20261218",
