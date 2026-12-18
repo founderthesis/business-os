@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thumbs-up to Ishgun (found time next Wednesday)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 42919a301a7f81f08a9cca107505aa6a, body first line 'Action key: 42919a301a7f81f08a9cca107505aa6a:reply:uid-zoya-INBOX-2138')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f81afad22e60e36838d3e",
+  "at": "2026-12-18T02:54:15+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing, under 48 hours old; no thumbs-up on this thread in the last 7 days",
@@ -58,6 +60,11 @@
    "evidence": "sent via draft send",
    "provider_id": "1989cc8d-5124-41d7-8fb4-87346e7e94ae",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f81afad22e60e36838d3e",
+   "at": "2026-12-18T02:54:15+00:00",
+   "event": "applied"
   }
  ],
  "id": "xlr8-ishgun-emoji-20261218-r",
