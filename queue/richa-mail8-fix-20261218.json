@@ -5,7 +5,9 @@
   "Engagement 41a19a301a7f81608140e7ec3ee900af: Claude note line '2026-12-18: Mail 8 sent to Ananya; designation kept as founder (26 Nov rule); CEO fix with Ranjita (decision 748)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f8145a9e2edda8df0d800",
+  "at": "2026-12-18T14:55:07+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature Mail 8 (decision 759; bracketed line for a row that agreed to the old post) plus the co-founder answer (Akshay to Meghna, 26 Nov, on the wording page) and the post-publish fix acknowledgement (decision 748)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "b2d50291-4419-4558-b3b8-ce555e3fe301",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f8145a9e2edda8df0d800",
+   "at": "2026-12-18T14:55:07+00:00",
+   "event": "applied"
   }
  ],
  "id": "richa-mail8-fix-20261218",
