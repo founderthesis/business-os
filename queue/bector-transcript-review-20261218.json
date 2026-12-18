@@ -5,7 +5,9 @@
   "Engagement 3f019a301a7f81358e21d007f1f92760: Claude note line '2026-12-18: transcript sent for review on the thank-you thread, form ask to Shoaib (podm.in/thank-you); form chaser 1 stays 24 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f8177a8d5ccb9403539e5",
+  "at": "2026-12-18T14:55:09+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Transcript for review (wording page, Founder Thesis, approved 6 Nov): thank-you sent 17 Dec, transcript on the Episode since 17 Dec",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "f5ae8ab9-8159-41db-9643-315c39e5b450",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f8177a8d5ccb9403539e5",
+   "at": "2026-12-18T14:55:09+00:00",
+   "event": "applied"
   }
  ],
  "id": "bector-transcript-review-20261218",
