@@ -5,7 +5,9 @@
   "Engagement 42919a301a7f81f08a9cca107505aa6a: Claude note line '2026-12-18: Akshay agreed one founderthesis.com article on XLR8 AI; Zoya asked Ishgun to book the 45-min call (podm.in/ft-feature)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f8180a95bed400256c194",
+  "at": "2026-12-18T00:47:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay's Your call on the Vendor row, 17 Dec: 'agree - ask him to book time for the call' (vendor row: from Zoya's inbox, Akshay in Cc); feature calls book at podm.in/ft-feature (decision 743)",
@@ -59,6 +61,11 @@
    "evidence": null,
    "provider_id": "1694010b-754f-43d2-90d6-fac95d178773",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f8180a95bed400256c194",
+   "at": "2026-12-18T00:47:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "xlr8-ishgun-article-yes-20261218-rq",
