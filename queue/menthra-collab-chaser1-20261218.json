@@ -9,7 +9,9 @@
   "Claude note line '2026-12-18: Zoya sent feature collab chaser 1 to Ragini, Cc Supriya, Nasreen, Sheetal and Akshay (call at podm.in/ft-feature plus the collab ask); chaser 2 on 25 Dec if no reply (decision 759) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-819e-85ca-e99b72c240f0",
+  "at": "2026-12-18T04:50:06+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Free feature: the LinkedIn collab, Chaser 1 (approved 7 Dec, decision 759), 3 days after Mail 1 (11 Dec), held to 18 Dec by the 7-day limit; adapted to also carry Mail 1's open call booking (podm.in/ft-feature), no other change",
@@ -74,6 +76,11 @@
    "evidence": null,
    "provider_id": "6afa6ebe-3b44-42d0-8536-8d695245e015",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-819e-85ca-e99b72c240f0",
+   "at": "2026-12-18T04:50:06+00:00",
+   "event": "applied"
   }
  ],
  "id": "menthra-collab-chaser1-20261218",
