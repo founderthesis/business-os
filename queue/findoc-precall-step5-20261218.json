@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 5 to Chirag, Cc Akshay (Hemant stays off: Chirag's 3 Dec reply dropped him, decision 702); step 6 on 7 Jan (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-81f2-a04e-d46366a49d2b",
+  "at": "2026-12-18T04:49:53+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 step 5, picking up Chirag's 3 Dec \"confirming shortly\" (PR coordination: 5 working days met, per-thread 7 days met)",
@@ -67,6 +69,11 @@
    "evidence": null,
    "provider_id": "154583d8-b4ce-4dcb-9f7a-29530c022c08",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-81f2-a04e-d46366a49d2b",
+   "at": "2026-12-18T04:49:53+00:00",
+   "event": "applied"
   }
  ],
  "id": "findoc-precall-step5-20261218",
