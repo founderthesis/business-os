@@ -5,7 +5,9 @@
   "Engagement: Claude note line '2026-12-18: ad@ loop-in sent, Zoya on the thread (decision 801)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f810f9774fc78bdaef568",
+  "at": "2026-12-18T12:59:59+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (decisions 420, 421)",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "gmail:1a288ff9ee702001",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f810f9774fc78bdaef568",
+   "at": "2026-12-18T12:59:59+00:00",
+   "event": "applied"
   }
  ],
  "id": "verdant-loopin-20261218",
