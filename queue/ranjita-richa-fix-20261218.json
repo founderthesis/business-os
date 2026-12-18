@@ -11,9 +11,21 @@
   "authority": "Post-publish correction, instant DM to Ranjita (decision 748)",
   "evidence_ref": "routines/zoya-day.md Duties: free written feature 5/ step 1"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-18T13:53:41+00:00",
+   "attempt": "att-quyvrgguwj",
+   "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-18T13:53:41+00:00",
+  "attempt": "att-quyvrgguwj",
+  "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-18T13:02:50+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-18T13:53:41+00:00",
+   "attempt": "att-quyvrgguwj",
+   "event": "claimed",
+   "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
   }
  ],
  "id": "ranjita-richa-fix-20261218",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-18T13:10:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 21:38 JST (cse_019pwcV2QrJ8EgG8U9Xgp1vG), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
