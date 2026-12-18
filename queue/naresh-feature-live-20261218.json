@@ -5,7 +5,9 @@
   "Engagement 3f019a301a7f8143ad15c89c1bcd4418: Claude note line '2026-12-18: feature live link sent to Ruchika (Mail 8 first and last lines, collab-exempt)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f8182a1c5f2ba25c7096b",
+  "at": "2026-12-18T12:59:55+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Feature live, collab-exempt guest: Mail 8's first and last lines only (Free feature: the LinkedIn collab; Akshay 29 Nov, Naresh exempt; zoya-day features step 4); founderthesis.com is an approved link",
@@ -58,6 +60,11 @@
    "evidence": null,
    "provider_id": "mcpemails:e883b731-f048-4b26-a428-c8aa9bd0045c",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f8182a1c5f2ba25c7096b",
+   "at": "2026-12-18T12:59:55+00:00",
+   "event": "applied"
   }
  ],
  "id": "naresh-feature-live-20261218",
