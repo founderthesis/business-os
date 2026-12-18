@@ -4,7 +4,9 @@
   "Activity WhatsApp 'Zoya sent Nandini the final VO script for Vineet Agarwal (Founder Thesis), due Fri 18 Dec' (Source ID 'pp-vo:43019a301a7f81d6ac9eff591e160d1a', Episode 3ed19a301a7f81568494c6ce42504109)"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-81d4-a70b-efaf2093442f",
+  "at": "2026-12-18T04:03:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Akshay in the CTO chat, 17 Dec 16:15Z: 'TCIL intro - ask Nandini to record VO', with the doc link; VO text read from the doc's Final intro tab (block 'VOICEOVER TO RECORD'). VO handoff rule in routines/post-production.md runs whatever TASK HOLD says",
@@ -57,6 +59,11 @@
    "part": 1,
    "provider_id": "3EB01413EF4C26288D99F8",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-81d4-a70b-efaf2093442f",
+   "at": "2026-12-18T04:03:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "pp-vo-vineet-20261218",
