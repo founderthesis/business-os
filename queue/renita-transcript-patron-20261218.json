@@ -5,7 +5,7 @@
   "Engagement 3f019a301a7f816bbadbe521996cf527: drop the 'Zoya: transcript for review to Renita ...' segment; Waiting on drops Zoya (Ranjita stays for the Riverside confirmation; add Guest or PR for the form); Next action adds 'Guest or PR: guest form at podm.in/thank-you (asked 18 Dec)'; Claude note line '2026-12-18: transcript sent for review with the patron cost (INR 50,000 + GST or USD 600, decision 701); form ask to Jaspreet and Kanika'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Transcript for review (wording page, Founder Thesis, approved 6 Nov) and the fixed patron-cost answer (decision 701: always send the patron cost, never an Akshay ask)",
@@ -15,8 +15,11 @@
   {
    "at": "2026-12-18T13:54:15+00:00",
    "attempt": "att-wpdakppjxp",
+   "evidence": null,
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR",
-   "parts": {}
+   "parts": {},
+   "provider_id": "30503e9f-3d16-4965-b850-1c43eeb2fb4d",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
@@ -27,11 +30,6 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-18T13:54:15+00:00",
-  "attempt": "att-wpdakppjxp",
-  "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
- },
  "content": {
   "attachments": [
    {
@@ -62,6 +60,13 @@
    "attempt": "att-wpdakppjxp",
    "event": "claimed",
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
+  },
+  {
+   "at": "2026-12-18T13:54:55+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "30503e9f-3d16-4965-b850-1c43eeb2fb4d",
+   "result": "accepted"
   }
  ],
  "id": "renita-transcript-patron-20261218",
@@ -69,7 +74,7 @@
  "not_before": "2026-12-18T13:10:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 21:38 JST (cse_019pwcV2QrJ8EgG8U9Xgp1vG), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "zoya-inbox",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:INBOX:2157",
  "to_refs": [
   "people:3f019a301a7f81b8b2f5f3cd288865ba"
