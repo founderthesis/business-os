@@ -1,0 +1,53 @@
+{
+ "action_key": "3f019a301a7f8131b6bbf367e9388b41:loopin:gmail-1a28a5ba405a9fe6",
+ "after_send": [
+  "Activity 'Zoya sent: Zoya loop-in to Richard Bagshaw (Mike Cagney release date ask)' (Kind Email out, Engagement 3f019a301a7f8131b6bbf367e9388b41, body first line 'Action key: 3f019a301a7f8131b6bbf367e9388b41:loopin:gmail-1a28a5ba405a9fe6')",
+  "Next action: add segment 'Zoya: answer Richard's release date ask with Next steps and release date once the loop-in lands (asked 18 Dec)'; Waiting on add Zoya",
+  "Claude note line '2026-12-19: Richard asked (18 Dec, ad@ only) when the episode goes out; ad@ loop-in queued, Zoya answers with Next steps and release date (decision 427)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Standing loop-in from ad@ (decisions 420, 421, 801)",
+  "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
+  "evidence_ref": "Rules for Zoya section 1, Akshay's automation (loop-in)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40b19a301a7f8191b28aea35a41a26c4"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Richard, adding Zoya to coordinate</p>",
+  "subject": "Re: Re: Mike Cagney @ Figure",
+  "text": "thanks Richard, adding Zoya to coordinate"
+ },
+ "engagement_ref": "3f019a301a7f8131b6bbf367e9388b41",
+ "expect": [
+  {
+   "equals": "Form filled",
+   "page": "3f019a301a7f8131b6bbf367e9388b41",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-19T09:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-18T23:48:24+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "cagney-richard-loopin-20261219",
+ "mode": "live",
+ "not_before": "2026-12-18T23:45:00+00:00",
+ "recipient_note": "Loop-in on Richard's 18 Dec 18:12Z message (to ad@ only): To Richard, Cc Zoya (sender adds per loop-in rule), nobody else was on it.",
+ "rule_version": "zoya-day wake 19 Dec 08:38 JST (cse_019pwcV3Xg6EZxEpAK3D5on3), release b6c2dd0, rules pages read in full",
+ "sender_identity": "ad@",
+ "status": "queued",
+ "thread_ref": "msg:gmail:1a28a5ba405a9fe6",
+ "to_refs": [
+  "people:3ee19a301a7f8165a8fcfdd1289d9d6c"
+ ],
+ "voice": "akshay"
+}
