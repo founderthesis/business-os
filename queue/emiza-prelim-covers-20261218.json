@@ -5,7 +5,9 @@
   "Engagement 43019a301a7f814292c8c19a18116f35: Waiting on [Guest or PR]; Next action 'Precall on Tue 22 Dec 16:00 JST (12:30 IST), booked via podm.in/30min 18 Dec 08:21Z (Communicate India on the invite)'; Claude note line '2026-12-18: Zoya replied (what the prelim call covers, to Paritosh)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f811a9ff9c6a48a326e39",
+  "at": "2026-12-18T12:59:49+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "What the prelim call covers (decision 426): a talking-points ask for the prelim call is answered at once; the call is already booked, so no booking line",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "mcpemails:aed01029-eaf9-412a-8128-a9160f846c35",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f811a9ff9c6a48a326e39",
+   "at": "2026-12-18T12:59:49+00:00",
+   "event": "applied"
   }
  ],
  "id": "emiza-prelim-covers-20261218",
