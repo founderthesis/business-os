@@ -5,7 +5,9 @@
   "Engagement 42b19a301a7f81a79d26c1264385b908: Claude note line '2026-12-18: Ragini (12:30Z): will revert with Dinakara's slot and check the collab; thumbs-up sent (decision 404); collab Chaser 2 stays 25 Dec'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f81ba8141f5f85c00b5c1",
+  "at": "2026-12-18T14:54:58+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): Ragini's update (will revert with Dinakara's slot, will check the collab) asks nothing of us; no thumbs-up on this thread in the last 7 days",
@@ -60,6 +62,11 @@
    "evidence": null,
    "provider_id": "709a60e3-d7bc-470f-b6b7-2925ed46e18f",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f81ba8141f5f85c00b5c1",
+   "at": "2026-12-18T14:54:58+00:00",
+   "event": "applied"
   }
  ],
  "id": "menthra-ragini-emoji-20261218",
