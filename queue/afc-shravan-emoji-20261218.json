@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: thumbs-up to Shravan (checking Maanoj's slot)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43819a301a7f81bdb940efbf382fa293, body first line 'Action key: 43819a301a7f81bdb940efbf382fa293:reply:uid-zoya-INBOX-2140')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a301a7f8155a5cdd9536374710a",
+  "at": "2026-12-18T02:54:12+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Emoji acknowledgement (decision 404): an update that asks nothing, under 48 hours old; no thumbs-up on this thread in the last 7 days",
@@ -56,6 +58,11 @@
    "evidence": "sent via draft send; Sent copy 2590 checked",
    "provider_id": "8b757b94-cc82-448f-abfc-3b27484aa0bf",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a301a7f8155a5cdd9536374710a",
+   "at": "2026-12-18T02:54:12+00:00",
+   "event": "applied"
   }
  ],
  "id": "afc-shravan-emoji-20261218",
