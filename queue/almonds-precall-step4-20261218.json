@@ -16,11 +16,23 @@
   "authority": "Routine 2 chain 2 step 4, old-lead interest check with no link until a yes (decision 569)",
   "evidence_ref": "notion:engagement:3f019a301a7f813a99e8e2d14db13458"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-18T03:54:19+00:00",
+   "attempt": "att-nnpjztrtkg",
+   "owner": "cse_019pwcUzyPq6vBq6ESXXztAV",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-18T03:54:19+00:00",
+  "attempt": "att-nnpjztrtkg",
+  "owner": "cse_019pwcUzyPq6vBq6ESXXztAV"
+ },
  "content": {
   "html": "<p>hi Shruti,</p><p>checking in once more on Abhinav. is he still interested in sharing his journey with our audience on Founder Thesis?</p><p>if yes, I'll send over the link for a 30-minute planning call with Akshay.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: Exploring Podcast|| Almond AI",
@@ -49,6 +61,12 @@
   {
    "at": "2026-12-18T02:57:26+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-18T03:54:19+00:00",
+   "attempt": "att-nnpjztrtkg",
+   "event": "claimed",
+   "owner": "cse_019pwcUzyPq6vBq6ESXXztAV"
   }
  ],
  "id": "almonds-precall-step4-20261218",
@@ -57,7 +75,7 @@
  "recipient_note": "Reply on our 8 Dec step 3 (thread's latest; nothing from Shruti since 15 Sep): To Shruti, Cc Akshay.",
  "rule_version": "zoya-slow composer 18 Dec 11:47 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:[Gmail]/All Mail:6443",
  "to_refs": [
   "people:3f019a301a7f810f8df8ee97d031a9b5"
