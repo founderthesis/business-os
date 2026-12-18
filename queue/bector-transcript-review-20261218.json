@@ -11,7 +11,14 @@
   "authority": "Transcript for review (wording page, Founder Thesis, approved 6 Nov): thank-you sent 17 Dec, transcript on the Episode since 17 Dec",
   "evidence_ref": "notion:engagement:3f019a301a7f81358e21d007f1f92760"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-18T13:56:01+00:00",
+   "attempt": "att-rkpbuvhtdq",
+   "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:3f019a301a7f81519b6ad171659fc5e6",
   "people:3f019a301a7f81b38272c82dfa9fdda6",
@@ -20,6 +27,11 @@
   "people:40719a301a7f81229cebf6ae22bfed51"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-18T13:56:01+00:00",
+  "attempt": "att-rkpbuvhtdq",
+  "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
+ },
  "content": {
   "attachments": [
    {
@@ -44,6 +56,12 @@
   {
    "at": "2026-12-18T13:04:20+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-18T13:56:01+00:00",
+   "attempt": "att-rkpbuvhtdq",
+   "event": "claimed",
+   "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
   }
  ],
  "id": "bector-transcript-review-20261218",
@@ -51,7 +69,7 @@
  "not_before": "2026-12-18T13:15:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 21:38 JST (cse_019pwcV2QrJ8EgG8U9Xgp1vG), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2132",
  "to_refs": [
   "people:3f019a301a7f81eaab0af492a233d2c8",
