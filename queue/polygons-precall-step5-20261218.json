@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 5 (\"Akshay asked\" angle, Shark Tank appearance) to Radhika, Cc Akshay; step 6 on 7 Jan (chain day 60) (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-8112-8316-d026695529d0",
+  "at": "2026-12-18T04:50:11+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2, \"Akshay asked\" angle (Mail 7 wording) as step 5, since step 4 already used timing and no verified peers exist; public detail from the Guest Context (Shark Tank US appearance), no figures",
@@ -72,6 +74,11 @@
    "evidence": null,
    "provider_id": "48f9233d-11d3-40d5-bf5f-c0aecce8cda4",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-8112-8316-d026695529d0",
+   "at": "2026-12-18T04:50:11+00:00",
+   "event": "applied"
   }
  ],
  "id": "polygons-precall-step5-20261218",
