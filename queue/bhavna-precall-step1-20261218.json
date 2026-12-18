@@ -10,7 +10,9 @@
   "Claude note line '2026-12-18: Zoya sent precall step 1 (chain 2) to Sanket, Cc Deepak and Akshay, after the hand-written pause; step 2 on 25 Dec (zoya-slow)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43a19a30-1a7f-8115-8f03-cb1f321fe368",
+  "at": "2026-12-18T04:49:43+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Routine 2 chain 2 (Tier 2) Mail 1, chasing the open ask in Akshay's hand-written 14 Dec mail after its 4-working-day pause (decision 375)",
@@ -68,6 +70,11 @@
    "evidence": null,
    "provider_id": "a08da8ac-7ba4-4a00-a063-00073df331c1",
    "result": "accepted"
+  },
+  {
+   "activity": "43a19a30-1a7f-8115-8f03-cb1f321fe368",
+   "at": "2026-12-18T04:49:43+00:00",
+   "event": "applied"
   }
  ],
  "id": "bhavna-precall-step1-20261218",
