@@ -5,7 +5,7 @@
   "Engagement 41a19a301a7f81608140e7ec3ee900af: Next action 'Ranjita: fix Richa Jaggi's feature: add Shivam Singhee as CEO in Fast facts (asked 18 Dec)'; Waiting on Ranjita; Zoya date 2026-12-19"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Post-publish correction, instant DM to Ranjita (decision 748)",
@@ -16,16 +16,17 @@
    "at": "2026-12-18T13:53:41+00:00",
    "attempt": "att-quyvrgguwj",
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-18T13:54:04+00:00",
+     "provider_id": "3EB089A2A44D254C947BAA",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-18T13:53:41+00:00",
-  "attempt": "att-quyvrgguwj",
-  "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
- },
  "content": {
   "parts": [
    {
@@ -46,6 +47,13 @@
    "attempt": "att-quyvrgguwj",
    "event": "claimed",
    "owner": "cse_019pwcV4Lp1XwLHFfubxSLpR"
+  },
+  {
+   "at": "2026-12-18T13:54:04+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB089A2A44D254C947BAA",
+   "result": "accepted"
   }
  ],
  "id": "ranjita-richa-fix-20261218",
@@ -53,7 +61,7 @@
  "not_before": "2026-12-18T13:10:00+00:00",
  "rule_version": "zoya-day wake 18 Dec 21:38 JST (cse_019pwcV2QrJ8EgG8U9Xgp1vG), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
