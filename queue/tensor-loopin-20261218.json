@@ -1,0 +1,51 @@
+{
+ "action_key": "43a19a301a7f81f9984afd8536a3aa8c:loopin:gmail-1a2893e5f4f2e75e",
+ "after_send": [
+  "Activity 'Zoya sent: Zoya loop-in to Akshika Modi (Tensor School)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43a19a301a7f81f9984afd8536a3aa8c, body first line 'Action key: <this action_key>')",
+  "Engagement 43a19a301a7f81f9984afd8536a3aa8c: Claude note line '2026-12-18: ad@ loop-in to Akshika sent (decision 801)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Standing loop-in from ad@ (decisions 420, 421)",
+  "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
+  "evidence_ref": "Rules for Zoya section 1 (ad@ loop-in) and section 3; capture 23:40 JST report, loop-in due (decision 801)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40b19a301a7f8191b28aea35a41a26c4"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Akshika, adding Zoya to coordinate</p>",
+  "subject": "Re: Podcast collaboration with Tensor School of CS & AI",
+  "text": "thanks Akshika, adding Zoya to coordinate"
+ },
+ "engagement_ref": "43a19a301a7f81f9984afd8536a3aa8c",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "43a19a301a7f81f9984afd8536a3aa8c",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-19T03:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-18T14:48:16+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "tensor-loopin-20261218",
+ "mode": "live",
+ "not_before": "2026-12-18T14:49:00+00:00",
+ "rule_version": "zoya-day wake 18 Dec 23:38 JST (cse_019pwcV2zXMTa7NnK6gbsZJQ), release b6c2dd0, rules gate passed (73390/100125/6834/31004)",
+ "sender_identity": "ad@",
+ "status": "queued",
+ "thread_ref": "msg:gmail:1a2893e5f4f2e75e",
+ "to_refs": [
+  "people:43a19a301a7f810295f7c220e176880f"
+ ],
+ "voice": "akshay"
+}
