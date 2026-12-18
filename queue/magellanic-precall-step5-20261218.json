@@ -1,0 +1,66 @@
+{
+ "action_key": "3f019a30-1a7f-8172-b556-c68bdac66799:followup:seq-2-5:2026-12-18T00:00:00+09:00",
+ "after_send": [
+  "Activity 'Zoya sent: precall step 5 to Betsy Babu (Joseph Sudheer Reddy Thumma)' (Kind Email out, Source Gmail, Source ID msgid of the send, Action key 3f019a30-1a7f-8172-b556-c68bdac66799:followup:seq-2-5:2026-12-18T00:00:00+09:00, Engagement 3f019a301a7f8172b556c68bdac66799, body the sent plain text)",
+  "Next action: replace only the segment 'Zoya [followup seq-2-5 2026-12-18T00:00:00+09:00]: precall step 5 to Betsy on 18 Dec' with 'Zoya [followup seq-2-6 2027-01-07T00:00:00+09:00]: precall step 6 to Betsy on 7 Jan' (other segments stay)",
+  "Zoya date = 2027-01-07",
+  "Waiting on: Zoya stays (Guest or PR stays)",
+  "Last activity = '18 Dec, Zoya to Betsy: do you still represent Joseph (step 5)'",
+  "Chase step = 5",
+  "Claude note line '2026-12-18: Zoya sent precall step 5 (do you still represent Joseph?) to Betsy, Cc Akshay; step 6 on 7 Jan (zoya-slow)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Routine 2 chain 2, \"do you still represent them?\" (Mail 6 wording) as step 5, since step 4 used timing; Concept PR is a PR firm",
+  "evidence_ref": "notion:engagement:3f019a301a7f8172b556c68bdac66799"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40719a301a7f81229cebf6ae22bfed51"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hi Betsy,</p><p>do you still represent Joseph Sudheer Reddy Thumma? if not, happy to coordinate with Joseph directly.</p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: Re: Exploring Podcast - The Business of AI Surveillance and Drone Logistics in India - Magellanic Cloud",
+  "text": "hi Betsy,\n\ndo you still represent Joseph Sudheer Reddy Thumma? if not, happy to coordinate with Joseph directly.\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f019a301a7f8172b556c68bdac66799",
+ "expect": [
+  {
+   "equals": "Precall requested",
+   "page": "3f019a301a7f8172b556c68bdac66799",
+   "property": "Status"
+  },
+  {
+   "equals": "2026-12-18",
+   "page": "3f019a301a7f8172b556c68bdac66799",
+   "property": "Zoya date"
+  },
+  {
+   "equals": "4",
+   "page": "3f019a301a7f8172b556c68bdac66799",
+   "property": "Chase step"
+  }
+ ],
+ "expires": "2026-12-18T16:25:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-18T02:57:37+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "magellanic-precall-step5-20261218",
+ "mode": "live",
+ "not_before": "2026-12-18T03:50:00+00:00",
+ "recipient_note": "Reply on our 3 Dec step 4 (thread's latest; nothing from Betsy since 27 Oct): To Betsy, Cc Akshay.",
+ "rule_version": "zoya-slow composer 18 Dec 11:47 JST, release b6c2dd0, work file 63a6870663a0082e, rules pages read in full",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:[Gmail]/All Mail:5944",
+ "to_refs": [
+  "people:3f019a301a7f81e9abdefcfd1ed5cfdd"
+ ],
+ "voice": "zoya"
+}
