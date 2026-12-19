@@ -16,19 +16,17 @@
   {
    "at": "2026-12-19T12:51:35+00:00",
    "attempt": "att-krytpugsbk",
+   "evidence": "expect: Status: expected 'New', now 'Decision pending'",
    "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK",
-   "parts": {}
+   "parts": {},
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-19T12:51:35+00:00",
-  "attempt": "att-krytpugsbk",
-  "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
- },
  "content": {
   "html": "<p>thanks Swetha, adding Zoya to coordinate</p>",
   "subject": "Re: Pitch for Founder Thesis: a bootstrapped agency that grew to 300+ SaaS clients",
@@ -53,6 +51,13 @@
    "attempt": "att-krytpugsbk",
    "event": "claimed",
    "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
+  },
+  {
+   "at": "2026-12-19T12:51:44+00:00",
+   "event": "outcome",
+   "evidence": "expect: Status: expected 'New', now 'Decision pending'",
+   "provider_id": null,
+   "result": "blocked"
   }
  ],
  "id": "shiyam-loopin-20261219",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-19T11:55:00+00:00",
  "rule_version": "zoya-day wake 19 Dec 20:38 JST (cse_019pwcV4CCb8chAUid9q3b5Q), release b6c2dd0, rules gate passed in full (Rules for Zoya 73390/73390, wording 100860/100860, Cadences 7473/7473, Client show mails 31004/31004)",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "blocked",
  "thread_ref": "msg:gmail:1a28d534411196b1",
  "to_refs": [
   "people:43b19a301a7f81a4bbbfeea70fa8308a"
