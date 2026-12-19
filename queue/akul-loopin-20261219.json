@@ -11,11 +11,23 @@
   "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
   "evidence_ref": "routines/zoya-day.md step 5 (loop-ins from capture); capture 16:40 JST report (session_019pwcV12AGuX1Rjuy6tZh3G)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-19T07:51:22+00:00",
+   "attempt": "att-mwhmsmkpef",
+   "owner": "cse_019pwcV133bY6bcABTFyyJEf",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-19T07:51:22+00:00",
+  "attempt": "att-mwhmsmkpef",
+  "owner": "cse_019pwcV133bY6bcABTFyyJEf"
+ },
  "content": {
   "html": "<p>thanks Akul, adding Zoya to coordinate</p>",
   "subject": "Re: Podcast guest | India\u2019s economy, AI and fintech | Akul Jindal",
@@ -34,6 +46,12 @@
   {
    "at": "2026-12-19T07:45:07+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-19T07:51:22+00:00",
+   "attempt": "att-mwhmsmkpef",
+   "event": "claimed",
+   "owner": "cse_019pwcV133bY6bcABTFyyJEf"
   }
  ],
  "id": "akul-loopin-20261219",
@@ -42,7 +60,7 @@
  "recipient_note": "Loop-in reply on the pitch, the thread's only message (To ad@ only): To the sender, Cc Zoya. No link.",
  "rule_version": "zoya-day wake 19 Dec 16:38 JST (cse_019pwcV14vxe9a9o7E3xM2nj), release b6c2dd0, rules gate passed in full",
  "sender_identity": "ad@",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:gmail:1a28d2de17f13ffa",
  "to_refs": [
   "people:43b19a301a7f8149a599ec74f910d73d"
