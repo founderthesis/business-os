@@ -5,7 +5,9 @@
   "Claude note line '2026-12-19: Ranjita chased (decision 748): description, body and Fast facts still carry the revenue line (live page checked 23:55Z 18 Dec)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43b19a301a7f81fda64dea489e5fa604",
+  "at": "2026-12-19T07:51:19+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Decision 748 (Akshay, 6 Dec): chase Ranjita daily, one DM a day, until the correction is live",
@@ -55,6 +57,11 @@
    "part": 1,
    "provider_id": "3EB0ABAFCFFC5E3AF273C1",
    "result": "accepted"
+  },
+  {
+   "activity": "43b19a301a7f81fda64dea489e5fa604",
+   "at": "2026-12-19T07:51:19+00:00",
+   "event": "applied"
   }
  ],
  "id": "ranjita-hosmac-chase-20261219",
