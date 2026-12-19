@@ -12,13 +12,25 @@
   "authority": "Sponsored yes: next steps (decision 227; decision 736: a pick of the video gets Sponsored yes: next steps), answers from Sponsored: what's included (FT) on the wording page",
   "evidence_ref": "mail:INBOX:2161 (Nirdosh, 18 Dec 17:50Z: yes to the USD 1,200 sponsored video, 4 questions)"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-19T00:52:57+00:00",
+   "attempt": "att-axggpthgda",
+   "owner": "cse_019pwcV1QoY8DebsprfwRMmP",
+   "parts": {}
+  }
+ ],
  "cc_refs": [
   "people:40719a301a7f81229cebf6ae22bfed51",
   "people:3f219a301a7f81e9b73bd96ddcc60514",
   "people:3ee19a301a7f818a989af9ecb090d680"
  ],
  "channel": "email",
+ "claim": {
+  "at": "2026-12-19T00:52:57+00:00",
+  "attempt": "att-axggpthgda",
+  "owner": "cse_019pwcV1QoY8DebsprfwRMmP"
+ },
  "content": {
   "html": "<p>hey Nirdosh!</p><p>so glad you're coming on Founder Thesis. on your questions:</p><p>1/ yes, the package includes a written profile on founderthesis.com, alongside the full video episode on YouTube, Spotify, Apple Podcasts and 20+ audio apps, plus Shorts, Reels and LinkedIn posts</p><p>2/ it's a 60 to 90 minute conversation with Akshay, and the episode goes live within 2 to 3 weeks of recording</p><p>3/ yes, there's a pre-recording call with Akshay first, where you agree the themes, and you get a short prep note after it</p><p>4/ the invoice is for 70% upfront, and the other 30% is invoiced when we share the edit. Jaya from our team will send it on this thread</p><p>here's how it goes from here:</p><p>- Billing: send me your company's legal name and billing address, and we'll raise the invoice.</p><p>- Pre-recording call: grab a 30 min slot with Akshay here: <a href=\"https://podm.in/30min\">podm.in/30min</a>. the afternoons you mentioned may well be open there.</p><p>- Recording: about a week after the call. I'll send the booking link once we're done with the call.</p><p>best,<br>Zoya \u2728</p>",
   "subject": "Re: One biotech experiment left to fund. Which would you choose?",
@@ -37,6 +49,12 @@
   {
    "at": "2026-12-18T23:52:23+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-19T00:52:57+00:00",
+   "attempt": "att-axggpthgda",
+   "event": "claimed",
+   "owner": "cse_019pwcV1QoY8DebsprfwRMmP"
   }
  ],
  "id": "nirdosh-sponsored-yes-20261219b",
@@ -45,7 +63,7 @@
  "recipient_note": "Reply on Nirdosh's latest message INBOX:2161 (to Zoya, Cc ad@): To Nirdosh; Cc Akshay (ad@), Jaya, Sarika (revenue mail, decision 227).",
  "rule_version": "zoya-day wake 19 Dec 08:38 JST (cse_019pwcV3Xg6EZxEpAK3D5on3), release b6c2dd0, rules pages read in full (Rules for Zoya 73390/73390, wording 100125/100125, Cadences 6834/6834, Client show mails 31004/31004)",
  "sender_identity": "zoya-inbox",
- "status": "queued",
+ "status": "claimed",
  "thread_ref": "msg:INBOX:2161",
  "to_refs": [
   "people:42019a301a7f81a4a890de403162ee11"
