@@ -1,0 +1,51 @@
+{
+ "action_key": "43b19a301a7f8148a521cef6dde61f42:loopin:gmail-1a28d534411196b1",
+ "after_send": [
+  "Activity 'Zoya sent: Zoya loop-in to Swetha Narayanasamy' (Kind Email out, Source Gmail, Engagement 43b19a301a7f8148a521cef6dde61f42, body first line 'Action key: <key>')",
+  "Engagement: Claude note line '2026-12-19: ad@ loop-in sent, Zoya on the thread (decision 801)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Standing loop-in from ad@ (Rules for Zoya section 1 sender table and section 3 step 2; decisions 195, 420, 421: their side wrote last; decision 801: loop-ins through the Outbox as standard practice)",
+  "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
+  "evidence_ref": "routines/zoya-day.md step 5 (loop-ins from capture); capture 20:40 JST report (session_019pwcV1zZJUpqAxaJSq3eXc)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40b19a301a7f8191b28aea35a41a26c4"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Swetha, adding Zoya to coordinate</p>",
+  "subject": "Re: Pitch for Founder Thesis: a bootstrapped agency that grew to 300+ SaaS clients",
+  "text": "thanks Swetha, adding Zoya to coordinate"
+ },
+ "engagement_ref": "43b19a301a7f8148a521cef6dde61f42",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "43b19a301a7f8148a521cef6dde61f42",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-19T16:00:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-19T11:46:53+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "shiyam-loopin-20261219",
+ "mode": "live",
+ "not_before": "2026-12-19T11:55:00+00:00",
+ "rule_version": "zoya-day wake 19 Dec 20:38 JST (cse_019pwcV4CCb8chAUid9q3b5Q), release b6c2dd0, rules gate passed in full (Rules for Zoya 73390/73390, wording 100860/100860, Cadences 7473/7473, Client show mails 31004/31004)",
+ "sender_identity": "ad@",
+ "status": "queued",
+ "thread_ref": "msg:gmail:1a28d534411196b1",
+ "to_refs": [
+  "people:43b19a301a7f81a4bbbfeea70fa8308a"
+ ],
+ "voice": "akshay"
+}
