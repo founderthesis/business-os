@@ -1,0 +1,50 @@
+{
+ "action_key": "3ed19a301a7f81ad9d12dff4c0145076:release-mail1-ask:2026-12-28",
+ "after_send": [
+  "Activity WhatsApp 'Zoya to Chaandini: release Mail 1 for Vineet Agarwal (TCI) for her ok, release 28 Dec' (Source WhatsApp, Engagement 3ed19a301a7f81ad9d12dff4c0145076, body first line 'Action key: <key>', the full mail text in the body)",
+  "Engagement 3ed19a301a7f81ad9d12dff4c0145076: Next action 'Chaandini: ok release Mail 1 for Vineet (release Mon 28 Dec), asked 19 Dec | Zoya: queue Mail 1 from ad@ on her ok', Waiting on Chaandini and Zoya, Claude note line '2026-12-19: release Mail 1 sent to Chaandini for ok (decision 793), release Mon 28 Dec; Priya Singh (PR Pundit) added as Stakeholder'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release step 3 (decision 793, Akshay, 15 Dec): Mail 1 approved by Chaandini in her own WhatsApp chat at -10, at once if later; Planned release 28 Dec on the Episode",
+  "evidence_ref": "notion:episode:3ed19a301a7f81568494c6ce42504109"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 Release Mail 1 for Vineet Agarwal (Transport Corporation of India), release Mon 28 Dec, goes from Akshay's mail on Sat 19 Dec. Reply ok to send, or tell me what to change\n\nTo: Vineet Agarwal\nCc: Urbashree Bayan, Sumana Sethi, Saumya Joshi, Priya Singh (PR Pundit), Akshay, Zoya, the team inbox\nSubject: TCI Episode releasing on Mon 28 Dec | Founder Thesis pod\n\nHi Vineet,\n\nYour Founder Thesis episode goes live on Mon, 28 Dec \ud83c\udf89 Dates can shift a little, so we'll confirm the day before.\n\nThe first 48 hours decide how far YouTube and LinkedIn push an episode. Three things that help most: (backed by data!)\n\n1/ your own post on your socials (we will share ready post options)\n2/ a post from TCI's page\n3/ tell your employees to watch/ comment\n\nLoop in whoever handles your social media; Zoya from my team will send them post copy options and assets.\n\nRegards,\nAkshay\n\n(greeting is \"Hi Vineet\": no \"sir\" found on his People row or threads; change it if Akshay uses \"sir\" with him)"
+   }
+  ]
+ },
+ "engagement_ref": "3ed19a301a7f81ad9d12dff4c0145076",
+ "expect": [
+  {
+   "equals": "2026-12-28",
+   "page": "3ed19a301a7f81568494c6ce42504109",
+   "property": "Planned release"
+  }
+ ],
+ "expires": "2026-12-19T15:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-19T11:54:17+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "chaandini-tci-mail1-ok-20261219",
+ "mode": "live",
+ "not_before": "2026-12-19T11:58:00+00:00",
+ "rule_version": "zoya-day wake 19 Dec 20:38 JST (cse_019pwcV4CCb8chAUid9q3b5Q), release b6c2dd0, rules gate passed in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "people:3f119a301a7f81d0bba2cc99680ce306"
+ ],
+ "voice": "zoya"
+}
