@@ -11,9 +11,21 @@
   "authority": "Release step 3 (decision 793, Akshay, 15 Dec): Mail 1 approved by Chaandini in her own WhatsApp chat at -10, at once if later; Planned release 28 Dec on the Episode",
   "evidence_ref": "notion:episode:3ed19a301a7f81568494c6ce42504109"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-19T12:53:35+00:00",
+   "attempt": "att-nbjvfkxrjf",
+   "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-19T12:53:35+00:00",
+  "attempt": "att-nbjvfkxrjf",
+  "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
+ },
  "content": {
   "parts": [
    {
@@ -35,6 +47,12 @@
   {
    "at": "2026-12-19T11:54:17+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-19T12:53:35+00:00",
+   "attempt": "att-nbjvfkxrjf",
+   "event": "claimed",
+   "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
   }
  ],
  "id": "chaandini-tci-mail1-ok-20261219",
@@ -42,7 +60,7 @@
  "not_before": "2026-12-19T11:58:00+00:00",
  "rule_version": "zoya-day wake 19 Dec 20:38 JST (cse_019pwcV4CCb8chAUid9q3b5Q), release b6c2dd0, rules gate passed in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
