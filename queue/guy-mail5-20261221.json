@@ -1,0 +1,54 @@
+{
+ "action_key": "3f119a301a7f8196ac99de24b5dd4797:release:mail5:2026-12-19",
+ "after_send": [
+  "Activity 'Zoya sent: release Mail 5 to Lital (CHEQ) for Guy Tytunovich (+72h, no post found)' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 3f119a301a7f8196ac99de24b5dd4797, body first line 'Action key: 3f119a301a7f8196ac99de24b5dd4797:release:mail5:2026-12-19')",
+  "Claude note line 'YYYY-MM-DD: release Mail 5 to Lital (+72h, no post found); release checks done except +7d (23 Dec)'"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Release v3 Mail 5 (+72h, still nothing found; To the PR or comms person, guest, Akshay, team@ and Chaandini in Cc), Built to Share runs Mails 2 to 5 (decision 719); follow-ups on weekdays only (Cadences), so held to Monday",
+  "evidence_ref": "notion:engagement:3f119a301a7f8196ac99de24b5dd4797 (+72h check 19 Dec: Reach list_user_posts, latest own post 6 Dec, latest repost 9 Dec)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:3ee19a301a7f817ea7fde78c0a56f229",
+  "people:41f19a301a7f812d8f26cd8cbdd3a2b0",
+  "people:40719a301a7f81229cebf6ae22bfed51",
+  "people:42919a301a7f81378ee8e656d6b35885",
+  "people:3f119a301a7f81d0bba2cc99680ce306"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>hey Lital,</p><p>hope Guy landed well. his Built to Share episode went live on 16 Dec: <a href=\"https://built2share.in/guy\">built2share.in/guy</a></p><p>we haven't spotted a post from Guy or CHEQ yet. could you help get one out this week? post options for both are here: <a href=\"https://docs.google.com/document/d/1xP_APGZLt9CH8JBTR_l6l0ZNPcElh-peIePPlc9OEow/edit?usp=sharing\">post options for Guy and CHEQ</a></p><p>and Satish's post to repost: <a href=\"https://lnkd.in/p/g4zqWegh\">https://lnkd.in/p/g4zqWegh</a></p><p>best,<br>Zoya \u2728</p>",
+  "subject": "Re: CHEQ Episode releasing Wed 16 Dec | Built to Share pod",
+  "text": "hey Lital,\n\nhope Guy landed well. his Built to Share episode went live on 16 Dec: built2share.in/guy\n\nwe haven't spotted a post from Guy or CHEQ yet. could you help get one out this week? post options for both are here: https://docs.google.com/document/d/1xP_APGZLt9CH8JBTR_l6l0ZNPcElh-peIePPlc9OEow/edit?usp=sharing\n\nand Satish's post to repost: https://lnkd.in/p/g4zqWegh\n\nbest,\nZoya \u2728"
+ },
+ "engagement_ref": "3f119a301a7f8196ac99de24b5dd4797",
+ "expect": [
+  {
+   "equals": "Form filled",
+   "page": "3f119a301a7f8196ac99de24b5dd4797",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-21T14:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-19T07:42:32+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "guy-mail5-20261221",
+ "mode": "live",
+ "not_before": "2026-12-21T00:50:00+00:00",
+ "rule_version": "zoya-day wake 19 Dec 16:38 JST (cse_019pwcV14vxe9a9o7E3xM2nj, Release step 6), release b6c2dd0, rules gate passed in full (73390/73390, 100860/100860, 7473/7473, 31004/31004)",
+ "sender_identity": "zoya-inbox",
+ "status": "queued",
+ "thread_ref": "msg:INBOX:2122",
+ "to_refs": [
+  "people:3ee19a301a7f8101908de0445ca1003a"
+ ],
+ "voice": "zoya"
+}
