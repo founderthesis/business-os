@@ -5,7 +5,7 @@
   "Engagement: Waiting on empty, Next action 'Vendor pitch: Maddy asked to fill podm.in/pitch-to-us (19 Dec); nothing more sent', Claude note line '2026-12-19: ad@ vendor one-liner sent with the form link, Zoya on the thread (decision 801)'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (decisions 420, 421; vendor one-liner, Rules for Zoya section 3)",
@@ -16,19 +16,17 @@
   {
    "at": "2026-12-19T12:51:12+00:00",
    "attempt": "att-jgkuezqxqa",
+   "evidence": null,
    "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK",
-   "parts": {}
+   "parts": {},
+   "provider_id": "1a28e5b72a57691e",
+   "result": "accepted"
   }
  ],
  "cc_refs": [
   "people:40b19a301a7f8191b28aea35a41a26c4"
  ],
  "channel": "email",
- "claim": {
-  "at": "2026-12-19T12:51:12+00:00",
-  "attempt": "att-jgkuezqxqa",
-  "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
- },
  "content": {
   "html": "<p>thanks Maddy, pls could you fill out this form for us to evaluate your offering: podm.in/pitch-to-us</p>",
   "subject": "Re: Faster captions for Founder Thesis",
@@ -53,6 +51,13 @@
    "attempt": "att-jgkuezqxqa",
    "event": "claimed",
    "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
+  },
+  {
+   "at": "2026-12-19T12:51:33+00:00",
+   "event": "outcome",
+   "evidence": null,
+   "provider_id": "1a28e5b72a57691e",
+   "result": "accepted"
   }
  ],
  "id": "kavioo-vendor-loopin-20261219",
@@ -60,7 +65,7 @@
  "not_before": "2026-12-19T11:55:00+00:00",
  "rule_version": "zoya-day wake 19 Dec 20:38 JST (cse_019pwcV4CCb8chAUid9q3b5Q), release b6c2dd0, rules gate passed in full (Rules for Zoya 73390/73390, wording 100860/100860, Cadences 7473/7473, Client show mails 31004/31004)",
  "sender_identity": "ad@",
- "status": "claimed",
+ "status": "accepted",
  "thread_ref": "msg:gmail:1a28e08d7156f82b",
  "to_refs": [
   "people:43b19a301a7f81fcbbe7fa60c90be76d"
