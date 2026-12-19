@@ -10,9 +10,21 @@
   "authority": "WhatsApp STEP 0 ack of Akshay's own message in the Zoya group (decision 304); engineering asks go to the CTO and the Build board (decisions 405, 655)",
   "evidence_ref": "notion:page:43b19a301a7f816480c2cec1bbd6a5a9"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-19T12:53:12+00:00",
+   "attempt": "att-jjqmhphxbp",
+   "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-19T12:53:12+00:00",
+  "attempt": "att-jjqmhphxbp",
+  "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
+ },
  "content": {
   "parts": [
    {
@@ -28,6 +40,12 @@
   {
    "at": "2026-12-19T11:48:26+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-19T12:53:12+00:00",
+   "attempt": "att-jjqmhphxbp",
+   "event": "claimed",
+   "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
   }
  ],
  "id": "zoya-group-humanizer-ack-19dec",
@@ -35,7 +53,7 @@
  "not_before": "2026-12-19T11:55:00+00:00",
  "rule_version": "zoya-day wake 19 Dec 20:38 JST (cse_019pwcV4CCb8chAUid9q3b5Q), release b6c2dd0, rules gate passed in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "group:Zoya"
  ],
