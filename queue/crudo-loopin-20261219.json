@@ -1,0 +1,51 @@
+{
+ "action_key": "43b19a301a7f81899c22dce771ed5d93:loopin:gmail-1a28ce4ff43cc1b4",
+ "after_send": [
+  "Activity 'Zoya sent: Zoya loop-in to Muse' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43b19a301a7f81899c22dce771ed5d93, body first line 'Action key: 43b19a301a7f81899c22dce771ed5d93:loopin:gmail-1a28ce4ff43cc1b4')"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "Standing loop-in from ad@ (Rules for Zoya section 1 sender table and section 3 step 2; decisions 195, 420, 421: their side wrote last, thanks plus adding Zoya to coordinate; decision 801: loop-ins through the Outbox as standard practice)",
+  "covers_revision": "standing loop-in wording (decision 421), no fixed draft",
+  "evidence_ref": "routines/zoya-day.md step 5 (loop-ins from capture); capture 16:40 JST report (session_019pwcV12AGuX1Rjuy6tZh3G)"
+ },
+ "attempts": [],
+ "cc_refs": [
+  "people:40b19a301a7f8191b28aea35a41a26c4"
+ ],
+ "channel": "email",
+ "content": {
+  "html": "<p>thanks Muse, adding Zoya to coordinate</p>",
+  "subject": "Re: Episode idea \u2014 operating model for selling into fragmented builder markets",
+  "text": "thanks Muse, adding Zoya to coordinate"
+ },
+ "engagement_ref": "43b19a301a7f81899c22dce771ed5d93",
+ "expect": [
+  {
+   "equals": "New",
+   "page": "43b19a301a7f81899c22dce771ed5d93",
+   "property": "Status"
+  }
+ ],
+ "expires": "2026-12-19T14:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-19T07:45:09+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "crudo-loopin-20261219",
+ "mode": "live",
+ "not_before": "2026-12-19T07:50:00+00:00",
+ "recipient_note": "Loop-in reply on the pitch, the thread's only message (To ad@ only): To the sender, Cc Zoya. No link.",
+ "rule_version": "zoya-day wake 19 Dec 16:38 JST (cse_019pwcV14vxe9a9o7E3xM2nj), release b6c2dd0, rules gate passed in full",
+ "sender_identity": "ad@",
+ "status": "queued",
+ "thread_ref": "msg:gmail:1a28ce4ff43cc1b4",
+ "to_refs": [
+  "people:43b19a301a7f810d8d24e2810d445122"
+ ],
+ "voice": "akshay"
+}
