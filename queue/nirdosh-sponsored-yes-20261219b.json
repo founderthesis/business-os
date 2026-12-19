@@ -6,7 +6,9 @@
   "Claude note line '2026-12-19: Nirdosh said yes to the USD 1,200 sponsored video (18 Dec); Sponsored yes: next steps sent with answers to his 4 questions; 21 Dec close cancelled'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43b19a301a7f817f92ddd06c8934db19",
+  "at": "2026-12-19T03:55:02+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored yes: next steps (decision 227; decision 736: a pick of the video gets Sponsored yes: next steps), answers from Sponsored: what's included (FT) on the wording page",
@@ -60,6 +62,11 @@
    "evidence": "sent via email_compose reply, To Nirdosh, Cc ad@ Jaya Sarika",
    "provider_id": "f8f64174-13d5-4ce7-9c3a-19b6cecb798b",
    "result": "accepted"
+  },
+  {
+   "activity": "43b19a301a7f817f92ddd06c8934db19",
+   "at": "2026-12-19T03:55:02+00:00",
+   "event": "applied"
   }
  ],
  "id": "nirdosh-sponsored-yes-20261219b",
