@@ -11,9 +11,21 @@
   "authority": "Decision 748 (Akshay, 6 Dec): chase Ranjita daily, one DM a day, until the correction is live",
   "evidence_ref": "notion:3f219a301a7f815e8d20d3583af31ee2:Claude note 18 Dec"
  },
- "attempts": [],
+ "attempts": [
+  {
+   "at": "2026-12-19T04:53:45+00:00",
+   "attempt": "att-rzejsfwver",
+   "owner": "cse_019pwcV1v5veVRiQJwBBtKaw",
+   "parts": {}
+  }
+ ],
  "cc_refs": [],
  "channel": "whatsapp",
+ "claim": {
+  "at": "2026-12-19T04:53:45+00:00",
+  "attempt": "att-rzejsfwver",
+  "owner": "cse_019pwcV1v5veVRiQJwBBtKaw"
+ },
  "content": {
   "parts": [
    {
@@ -29,6 +41,12 @@
   {
    "at": "2026-12-18T23:54:37+00:00",
    "event": "queued"
+  },
+  {
+   "at": "2026-12-19T04:53:45+00:00",
+   "attempt": "att-rzejsfwver",
+   "event": "claimed",
+   "owner": "cse_019pwcV1v5veVRiQJwBBtKaw"
   }
  ],
  "id": "ranjita-hosmac-chase-20261219",
@@ -36,7 +54,7 @@
  "not_before": "2026-12-19T04:30:00+00:00",
  "rule_version": "zoya-day wake 19 Dec 08:38 JST (cse_019pwcV3Xg6EZxEpAK3D5on3), release b6c2dd0, rules gate passed in full",
  "sender_identity": "whatsapp",
- "status": "queued",
+ "status": "claimed",
  "to_refs": [
   "people:3f119a301a7f81e5a8c8d907e62035d2"
  ],
