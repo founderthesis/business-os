@@ -5,7 +5,7 @@
   "Engagement 3ed19a301a7f81ad9d12dff4c0145076: Next action 'Chaandini: ok release Mail 1 for Vineet (release Mon 28 Dec), asked 19 Dec | Zoya: queue Mail 1 from ad@ on her ok', Waiting on Chaandini and Zoya, Claude note line '2026-12-19: release Mail 1 sent to Chaandini for ok (decision 793), release Mon 28 Dec; Priya Singh (PR Pundit) added as Stakeholder'"
  ],
  "application": {
-  "state": "not_applicable_yet"
+  "state": "pending"
  },
  "approval": {
   "authority": "Release step 3 (decision 793, Akshay, 15 Dec): Mail 1 approved by Chaandini in her own WhatsApp chat at -10, at once if later; Planned release 28 Dec on the Episode",
@@ -16,16 +16,17 @@
    "at": "2026-12-19T12:53:35+00:00",
    "attempt": "att-nbjvfkxrjf",
    "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK",
-   "parts": {}
+   "parts": {
+    "1": {
+     "at": "2026-12-19T12:53:52+00:00",
+     "provider_id": "3EB0CCDAF9FCDC6AE6D4F1",
+     "result": "accepted"
+    }
+   }
   }
  ],
  "cc_refs": [],
  "channel": "whatsapp",
- "claim": {
-  "at": "2026-12-19T12:53:35+00:00",
-  "attempt": "att-nbjvfkxrjf",
-  "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
- },
  "content": {
   "parts": [
    {
@@ -53,6 +54,13 @@
    "attempt": "att-nbjvfkxrjf",
    "event": "claimed",
    "owner": "cse_019pwcV1kt2iPHv2DHDiFEiK"
+  },
+  {
+   "at": "2026-12-19T12:53:52+00:00",
+   "event": "part_outcome",
+   "part": 1,
+   "provider_id": "3EB0CCDAF9FCDC6AE6D4F1",
+   "result": "accepted"
   }
  ],
  "id": "chaandini-tci-mail1-ok-20261219",
@@ -60,7 +68,7 @@
  "not_before": "2026-12-19T11:58:00+00:00",
  "rule_version": "zoya-day wake 19 Dec 20:38 JST (cse_019pwcV4CCb8chAUid9q3b5Q), release b6c2dd0, rules gate passed in full",
  "sender_identity": "whatsapp",
- "status": "claimed",
+ "status": "accepted",
  "to_refs": [
   "people:3f119a301a7f81d0bba2cc99680ce306"
  ],
