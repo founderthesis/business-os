@@ -1,0 +1,43 @@
+{
+ "action_key": "zoya-group:ack:2026-12-19T11:06:57Z",
+ "after_send": [
+  "Activity WhatsApp 'Zoya to Akshay (Zoya group): humanizer install handed to the CTO' (Source WhatsApp, body first line 'Action key: zoya-group:ack:2026-12-19T11:06:57Z')"
+ ],
+ "application": {
+  "state": "not_applicable_yet"
+ },
+ "approval": {
+  "authority": "WhatsApp STEP 0 ack of Akshay's own message in the Zoya group (decision 304); engineering asks go to the CTO and the Build board (decisions 405, 655)",
+  "evidence_ref": "notion:page:43b19a301a7f816480c2cec1bbd6a5a9"
+ },
+ "attempts": [],
+ "cc_refs": [],
+ "channel": "whatsapp",
+ "content": {
+  "parts": [
+   {
+    "seq": 1,
+    "text": "Zoya \u2728 noted: installing the humanizer skill from GitHub is with the CTO now, on the Build board (engineering work)."
+   }
+  ]
+ },
+ "engagement_ref": "notion:page:43b19a301a7f816480c2cec1bbd6a5a9",
+ "expect": [],
+ "expires": "2026-12-19T14:30:00+00:00",
+ "history": [
+  {
+   "at": "2026-12-19T11:48:26+00:00",
+   "event": "queued"
+  }
+ ],
+ "id": "zoya-group-humanizer-ack-19dec",
+ "mode": "live",
+ "not_before": "2026-12-19T11:55:00+00:00",
+ "rule_version": "zoya-day wake 19 Dec 20:38 JST (cse_019pwcV4CCb8chAUid9q3b5Q), release b6c2dd0, rules gate passed in full",
+ "sender_identity": "whatsapp",
+ "status": "queued",
+ "to_refs": [
+  "group:Zoya"
+ ],
+ "voice": "zoya"
+}
