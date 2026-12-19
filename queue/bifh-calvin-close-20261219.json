@@ -6,7 +6,9 @@
   "Claude note line '2026-12-19: BI FH passed on the sponsored route (organic only); close note sent (decision 379)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43b19a301a7f81c88307d708f6418fb7",
+  "at": "2026-12-19T03:55:00+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Sponsored turned down: close note with the influencer line, wording page (decisions 196, 379); no free feature line on Sponsored + paid article (decision 736)",
@@ -80,6 +82,11 @@
    "evidence": "sent via email_compose reply, To bifh, Cc ad@, Sent copy 2618",
    "provider_id": "e027e197-db3b-4ebd-8f0f-80b95770ce15",
    "result": "accepted"
+  },
+  {
+   "activity": "43b19a301a7f81c88307d708f6418fb7",
+   "at": "2026-12-19T03:55:00+00:00",
+   "event": "applied"
   }
  ],
  "id": "bifh-calvin-close-20261219",
