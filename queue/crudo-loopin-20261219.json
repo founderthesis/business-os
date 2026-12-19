@@ -4,7 +4,9 @@
   "Activity 'Zoya sent: Zoya loop-in to Muse' (Kind Email out, Source Gmail, Source ID msgid of the send, Engagement 43b19a301a7f81899c22dce771ed5d93, body first line 'Action key: 43b19a301a7f81899c22dce771ed5d93:loopin:gmail-1a28ce4ff43cc1b4')"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43b19a301a7f81459dbccf34e080f1b0",
+  "at": "2026-12-19T07:54:30+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Standing loop-in from ad@ (Rules for Zoya section 1 sender table and section 3 step 2; decisions 195, 420, 421: their side wrote last, thanks plus adding Zoya to coordinate; decision 801: loop-ins through the Outbox as standard practice)",
@@ -57,6 +59,11 @@
    "evidence": null,
    "provider_id": "1a28d49759df20cd",
    "result": "accepted"
+  },
+  {
+   "activity": "43b19a301a7f81459dbccf34e080f1b0",
+   "at": "2026-12-19T07:54:30+00:00",
+   "event": "applied"
   }
  ],
  "id": "crudo-loopin-20261219",
