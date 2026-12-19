@@ -6,7 +6,9 @@
   "Claude note line '2026-12-19: Zoya replied to Richard (Next steps and release date, no date; trailer and thumbnails before release)'"
  ],
  "application": {
-  "state": "pending"
+  "activity": "43b19a301a7f819cb79eeae0e441437f",
+  "at": "2026-12-19T07:51:17+00:00",
+  "state": "applied"
  },
  "approval": {
   "authority": "Next steps and release date, wording page (decision 427: a release-date ask after recording is Zoya's fixed answer, never a date; decision 585); trailer and thumbnails line from Release v3 Mail 2 (Frame link on every release, Akshay 12 Dec)",
@@ -58,6 +60,11 @@
    "evidence": "draft Drafts:3243 sent, Sent Mail:2620, To Richard, Cc Akshay",
    "provider_id": "e7985ad1-927d-4ddb-ab7e-1f36bff3fa60",
    "result": "accepted"
+  },
+  {
+   "activity": "43b19a301a7f819cb79eeae0e441437f",
+   "at": "2026-12-19T07:51:17+00:00",
+   "event": "applied"
   }
  ],
  "id": "cagney-richard-nextsteps-20261219",
